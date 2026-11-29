@@ -1,0 +1,17 @@
+{
+  "name":"moviescript",
+  "title":"Moviescript",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A script-writer's blog with slender rules, a production card, scene numbers and monospaced metadata.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/moviescript/",
+  "firekylin":{"type":"theme","id":"moviescript"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"textarea","name":"logline","label":"首页剧情梗概","help":"可选，默认使用站点描述。"},
+    {"type":"text","name":"credit","label":"编剧署名"},
+    {"type":"text","name":"projectEdition","label":"稿本编号"}
+  ]
+}
