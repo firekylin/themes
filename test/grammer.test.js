@@ -47,3 +47,9 @@ test('Guard metadata and retain pagination', async()=>{
   assert.doesNotMatch(page,/private-image|private fixture marker/);
 });
 
+
+test('Grammer layers covered titles and keeps code text dark on light panels', () => {
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/grammer/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.grammer-tile\.has-cover h2\{position:absolute;z-index:1\}/);
+  assert.match(css, /\.grammer-article \.prose pre\{color:#202124\}/);
+});
