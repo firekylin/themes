@@ -6759,6 +6759,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-welkin",
+      "id": "hexo-welkin",
+      "version": "0.1.0",
+      "title": "Welkin",
+      "description": "A frosted glass archive stage and a separate paper-like reading surface.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-welkin-v0.1.0/hexo-welkin-0.1.0.zip",
+      "integrity": "sha512-cUPmyO6uJZ4a6X0zDPrpRMZrOqlEWcMj7ptof5Vqn0if9Zcg4jlo3EnZwzBlmrBeppl0CqPgqDj0nUoY2dlg6Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-welkin/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-white",
       "id": "hexo-white",
       "version": "0.1.0",
@@ -6809,6 +6823,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-world-v0.1.0/hexo-world-0.1.0.zip",
       "integrity": "sha512-ZggQrQtnINzR46UKO83dFQbt20UKPfSbPbwu/fwII3HF4TKd++TPAphwbgZOnMDJdpLLrTFwI+MtXnPXh2l2IA==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-world/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-xfm",
+      "id": "hexo-xfm",
+      "version": "0.1.0",
+      "title": "XFM",
+      "description": "A pale periwinkle writer’s masthead and double-column card presentation with notebook tape marks.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-xfm-v0.1.0/hexo-xfm-0.1.0.zip",
+      "integrity": "sha512-VkwGLMMy9oPi/7SbktgrKvwHlhP1b08QwY7WnRNzEaZ4At8QGOQr+4fKrRMl9cG87ce0+z9GXDB1i/RxmIWvzQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-xfm/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
