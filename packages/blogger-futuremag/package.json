@@ -1,0 +1,34 @@
+{
+  "name": "blogger-futuremag",
+  "title": "FutureMag",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Masthead, news band and lively magazine coverage for a Blogger-inspired journal.",
+  "license": "GPL-3.0-only",
+  "author": "Colorlib; Firekylin contributors",
+  "homepage": "https://github.com/puikinsh/FutureMag-Blogger-Template",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/blogger-futuremag"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "blogger-futuremag"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<% const {archive} = firekylin; const pagination = archive.pagination;
+if (pagination && pagination.totalPages > 1) {
+const {currentPage,totalPages} = pagination;
+const pages = [...new Set([1, ...[currentPage-1,currentPage,currentPage+1].filter(n=>n>=1 && n<=totalPages), totalPages])].sort((a,b)=>a-b);
+%>
+<nav class="pagination" aria-label="分页">
+  <% if (currentPage > 1) { %><a rel="prev" href="<%= archive.pageUrl(currentPage - 1) %>">← 上一页</a><% } %>
+  <% for (const [index,n] of pages.entries()) { %>
+    <% if (index > 0 && n > pages[index - 1] + 1) { %><span aria-hidden="true">…</span><% } %>
+    <% if (n === currentPage) { %><span aria-current="page"><%= n %></span><% } else { %><a href="<%= archive.pageUrl(n) %>" aria-label="第 <%= n %> 页"><%= n %></a><% } %>
+  <% } %>
+  <% if (currentPage < totalPages) { %><a rel="next" href="<%= archive.pageUrl(currentPage + 1) %>">下一页 →</a><% } %>
+</nav>
+<% } %>
