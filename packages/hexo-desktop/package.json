@@ -1,0 +1,34 @@
+{
+  "name": "hexo-desktop",
+  "title": "Desktop for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Board-like home page with bounded, keyboard-accessible movable note cards.",
+  "license": "MIT",
+  "author": "FengIKUN; Firekylin contributors",
+  "homepage": "https://github.com/FengIKUN/hexo-theme-desktop",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-desktop"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-desktop"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
