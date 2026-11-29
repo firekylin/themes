@@ -1,0 +1,34 @@
+{
+  "name": "hexo-smash",
+  "title": "Smash",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact charcoal nav and colorful pink inline metadata in a narrow reading index.",
+  "license": "MIT",
+  "author": "bbbbx; Firekylin contributors",
+  "homepage": "https://github.com/bbbbx/hexo-theme-smash",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-smash"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-smash"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
