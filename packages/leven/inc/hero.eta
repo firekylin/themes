@@ -1,0 +1,13 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let photo;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!photo&&!locked&&valid(img))photo={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="leven-editorial"><div><h1><%= site.themeConfig?.intro || site.title() %></h1><p><%= site.description() %></p><a href="#leven-reading">继续阅读</a></div>
+ <% if(photo){ %><a class="leven-photo-band" href="<%= photo.href %>" aria-label="<%= photo.title %>"><img src="<%= photo.img %>" alt=""></a><% } %>
+</section>
