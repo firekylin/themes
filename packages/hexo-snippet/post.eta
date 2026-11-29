@@ -1,0 +1,7 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'post'}); const found=archive.next(); %>
+<% block('kind', () => { %>fk-reading<% }) %>
+<% block('title', () => { %><%= found ? archive.title() + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content', () => { %><% if(found){ %><article class="fk-article"><header class="fk-article-head"><h1><%= archive.title() %></h1><div class="fk-meta"><time><%= archive.date('YYYY-MM-DD') %></time> <span><%= archive.author('display_name') %></span><% for(const cate of archive.row.cate || []) { %><a href="/cate/<%= cate.pathname %>"><%= cate.name %></a> <% } %></div></header><% const cover = archive.row?.options?.featuredImage; const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护'; if(!locked && typeof cover === 'string' && /^(?:https?:\/\/|\/(?![\/\\]))/i.test(cover)){ %><img class="fk-cover" src="<%= cover %>" alt="" loading="lazy"><% } %><div class="fk-prose"><%~ archive.content() %></div>
+<footer class="fk-tags"><% for(const tag of archive.row.tag || []) { %><a href="/tag/<%= tag.pathname %>">#<%= tag.name %></a> <% } %></footer></article>
+<%~ firekylin.comment({title:'评论'}) %><% } else { %><p>暂无内容。</p><% } %>
+<% }) %>
