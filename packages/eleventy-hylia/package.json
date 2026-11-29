@@ -1,0 +1,36 @@
+{
+  "name": "eleventy-hylia",
+  "title": "Hylia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Eleventy Hylia’s golden full-width welcome banner, serif headings and roomy post rows.",
+  "license": "MIT",
+  "author": "Andy Bell and contributors; Firekylin contributors",
+  "homepage": "https://github.com/Andy-set-studio/hylia",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventy-hylia"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventy-hylia"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

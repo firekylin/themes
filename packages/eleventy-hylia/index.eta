@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<section class="intro">
+  <div class="inner-wrapper">
+    <h1 class="intro__heading intro__heading--compact"><%= archive.archiveTitle || site.title() %></h1>
+    <p class="intro__summary"><%= archive.archiveDescription || site.themeConfig.welcomeText || site.description() %></p>
+  </div>
+</section>
+<section class="hylia-articles">
+  <% if (!archive.archiveTitle) { %><h2>最新文章</h2><% } %>
+  <%~ include('./inc/list',{archive}) %>
+</section>
+<% }) %>
