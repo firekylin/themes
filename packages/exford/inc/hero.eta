@@ -1,0 +1,16 @@
+<%
+const { site } = firekylin;
+const cfg = site.themeConfig || {};
+const takes = url => /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+const cover = takes(cfg.heroImage);
+%>
+<% if (cover || cfg.heroTitle || cfg.heroText) { %>
+  <section class="exford-hero" aria-labelledby="hero-title">
+    <% if (cover) { %><img src="<%= cfg.heroImage %>" alt=""><% } %>
+    <div class="hero-copy">
+      <h1 id="hero-title"><%= cfg.heroTitle || site.title() %></h1>
+      <% if (cfg.heroText || site.description()) { %><p><%= cfg.heroText || site.description() %></p><% } %>
+      <% if (takes(cfg.heroCtaUrl) && cfg.heroCtaLabel) { %><a class="hero-cta" href="<%= cfg.heroCtaUrl %>"><%= cfg.heroCtaLabel %></a><% } %>
+    </div>
+  </section>
+<% } %>
