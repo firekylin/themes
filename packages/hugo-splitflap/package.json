@@ -1,0 +1,34 @@
+{
+  "name": "hugo-splitflap",
+  "title": "Splitflap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mechanical departures-style native article display and unanimated text board.",
+  "license": "MIT",
+  "author": "hnsstrk.de; Firekylin contributors",
+  "homepage": "https://github.com/hnsstrk/splitflap",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-splitflap"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-splitflap"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
