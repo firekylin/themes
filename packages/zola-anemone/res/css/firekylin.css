@@ -1,0 +1,42 @@
+main {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.site-header hr,
+footer hr {
+  margin-block: .6rem;
+}
+
+.nav-list li::marker {
+  content: none;
+}
+
+#theme-toggle {
+  font-size: 1.35rem;
+}
+
+.post-content iframe,
+.post-content video,
+.post-content audio,
+.attachment-media img {
+  max-width: 100%;
+}
+
+.post-content pre {
+  max-width: 100%;
+}
+
+.toc-container[hidden] {
+  display: none;
+}
+
+input[type="search"] {
+  margin-block: .4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-transition * {
+    transition: none !important;
+  }
+}
