@@ -1,0 +1,3 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'post'}); %>
+<% block('title', () => { %><%= archive.stack[0]?.title || '暂无内容' %> | <%= site.title() %><% }) %>
+<% block('content', () => { %><%~ include('./inc/detail', {archive, kind:'post',config:site.themeConfig}) %><% }) %>

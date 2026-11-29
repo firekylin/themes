@@ -1,0 +1,48 @@
+{
+  "name": "zola-simplepod",
+  "title": "SimplePod",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SimplePod’s episode blog, roomy list and native audio player.",
+  "license": "MIT",
+  "author": "Cliff Brake; Firekylin contributors",
+  "homepage": "https://github.com/cbrake/simplepod",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-simplepod"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-simplepod"
+  },
+  "engines": {
+    "firekylin": ">=2.19.3"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "podcastLogo",
+      "label": "播客标识",
+      "help": "站内绝对路径或 HTTP(S) 图片链接。"
+    },
+    {
+      "type": "textarea",
+      "name": "episodeAudio",
+      "label": "单集音频",
+      "help": "每行一条：文章 URL 别名 | 音频链接（站内绝对路径或 HTTP(S)）。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

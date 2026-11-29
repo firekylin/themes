@@ -1,0 +1,14 @@
+<% const {pathname,config,detail} = firekylin; let source = '';
+   for (const line of String(config?.episodeAudio || '').split(/\r?\n/)) {
+     const separator = line.indexOf('|');
+     if (separator < 1 || line.slice(0,separator).trim() !== pathname) continue;
+     const candidate = line.slice(separator+1).trim();
+     if (/^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(candidate)) { source = candidate; break; }
+   }
+%>
+<% if (source) { %>
+<div class="<%= detail ? 'audio-player' : 'audio-preview' %>">
+  <audio controls preload="none" src="<%= source %>" aria-label="播放音频">浏览器无法播放此音频。</audio>
+  <% if (detail) { %><div class="download-links"><a href="<%= source %>" download>下载音频</a></div><% } %>
+</div>
+<% } %>
