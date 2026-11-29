@@ -1,0 +1,33 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.flounder-header,.flounder-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.flounder-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.flounder-header nav a{text-decoration:none}
+.flounder-header nav a:hover{text-decoration:underline}
+.flounder-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.flounder-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.flounder-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.flounder-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.flounder-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.flounder-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.flounder-tile a:hover h2{text-decoration:underline}
+.flounder-article,.flounder-comments{width:min(730px,100%);margin:2rem auto}
+.flounder-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.flounder-heading p{font-size:.88rem;color:var(--quiet)}
+.flounder-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.flounder-comments:empty{display:none}
+.pagination,.flounder-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.flounder-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.flounder-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.flounder-header,.flounder-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.flounder-grid{grid-template-columns:1fr}}
+body{background:#26394d;color:#162b33;max-width:1050px;margin:auto;display:grid;grid-template-columns:160px minmax(0,1fr);gap:2rem;padding:2rem 1rem}.flounder-header{grid-row:1/3;display:block;margin:0;align-self:start;text-align:center;border:0}.flounder-header .site-title{display:grid;place-items:center;border-radius:50%;aspect-ratio:1;margin:auto;width:112px;color:#26394d;background:#f2efeb;text-align:center;font-size:1.12rem}.flounder-header p{color:#f2efeb;font-size:.85rem}.flounder-header ul{display:block;padding:0}.flounder-header li{display:block;margin:.35rem 0}.flounder-header li a{display:block;background:#e7ebeb;color:#26394d;text-decoration:none;padding:.4rem}.flounder-main,.flounder-footer{margin:0;color:#f2efeb;min-width:0}.flounder-grid{display:block}.flounder-tile,.flounder-tile.has-cover{display:grid;grid-template-columns:minmax(0,1fr) 4rem;aspect-ratio:auto;min-height:0;border:0;margin-bottom:1rem;background:#087376}.flounder-tile.format-image{background:#726096}.flounder-tile>a,.flounder-tile.has-cover>a{grid-area:1/1;display:grid;align-items:start;padding:1rem;position:static;color:#122d34;background:#d9eff0;text-decoration:none}.flounder-tile.format-image>a{background:#eee5f4}.flounder-tile img{height:9rem;width:100%;object-fit:cover;position:static}.flounder-tile h2,.flounder-tile.has-cover h2{position:static;background:none;color:inherit;font-size:1.35rem;padding:0}.flounder-kind{grid-area:1/2;display:grid;place-content:start center;padding-top:.6rem;font-size:2.5rem;color:white}.flounder-main .reader,.flounder-main .article{color:inherit}.flounder-footer a,.flounder-main a:not(.flounder-tile a){color:inherit}@media(max-width:700px){body{display:block;padding:.9rem}.flounder-header{margin-bottom:.65rem}.flounder-header .site-title{width:auto;aspect-ratio:auto;padding:.6rem;border-radius:3rem}.flounder-header ul{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem}.flounder-tile,.flounder-tile.has-cover{grid-template-columns:minmax(0,1fr) 2.6rem}}
