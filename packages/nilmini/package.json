@@ -1,0 +1,17 @@
+{
+  "name": "nilmini",
+  "title": "Nilmini",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A narrow serif journal with a red accent, site introduction and inline article metadata rails.",
+  "license": "GPL-2.0-or-later",
+  "author": "Elmastudio; Firekylin contributors",
+  "homepage": "https://github.com/elmastudio/nilmini",
+  "firekylin": {
+    "type": "theme",
+    "id": "nilmini"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
