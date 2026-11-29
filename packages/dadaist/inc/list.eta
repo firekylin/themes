@@ -1,0 +1,20 @@
+<% const { archive, home } = firekylin; %>
+<section class="dada-list<%= home ? ' halftone' : '' %>" id="dada-articles" aria-label="文章">
+  <% if (home) { %><h2 class="kicker">最新刊物</h2><% } %>
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+  %>
+    <article class="dada-feature<%= cover ? ' has-cover' : '' %>">
+      <div class="feature-text">
+        <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+        <% if (!locked && archive.row?.summary) { %><p><%= archive.row.summary.replace(/<[^>]*>/g, '').trim() %></p><% } %>
+        <time><%= archive.date('YYYY-MM-DD') %></time>
+      </div>
+      <% if (cover) { %><a class="dada-image" href="<%= archive.permalink %>" tabindex="-1" aria-hidden="true"><img src="<%= src %>" alt=""></a><% } %>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>
