@@ -1,0 +1,34 @@
+{
+  "name": "hexo-fffflat",
+  "title": "FFFFLAT!",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm terracotta type, a centered narrow index and subtly raised flat cards.",
+  "license": "MIT",
+  "author": "konitter; Firekylin contributors",
+  "homepage": "https://github.com/konitter/hexo-theme-fffflat",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-fffflat"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-fffflat"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
