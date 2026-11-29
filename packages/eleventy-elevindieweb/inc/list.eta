@@ -1,0 +1,24 @@
+<% const archive = firekylin.archive;
+   const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:'\u00a0',ndash:'–',mdash:'—',hellip:'…'};
+   const excerpt = html => {
+     const stripped = String(html || '').replace(/<[^>]*>/g,'');
+     const decoded = stripped.replace(/&(amp|lt|gt|quot|apos|nbsp|ndash|mdash|hellip|#(?:x[0-9a-f]+|[0-9]+));/gi, (original,name) => {
+       name = name.toLowerCase();
+       if (name[0] !== '#') return entities[name];
+       const code = name[1] === 'x' ? Number.parseInt(name.slice(2),16) : Number.parseInt(name.slice(1),10);
+       return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : '\ufffd';
+     });
+     const letters = Array.from(decoded);
+     return letters.length > 110 ? letters.slice(0, 110).join('') + '…' : decoded;
+   };
+%>
+<% if (archive.have()) { %><ul class="content-list entries">
+  <% while (archive.next()) { %>
+    <li class="title-list h-entry">
+      <time class="content-meta dt-published" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+      <% const author = archive.author('display_name'); if (author) { %><span class="elev-author p-author"><%= author %></span><% } %>
+      <div><a class="content-link p-name u-url" href="<%= archive.permalink %>"><%= archive.title() %></a><% const summary = excerpt(archive.row.summary); if (summary) { %><p class="entry-summary p-summary"><%= summary %></p><% } %></div>
+    </li>
+  <% } %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>
