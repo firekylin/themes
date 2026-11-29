@@ -1,0 +1,34 @@
+{
+  "name": "hexo-tranquility",
+  "title": "Tranquility for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An open white personal journal with a line-drawn hero and category-led navigation.",
+  "license": "MIT",
+  "author": "hooozen; Firekylin contributors",
+  "homepage": "https://github.com/hooozen/hexo-theme-tranquility",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-tranquility"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-tranquility"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
