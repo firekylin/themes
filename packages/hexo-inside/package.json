@@ -1,0 +1,34 @@
+{
+  "name": "hexo-inside",
+  "title": "Inside",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Flat journal with dashboard sidebar, restrained gray cards and an adaptive slate palette.",
+  "license": "MIT",
+  "author": "ikeq; Firekylin contributors",
+  "homepage": "https://github.com/ikeq/hexo-theme-inside",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-inside"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-inside"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
