@@ -1,0 +1,34 @@
+{
+  "name": "hexo-peomas",
+  "title": "Peomas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Clean horizontal article cards with blue metadata chips and compact native media previews.",
+  "license": "MIT",
+  "author": "thomasyu929; Firekylin contributors",
+  "homepage": "https://github.com/thomasyu929/hexo-theme-peomas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-peomas"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-peomas"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
