@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'}); %>
+<% block('title',()=>{ %><%= 'البحث · '+site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <h1>البحث</h1>
+<form class="search" action="/search.html" method="get" role="search">
+  <label for="keyword">كلمة البحث</label>
+  <input id="keyword" name="keyword" value="<%= archive.keyword %>" required>
+  <button type="submit">البحث</button>
+</form>
+  
+  <div class="zah-garden"><aside class="zah-index"><nav aria-label="فهرس المواضيع"><p>فهرس المواضيع</p><ul><li><a href="/archives">كل المقالات</a></li><li><a href="/categories">التصنيفات</a></li><li><a href="/tags">الوسوم</a></li></ul></nav></aside><section class="zah-flow"><%~ include('./inc/list',{archive}) %></section></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
