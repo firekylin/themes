@@ -1,0 +1,34 @@
+{
+  "name": "hexo-oneblog-glass",
+  "title": "OneBlog Glass for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A three-column glass journal with a lavender canvas and native topic rails.",
+  "license": "MIT",
+  "author": "itscola; Firekylin contributors",
+  "homepage": "https://github.com/itscola/hexo-theme-one",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-oneblog-glass"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-oneblog-glass"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
