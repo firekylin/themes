@@ -1,0 +1,27 @@
+<% const {archive, kind} = firekylin; %>
+<% if (archive.next()) { %>
+<article class="post blogbox-reading">
+  <% const row=archive.row, locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+       const cover=kind==='post'&&!locked&&row.options?.featuredImage;
+       if(typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover)){ %><img class="blogbox-cover" alt="" src="<%= cover %>"><% } %>
+  <div class="blogbox-sheet">
+  <header class="post-header">
+    <% if (kind === 'post') { %>
+      <time datetime="<%= archive.date('YYYY-MM-DD') %>">发布于 <span class="accent-data"><%= archive.date('YYYY-MM-DD') %></span></time>
+      <% const author = archive.author('display_name'); if (author) { %><p class="post-author">作者 <span class="accent-data"><%= author %></span></p><% } %>
+    <% } %>
+    <h1><%= archive.title() %></h1>
+  </header>
+  <div class="post-content">
+    <% if (kind === 'attachment') { %><%~ include('./media', {archive}) %><% } %>
+    <%~ archive.content() %>
+  </div>
+  <% if (archive.row.tag?.length) { %>
+    <ul class="post-tags" aria-label="标签">
+      <% for (const tag of archive.row.tag) { %><li><a class="tag" href="/tag/<%= tag.pathname %>">#<%= tag.name %></a></li><% } %>
+    </ul>
+  <% } %>
+  <%~ firekylin.comment({title:'评论'}) %>
+  </div>
+</article>
+<% } else { %><h1>暂无内容</h1><% } %>
