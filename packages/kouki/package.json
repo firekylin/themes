@@ -1,0 +1,17 @@
+{
+  "name": "kouki",
+  "title": "Kouki",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered minimal editorial header above a quiet two-column photo journal.",
+  "license": "GPL-2.0-only",
+  "author": "Felix Dorner; Firekylin contributors",
+  "homepage": "https://github.com/felixdorner/kouki",
+  "firekylin": {
+    "type": "theme",
+    "id": "kouki"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
