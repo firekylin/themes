@@ -112,6 +112,8 @@ async function verify() {
         checks.push({ route, width, status: response.status() });
       }
       await page.goto(origin);
+      assert.equal(await page.locator('body').evaluate(node => getComputedStyle(node).backgroundColor), 'rgb(241, 244, 248)');
+      assert.equal(await page.locator('.fk-footer a').evaluate(node => getComputedStyle(node).color), 'rgb(36, 89, 148)');
       assert.equal(await page.locator('.fk-post-list > li').count(), 4);
       assert.equal(await page.locator('.pagination a[rel="next"]').count(), 1);
       await page.screenshot({ path: path.join(__dirname, 'home-' + width + '.png') });
