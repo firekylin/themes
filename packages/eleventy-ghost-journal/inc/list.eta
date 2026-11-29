@@ -1,0 +1,11 @@
+<% const archive = firekylin.archive; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+  <% while (archive.next()) { %>
+    <li class="title-list">
+      
+      <div><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a><% const summary = archive.excerpt(110); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %></div>
+      <div class="ghost11-meta"><% const author = archive.author('display_name'); if (author) { %><span><%= author %></span><% } %><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time></div>
+    </li>
+  <% } %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

@@ -1,0 +1,34 @@
+{
+  "name": "hexo-candelas",
+  "title": "Candelas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A deep-green panorama over light forest editorial cards and a pastel profile sidebar.",
+  "license": "MIT",
+  "author": "dukeluo; Firekylin contributors",
+  "homepage": "https://github.com/dukeluo/hexo-theme-candelas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-candelas"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-candelas"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
