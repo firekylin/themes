@@ -1,0 +1,34 @@
+{
+  "name": "hexo-sea",
+  "title": "Sea for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small sea-green journal with crisp pale cards and a profile rail.",
+  "license": "MIT",
+  "author": "harveyzo; Firekylin contributors",
+  "homepage": "https://github.com/harveyzo/hexo-theme-sea",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-sea"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-sea"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
