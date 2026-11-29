@@ -1,0 +1,17 @@
+{
+  "name": "fokus",
+  "title": "Fokus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Swedish editorial layout with a compact red/gray masthead, grouped stories and article sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "Fokus and Good Old; Firekylin contributors",
+  "homepage": "https://github.com/Fokus/Fokus-theme",
+  "firekylin": {
+    "type": "theme",
+    "id": "fokus"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
