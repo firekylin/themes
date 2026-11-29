@@ -23,15 +23,18 @@
   const grid=document.querySelector('.csg-article-grid');
   if(!grid) return;
   const nav=grid.querySelector('.csg-outline'), list=nav.querySelector('ol');
-  const used=new Set([...document.querySelectorAll('[id]')].map(node=>node.id));
+  const fragmentOwners=new Map();
+  for(const element of document.querySelectorAll('[id]')){
+    if(!fragmentOwners.has(element.id))fragmentOwners.set(element.id,element);
+  }
   let serial=0;
   for(const heading of grid.querySelectorAll('.post-body :is(h2,h3,h4)')){
     const label=heading.textContent.trim();
     if(!label) continue;
-    if(!heading.id){
+    if(!heading.id||fragmentOwners.get(heading.id)!==heading){
       let key;
-      do {key='csg-section-'+(++serial);} while(used.has(key));
-      heading.id=key;used.add(key);
+      do {key='csg-section-'+(++serial);} while(fragmentOwners.has(key));
+      heading.id=key;fragmentOwners.set(key,heading);
     }
     const a=document.createElement('a');a.href='#'+encodeURIComponent(heading.id);a.textContent=label;
     const li=document.createElement('li');li.append(a);list.append(li);
