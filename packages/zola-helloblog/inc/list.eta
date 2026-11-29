@@ -1,0 +1,13 @@
+<% const archive = firekylin.archive; %>
+<% if (archive.have()) { %>
+<div class="post-list"><div class="list-area"><div class="card-grid">
+  <% while (archive.next()) { %>
+  <a class="post-card" href="<%= archive.permalink %>">
+    <h2 class="post-card-title"><%= archive.title() %></h2>
+    <% if (archive.row.summary) { %><p class="post-card-excerpt"><%= archive.row.summary.replace(/<[^>]*>/g,'') %></p><% } %>
+    <div class="post-card-meta"><time class="post-card-date" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time></div>
+  </a>
+  <% } %>
+</div></div></div>
+<% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

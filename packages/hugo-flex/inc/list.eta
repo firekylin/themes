@@ -1,0 +1,10 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){ if(count++){ %><div class="Divider" aria-hidden="true"></div><% } %>
+<article>
+  <div class="Heading"><h2 class="Heading-title"><a class="Heading-link u-clickable" href="<%= archive.permalink %>"><%= archive.title() %></a></h2><time><%= archive.date('YYYY-MM-DD') %></time></div>
+  <p><%= archive.excerpt(260) %></p>
+  <ul class="entry-tags">
+<% for(const c of archive.row?.cate||[]){ %><li><a href="/cate/<%= encodeURIComponent(c.pathname) %>"><%= c.name %></a></li><% } %>
+<% for(const t of archive.row?.tag||[]){ %><li><a href="/tag/<%= encodeURIComponent(t.pathname) %>">#<%= t.name %></a></li><% } %>
+</ul>
+</article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>

@@ -1,0 +1,8 @@
+<% const { archive } = firekylin; %>
+<section class="poster-index" aria-label="文章">
+  <% while (archive.next()) { %><article class="headline">
+    <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+  </article><% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>

@@ -1,0 +1,3 @@
+# Notices
+
+Zola Helloblog copyright (c) 2026 Cnkrru. The Zola [README and theme.toml](https://github.com/Cnkrru/zola-theme-helloblog/tree/986ab1a4a621867c39acccf1630bcb5c01eee2be) explicitly declare MIT. The Zola theme's declared original is the same author's [Hugo Helloblog](https://github.com/Cnkrru/hugo-theme-helloblog/tree/ed09982ac037a276937c20c31678fc2c9dc3bd62); its full MIT notice is provided in LICENSE. Retained CSS is scoped to the upstream home/heatmap, Sakura palette (adapted to media preference), layout variables, and post cards. No demo media, upstream screenshot, bundled vendor scripts, icon or font files are redistributed.

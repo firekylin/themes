@@ -1,0 +1,27 @@
+:root { --font-sans:system-ui,sans-serif; --font-mono:ui-monospace,monospace; }
+[data-theme="dark"] { color-scheme:dark; } [data-theme="light"] { color-scheme:light; }
+.page-grid { display:grid; grid-template-columns:minmax(8rem,2fr) minmax(0,7fr) minmax(4rem,3fr); gap:var(--grid-gutter); max-width:var(--grid-max-width); margin-inline:auto; padding:var(--page-offset-top) var(--grid-gutter) var(--page-offset-bottom); }
+.page-nav { position:sticky; top:var(--page-offset-top); align-self:start; color:var(--muted-foreground); }
+.page-nav nav ul,.editorial-list { list-style:none; padding:0; }
+.page-nav nav li { margin-block:.35rem; }
+.page-nav .site-name { color:var(--foreground); }
+.page-nav button { margin-block:.75rem; border:1px solid var(--border); border-radius:.3rem; padding:.1rem .5rem; background:var(--background); color:var(--foreground); }
+.dictionary-entry { border-bottom:2px solid var(--border); padding-bottom:var(--space-m); color:var(--muted-foreground); }
+.dictionary-entry h1 { color:var(--foreground); font-size:var(--step-3); margin-bottom:var(--space-2xs); }
+.dictionary-entry ol { list-style:decimal; margin:.8rem 0 0 1.3rem; }
+.editorial-list { display:grid; gap:var(--space-m); margin-block:var(--space-m); }
+.editorial-list h2 { font-size:var(--step-1); font-weight:550; }
+.editorial-list time,footer { color:var(--muted-foreground); font-size:var(--step--1); }
+.editorial-list p { margin:.25rem 0 0; }
+footer { margin-block:var(--space-xl) var(--space-s); }
+.pagination,.search-form { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+.toc-container[hidden] { display:none; }
+.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+@media (max-width:63.99rem) {
+  .page-grid { grid-template-columns:minmax(0,var(--measure)); justify-content:center; padding-top:0; }
+  .page-nav { top:0; z-index:1; padding-block:.5rem; display:flex; gap:.65rem; align-items:center; flex-wrap:wrap; background:var(--background); border-bottom:1px solid var(--border); }
+  .page-nav nav ul { display:flex; gap:.75rem; flex-wrap:wrap; }
+}

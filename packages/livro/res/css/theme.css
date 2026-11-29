@@ -1,0 +1,30 @@
+@font-face{font-family:Newsreader;src:url(../fonts/Newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Newsreader;src:url(../fonts/Newsreader-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+:root{--paper:#1e1e1e;--ink:#dbdbdb;--quiet:#b9b9b9;--surface:#313131;--reading:min(650px,calc(100% - 2rem));background:var(--paper);color:var(--ink);color-scheme:dark;font:300 1.22rem/1.55 Newsreader,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.12em}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .65rem;background:var(--surface);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.livro-header{display:flex;gap:1.2rem;align-items:center;margin:0;padding:1.25rem max(1rem,3vw);position:relative}
+.site-title{text-decoration:none;text-transform:uppercase;letter-spacing:.18em;font-size:1.02rem}
+.livro-header summary{list-style:none;cursor:pointer;padding:.25rem;color:var(--ink)}
+.livro-header nav{position:absolute;inset:100% auto auto 0;background:var(--surface);padding:1rem max(1rem,3vw);border-bottom:1px solid var(--quiet);max-width:100%;z-index:1}
+.livro-header ul{list-style:none;line-height:1.8;padding:0;margin:0}
+.livro-book{width:var(--reading);min-height:75vh;margin:auto;padding:clamp(3rem,15vw,10rem) 0 3rem}
+.livro-book h1,.livro-chapter h2{font-size:clamp(2rem,4.6vw,3.25rem);font-weight:300;line-height:1.15;margin:0 0 .5em}
+.livro-chapter h2 a{text-decoration:none}
+.livro-chapter h2 a:hover{text-decoration:underline}
+.livro-chapter{padding-bottom:clamp(3rem,9vw,7rem)}
+.livro-chapter p,.prose{margin-top:1.65rem}
+time{font-style:italic;font-size:.92rem;color:var(--quiet)}
+.livro-heading p{font-size:.92rem;color:var(--quiet)}
+.livro-cover{display:block;width:100%;height:auto;margin:2rem 0}
+.prose pre{overflow:auto;padding:1rem;background:var(--surface);font-size:.85rem}
+.prose table{display:block;overflow:auto}
+.pagination{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+.livro-comments:empty{display:none}
+.livro-comments,.livro-footer{border-top:1px solid var(--surface);padding-top:1.5rem}
+.livro-footer{width:var(--reading);margin:0 auto 3rem;font-size:.95rem;color:var(--quiet)}

@@ -1,0 +1,27 @@
+:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+.skip { position: absolute; top: -99rem; }
+.skip:focus { top: .5rem; z-index: 9; }
+.prose { min-width: 0; }
+.prose :is(img,picture,video,audio,iframe,svg), .attachment-media { max-width: 100%; }
+.prose :is(img,video,svg) { height: auto; }
+.prose :is(pre,table) { display: block; max-width: 100%; overflow: auto; }
+.prose :is(p,a), h1,h2,h3,h4, .native-nav li { overflow-wrap: anywhere; }
+.pagination,.entry-tags { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pagination { margin-block: 2rem; }
+.entry-tags { padding: 0; list-style: none; }
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-end: 2rem; }
+.search input { max-width: 100%; }
+body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;margin:0;list-style:none;} .native-nav a{color:inherit;}.palette-toggle{padding:.28rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;cursor:pointer;}.author-image{border-radius:50%;object-fit:cover;}.site-foot{margin:3rem auto 0;padding-block:1rem 2rem;border-top:1px solid var(--fk-rule,#ddd);}
+:root{--fk-rule:var(--border-navbar-and-footer);}body{font:16px/1.66 Georgia,serif;min-height:100vh;}
+.tp-shell{width:min(100% - 2.4rem, 52rem);margin-inline:auto;}
+.nav-menu{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;padding-block:.7rem;justify-content:space-between;}
+.nav-menu .site-title{font-size:1.22rem;}
+.nav-menu .native-nav a{color:inherit;font-size:.85rem;}
+.tp-shell .posts{padding:1.25rem 0 0;margin:0;}
+.tp-entry{margin:0 0 1.25rem;}.tp-entry h2{margin:0;font-weight:500;font-size:1.16rem;}
+.tp-entry .post-list,.tp-entry .post-list a{color:var(--list-link-color);}
+.tp-entry .footnote{margin:.15rem 0;padding:0;}
+.tp-detail pre{padding:1rem;}
+@media(max-width:550px){.nav-menu nav{order:3;width:100%;}.tp-shell{width:calc(100% - 1.6rem);}}
+/* Keep inline links distinguishable without relying on their palette color. */
+.tp-detail .post-body a { text-decoration: underline; text-underline-offset: .15em; }

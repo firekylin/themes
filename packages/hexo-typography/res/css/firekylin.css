@@ -1,0 +1,37 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;line-height:1.65;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.3}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.fk-skip{position:absolute;left:12px;top:-5rem;padding:.5rem .8rem;background:white;color:#182236;z-index:10}
+.fk-skip:focus{top:12px}
+.fk-theme-nav,.pagination,.fk-meta,.fk-tags{display:flex;align-items:center;gap: .45rem 1rem;flex-wrap:wrap}
+.fk-kicker{margin:0}
+.fk-logo{display:inline-block;font-weight:700;text-decoration:none}
+.fk-post-list{list-style:none;margin:0;padding:0}
+.fk-date-row{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.8rem;padding:.55rem 0}
+.pagination{justify-content:center;padding:2rem 0}
+.fk-prose :is(img,svg,iframe,video,audio),.fk-media :is(img,video,audio),.fk-cover{max-width:100%}
+.fk-cover{display:block;object-fit:cover;height:auto}
+.fk-prose img,.fk-media img{height:auto}
+.fk-date-row time{white-space:nowrap}
+.fk-prose :is(pre,table){display:block;max-width:100%;overflow:auto}
+.fk-prose pre,.fk-prose pre code{white-space:pre}
+.fk-prose pre{padding:1rem;background:#eff1f5;color:#25263a}
+.fk-meta,.fk-tags{font-size:.9em}
+.fk-article-head{margin-bottom:1.5rem}
+.fk-article-head h1{margin:0 0 .7rem}
+.fk-footer{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:space-between;margin-top:2.5rem;padding:1rem 0}
+[role=search]{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:0 0 1.2rem}
+[role=search] input{max-width:100%;padding:.4rem}
+main{min-width:0}
+@media(max-width:520px){.fk-date-row{grid-template-columns:minmax(0,1fr);gap:.1rem}.fk-theme-nav{gap:.4rem .8rem}}
+
+.fk-typography{color:#253550;background-color:#fcfcfc;background-image:linear-gradient(#3244600a 1px,transparent 1px),linear-gradient(90deg,#3244600a 1px,transparent 1px);background-size:15px 15px;font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif}
+.fk-typography .fk-type-shell{display:grid;grid-template-columns:minmax(0,4fr) minmax(9rem,1fr);gap:3rem;width:min(990px,100% - 2rem);margin:3rem auto}
+.fk-typography .fk-type-lane{display:flex;flex-direction:column;justify-content:space-between}
+.fk-typography .fk-mast{display:flex;align-items:flex-start;flex-direction:column;gap:1rem}
+.fk-typography .fk-logo{order:-1;writing-mode:vertical-rl;background:#253550;color:white;padding:.8rem .4rem;letter-spacing:.13em;font-size:2.04rem;line-height:1.25}
+.fk-typography .fk-kicker{font-size:.8rem}.fk-typography .fk-theme-nav{flex-direction:column;align-items:flex-start;gap:.35rem}
+.fk-typography a{color:#263f60}.fk-typography .fk-type-entry h2{font-size:1.45rem;margin:.15rem 0}.fk-typography .fk-type-entry p{margin:.5rem 0 1.2rem}
+.fk-typography .fk-meta{color:#516174;font-size:.8rem}.fk-typography .fk-footer{display:grid;font-size:.78rem}
+@media(max-width:630px){.fk-typography .fk-type-shell{display:flex;flex-direction:column;margin:1.3rem auto;gap:1.2rem}.fk-typography .fk-type-lane{display:contents}.fk-typography .fk-mast{order:-1;gap:.7rem}.fk-typography .fk-logo{writing-mode:horizontal-tb;font-size:1.45rem}.fk-typography .fk-theme-nav{flex-direction:row}}

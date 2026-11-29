@@ -1,0 +1,28 @@
+@font-face{font-family:Bodoni;src:url(../fonts/bodoni-moda_normal_400.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Ibarra;src:url(../fonts/ibarra-real-nova_normal_400.ttf) format("truetype");font-display:swap}
+:root{--paper:#6a8cd0;--wash:#85a3de;--ink:#000;--reading:min(700px,calc(100% - 2rem));color:var(--ink);background:var(--paper);font:1.17rem/1.6 Ibarra,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.12em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem;background:var(--wash);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.didone-main{min-height:75vh;padding:clamp(3rem,10vw,140px) 0 3rem}
+.didone-main > :where(h1,p,ul,form){width:var(--reading);margin-inline:auto}
+.didone-main h1,.poster-index h2{font:400 1em/.9 Bodoni,Georgia,serif;text-align:center;letter-spacing:-.055em;text-transform:uppercase}
+.poster-index{width:min(1200px,calc(100% - 1.4rem));margin:auto;text-align:center}
+.poster-index h2{font-size:clamp(2.45rem,8.5vw,8.3rem);margin:0 0 .24em}
+.poster-index h2 a{text-decoration:none}
+.poster-index h2 a:hover{text-decoration:underline;text-decoration-thickness:.025em}
+.didone-main h1{font-size:clamp(2.45rem,7vw,6rem);margin:0 auto 1rem}
+.didone-heading{max-width:1100px;text-align:center;margin:0 auto;padding:0 1rem}
+.didone-cover{display:block;width:min(850px,calc(100% - 2rem));max-height:65vh;object-fit:cover;margin:2rem auto}
+.prose,.pagination,.didone-comments{width:var(--reading);margin:2rem auto}
+.prose{font-size:1.2rem}
+.prose pre{overflow:auto;padding:1rem;background:var(--wash)}
+.prose table{display:block;overflow:auto}
+.pagination,.didone-footer ul{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem}
+.didone-footer{border-top:1px solid var(--ink);text-align:center;padding:2rem 1rem}
+.didone-footer ul{list-style:none;padding:0}
+.didone-comments:empty{display:none}
