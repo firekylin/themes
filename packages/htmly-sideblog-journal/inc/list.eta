@@ -1,0 +1,10 @@
+<% const archive=firekylin.archive; %>
+<% if(archive.have()){ %><ul class="entries content-list">
+<% while(archive.next()){ %><li class="title-list">
+<h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<div class="sideblog-meta"><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+<% const author=archive.author('display_name'); if(author){ %><span> · <%= author %></span><% } %></div>
+<% const excerpt=archive.excerpt(150); if(excerpt){ %><p class="entry-summary"><%= excerpt %></p><% } %>
+<a class="sideblog-link" href="<%= archive.permalink %>" aria-label="阅读：<%= archive.title() %>">[ 继续阅读… ]</a>
+</li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

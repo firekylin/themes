@@ -1,0 +1,3 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){count++; %>
+<article class="sva-item"><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2><p class="sva-byline"><% const by=archive.author(); if(by){ %><%= by %> · <% } %><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time></p><p class="entry-summary"><%= archive.excerpt(190) %></p><a class="sva-more" href="<%= archive.permalink %>" aria-label="阅读全文：<%= archive.title() %>">阅读全文</a></article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>

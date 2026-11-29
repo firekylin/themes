@@ -1,0 +1,34 @@
+{
+  "name": "hugo-tiny-micro",
+  "title": "Tiny Micro",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compact timestamped micro-post boxes with native article links and no hosted integrations.",
+  "license": "MIT",
+  "author": "Matt Langford; Firekylin contributors",
+  "homepage": "https://github.com/MattSLangford/Tiny-Theme-for-Micro.blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-tiny-micro"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-tiny-micro"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

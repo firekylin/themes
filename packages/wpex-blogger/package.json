@@ -1,0 +1,17 @@
+{
+  "name": "wpex-blogger",
+  "title": "WPEX Blogger",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Black utility navigation and a white authority-friendly post journal.",
+  "license": "GPL-2.0-only",
+  "author": "WPExplorer; Firekylin contributors",
+  "homepage": "https://github.com/wpexplorer/wpex-blogger",
+  "firekylin": {
+    "type": "theme",
+    "id": "wpex-blogger"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

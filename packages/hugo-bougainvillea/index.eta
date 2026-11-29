@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const tags=archive.archiveTitle?null:await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="bvg-hero"><p class="bvg-label">文章索引</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="bvg-layout<% if(tags){ %> has-tags<% } %>"><% const indexItems=Array.isArray(archive.stack)?archive.stack:[]; %><nav class="bvg-index" aria-label="本页文章"><h2>本页文章</h2><ul><% indexItems.forEach((row,i)=>{ %><li><a href="#bvg-entry-<%= i+1 %>"><%= row.title %></a></li><% }) %></ul></nav><section class="bvg-flow"><%~ include('./inc/list',{archive}) %></section><% if(tags){ %><nav class="bvg-tagbox" aria-label="主题标签"><h2>主题标签</h2><ul><% while(tags.next()){ %><li><a href="<%= tags.permalink %>">#<%= tags.row.name %></a></li><% } %></ul></nav><% } %></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

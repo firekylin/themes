@@ -1,0 +1,17 @@
+{
+  "name": "pulitzer",
+  "title": "Pulitzer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An airy, narrow-column publication with date-grouped writer logs.",
+  "license": "GPL-2.0-or-later",
+  "author": "Anders Norén; Firekylin contributors",
+  "homepage": "https://github.com/andersnoren/pulitzer",
+  "firekylin": {
+    "type": "theme",
+    "id": "pulitzer"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

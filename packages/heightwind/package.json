@@ -1,0 +1,17 @@
+{
+  "name": "heightwind",
+  "title": "HeightWind",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A misty landscape profile with monogram and readable archive panels.",
+  "license": "GPL-2.0-or-later",
+  "author": "Matt Simpson; Firekylin contributors",
+  "homepage": "https://github.com/mattsimpson/heightwind",
+  "firekylin": {
+    "type": "theme",
+    "id": "heightwind"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

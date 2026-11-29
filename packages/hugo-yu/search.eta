@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'});  const categories=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= '搜索 · '+site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <h1>搜索</h1>
+<form class="search" action="/search.html" method="get" role="search">
+  <label for="keyword">关键词</label>
+  <input id="keyword" name="keyword" value="<%= archive.keyword %>" required>
+  <button type="submit">搜索</button>
+</form>
+  
+  <div class="uyu-workspace"><aside class="uyu-brand-panel"><p class="uyu-label">日常记录</p><h2><%= cfg.authorName||site.title() %></h2><p><%= site.description() %></p><nav class="uyu-quick" aria-label="内容捷径"><ul><li><a href="/archives">文章归档</a></li><li><a href="/categories">栏目</a></li><li><a href="/tags">标签</a></li><li><a href="/rss.xml">RSS</a></li></ul></nav></aside><div class="uyu-notebook"><section class="uyu-panel" aria-label="写作笔记"><h2 class="uyu-panel-title">写作笔记</h2><section class="uyu-flow" id="articles"><%~ include('./inc/list',{archive}) %></section></section><section class="uyu-panel uyu-topiclinks" aria-label="文章主题"><h2 class="uyu-panel-title">文章主题</h2><ul><% while(categories.next()){ %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a></li><% } %></ul></section></div></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

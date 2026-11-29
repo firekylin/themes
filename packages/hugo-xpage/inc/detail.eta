@@ -1,0 +1,28 @@
+<% const archive=firekylin.archive;
+  // ContentsWidget.push() has already percent-encoded each taxonomy path segment.
+  const taxonomySegment = value => {
+    const part = String(value || '');
+    return /^(?:[A-Za-z0-9!_~*'().-]|%[0-9a-f]{2})+$/i.test(part) &&
+      !/^(?:\.|%2e){1,2}$/i.test(part) ? part : '';
+  };
+%>
+<article class="xpg-detail">
+  <header class="detail-header">
+    <h1 class="xpg-title"><%= archive.title() %></h1>
+    <% if(firekylin.kind!=='page'){ %><div class="post-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% const author=archive.author(); if(author){ %> · <%= author %><% } %></div><% } %>
+  </header>
+    <div class="post-body prose">
+    <% if(firekylin.kind==='attachment'){ const m=archive.row?.options?.attachment||{}; const url=String(m.url||''); const mime=String(m.mime||''); if(/^(https?:\/\/|\/(?!\/))/i.test(url)){ %>
+      <section class="attachment-media">
+      <% if(mime.startsWith('image/')){ %><img src="<%= url %>" alt="<%= archive.title() %>">
+      <% }else if(mime.startsWith('audio/')){ %><audio src="<%= url %>" controls preload="metadata"></audio>
+      <% }else if(mime.startsWith('video/')){ %><video src="<%= url %>" controls preload="metadata"></video><% } %>
+        <p><a href="<%= url %>" download><%= m.name||archive.title() %></a></p>
+      </section>
+    <% } } %><%~ archive.content() %>
+  </div>
+  <ul class="entry-tags">
+<% for(const c of archive.row?.cate||[]){ const segment=taxonomySegment(c.pathname); if(!segment)continue; %><li><a href="/cate/<%= segment %>"><%= c.name %></a></li><% } %>
+<% for(const t of archive.row?.tag||[]){ const segment=taxonomySegment(t.pathname); if(!segment)continue; %><li><a href="/tag/<%= segment %>">#<%= t.name %></a></li><% } %>
+</ul>
+</article>

@@ -1,0 +1,54 @@
+{
+  "name": "hexo-flux-palette",
+  "title": "Flux Palette",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A curated reading layout with paper and solar-amber palettes.",
+  "license": "MIT",
+  "author": "LouisT; Firekylin contributors",
+  "homepage": "https://github.com/LouisT/hexo-theme-flux-palette",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-flux-palette"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-flux-palette"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    },
+    {
+      "type": "select",
+      "name": "palette",
+      "label": "配色",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "跟随系统"
+        },
+        {
+          "value": "paper",
+          "label": "纸墨"
+        },
+        {
+          "value": "solar",
+          "label": "日光琥珀"
+        }
+      ]
+    }
+  ]
+}

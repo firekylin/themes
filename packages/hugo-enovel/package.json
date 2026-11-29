@@ -1,0 +1,34 @@
+{
+  "name": "hugo-enovel",
+  "title": "e-Novel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Book and chapter shaped native reading and browsing with guarded optional cover.",
+  "license": "MIT",
+  "author": "Ashenara; Firekylin contributors",
+  "homepage": "https://github.com/Ashenara/e-Novel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-enovel"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-enovel"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

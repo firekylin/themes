@@ -1,0 +1,16 @@
+<%
+const {site,archive}=firekylin;
+const cfg=site.themeConfig||{};
+let chosen;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!chosen&&!locked&&valid(img))chosen={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="startorg-stage">
+ <% if(chosen){ %><img src="<%= chosen.img %>" alt=""><% } %>
+ <div><h1><%= cfg.intro || site.title() %></h1><p><%= site.description() %></p>
+ <a href="#startorg-news">查看动态</a><% if(chosen){ %><a href="<%= chosen.href %>">阅读精选</a><% } %></div>
+</section>

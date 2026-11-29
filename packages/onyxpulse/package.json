@@ -1,0 +1,17 @@
+{
+  "name": "onyxpulse",
+  "title": "OnyxPulse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "High contrast monochrome editorial cards in a clean black grid.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/onyxpulse/",
+  "firekylin": {
+    "type": "theme",
+    "id": "onyxpulse"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

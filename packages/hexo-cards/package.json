@@ -1,0 +1,34 @@
+{
+  "name": "hexo-cards",
+  "title": "Theme Cards for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A twilight mosaic with cover-aware raised cards, feed navigation and emphatic pagination.",
+  "license": "GPL-3.0-only",
+  "author": "ChrAlpha; Firekylin contributors",
+  "homepage": "https://github.com/ChrAlpha/hexo-theme-cards",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-cards"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-cards"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

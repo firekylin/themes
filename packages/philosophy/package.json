@@ -1,0 +1,17 @@
+{
+  "name": "philosophy",
+  "title": "Philosophy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Colorlib’s charcoal story mosaic and clear editorial archive with native post media.",
+  "license": "GPL-3.0-only",
+  "author": "Colorlib; Firekylin contributors",
+  "homepage": "https://github.com/ColorlibHQ/philosophy",
+  "firekylin": {
+    "type": "theme",
+    "id": "philosophy"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

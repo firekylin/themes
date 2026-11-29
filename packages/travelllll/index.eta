@@ -1,0 +1,12 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const homeLead = archive.pageUrl(1).split('?')[0] === '/' && !archive.archiveTitle && (archive.pagination?.currentPage || 1) === 1;
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if (homeLead) { %><header class="travelllll-intro"><h1>最新文章</h1></header><% } %>
+  <%~ include('./inc/list', { archive }) %>
+<% }) %>

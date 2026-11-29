@@ -1,0 +1,36 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.octothorpe-article .prose iframe{max-width:100%}
+.octothorpe-header,.octothorpe-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.octothorpe-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.octothorpe-header nav a{text-decoration:none}
+.octothorpe-header nav a:hover{text-decoration:underline}
+.octothorpe-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.octothorpe-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.octothorpe-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.octothorpe-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.octothorpe-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.octothorpe-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.octothorpe-tile a:hover h2{text-decoration:underline}
+.octothorpe-article,.octothorpe-comments{width:min(730px,100%);margin:2rem auto}
+.octothorpe-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.octothorpe-heading p{font-size:.88rem;color:var(--quiet)}
+.octothorpe-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.octothorpe-comments:empty{display:none}
+.pagination,.octothorpe-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.octothorpe-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.octothorpe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.octothorpe-header,.octothorpe-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.octothorpe-grid{grid-template-columns:1fr}}
+:root{--paper:#fff;--ink:#202124;--quiet:#52525b;--accent:#423658;--line:#dfdfe1;--wide:min(820px,calc(100% - 2.1rem));font:1rem/1.62 system-ui,sans-serif}
+.octothorpe-header{display:block;text-align:center;padding:1.3rem 0;margin:0 auto 1.4rem;border-bottom:1px solid var(--line)}.site-title{text-transform:none;letter-spacing:.055em;font:800 1.3rem/1.02 system-ui,sans-serif}.octothorpe-header ul{justify-content:center;margin-top:.55rem;color:#3c3549;font-size:.8rem}.octothorpe-intro{margin:0 auto 1.2rem;width:min(585px,100%);padding:0 0 .78rem;border-bottom:1px solid #d1cbd7}.octothorpe-intro span{display:grid;place-items:center;background:#eee9f3;color:#462e57;width:2.3rem;height:2.3rem;font-weight:820;margin:0 0 .65rem;border:1px solid #6a557a}.octothorpe-intro h1{font-size:clamp(1.85rem,5.7vw,4.15rem);line-height:1.045;letter-spacing:-.065em;margin:0}.octothorpe-grid{display:block;max-width:585px;margin:auto}.octothorpe-tile{border-bottom:1px solid var(--line);padding:.45rem 0 1rem;margin:.4rem 0}.octothorpe-tile a,.octothorpe-tile:not(.has-cover) a{display:block;background:transparent;min-height:0;text-align:left;padding:.3rem 0}.octothorpe-tile h2{font-size:clamp(1.15rem,2.5vw,1.8rem);font-weight:780;color:#29222e;padding:0;letter-spacing:-.042em}.entry-card time{font:550 .73rem ui-monospace,monospace;color:#583e69}.entry-dek{margin:.44rem 0;color:#49474e}.octothorpe-heading h1{letter-spacing:-.04em}
+@media(max-width:620px){.octothorpe-header{margin-bottom:.85rem}}

@@ -1,0 +1,34 @@
+{
+  "name": "astro-blogster-bubblegum",
+  "title": "Blogster Bubblegum",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bright Bubblegum portfolio-shaped blog with pill shortcuts and rounded article teasers.",
+  "license": "MIT",
+  "author": "Dinesh Pandiyan; Firekylin contributors",
+  "homepage": "https://github.com/flexdinesh/blogster/tree/be1591c0bcfc0963bc367d641473485cf6af8d3e/templates/bubblegum",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-blogster-bubblegum"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-blogster-bubblegum"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

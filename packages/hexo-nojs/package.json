@@ -1,0 +1,34 @@
+{
+  "name": "hexo-nojs",
+  "title": "NoJS for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A coral-accented, keyboard-friendly reading journal with no theme JavaScript.",
+  "license": "MIT",
+  "author": "zongren; Firekylin contributors",
+  "homepage": "https://github.com/zongren/hexo-theme-nojs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-nojs"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-nojs"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

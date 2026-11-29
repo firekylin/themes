@@ -1,0 +1,17 @@
+{
+  "name": "bulan",
+  "title": "Bulan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A layered photo journal with a floating paper panel and dark editorial sidebar labels.",
+  "license": "GPL-2.0-or-later",
+  "author": "Theme Junkie; Firekylin contributors",
+  "homepage": "https://github.com/themejunkie/bulan",
+  "firekylin": {
+    "type": "theme",
+    "id": "bulan"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

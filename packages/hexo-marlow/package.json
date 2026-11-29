@@ -1,0 +1,34 @@
+{
+  "name": "hexo-marlow",
+  "title": "Marlow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A blue portfolio journal with parallel introduction, writing and site links.",
+  "license": "Apache-2.0",
+  "author": "longdivision; Firekylin contributors",
+  "homepage": "https://github.com/longdivision/hexo-theme-marlow",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-marlow"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-marlow"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

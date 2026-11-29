@@ -1,0 +1,34 @@
+{
+  "name": "pelican-just-read",
+  "title": "Just Read",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A reading-focused journal with a featured newest article and dated older entries.",
+  "license": "MIT",
+  "author": "Natalia Ventre; Firekylin contributors",
+  "homepage": "https://github.com/getpelican/pelican-themes/tree/2b80541d755cd2d7891672650a52444e4d685e22/Just-Read",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pelican-just-read"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pelican-just-read"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

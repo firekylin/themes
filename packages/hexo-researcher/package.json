@@ -1,0 +1,34 @@
+{
+  "name": "hexo-researcher",
+  "title": "Researcher for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A soft academic dashboard with left profile, linked sections and green case-note badges.",
+  "license": "MIT",
+  "author": "jiehua1995; Firekylin contributors",
+  "homepage": "https://github.com/jiehua1995/hexo-theme-researcher",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-researcher"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-researcher"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

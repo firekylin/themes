@@ -1,0 +1,34 @@
+{
+  "name": "hexo-yin",
+  "title": "Yin for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compact social-style journals with muted paper cards, bylines and native inline actions.",
+  "license": "MIT",
+  "author": "Yin-Hongwei; Firekylin contributors",
+  "homepage": "https://github.com/Yin-Hongwei/hexo-theme-Yin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-yin"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-yin"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const categories=cfg.sectionSidebar==='hide'?null:await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="fkj-hero"><p class="fkj-label">阅读索引</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="fkj-layout<% if(categories){ %> has-side<% } %>"><section class="fkj-flow"><%~ include('./inc/list',{archive}) %></section><% if(categories){ %><nav aria-label="栏目索引" class="fkj-side"><h2>栏目索引</h2><ul><% while(categories.next()){ %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a></li><% } %></ul></nav><% } %></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

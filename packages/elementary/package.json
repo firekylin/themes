@@ -1,0 +1,17 @@
+{
+  "name": "elementary",
+  "title": "Elementary",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A neutral gray reading surface with compact tabs, light window panels and ordered article index.",
+  "license": "GPL-2.0-only",
+  "author": "Sajith Dilshan; Firekylin contributors",
+  "homepage": "https://github.com/sajithdilshan/elementary",
+  "firekylin": {
+    "type": "theme",
+    "id": "elementary"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

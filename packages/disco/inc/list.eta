@@ -1,0 +1,10 @@
+<% const {archive}=firekylin; %>
+<section class="disco-grid" aria-label="发布日程">
+ <% while(archive.next()){ %>
+  <article class="disco-slot"><span aria-hidden="true">⌑</span><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+   <time><%= archive.date('MM.DD') %></time><a href="<%= archive.permalink %>" aria-label="阅读：<%= archive.title() %>">阅读</a>
+  </article>
+ <% } %>
+ <% if(!archive.have()){ %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>

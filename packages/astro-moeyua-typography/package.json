@@ -1,0 +1,34 @@
+{
+  "name": "astro-moeyua-typography",
+  "title": "Typography",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A centered bilingual reading theme with spaced typography and inline post metadata.",
+  "license": "MIT",
+  "author": "Moeyua; Firekylin contributors",
+  "homepage": "https://github.com/moeyua/astro-theme-typography",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-moeyua-typography"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-moeyua-typography"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

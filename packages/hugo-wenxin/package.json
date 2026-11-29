@@ -1,0 +1,34 @@
+{
+  "name": "hugo-wenxin",
+  "title": "Wenxin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chinese-first editorial structure with a plum-toned reading surface and separated section navigation.",
+  "license": "MIT",
+  "author": "仲平 (Zopiya); Firekylin contributors",
+  "homepage": "https://github.com/zopiya/wenxin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-wenxin"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-wenxin"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

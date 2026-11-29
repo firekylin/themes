@@ -1,0 +1,17 @@
+{
+  "name": "vueo",
+  "title": "Vueo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A painterly gallery with alternating genuine portrait and landscape crops.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/vueo/",
+  "firekylin": {
+    "type": "theme",
+    "id": "vueo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

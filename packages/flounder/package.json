@@ -1,0 +1,17 @@
+{
+  "name": "flounder",
+  "title": "Flounder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Color-coded entries and a circular masthead atop a muted navy blog sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "Kelly Dwan and Mel Choyce; Firekylin contributors",
+  "homepage": "https://github.com/ryelle/flounder",
+  "firekylin": {
+    "type": "theme",
+    "id": "flounder"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

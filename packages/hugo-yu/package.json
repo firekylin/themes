@@ -1,0 +1,34 @@
+{
+  "name": "hugo-yu",
+  "title": "Yu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quiet brand rail and notebook-style native website content modules.",
+  "license": "MIT",
+  "author": "Yu Theme contributors; Firekylin contributors",
+  "homepage": "https://github.com/Lau0x/hugo-theme-yu",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-yu"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-yu"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

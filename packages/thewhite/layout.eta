@@ -1,0 +1,26 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const candidate = String(site.themeConfig?.rtlLocale || '');
+const locale = ['fa','ar','he','ur','zh-CN','en'].includes(candidate) ? candidate : 'fa';
+const labels={fa:['بایگانی','دسته‌ها','برچسب‌ها','جست‌وجو'],ar:['الأرشيف','التصنيفات','الوسوم','البحث'],he:['ארכיון','קטגוריות','תגיות','חיפוש'],ur:['محفوظات','زمرے','ٹیگ','تلاش'],en:['Archive','Categories','Tags','Search'],'zh-CN':['归档','分类','标签','搜索']}[locale];
+const skipLabel={fa:'رفتن به متن',ar:'التخطي إلى المحتوى',he:'דילוג לתוכן',ur:'متن پر جائیں',en:'Skip to content','zh-CN':'跳转到正文'}[locale];
+const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of ['/archives','/categories','/tags','/search.html'].map((href,i)=>[href,labels[i]])) {
+  if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
+}
+%>
+<!doctype html>
+<html lang="<%= locale %>" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body>
+<a class="skip" href="#main"><%= skipLabel %></a>
+<header class="thewhite-header"><a class="site-title" href="/"><bdi><%= site.title() %></bdi></a>
+  <nav aria-label="主导航"><ul>
+    <% for (const [url, label] of nav) { if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''))) { %>
+      <li><a href="<%= url %>"><bdi><%= label %></bdi></a></li><% }} %>
+  </ul></nav>
+</header>
+<main id="main" class="thewhite-main"><%~ block('content') %></main>
+<footer class="thewhite-footer"><span><%= site.description() %></span><a href="https://github.com/TheYahya/thewhite">TheWhite · 上游主题</a></footer>
+</body></html>

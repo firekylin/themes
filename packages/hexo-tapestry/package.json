@@ -1,0 +1,34 @@
+{
+  "name": "hexo-tapestry",
+  "title": "Tapestry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark scrapbook frame with an adaptive gallery of mounted colorful post cards.",
+  "license": "MIT",
+  "author": "HackmanClub; Firekylin contributors",
+  "homepage": "https://github.com/HackmanClub/tapestry",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-tapestry"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-tapestry"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

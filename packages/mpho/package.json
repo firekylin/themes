@@ -1,0 +1,29 @@
+{
+  "name": "mpho",
+  "title": "Mpho",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark narrow stream of smaller native essays and notes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/mpho/",
+  "firekylin": {
+    "type": "theme",
+    "id": "mpho"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "avatar",
+      "label": "头像 URL"
+    },
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "作者简介"
+    }
+  ]
+}

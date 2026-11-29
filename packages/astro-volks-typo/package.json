@@ -1,0 +1,34 @@
+{
+  "name": "astro-volks-typo",
+  "title": "Volks-Typo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bold red typography, a compact left index and high-contrast ruled posts.",
+  "license": "MIT",
+  "author": "Volks-Typo contributors; Firekylin contributors",
+  "homepage": "https://github.com/jdrhyne/volks-typo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-volks-typo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-volks-typo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

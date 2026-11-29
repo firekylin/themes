@@ -1,0 +1,17 @@
+{
+  "name": "hola",
+  "title": "Hola",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A bright blue text-focused lead-story and dated native article index.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/hola/",
+  "firekylin": {
+    "type": "theme",
+    "id": "hola"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

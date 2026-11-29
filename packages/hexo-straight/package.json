@@ -1,0 +1,34 @@
+{
+  "name": "hexo-straight",
+  "title": "Straight",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A direct, compact reading index with opposing date and heading columns.",
+  "license": "MIT",
+  "author": "g-plane; Firekylin contributors",
+  "homepage": "https://github.com/g-plane/hexo-theme-straight",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-straight"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-straight"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

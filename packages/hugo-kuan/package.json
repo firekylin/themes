@@ -1,0 +1,34 @@
+{
+  "name": "hugo-kuan",
+  "title": "Kuan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CJK editorial split introduction with native section index and optional article focus mode.",
+  "license": "MIT",
+  "author": "Kuan Theme contributors; Firekylin contributors",
+  "homepage": "https://github.com/461c/hugo-theme-kuan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-kuan"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-kuan"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

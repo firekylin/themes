@@ -1,0 +1,34 @@
+{
+  "name": "hugo-systemone",
+  "title": "SystemOne",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Neo-brutalist ink type, lime badges, square sheets and offset shadows.",
+  "license": "MIT",
+  "author": "Adrián Moreno Peña; Firekylin contributors",
+  "homepage": "https://github.com/zetxek/systemone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-systemone"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-systemone"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

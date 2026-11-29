@@ -1,0 +1,10 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){
+  count++;
+  const title=archive.title();
+  const options=archive.row?.options||{};
+  const locked=archive.row?.password_protected||options.passwordProtected||options.postPasswordHash||title==='此内容被密码保护';
+  const cover=locked?'':String(options.featuredImage||'');
+  const showCover=cover.startsWith('/')&&!cover.startsWith('//')&&!/[\\\u0000-\u0020\u007f]/u.test(cover);
+%>
+<article class="cyt-item<% if(showCover){ %> has-cover<% } %>"><div class="cyt-reading"><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><p class="entry-summary"><%= archive.excerpt(190) %></p></div><% if(showCover){ %><img class="cyt-cover" src="<%= cover %>" loading="lazy" alt=""><% } %></article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>

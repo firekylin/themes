@@ -1,0 +1,34 @@
+{
+  "name": "hugo-diurnus",
+  "title": "Diurnus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered title and real tag constellation leading into text-first writing.",
+  "license": "MIT",
+  "author": "quowtf; Firekylin contributors",
+  "homepage": "https://github.com/quowtf/diurnus",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-diurnus"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-diurnus"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
