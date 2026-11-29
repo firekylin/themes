@@ -1,0 +1,17 @@
+{
+  "name": "dez",
+  "title": "Dez",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Portuguese editorial journal, with a reading-first lead followed by compact link groups.",
+  "license": "GPL-2.0-or-later",
+  "author": "Rodrigo Ghedin / Manual do Usuário; Firekylin contributors",
+  "homepage": "https://github.com/manualdousuario/dez",
+  "firekylin": {
+    "type": "theme",
+    "id": "dez"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
