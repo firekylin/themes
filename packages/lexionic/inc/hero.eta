@@ -1,0 +1,16 @@
+<%
+const {site,archive}=firekylin;
+const cfg=site.themeConfig||{};
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let picked;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!picked&&!locked&&valid(img))picked={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="lexionic-feature">
+ <% if(picked){ %><a href="<%= picked.href %>" aria-label="<%= picked.title %>"><img src="<%= picked.img %>" alt=""></a><% }else{ %><figure aria-hidden="true"><span></span></figure><% } %>
+ <div><h1><%= cfg.intro || picked?.title || site.title() %></h1><p><%= site.description() %></p>
+ <% if(picked){ %><a href="<%= picked.href %>">阅读精选</a><% } %><a href="/archives">查看归档</a></div>
+</section>
