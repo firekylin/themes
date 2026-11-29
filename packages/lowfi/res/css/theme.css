@@ -1,0 +1,29 @@
+@font-face{font-family:Josefin;src:url(../fonts/josefin-sans_normal_400.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Amatic;src:url(../fonts/amatic-sc_normal_700.ttf) format("truetype");font-weight:700;font-display:swap}
+:root{--paper:#e9debe;--green:#316460;--quiet:#3e5d59;--line:#b8b596;--measure:min(400px,calc(100% - 2rem));color:var(--green);background:var(--paper);font:1.07rem/1.53 Josefin,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere;background-image:radial-gradient(#7666472c .55px,transparent .8px),radial-gradient(#92806335 .5px,transparent .7px);background-position:0 0,4px 7px;background-size:13px 13px,23px 29px}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.lowfi-header,.lowfi-main,.lowfi-footer{width:var(--measure);margin:auto}
+.lowfi-header{padding:1.2rem 0 2rem}
+.lowfi-masthead{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:.75rem;margin:0 0 1rem}
+.site-title,.lowfi-entry h2,.lowfi-heading h1{font:700 clamp(2rem,7vw,3.1rem)/1.04 Amatic,system-ui,sans-serif}
+.site-title,.lowfi-entry h2 a{text-decoration:none}
+.lowfi-entry h2 a:hover,.lowfi-header nav a:hover{text-decoration:underline}
+.site-caption{margin:.45rem 0;color:var(--quiet)}
+.lowfi-header nav ul{padding:0;margin:.75rem 0 0;list-style:none;display:flex;gap:.35rem .85rem;flex-wrap:wrap;font-size:.91rem}
+.lowfi-main{min-height:58vh}
+.lowfi-entry{padding:1.35rem 0 2rem;border-bottom:1px solid var(--line)}
+.lowfi-entry h2,.lowfi-heading h1{margin:0 0 .65rem}
+.lowfi-note{white-space:pre-line;margin:0 0 .75rem}
+time,.lowfi-heading p{font-size:.91rem;color:var(--quiet)}
+.lowfi-cover{display:block;margin:1.1rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#e1d4b2}
+.prose table{display:block;overflow:auto}
+.lowfi-comments:empty{display:none}
+.pagination,.lowfi-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1rem 0}
+.lowfi-footer{border-top:1px solid var(--line);font-size:.91rem}
