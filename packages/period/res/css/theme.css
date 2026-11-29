@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.period-header,.period-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.period-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.period-header nav a{text-decoration:none}
+.period-header nav a:hover{text-decoration:underline}
+.period-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.period-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.period-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.period-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.period-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.period-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.period-tile a:hover h2{text-decoration:underline}
+.period-article,.period-comments{width:min(730px,100%);margin:2rem auto}
+.period-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.period-heading p{font-size:.88rem;color:var(--quiet)}
+.period-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.period-comments:empty{display:none}
+.pagination,.period-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.period-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.period-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.period-header,.period-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.period-grid{grid-template-columns:1fr}}
+.period-header,.period-main,.period-footer,.period-frame{width:min(100% - 2rem,var(--frame-width,1050px));margin-inline:auto}.period-header{margin-block-end:1rem}.period-header .site-dek{margin:.3rem 0;font-size:.88rem}.period-frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(12rem,15rem);gap:1rem}.period-frame .period-main{width:100%;margin:0;min-width:0}.period-side{font-size:.87rem;min-width:0}.period-side section{padding:.8rem;margin-bottom:.7rem}.period-side h2{font-size:1rem;margin:0 0 .35rem}.period-side form{display:grid;gap:.35rem}.period-side input{width:100%;min-width:0}.period-side button{justify-self:start}.period-grid{gap:1rem}.period-tile,.period-tile.has-cover{border:0;aspect-ratio:auto;background:none;min-width:0}.period-tile a,.period-tile.has-cover a,.period-tile:not(.has-cover) a{display:block;position:static;padding:0;background:none;color:inherit;text-decoration:none;text-align:start}.period-tile img{display:block;position:static;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.period-tile h2,.period-tile.has-cover h2{position:static;background:none;color:inherit;padding:0;margin:0;font-size:1.25rem;line-height:1.2}.period-tile .entry-card{padding:.65rem 0}.period-tile .entry-dek{font-size:.89rem;margin:.4rem 0}.period-tile time{font-size:.78rem;color:#59514e}.period-article .prose iframe{max-width:100%}
+@media(max-width:740px){.period-frame{display:block}.period-side{margin-top:1rem}.period-grid{grid-template-columns:1fr}}
+body{background:linear-gradient(#353535 0 13rem,#e8e8e7 13rem);color:#292929;--frame-width:1060px}.period-header{min-height:8.5rem;display:block;border:0;color:#fff;margin-bottom:.65rem;padding:1rem 0}.period-header .site-title{font-size:1.55rem;font-weight:700}.period-header nav{margin-top:.5rem}.period-header a{color:inherit}.period-frame{grid-template-columns:minmax(0,1fr) minmax(13rem,18rem)}.period-grid{grid-template-columns:1fr}.period-tile,.period-tile.has-cover,.period-side section{background:#fff;border:1px solid #d8d8d8}.period-tile img{aspect-ratio:2.1/1}.period-tile .entry-card{padding:.9rem}.period-tile h2,.period-tile.has-cover h2{font-size:1.65rem}.period-side{padding-top:1rem}.period-side h2{border-bottom:1px solid #d4d4d4;padding-bottom:.32rem}.period-article{background:white;padding:.9rem}
