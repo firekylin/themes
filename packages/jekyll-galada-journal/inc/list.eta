@@ -1,0 +1,43 @@
+<% const {archive,showMagazine,topics} = firekylin;
+  const hasPosts = archive.have();
+  const showLead = showMagazine && hasPosts && archive.next();
+  const coverOf = () => {
+    const row=archive.row;
+    if (row.password_protected || row.options?.postPasswordHash || archive.title()==='此内容被密码保护') return '';
+    const cover=row.options?.featuredImage;
+    return typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover) ? cover : '';
+  }; %>
+<% if (showLead) { const cover = coverOf(); %>
+  <article class="title-list galada-lead">
+    <% if(cover){ %><img class="galada-lead-cover" alt="" src="<%= cover %>" fetchpriority="high"><% } %>
+    <div class="galada-lead-copy">
+      <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+      <h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+      <% const summary = archive.excerpt(155); if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+    </div>
+  </article>
+<% } %>
+<% if (showMagazine) { %><div class="galada-grid"><section aria-label="文章列表"><% } %>
+<% if (hasPosts) { %><ul class="content-list entries <%= showMagazine ? 'galada-cards' : '' %>">
+  <% while (archive.next()) { const cover = showMagazine ? coverOf() : ''; %>
+    <li class="title-list galada-card">
+      <% if(showMagazine){ %><a class="galada-card-visual" href="<%= archive.permalink %>" tabindex="-1" aria-hidden="true">
+        <% if(cover){ %><img alt="" src="<%= cover %>" loading="lazy"><% } %>
+      </a><% } %>
+      <div class="galada-card-copy">
+        <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+        <h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+        <% const summary = archive.excerpt(135); if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+      </div>
+    </li>
+  <% } %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>
+<% if (showMagazine) { %></section>
+<aside class="galada-tools" aria-label="浏览工具">
+ <section><h2>搜索文章</h2>
+ <form method="get" action="/search.html" role="search"><label class="galada-visually-hidden" for="galada-query">搜索文章</label><input id="galada-query" type="search" name="keyword" required><button type="submit">搜索</button></form></section>
+ <section><h2>文章主题</h2>
+ <ul><% if(topics && topics.have()) { for(let i=0;i<8&&topics.next();i++){ %><li><a href="<%= topics.permalink %>"><%= topics.row.name %></a></li><% }} %></ul><a href="/tags">全部标签</a></section>
+ <section><h2>订阅更新</h2><a href="/rss.xml">RSS</a></section>
+</aside></div><% } %>
