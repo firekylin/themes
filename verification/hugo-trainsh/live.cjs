@@ -127,18 +127,28 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
       }
     }
   }
+  await page.emulateMedia({colorScheme:'dark'});
   await page.goto(origin + '/');
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'retro');
   const retroColor = await page.locator('body').evaluate(el => getComputedStyle(el).backgroundColor);
+  assert.equal(retroColor, 'rgb(0, 35, 124)', 'retro wins when the OS prefers dark');
   const palette = page.locator('[data-train-palette]');
   await palette.selectOption('light');
-  assert.notEqual(await page.locator('body').evaluate(el => getComputedStyle(el).backgroundColor), retroColor);
+  assert.equal(await page.locator('body').evaluate(el => getComputedStyle(el).backgroundColor), 'rgb(250, 250, 250)');
   await palette.selectOption('dark');
   await page.goto(origin + '/archives');
   assert.equal(await palette.inputValue(), 'dark');
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   await palette.selectOption('retro');
   assert.equal(await page.locator('body').evaluate(el => getComputedStyle(el).backgroundColor), retroColor);
+  for (const [colorScheme, color] of [['dark','rgb(18, 18, 18)'],['light','rgb(250, 250, 250)']]) {
+    const noJs = await browser.newContext({javaScriptEnabled:false, colorScheme});
+    const noJsPage = await noJs.newPage();
+    await noJsPage.goto(origin + '/');
+    assert.equal(await noJsPage.locator('html').getAttribute('data-theme'), null);
+    assert.equal(await noJsPage.locator('body').evaluate(el => getComputedStyle(el).backgroundColor), color);
+    await noJs.close();
+  }
   assert.deepEqual(faults, []);
   fs.copyFileSync(path.join(__dirname, 'home-1440.png'), path.join(root, 'packages', name, 'screenshot.png'));
   console.log('Installed ZIP:', paths.length * 2, 'browser routes with no overflow, console or network failures.');

@@ -51,7 +51,7 @@
 
 /* System preference fallback when no explicit theme is set */
 @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
+    :root:not([data-theme]) {
         --background-color: #121212;
         --heading-color: #e8e8e8;
         --text-color: #b8b8b8;
