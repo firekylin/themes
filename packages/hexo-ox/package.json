@@ -1,0 +1,34 @@
+{
+  "name": "hexo-ox",
+  "title": "Ox for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aqua-to-cobalt mast, in-line topics and a compact media-card technical index.",
+  "license": "MIT",
+  "author": "DaHeaths; Firekylin contributors",
+  "homepage": "https://github.com/DaHeaths/hexo-theme-ox",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-ox"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-ox"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
