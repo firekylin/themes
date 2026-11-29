@@ -1,0 +1,17 @@
+{
+  "name": "disco",
+  "title": "Disco",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A chartreuse and blue monospaced publishing calendar.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/disco/",
+  "firekylin": {
+    "type": "theme",
+    "id": "disco"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
