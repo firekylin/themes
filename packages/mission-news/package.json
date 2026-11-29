@@ -1,0 +1,17 @@
+{
+  "name": "mission-news",
+  "title": "Mission News",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A black-and-white broadsheet with a lead story and two independently composed headline rails.",
+  "license": "GPL-2.0-or-later",
+  "author": "Compete Themes; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/mission-news/",
+  "firekylin": {
+    "type": "theme",
+    "id": "mission-news"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
