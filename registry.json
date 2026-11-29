@@ -2069,6 +2069,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-flex",
+      "id": "hugo-flex",
+      "version": "0.1.0",
+      "title": "Hugo Flex",
+      "description": "Flexbox reading layout with a bold horizontal banner, inline dates and rectangular tags.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-flex-v0.1.0/hugo-flex-0.1.0.zip",
+      "integrity": "sha512-2T2/40QbKlpk/c5oRptCMCsj7Pwm3/XjwNw/c0d2puty8NbtCPfcXJ5lLR1BfS1zWlXRITvPe4cTbO2wqbPg+g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-flex/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-frais",
       "id": "hugo-frais",
       "version": "0.1.0",
