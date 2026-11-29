@@ -1,0 +1,36 @@
+{
+  "name": "eleventastic",
+  "title": "Eleventastic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Eleventastic’s coral navigation, roomy container, mobile menu, and grounded pale footer.",
+  "license": "MIT",
+  "author": "Max Böck; Firekylin contributors",
+  "homepage": "https://github.com/maxboeck/eleventastic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventastic"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventastic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

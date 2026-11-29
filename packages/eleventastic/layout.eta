@@ -1,0 +1,24 @@
+<% const site=await firekylin.widget('Widget_Options'); const config=site.themeConfig; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/eleventastic.css') %>"><link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+<script defer src="<%= site.themeUrl('res/js/menu.js') %>"></script>
+</head><body>
+<a href="#main" class="sr-skip-link">跳转到正文</a>
+<div class="layout">
+<header class="header"><div class="header__inner container">
+<a class="brand" href="/"><span aria-hidden="true">🎩</span> <%= site.title() %></a>
+<nav class="nav" aria-label="主导航">
+  <button type="button" class="nav__toggle" aria-controls="nav-menu" aria-expanded="false" hidden>菜单</button>
+  <ul class="nav__menu" id="nav-menu">
+  <% const seen = new Set(['/']); for (const item of [...site.navigation,{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) { if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+    <li class="nav__item"><a class="nav__link" href="<%= item.url %>"><%= item.label %></a></li>
+  <% } %>
+  </ul>
+</nav>
+</div></header>
+<main id="main" class="main" tabindex="-1"><div class="container"><%~ block('content') %></div></main>
+<footer class="footer"><div class="footer__inner container"><span><%= config.footerText || site.title() %></span><span><a href="/rss.xml">RSS</a> · <a href="https://github.com/maxboeck/eleventastic">Eleventastic</a></span></div></footer>
+</div></body></html>
