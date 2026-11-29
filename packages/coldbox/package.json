@@ -1,0 +1,17 @@
+{
+  "name": "coldbox",
+  "title": "Coldbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pale and uncluttered portfolio of journal cards with search and topics along the right.",
+  "license": "GPL-2.0-or-later",
+  "author": "Toshihiro Kanai; Firekylin contributors",
+  "homepage": "https://github.com/mirucon/coldbox",
+  "firekylin": {
+    "type": "theme",
+    "id": "coldbox"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
