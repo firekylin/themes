@@ -93,6 +93,9 @@ m.build_theme(d, r, m.theme_files(d))
     INSERT INTO fk_tag(name,pathname) VALUES ('生活','life');
     INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE pathname='life') FROM fk_post WHERE pathname='hello';
   `);
+  const variants=db.prepare('UPDATE fk_post SET options=? WHERE pathname=?');
+  variants.run(JSON.stringify({featuredImage:'/themes/'+theme+'/res/fixture.svg'}),'hello');
+  variants.run(JSON.stringify({postPasswordHash:'protected-fixture',featuredImage:'/themes/'+theme+'/res/locked-cover.svg'}),'tea');
   server = spawn(process.execPath,[path.join(core,'bin/firekylin.js')],{cwd:site,stdio:['ignore','ignore','pipe']});
   let errors = '';
   server.stderr.on('data', chunk => {errors += chunk;});
@@ -129,10 +132,24 @@ m.build_theme(d, r, m.theme_files(d))
       const response = await page.goto(origin+route);
       assert.equal(response.status(),200,route);
       assert.equal(await page.locator('main').count(),1,route);
+      assert.doesNotMatch(await page.content(),/locked-cover.svg/,route);
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+1), 'Viewport overflow: ' + route);
       assert.doesNotMatch(await page.locator('main').innerText(),/Hidden Fixture|Unpublished Fixture|undefined/,route);
     }
     await page.goto(origin);
+    assert.equal((await page.locator('.aminima-tiles').evaluate(e=>getComputedStyle(e).gridTemplateColumns)).split(' ').length,width>900?3:1);
+    const colors=await page.evaluate(()=>({
+      page:getComputedStyle(document.body).backgroundColor,
+      text:getComputedStyle(document.body).color,
+      rule:getComputedStyle(document.querySelector('.masthead')).borderBottomColor,
+      paper:getComputedStyle(document.querySelector('.paper-tile')).backgroundColor,
+      link:getComputedStyle(document.querySelector('.aminima-intro a')).color
+    }));
+    assert.deepEqual(colors,{page:'rgb(53, 59, 75)',text:'rgb(248, 244, 238)',rule:'rgb(103, 112, 132)',paper:'rgb(249, 247, 242)',link:'rgb(255, 200, 185)'});
+    const cover=await page.locator('.aminima-cover').boundingBox();
+    const text=await page.locator('.text-tile').first().boundingBox();
+    assert.ok(width<500 || cover.height>text.height);
+    assert.match(await page.locator('.aminima-cover').evaluate(e=>getComputedStyle(e).filter),/grayscale/);
     assert.equal(await page.locator('.title-list').count(),4);
     assert(await page.locator('.aminima-intro h1').isVisible());
     assert.equal(await page.locator('.title-list time').first().innerText(),'2026-10-28');
@@ -151,6 +168,9 @@ m.build_theme(d, r, m.theme_files(d))
   await context.close();
   const nojs = await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
   const plain = await nojs.newPage();
+  await plain.goto(origin);
+  await plain.locator('.aminima-cover').click();
+  assert.equal(new URL(plain.url()).pathname,'/post/hello.html');
   await plain.goto(origin);
   await plain.locator('a[href="/search.html"]').click();
   await plain.locator('#keyword').fill('library');
