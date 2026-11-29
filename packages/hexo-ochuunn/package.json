@@ -1,0 +1,34 @@
+{
+  "name": "hexo-ochuunn",
+  "title": "Ochuunn",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A green dotted homepage inspired by the original particle canvas with a clean typographic notebook.",
+  "license": "MIT",
+  "author": "ochukai; Firekylin contributors",
+  "homepage": "https://github.com/ochukai/hexo-theme-ochuunn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-ochuunn"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-ochuunn"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

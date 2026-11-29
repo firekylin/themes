@@ -1,0 +1,48 @@
+{
+  "name": "zola-austere",
+  "title": "austere",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Austere’s narrow serif column, terracotta links, date index and simple light/dark palettes.",
+  "license": "MIT",
+  "author": "tomwrw; Firekylin contributors",
+  "homepage": "https://github.com/tomwrw/austere-theme-zola",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-austere"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-austere"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "profilePicture",
+      "label": "首页头像地址",
+      "help": "支持站内绝对路径及 HTTP(S) 图片链接。"
+    },
+    {
+      "type": "text",
+      "name": "strapline",
+      "label": "站点短描述",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

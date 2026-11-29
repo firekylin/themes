@@ -117,6 +117,12 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
       }
       if (route.startsWith('/post/')) {
         assert(await page.locator('.post-body pre').isVisible());
+        const tones = await page.locator('.post-body pre').evaluate(pre => [
+          getComputedStyle(pre).backgroundColor,
+          getComputedStyle(pre.querySelector('code')).color
+        ]);
+        assert.deepEqual(tones, ['rgb(31, 41, 55)', 'rgb(229, 231, 235)']);
+
         assert.equal(await page.locator('[data-fixture-link]').evaluate(el => getComputedStyle(el).textDecorationLine), 'underline');
         assert(await page.locator('.post-body video').evaluate(el => el.getBoundingClientRect().width <= el.parentElement.getBoundingClientRect().width+1));
         await page.screenshot({path: path.join(__dirname, 'post-' + width + '.png')});
