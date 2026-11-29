@@ -1,0 +1,11 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const topics=archive.archiveTitle?null:await firekylin.widget("Widget_Metas_Category_List"); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="norr-intro"><h1><%= site.title() %></h1><hr><p><%= site.description() %></p>
+<% if(topics?.next()){ %><details class="topic-picker"><summary>按栏目浏览</summary>
+<nav aria-label="文章栏目"><ul><% do{ %><li><a href="<%= topics.permalink %>"><%= topics.row.name %></a></li><% }while(topics.next()) %></ul></nav></details><% } %>
+</header><% } %>
+  <div class="feed"><%~ include('./inc/list',{archive}) %></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
