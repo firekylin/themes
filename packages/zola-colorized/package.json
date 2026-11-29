@@ -1,0 +1,34 @@
+{
+  "name": "zola-colorized",
+  "title": "Colorized",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A developer notebook with indigo surfaces, six pastel accents and a high-contrast entry timeline.",
+  "license": "MIT",
+  "author": "Lany Atwood; Firekylin contributors",
+  "homepage": "https://git.colorized.life/demo.colorized.life/about/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-colorized"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-colorized"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
