@@ -1,0 +1,17 @@
+{
+  "name": "picturesque",
+  "title": "Picturesque",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A charcoal ornamental header and clean miniature photo index below.",
+  "license": "GPL-2.0-only",
+  "author": "Justin Tadlock; Firekylin contributors",
+  "homepage": "https://github.com/justintadlock/picturesque",
+  "firekylin": {
+    "type": "theme",
+    "id": "picturesque"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
