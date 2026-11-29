@@ -1,0 +1,25 @@
+<% const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const directory=await firekylin.widget("Widget_Metas_Category_List"); %>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/upstream.css') %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  
+</head>
+<body >
+  <a class="skip" href="#main">本文へスキップ</a>
+<header class="top"><div class="row">
+      <a class="brand" href="/"><%= site.title() %></a>
+      <nav aria-label="メインナビゲーション"><ul class="native-nav"><% const links=new Map([['/','ホーム'],['/archives','記事一覧'],['/categories','カテゴリー'],['/tags','タグ'],['/search.html','検索']]);
+for(const item of site.navigation||[]){ if(/^(https?:\/\/|\/(?!\/))/i.test(String(item.url||'')))links.set(item.url,item.label); }
+for(const [url,label] of links){ %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+      
+    </div></header>
+  <main id="main" class="shell"><div class="paper"><%~ block('content') %></div><aside class="dir" aria-label="サイトディレクトリ"><details open><summary>記事のカテゴリー</summary><ul><% while(directory.next()){ %><li><a href="<%= directory.permalink %>"><%= directory.row.name %></a></li><% } %></ul></details></aside></main>
+  <footer class="site-foot"><p><%= cfg.footerText||site.description() %></p><small><%= cfg.authorName||site.title() %> · <a href="https://github.com/curegit/nagoya">Nagoya</a></small></footer>
+</body>
+</html>
