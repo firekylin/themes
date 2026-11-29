@@ -1,0 +1,34 @@
+{
+  "name": "hugo-windener",
+  "title": "Windener",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tinted full-width canvas and readable stacked article cards.",
+  "license": "MIT",
+  "author": "Joseph Rex; Firekylin contributors",
+  "homepage": "https://github.com/josephrexme/windener",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-windener"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-windener"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
