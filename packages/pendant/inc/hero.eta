@@ -1,0 +1,15 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let choice;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!choice&&!locked&&valid(img))choice={img,title:archive.title(),link:archive.permalink};
+}
+%>
+<section class="pendant-spread">
+ <div><p><%= site.title() %></p><h1><%= choice?.title || site.description() || site.title() %></h1>
+ <% if(choice){ %><a href="<%= choice.link %>">阅读文章</a><% }else{ %><a href="/archives">浏览归档</a><% } %></div>
+ <% if(choice){ %><img src="<%= choice.img %>" alt=""><% }else{ %><span aria-hidden="true"></span><% } %>
+</section>

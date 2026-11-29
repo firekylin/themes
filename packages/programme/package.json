@@ -1,0 +1,17 @@
+{
+  "name": "programme",
+  "title": "Programme",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A white and red typographic programme for theatre posts and arts notes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/programme/",
+  "firekylin": {
+    "type": "theme",
+    "id": "programme"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

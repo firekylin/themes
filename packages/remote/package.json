@@ -1,0 +1,24 @@
+{
+  "name": "remote",
+  "title": "Remote",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet black prose-first blog with oversized manifesto and text notes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/remote/",
+  "firekylin": {
+    "type": "theme",
+    "id": "remote"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}

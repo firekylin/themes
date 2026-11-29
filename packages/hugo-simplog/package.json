@@ -1,0 +1,34 @@
+{
+  "name": "hugo-simplog",
+  "title": "Simplog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Focused writing index with subtle gray dividers and native publication timestamps.",
+  "license": "MIT",
+  "author": "michimani; Firekylin contributors",
+  "homepage": "https://github.com/michimani/simplog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-simplog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-simplog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

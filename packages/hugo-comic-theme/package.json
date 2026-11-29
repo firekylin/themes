@@ -1,0 +1,34 @@
+{
+  "name": "hugo-comic-theme",
+  "title": "Hugo Comic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm canvas and bordered publication frames for media-led visual stories.",
+  "license": "MIT",
+  "author": "Martin Rubli; Firekylin contributors",
+  "homepage": "https://gitlab.com/mrubli/hugo-theme-comic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-comic-theme"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-comic-theme"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

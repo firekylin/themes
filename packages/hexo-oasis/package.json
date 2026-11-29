@@ -1,0 +1,34 @@
+{
+  "name": "hexo-oasis",
+  "title": "Oasis for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sparse, narrow white typesetting with compact titles and ample blank space.",
+  "license": "MIT",
+  "author": "qiantao94; Firekylin contributors",
+  "homepage": "https://github.com/qiantao94/hexo-theme-oasis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-oasis"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-oasis"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

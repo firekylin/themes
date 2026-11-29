@@ -1,0 +1,11 @@
+<%
+const {site}=firekylin;
+const cfg=site.themeConfig||{};
+%>
+<section class="luce-brief">
+ <h1><%= cfg.headline || site.title() %></h1><p><%= cfg.bio || site.description() %></p>
+ <% if(cfg.experience || cfg.services){ %><div class="luce-facts">
+  <% if(cfg.experience){ %><div><h2>经历</h2><p><%= cfg.experience %></p></div><% } %>
+  <% if(cfg.services){ %><div><h2>专长</h2><p><%= cfg.services %></p></div><% } %>
+ </div><% } %>
+</section>
