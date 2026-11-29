@@ -647,6 +647,20 @@
     },
     {
       "type": "theme",
+      "name": "astro-citrusgrid",
+      "id": "astro-citrusgrid",
+      "version": "0.1.0",
+      "title": "CitrusGrid",
+      "description": "A citrus graph-paper reader with asymmetric article action tabs and a compact site profile.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-citrusgrid-v0.1.0/astro-citrusgrid-0.1.0.zip",
+      "integrity": "sha512-C62qBFaItvnWAfeFGhedLSYxTR+JBOkTwMdLsSUTWZi78m/wHP2xRswEOvDs31HChKLfOZe/cL+akohX43/x/A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-citrusgrid/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "astro-dante",
       "id": "astro-dante",
       "version": "0.1.0",
@@ -13255,6 +13269,20 @@
     },
     {
       "type": "theme",
+      "name": "jekyll-marat-gazette",
+      "id": "jekyll-marat-gazette",
+      "version": "0.1.0",
+      "title": "Marat Gazette",
+      "description": "A compact, historically styled gazette with double rules and three equal columns of recent writing.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-marat-gazette-v0.1.0/jekyll-marat-gazette-0.1.0.zip",
+      "integrity": "sha512-9Fqeay9rGs1qQB5krMFUEHTCh91YgS8MkEMbjPm/gUq5cxwhkx7TN9aQDH+3jBMEjSlKCEbmD54k7kzcP+pHlw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-marat-gazette/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "jekyll-mere-blog",
       "id": "jekyll-mere-blog",
       "version": "0.1.0",
@@ -13333,6 +13361,34 @@
       "download": "https://github.com/firekylin/themes/releases/download/jekyll-pudhina-blog-v0.1.0/jekyll-pudhina-blog-0.1.0.zip",
       "integrity": "sha512-h7/XV0sEoSh5MNkGTPBc/w5YJRGLBqnL1sOKHFjJc4/1QjIPVHuJr/eRdEmN2RD7MzTRsyX4RIvVkcrAJ6NHhA==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-pudhina-blog/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "jekyll-simple-texture",
+      "id": "jekyll-simple-texture",
+      "version": "0.1.0",
+      "title": "Simple Texture",
+      "description": "Textured editorial sheet, stacked navigation and a year-by-year writing ledger.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-simple-texture-v0.1.0/jekyll-simple-texture-0.1.0.zip",
+      "integrity": "sha512-hY4tXnk3vrSOWlXhWEtL8lKlNesXvDfE3XTODfaHn0X7WIM1Ryqb5GncxqtR7mL+EwXiPMr8NBKywR1U8de6UA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-simple-texture/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "jekyll-sparrow",
+      "id": "jekyll-sparrow",
+      "version": "0.1.0",
+      "title": "Sparrow by Lingyi Hu",
+      "description": "Green-accented microblog with three recent entries, plain dated rows and native breadcrumbs.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-sparrow-v0.1.0/jekyll-sparrow-0.1.0.zip",
+      "integrity": "sha512-yS3vJwhDZymZT0YFbZgbEdbI65Lp/tsN4RrpIKPgY5gStaHw7WySf+mkRXA22n1Wqor8lIgMZeFxCPzd3+9H2Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-sparrow/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
