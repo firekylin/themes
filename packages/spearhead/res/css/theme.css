@@ -1,0 +1,30 @@
+:root{--paper:#fff;--ink:#161616;--red:#db0042;--quiet:#595959;--fog:#f4f4f4;--measure:min(800px,calc(100% - 2rem));background:var(--paper);color:var(--ink);font:1.12rem/1.6 -apple-system,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.45rem;background:var(--fog);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.spear-header,.spear-footer{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:1.45rem max(1rem,4vw)}
+.spear-header{background:var(--fog)}
+.site-title{font-size:1.35rem;text-decoration:none;color:var(--red);font-weight:750}
+.spear-header ul{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem .95rem;padding:0;margin:0;font-size:.92rem}
+.spear-header nav a{text-decoration:none}
+.spear-header nav a:hover{text-decoration:underline}
+.spear-main{min-height:75vh}
+.spear-episode{padding:clamp(1.8rem,5vw,3.6rem) max(1rem,calc((100% - 800px)/2))}
+.spear-episode:first-child{background:var(--fog)}
+.spear-episode h2,.article-heading{font-size:clamp(1.55rem,3.8vw,2.2rem);line-height:1.15;margin:0 0 .6em;letter-spacing:-.025em}
+.spear-episode h2 a{text-decoration:none}
+.spear-episode h2 a:hover{text-decoration:underline}
+time,.entry-meta{color:var(--quiet);font-size:.89rem}
+.episode-audio{display:block;width:100%;height:3rem;margin:1.2rem 0}
+.spear-story,.spear-comments,.pagination,.spear-main > :where(h1,p,ul,form){width:var(--measure);margin:2.35rem auto}
+.spear-story .article-heading{font-size:clamp(2rem,5.3vw,4rem)}
+.prose pre{overflow:auto;padding:1rem;background:var(--fog)}
+.prose table{display:block;overflow:auto}
+.spear-comments:empty{display:none}
+.pagination,.spear-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.spear-footer{border-top:1px solid #ddd;font-size:.92rem}
+@media(max-width:620px){.spear-header,.spear-footer{flex-direction:column;align-items:start;gap:.45rem}}

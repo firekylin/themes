@@ -1,0 +1,15 @@
+{
+  "name":"spearhead",
+  "title":"Spearhead",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A quietly typeset podcast blog with a red masthead and native episode audio controls.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/spearhead/",
+  "firekylin":{"type":"theme","id":"spearhead"},
+  "engines":{"firekylin":">=2.19.2"},
+  "themeFields":[
+    {"name":"episodeAudio","type":"text","label":"单集音频 URL","help":"可选。填同站上传的音频路径或公开 HTTPS 音频文件链接。"}
+  ]
+}

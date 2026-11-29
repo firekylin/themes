@@ -1,0 +1,30 @@
+{
+  "theme": "spearhead",
+  "origin": "disposable SQLite fixture",
+  "browser": "131.0.6778.0",
+  "width": [
+    1200,
+    390
+  ],
+  "routes": [
+    "/",
+    "/?page=2",
+    "/post/entry-0.html",
+    "/post/entry-1.html",
+    "/post/private.html",
+    "/page/about.html",
+    "/cate/reading",
+    "/tag/journal",
+    "/archives",
+    "/search.html?keyword=reading"
+  ],
+  "checks": [
+    "zip install",
+    "native HTML on every listed route",
+    "locked fixture absent",
+    "native editor theme field supplies episode audio to list and detail",
+    "no horizontal overflow",
+    "JavaScript disabled",
+    "native audio control and valid 1-second WAV served; locked audio withheld; true playback unverified in this headless Chromium build"
+  ]
+}
