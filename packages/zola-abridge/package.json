@@ -1,0 +1,36 @@
+{
+  "name": "zola-abridge",
+  "title": "Abridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Abridge’s orange accents, lightweight excerpts, and desktop article index.",
+  "license": "MIT",
+  "author": "Jake G; Firekylin contributors",
+  "homepage": "https://github.com/jieiku/abridge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-abridge"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-abridge"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "switch",
+      "name": "hideSidebar",
+      "label": "隐藏文章导航",
+      "default": false
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

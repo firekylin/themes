@@ -1,0 +1,34 @@
+{
+  "name": "hexo-chan",
+  "title": "Chan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A monochrome photo-oriented blog with persistent sidebar and grayscale covers.",
+  "license": "MIT",
+  "author": "denjones; Firekylin contributors",
+  "homepage": "https://github.com/denjones/hexo-theme-chan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-chan"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-chan"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
