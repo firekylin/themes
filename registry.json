@@ -4883,6 +4883,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-type",
+      "id": "hexo-type",
+      "version": "0.1.0",
+      "title": "Type for Hexo",
+      "description": "Mint editorial navigation and centered, photo-first cards with native section links.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-type-v0.1.0/hexo-type-0.1.0.zip",
+      "integrity": "sha512-SNwNm0tdUn0sPTIWnaRvvi2fDQzBp4TievSBwEUA3k9/4EzUtMbqQW9TNEUuq/7n+loGoF8p+sKt1Kfnm/Omyw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-type/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-typing",
       "id": "hexo-typing",
       "version": "0.1.0",
@@ -5213,6 +5227,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-almanac-v0.1.0/hugo-almanac-0.1.0.zip",
       "integrity": "sha512-hQb3o8NqekiZHon2CyiSJk+FsfXrG4+EOxwBncJ02dTOpG0xE02mhzDr7asb0d4DRebzqux+Iaw1hpHrul0eww==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-almanac/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-ardeidae",
+      "id": "hugo-ardeidae",
+      "version": "0.1.0",
+      "title": "Ardeidae",
+      "description": "Forest-green, high-contrast writing and CSS-only generative geometry masthead.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-ardeidae-v0.1.0/hugo-ardeidae-0.1.0.zip",
+      "integrity": "sha512-iGPSW9MFjmvpddXw8NE4vBhphPBbznOItNG2f8xgwbQL1FviZRsUKEb8Cq0roELgBkMnSwnmnJ0QUn4OFchtKg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-ardeidae/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -5555,6 +5583,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-fortyten",
+      "id": "hugo-fortyten",
+      "version": "0.1.0",
+      "title": "FortyTen",
+      "description": "Personal developer site with soft indigo highlights and clean card summary feed.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-fortyten-v0.1.0/hugo-fortyten-0.1.0.zip",
+      "integrity": "sha512-DfAhRiOnD335twbxSrQwUah3rEgqBilpUW6IOS0bCrugRCsO6tUlRzsb1QiQajYqFwThy51r0WbaJBywv4cvLg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-fortyten/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-frais",
       "id": "hugo-frais",
       "version": "0.1.0",
@@ -5605,6 +5647,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-geekblog-v0.1.0/hugo-geekblog-0.1.0.zip",
       "integrity": "sha512-hV+nyikKHBa5nn6I/MQ2Vm3VqYZzyBLtKdlxrP1JKMLEMwsecwCsK58zxnxojpoks0KzY5XIfX2pYTTQvr7U5w==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-geekblog/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-goa",
+      "id": "hugo-goa",
+      "version": "0.1.0",
+      "title": "Goa",
+      "description": "Centered personal profile, soft editorial notes and close reading.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-goa-v0.1.0/hugo-goa-0.1.0.zip",
+      "integrity": "sha512-42kpA45NUOKsTK4OoeM0AF9Yi43L/3PrjRJQsR8eJfJQoT0vga+n3bHEoRoiMbv8Ycc1qG4XgT9mAJufihZAzg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-goa/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -5737,6 +5793,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-liquorice",
+      "id": "hugo-liquorice",
+      "version": "0.1.0",
+      "title": "Liquorice",
+      "description": "Black-and-white journal with bold rule, simple lines and serif rhythm.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-liquorice-v0.1.0/hugo-liquorice-0.1.0.zip",
+      "integrity": "sha512-+48UlRpNo8p9vOQw1MQ2aOGuab+6SchVilADqEAmafE7Irukq2YGRIdvSDLMPFp7jRQ8rrC65LxR2gmom1owMw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-liquorice/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-lithium-theme",
       "id": "hugo-lithium-theme",
       "version": "0.1.2",
@@ -5815,6 +5885,62 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-minimage-v0.1.0/hugo-minimage-0.1.0.zip",
       "integrity": "sha512-CfeG1YbqMvK38Xb+aPha113Za+CGbkd+HdX7Djmh77V/4hJBaDHqj8wl//M/SBSdbH81AgCBB3RAHjiqdgPD+w==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-minimage/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-minimal-black",
+      "id": "hugo-minimal-black",
+      "version": "0.1.0",
+      "title": "Minimal Black",
+      "description": "True-black technical blog with purple outline and high-contrast post/code styling.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-minimal-black-v0.1.0/hugo-minimal-black-0.1.0.zip",
+      "integrity": "sha512-kCZ2Eb4GnjTqcxXGbHJBCMUXPznLLpI4OTPcti+md2QeEnutoW88bVEEwK7XZUxzEUlxrmhjIwEwleM/AtmbqA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-minimal-black/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-modus",
+      "id": "hugo-modus",
+      "version": "0.1.0",
+      "title": "Modus",
+      "description": "High-contrast reading with separate light/dark accents and a compact notation-first column.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-modus-v0.1.0/hugo-modus-0.1.0.zip",
+      "integrity": "sha512-yaaAgJHDlu9IisDL+uO10hGNmKAcnhl6s/1iG7HhPdez3l/8h5lHI1WMtuWf/oM0p6H7eUU8Il7NwGQhtZaSLg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-modus/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-monday",
+      "id": "hugo-monday",
+      "version": "0.1.0",
+      "title": "Monday",
+      "description": "Soft pink personal notes and a fine line publication index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-monday-v0.1.0/hugo-monday-0.1.0.zip",
+      "integrity": "sha512-Synz8RfyK2+YNK4pvLFtDs7IA1PVOv6eHNbS9HnHSToUi2Wm5egJo9SiinZxlUKDsB3f4iisNDJlVb4PWqT1EA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-monday/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-monopriv",
+      "id": "hugo-monopriv",
+      "version": "0.1.0",
+      "title": "MonoPriv",
+      "description": "Privacy-minded simple writing with a black letterpress header and monochrome date rows.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-monopriv-v0.1.0/hugo-monopriv-0.1.0.zip",
+      "integrity": "sha512-T7QRoGIsEry1yP4++Qvd6dcId+Grb9/ShIDI5dousUhgkhxUtWzD5LJUXZ8H+v/1fCO8lg7kaJhj/N2lppETCg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-monopriv/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -6549,6 +6675,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-theme-linen",
+      "id": "hugo-theme-linen",
+      "version": "0.1.0",
+      "title": "Linen (Hugo)",
+      "description": "Linen reading layout with section labels, purple-gray typography and native public photo cards.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-theme-linen-v0.1.0/hugo-theme-linen-0.1.0.zip",
+      "integrity": "sha512-32FfgDgUG/MeerjJ+6mcbzTdbKeYsMsGYhk4DKkYh+7/b9hPmgTUgUoSdya33IYkU0f/33XHaJDgwu6xtKRfNw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-theme-linen/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-theme-mixedpaper",
       "id": "hugo-theme-mixedpaper",
       "version": "0.1.0",
@@ -7033,6 +7173,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-varun-digital-garden-v0.1.0/hugo-varun-digital-garden-0.1.0.zip",
       "integrity": "sha512-W3ktxOckuqnmy41Mk4J3jXF/EbDtqZfl4lPvtWgPJeZfEswcAnSR2fgQ8k+0y5CjcRazkCV319MkdQjIcBqk/w==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-varun-digital-garden/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-vellum",
+      "id": "hugo-vellum",
+      "version": "0.1.0",
+      "title": "Vellum (Hugo)",
+      "description": "Engineering drawing sheets with a zone rail, ruled nomenclature and precise dark/light palettes.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-vellum-v0.1.0/hugo-vellum-0.1.0.zip",
+      "integrity": "sha512-v/Kqve80TrycOg/kOBw0//Mdf/Xicss/HHCI/loJ9c/c9TDSeAnoOGEJrd5xA9hkYB/JRNWlnwAjfDBq2VGzcQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-vellum/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
