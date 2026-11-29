@@ -1,0 +1,34 @@
+{
+  "name": "hexo-ashes",
+  "title": "Ashes for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A translucent sticky mast and a sparse centered serif publication with airy article spacing.",
+  "license": "MIT",
+  "author": "kozeghong; Firekylin contributors",
+  "homepage": "https://github.com/kozeghong/hexo-theme-ashes",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-ashes"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-ashes"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
