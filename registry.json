@@ -13227,6 +13227,20 @@
     },
     {
       "type": "theme",
+      "name": "jekyll-bef-field-journal",
+      "id": "jekyll-bef-field-journal",
+      "version": "0.1.0",
+      "title": "BEF Field Journal",
+      "description": "A full-width scenic masthead and tight grid of square chapters for a field or travel journal.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-bef-field-journal-v0.1.0/jekyll-bef-field-journal-0.1.0.zip",
+      "integrity": "sha512-LCTrDab/P85lAHEqjLuToipxYLrlC2LKScOCCGq3S4Vo2FEYUtHOgb+x3Te3hy/uBG/5+UHotC8LzYs/GKYQBA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-bef-field-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "jekyll-dinky",
       "id": "jekyll-dinky",
       "version": "0.1.0",
@@ -16152,6 +16166,20 @@
     },
     {
       "type": "theme",
+      "name": "pluxml-decorathyve",
+      "id": "pluxml-decorathyve",
+      "version": "0.1.0",
+      "title": "Decorathyve",
+      "description": "An olive, rust and warm-cream two-column blog with a continuous left navigation rail.",
+      "download": "https://github.com/firekylin/themes/releases/download/pluxml-decorathyve-v0.1.0/pluxml-decorathyve-0.1.0.zip",
+      "integrity": "sha512-VL2jAY5ohb7vjq3ivi/MUuN5fZqf37Tj6p85RhDMw/tWfGXIsn8dDNvLrAU3g5FtHlNCz4i+D+vqPmgC50lt/g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/pluxml-decorathyve/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "pluxml-default",
       "id": "pluxml-default",
       "version": "0.1.0",
@@ -16160,6 +16188,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/pluxml-default-v0.1.0/pluxml-default-0.1.0.zip",
       "integrity": "sha512-6Y77X6Tl0o/dFeEMvsmfxzSm5MZouKJbRwm66TJHyNo3kvtilEWtC2/ppd/rZkG14+x3e5DXtjeovoYRAys2Ow==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/pluxml-default/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "pluxml-lifelog",
+      "id": "pluxml-lifelog",
+      "version": "0.1.0",
+      "title": "LifeLog",
+      "description": "A midnight daily-writing stream with a continuous yellow rail and squared date stamps.",
+      "download": "https://github.com/firekylin/themes/releases/download/pluxml-lifelog-v0.1.0/pluxml-lifelog-0.1.0.zip",
+      "integrity": "sha512-raCRPdqcej+E23lY1HVXHnDgApN7x4a3iq1aAI6zP+CYyGe36eGfTV3d3h2wtluNCwLCYydfTdBVbWrHyKYWXw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/pluxml-lifelog/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
