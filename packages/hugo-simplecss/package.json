@@ -1,0 +1,34 @@
+{
+  "name": "hugo-simplecss",
+  "title": "Simple.css (Hugo)",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A semantic, classless reading theme with soft buttons and automatic system palettes.",
+  "license": "MIT",
+  "author": "Spencer Churchill; Firekylin contributors",
+  "homepage": "https://github.com/splch/hugo-simplecss",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-simplecss"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-simplecss"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    }
+  ]
+}
