@@ -1,0 +1,34 @@
+{
+  "name": "vuepress-plume",
+  "title": "Plume",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact Pure Blog Plume port with gently shaded article cards and a category rail.",
+  "license": "MIT",
+  "author": "pengzhanbo; Firekylin contributors",
+  "homepage": "https://github.com/pengzhanbo/vuepress-theme-plume",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/vuepress-plume"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "vuepress-plume"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
