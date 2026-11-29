@@ -1,0 +1,17 @@
+{
+  "name": "log-book",
+  "title": "Log Book",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A crisp red wordmark, a taller lead photo and a centered reading column.",
+  "license": "GPL-2.0-or-later",
+  "author": "ThemeMiles; Firekylin contributors",
+  "homepage": "https://github.com/thememiles/log-book",
+  "firekylin": {
+    "type": "theme",
+    "id": "log-book"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
