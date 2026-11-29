@@ -108,6 +108,14 @@ async function verify() {
         const response = await page.goto(origin + route);
         assert.equal(response.status(), 200, route);
         assert(await page.locator('#main').isVisible(), route);
+        if (/^\/(post|page|attachment)\//.test(route)) {
+          const detail = await page.locator('main .fk-article').evaluate(node => {
+            const css = getComputedStyle(node);
+            return { background: css.backgroundColor, padding: parseFloat(css.paddingTop) };
+          });
+          assert.equal(detail.background, 'rgb(255, 255, 255)', route + ' detail must have an opaque white background');
+          assert(detail.padding > 0, route + ' detail must have breathing room');
+        }
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), route + ' overflows viewport');
         checks.push({ route, width, status: response.status() });
       }
