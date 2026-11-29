@@ -1,0 +1,31 @@
+/* Color and typographic defaults adapted from Austere's pinned base.html. */
+:root { --bg:#faf7f2;--text:#1a1a1a;--muted:#3a3a3a;--accent:#b85450;--hover:#7a3533;--code:#f0ebe3;--border:#e0d9ce;color-scheme:light; }
+@media(prefers-color-scheme:dark) {
+  :root:not([data-theme]) { --bg:#141413;--text:#e8e8e8;--muted:#a0a0a0;--accent:#e07a5f;--hover:#f4a594;--code:#1e1e1d;--border:#2a2a29;color-scheme:dark; }
+}
+:root[data-theme="dark"] { --bg:#141413;--text:#e8e8e8;--muted:#a0a0a0;--accent:#e07a5f;--hover:#f4a594;--code:#1e1e1d;--border:#2a2a29;color-scheme:dark; }
+html { font:1rem/1.7 Georgia,serif; background:var(--bg); color:var(--text); }
+body { max-width:70ch; margin:0 auto; padding:1.5rem 1rem 3rem; overflow-wrap:anywhere; }
+h1,h2,h3 { font-weight:600; letter-spacing:-.01em; margin:1.5rem 0 .75rem; }
+h1 { font-size:1.75rem; } h2 { font-size:1.375rem; } h3 { font-size:1.125rem; }
+p { margin:0 0 1.5rem; color:var(--muted); }
+a { color:var(--accent); }
+a:hover { color:var(--hover); }
+.site-title { font-weight:700; }
+.masthead-line,nav,footer,.search-form { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1.25rem; }
+.masthead-line button { margin-inline-start:auto; font:inherit; color:inherit; background:none; border:1px solid var(--border); border-radius:.3rem; }
+.strapline,footer { color:var(--muted); font-size:.9rem; }
+footer { justify-content:space-between; }
+hr { border:0; border-top:1px solid var(--border); clear:both; margin:1.5rem 0; }
+.p { list-style:none; padding:0; margin:1.5rem 0; }
+.p li { display:flex; gap:.9rem; margin-bottom:.65rem; align-items:baseline; }
+.p time { color:var(--muted); flex-shrink:0; font-variant-numeric:tabular-nums; }
+.profile-pic { width:7rem; height:7rem; border-radius:50%; object-fit:cover; display:block; margin:1.5rem auto; }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; }
+.post-content img { height:auto; border-radius:.4rem; }
+.post-content pre,.post-content .table-scroll { overflow:auto; padding:1rem; background:var(--code); }
+blockquote { margin:1.5rem 0; border-left:3px solid var(--accent); padding-left:1.25rem; font-style:italic; }
+.toc-container[hidden] { display:none; }
+.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+@media(max-width:30rem) { .strapline { display:none; } }
