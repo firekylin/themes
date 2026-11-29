@@ -1,0 +1,42 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.stitchery-header,.stitchery-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.stitchery-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.stitchery-header nav a{text-decoration:none}
+.stitchery-header nav a:hover{text-decoration:underline}
+.stitchery-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.stitchery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.stitchery-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.stitchery-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.stitchery-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.stitchery-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.stitchery-tile a:hover h2{text-decoration:underline}
+.stitchery-article,.stitchery-comments{width:min(730px,100%);margin:2rem auto}
+.stitchery-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.stitchery-heading p{font-size:.88rem;color:var(--quiet)}
+.stitchery-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.stitchery-comments:empty{display:none}
+.pagination,.stitchery-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.stitchery-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.stitchery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stitchery-header,.stitchery-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.stitchery-grid{grid-template-columns:1fr}}
+:root{--paper:#eef2e3;--ink:#294039;--quiet:#435e4c;--line:#99ac90;--wide:min(1130px,calc(100% - 2.6rem));font:1.06rem/1.5 Georgia,serif}
+.stitchery-header{padding:1rem 0}.site-title{font:500 1rem/1.15 Georgia,serif;letter-spacing:.03em;text-transform:none}
+.stitchery-main{margin-top:1rem}.stitchery-mast{display:grid;justify-items:center;text-align:center;padding:clamp(2rem,5.5vw,5.15rem) 0 2.5rem;border-top:2px dotted var(--line);margin:0 0 1.25rem}
+.stitchery-mast h1{font-weight:500;font-size:clamp(2.45rem,6.9vw,6.3rem);line-height:1;margin:0 0 .7em}
+.stitchery-arches{display:flex;gap:clamp(.45rem,2.8vw,2rem);justify-content:center;align-items:end;width:min(100%,700px);margin:0 0 1.4rem}
+.stitchery-arches a{width:22%;border-radius:50% 50% 0 0 / 28% 28% 0 0;overflow:hidden}.stitchery-arches a:nth-child(2){width:34%}
+.stitchery-arches img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.stitchery-arches a:nth-child(2) img{aspect-ratio:3/4}
+.stitchery-mast h2{font-weight:500;margin:0}.stitchery-mast p{max-width:58ch;margin:.4rem auto 0}
+.stitchery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.stitchery-tile img{aspect-ratio:4/3;border-radius:.5rem}.stitchery-tile:not(.has-cover) a,.prose pre{background:#e1ebd4}
+@media(max-width:620px){:root{--wide:calc(100% - 2rem)}.stitchery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stitchery-arches a{width:27%}.stitchery-arches a:nth-child(2){width:36%}}
