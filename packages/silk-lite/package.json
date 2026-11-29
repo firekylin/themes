@@ -1,0 +1,17 @@
+{
+  "name": "silk-lite",
+  "title": "Silk Lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rose typography, a fashion-style featured pair and a photo-focused reading rail.",
+  "license": "GPL-2.0-or-later",
+  "author": "Pixelgrade; Firekylin contributors",
+  "homepage": "https://github.com/pixelgrade/silk-lite",
+  "firekylin": {
+    "type": "theme",
+    "id": "silk-lite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

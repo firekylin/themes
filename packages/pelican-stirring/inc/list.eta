@@ -1,0 +1,8 @@
+<% const archive = firekylin.archive; let entryIndex=0; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+<% while (archive.next()) { const row=archive.row; const locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护'; const cover=!locked && row.options?.featuredImage;
+  const hasCover = typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+<li class="title-list<%= entryIndex++ === 0 ? ' first-entry' : '' %>"><a class="stirring-card-link" href="<%= archive.permalink %>"><% if (hasCover) { %><img class="stirring-cover" src="<%= cover %>" alt="" loading="lazy"><% } else { %><span class="stirring-cover stirring-art" aria-hidden="true"></span><% } %>
+  <div class="stirring-card-body"><h2 class="content-link"><%= archive.title() %></h2><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><% const summary=archive.excerpt(125); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %></div></a></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

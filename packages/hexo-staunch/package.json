@@ -1,0 +1,34 @@
+{
+  "name": "hexo-staunch",
+  "title": "Staunch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A white profile mast with red accents, sidebar and optional side thumbnail in article summaries.",
+  "license": "MIT",
+  "author": "lhui; Firekylin contributors",
+  "homepage": "https://github.com/lhui/hexo-theme-staunch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-staunch"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-staunch"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

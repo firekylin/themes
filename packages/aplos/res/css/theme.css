@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.aplos-header,.aplos-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.aplos-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.aplos-header nav a{text-decoration:none}
+.aplos-header nav a:hover{text-decoration:underline}
+.aplos-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.aplos-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.aplos-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.aplos-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.aplos-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.aplos-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.aplos-tile a:hover h2{text-decoration:underline}
+.aplos-article,.aplos-comments{width:min(730px,100%);margin:2rem auto}
+.aplos-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.aplos-heading p{font-size:.88rem;color:var(--quiet)}
+.aplos-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.aplos-comments:empty{display:none}
+.pagination,.aplos-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.aplos-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.aplos-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.aplos-header,.aplos-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.aplos-grid{grid-template-columns:1fr}}
+:root{--paper:#243032;--ink:#f2f4f1;--quiet:#c7d5d2;--accent:#b02f29;--line:#718b86;--wide:min(1130px,calc(100% - 2.1rem));font:1.01rem/1.61 system-ui,sans-serif;color-scheme:dark}
+.aplos-header{display:block;text-align:center;padding:1.25rem 0 .8rem}.site-title{font-size:2.18rem;letter-spacing:.16em;color:#ff9a91;font-weight:880}.aplos-header ul{justify-content:center;gap:.32rem;padding-top:.6rem}.aplos-header nav a{display:block;border:1px solid #793632;padding:.18rem .42rem;color:#ffe5df;background:#8e312e}.aplos-frame{width:var(--wide);margin:auto;display:grid;grid-template-columns:minmax(0,3.25fr) minmax(185px,1fr);gap:.76rem}.aplos-main{background:#fff;color:#27302e;width:100%;min-width:0;padding:.8rem}.aplos-grid{display:block}.aplos-tile{border-bottom:1px solid #d0d6d1;margin:0 0 .86rem;padding-bottom:.94rem}.aplos-tile a,.aplos-tile:not(.has-cover) a{display:flex;gap:.55rem;background:white;min-height:0;text-align:left;color:#27302e;padding:.15rem}.aplos-tile img{aspect-ratio:1.65}.aplos-tile h2{font-size:clamp(1.2rem,3vw,2rem);font-weight:750;text-transform:uppercase;padding:0}.entry-card time{color:#8b2a27;font-size:.74rem}.entry-dek{color:#404c47;margin:.35rem 0}.aplos-sidebar section{background:#fff;color:#25372d;padding:.55rem;margin:0 0 .6rem}.aplos-sidebar h2{color:white;background:#a22c26;font-size:1.02rem;padding:.35rem;margin:0 0 .5rem}.aplos-sidebar label{display:block}.aplos-sidebar input{color:#1f2624;background:#fff;width:100%;font:inherit;padding:.3rem;border:1px solid #83928c}.aplos-sidebar button{color:white;background:#963c33;border:0;padding:.28rem .6rem;margin:.38rem 0;font:inherit}.aplos-heading{--quiet:#4e6259}.prose pre{background:#edf1ee}
+@media(max-width:730px){.aplos-frame{grid-template-columns:1fr}.aplos-sidebar{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}}
