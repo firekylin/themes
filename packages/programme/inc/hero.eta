@@ -1,0 +1,6 @@
+<% const {site}=firekylin; %>
+<section class="programme-lead">
+ <div><h1><%= site.title() %></h1><p><%= site.description() %></p></div>
+ <span aria-hidden="true"></span>
+</section>
+<h2 class="programme-break">最近上演的文字</h2>
