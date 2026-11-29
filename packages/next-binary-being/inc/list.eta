@@ -1,0 +1,9 @@
+<% const archive=firekylin.archive; const broadsheet=firekylin.broadsheet===true; let i=0; %>
+<% if(archive.have()){ %><ul class="entries content-list <%= broadsheet?'binary-grid':'' %>">
+ <% while(archive.next()){const index=i++;const lead=broadsheet&&index===0; %><li class="title-list <%= lead?'binary-lead':broadsheet&&index<3?'binary-left':'binary-brief' %>">
+ <% if(lead){ %><span class="binary-kicker">头条</span><% } %>
+ <h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+ <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+ <% const extract=archive.excerpt(lead?250:110); if(extract){ %><p class="entry-summary"><%= extract %></p><% } %>
+ </li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
