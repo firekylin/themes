@@ -465,6 +465,20 @@
     },
     {
       "type": "theme",
+      "name": "ari",
+      "id": "ari",
+      "version": "0.1.0",
+      "title": "Ari",
+      "description": "A classic three-column reading blog, with compact navigation and independent search/index rails.",
+      "download": "https://github.com/firekylin/themes/releases/download/ari-v0.1.0/ari-0.1.0.zip",
+      "integrity": "sha512-9hUMcirfR1gpi3GuX8vTZwyQo0XUtcQ/B7k+pMZnY529ta9r1MAcDK/mo39ZF9QVpM/qWBPP1+sYisoK24GPRg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/ari/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "aria",
       "id": "aria",
       "version": "0.1.0",
@@ -15130,6 +15144,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/nikola-willy-v0.1.0/nikola-willy-0.1.0.zip",
       "integrity": "sha512-Wi/6jGz02fOYfGFNHjw9UaNQ6k5ASm6nOV4N+hGjbWB6OGPoE/UMJjNAM8APCCeHBbQ7gARbKiaPQRS+P+Lh/A==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/nikola-willy/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "nilmini",
+      "id": "nilmini",
+      "version": "0.1.0",
+      "title": "Nilmini",
+      "description": "A narrow serif journal with a red accent, site introduction and inline article metadata rails.",
+      "download": "https://github.com/firekylin/themes/releases/download/nilmini-v0.1.0/nilmini-0.1.0.zip",
+      "integrity": "sha512-gXTU7M1eUo87IGPQ3r0jBTU3e0nXRcqtrqpNzZIefetr9EpkFPSuuCCfp0HXiOXk7yu/GSL32bQlJUajBMFD9g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/nilmini/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
