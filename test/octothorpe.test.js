@@ -55,3 +55,8 @@ test('Limit octothorpe lead to the first actual home route', async () => {
     assert.doesNotMatch(html,/class="octothorpe-intro"/);
   }
 });
+
+test('Octothorpe caps iframe width in article prose without replacing embed dimensions', () => {
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/octothorpe/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.octothorpe-article \.prose iframe\s*\{\s*max-width:\s*100%\s*\}/);
+});

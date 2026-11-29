@@ -6,6 +6,7 @@ a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offs
 .skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
 .skip:focus{transform:none}
 img,video,audio{max-width:100%;height:auto}
+.octothorpe-article .prose iframe{max-width:100%}
 .octothorpe-header,.octothorpe-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
 .site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
 .octothorpe-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
