@@ -1,0 +1,17 @@
+{
+  "name": "cocoon",
+  "title": "Cocoon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A calm two-column reading journal with dated photo rows and a native browse rail.",
+  "license": "GPL-2.0-or-later",
+  "author": "わいひら / wp-cocoon.com; Firekylin contributors",
+  "homepage": "https://github.com/xserver-inc/cocoon",
+  "firekylin": {
+    "type": "theme",
+    "id": "cocoon"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
