@@ -1,0 +1,34 @@
+{
+  "name": "hexo-chiangmai",
+  "title": "Chiangmai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An expansive scenic masthead, graceful serif headings and a travel-diary reading flow.",
+  "license": "MIT",
+  "author": "holaxapps; Firekylin contributors",
+  "homepage": "https://github.com/holaxapps/hexo-theme-chiangmai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-chiangmai"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-chiangmai"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

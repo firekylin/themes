@@ -1,0 +1,13 @@
+{
+  "name":"storia","title":"Storia","version":"0.1.0","private":true,
+  "description":"A visual storytelling journal with editorial prose beside an asymmetric photography collage.",
+  "license":"GPL-2.0-or-later","author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/storia/",
+  "firekylin":{"type":"theme","id":"storia"},"engines":{"firekylin":">=2.19.2"},
+  "themeFields":[
+    {"type":"text","name":"galleryImage2","label":"拼贴照片 2 URL"},
+    {"type":"text","name":"galleryImage3","label":"拼贴照片 3 URL"},
+    {"type":"text","name":"galleryImage4","label":"拼贴照片 4 URL"},
+    {"type":"text","name":"volumeLabel","label":"故事卷号","help":"可选，例如 Vol. 3。"}
+  ]
+}

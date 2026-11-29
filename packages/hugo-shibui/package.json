@@ -1,0 +1,39 @@
+{
+  "name": "hugo-shibui",
+  "title": "Shibui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A terminal-like monochrome blog with crisp prompts and readable small-screen typography.",
+  "license": "MIT",
+  "author": "Kien Nguyen-Tuan; Firekylin contributors",
+  "homepage": "https://github.com/ntk148v/shibui",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-shibui"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-shibui"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    }
+  ]
+}

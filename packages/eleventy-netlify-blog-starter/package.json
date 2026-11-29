@@ -1,0 +1,34 @@
+{
+  "name": "eleventy-netlify-blog-starter",
+  "title": "Eleventy Blog Starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A slate canvas and navigation, coral masthead and spacious white editorial previews from the Eleventy Blog Starter.",
+  "license": "MIT",
+  "author": "netlify-templates; Firekylin contributors",
+  "homepage": "https://github.com/netlify-templates/eleventy-blog-starter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventy-netlify-blog-starter"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventy-netlify-blog-starter"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

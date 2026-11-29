@@ -1,0 +1,39 @@
+{
+  "name": "hugo-dead-simple",
+  "title": "Dead Simple",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Search-first journal with low-chrome metadata, a wide reading column and a system-following palette.",
+  "license": "MIT",
+  "author": "Gleb Buzin; Firekylin contributors",
+  "homepage": "https://github.com/barklan/hugo-dead-simple",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-dead-simple"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-dead-simple"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    }
+  ]
+}

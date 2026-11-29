@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330">
+<defs><radialGradient id="planet" cx=".4" cy=".3"><stop stop-color="#eab072"/><stop offset="1" stop-color="#ae613e"/></radialGradient></defs>
+<circle cx="282" cy="155" r="69" fill="url(#planet)"/>
+<ellipse cx="282" cy="155" rx="145" ry="48" transform="rotate(-17 282 155)" fill="none" stroke="#bd7757" stroke-width="3"/>
+<ellipse cx="282" cy="155" rx="172" ry="65" transform="rotate(31 282 155)" fill="none" stroke="#ad9278" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="154" cy="99" r="12" fill="#bd7757"/><circle cx="408" cy="106" r="8" fill="#9e5844"/>
+<path d="m91 133 4 15 15 4-15 4-4 15-4-15-15-4 15-4zm311 82 3 13 12 3-12 3-3 13-3-13-12-3 12-3zM239 35l3 11 11 3-11 3-3 11-3-11-11-3 11-3z" fill="#b2754d"/>
+</svg>

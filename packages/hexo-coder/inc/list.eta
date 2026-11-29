@@ -1,0 +1,5 @@
+<% const archive = firekylin.archive; if(archive.have()){ %>
+<ul class="fk-post-list"><% while(archive.next()){ %>
+<li class="fk-coder-row"><span class="fk-coder-prompt" aria-hidden="true">›</span><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a><time><%= archive.date('YYYY-MM-DD') %></time></li>
+<% } %></ul>
+<% } else { %><p class="fk-empty">暂无文章。</p><% } %>

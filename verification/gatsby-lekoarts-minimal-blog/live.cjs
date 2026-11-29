@@ -145,7 +145,7 @@ m.build_theme(d, r, m.theme_files(d))
     assert.equal(await page.locator('.post-header h1').innerText(),'笔记本里的小事');
     assert.equal(await page.locator('.post-content h2').first().getAttribute('id'),'notes');
     await page.locator('.copy-code').click();
-    assert.equal(await page.locator('.copy-code').innerText(),'已复制');
+    await page.getByRole('button', {name:'已复制', exact:true}).waitFor({state:'visible', timeout:5000});
     assert.equal(await page.evaluate(() => navigator.clipboard.readText()),'quiet_code_fixture_'.repeat(30));
     await page.screenshot({path:path.join(__dirname,'post-'+width+'.png')});
     await page.goto(origin+'/attachment/fixture.html');
