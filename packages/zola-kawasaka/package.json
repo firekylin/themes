@@ -1,0 +1,46 @@
+{
+  "name": "zola-kawasaka",
+  "title": "Kawasaka",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An ocean-blue creative writing theme with a large stacked title, a compact writing index and centered poetry.",
+  "license": "MIT",
+  "author": "Lany Atwood; Firekylin contributors",
+  "homepage": "https://git.colorized.life/demo.kawasaka.net/about/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-kawasaka"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-kawasaka"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    },
+    {
+      "type": "text",
+      "name": "titleSecondLine",
+      "label": "首页标题第二行",
+      "help": "可选；留空按站点标题断行。"
+    },
+    {
+      "type": "switch",
+      "name": "sideNoteLayout",
+      "label": "诗文侧栏排版",
+      "help": "启用后将文章标题和日期移到正文左侧，小屏保持上下排版。"
+    }
+  ]
+}
