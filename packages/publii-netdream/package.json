@@ -1,0 +1,34 @@
+{
+  "name": "publii-netdream",
+  "title": "NetDream",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A simple old-web journal: teal native nav, bevels and semantically dated links.",
+  "license": "GPL-3.0-only",
+  "author": "Jordan Wages; Firekylin contributors",
+  "homepage": "https://github.com/wagesj45/publii-themes/tree/f9ff34829679ec817cb417b4628210746048e045/NetDream",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/publii-netdream"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "publii-netdream"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

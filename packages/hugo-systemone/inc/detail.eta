@@ -1,4 +1,11 @@
-<% const archive=firekylin.archive; %>
+<% const archive=firekylin.archive;
+  // ContentsWidget.push() has already percent-encoded each taxonomy path segment.
+  const taxonomySegment = value => {
+    const part = String(value || '');
+    return /^(?:[A-Za-z0-9!_~*'().-]|%[0-9a-f]{2})+$/i.test(part) &&
+      !/^(?:\.|%2e){1,2}$/i.test(part) ? part : '';
+  };
+%>
 <article class="sys-detail">
   <header class="detail-header">
     <h1 class="sys-title"><%= archive.title() %></h1>
@@ -15,7 +22,7 @@
     <% } } %><%~ archive.content() %>
   </div>
   <ul class="entry-tags">
-<% for(const c of archive.row?.cate||[]){ %><li><a href="/cate/<%= encodeURIComponent(c.pathname) %>"><%= c.name %></a></li><% } %>
-<% for(const t of archive.row?.tag||[]){ %><li><a href="/tag/<%= encodeURIComponent(t.pathname) %>">#<%= t.name %></a></li><% } %>
+<% for(const c of archive.row?.cate||[]){ const segment=taxonomySegment(c.pathname); if(!segment)continue; %><li><a href="/cate/<%= segment %>"><%= c.name %></a></li><% } %>
+<% for(const t of archive.row?.tag||[]){ const segment=taxonomySegment(t.pathname); if(!segment)continue; %><li><a href="/tag/<%= segment %>">#<%= t.name %></a></li><% } %>
 </ul>
 </article>

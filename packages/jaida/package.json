@@ -1,0 +1,17 @@
+{
+  "name": "jaida",
+  "title": "Jaida",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet visual journal with native covers or original pastel gradient cards.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/jaida/",
+  "firekylin": {
+    "type": "theme",
+    "id": "jaida"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

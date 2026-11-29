@@ -1,0 +1,34 @@
+{
+  "name": "pelican-mcss",
+  "title": "m.css",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Technical dark-grid blog with bright callouts, restrained typesetting and section navigation.",
+  "license": "MIT",
+  "author": "Vladimír Vondruš and contributors; Firekylin contributors",
+  "homepage": "https://github.com/mosra/m.css",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pelican-mcss"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pelican-mcss"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

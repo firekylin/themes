@@ -1,0 +1,24 @@
+{
+  "name": "alleyoop",
+  "title": "AlleyOop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A monochrome sport-editorial journal with actual lead stories and game-day notes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/alleyoop/",
+  "firekylin": {
+    "type": "theme",
+    "id": "alleyoop"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "首页体育稿标题"
+    }
+  ]
+}
