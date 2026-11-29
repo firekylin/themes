@@ -1,0 +1,17 @@
+{
+  "name": "reddle",
+  "title": "Reddle",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A red-and-black timeline with round dates, centered masthead and separate reading index.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/reddle/",
+  "firekylin": {
+    "type": "theme",
+    "id": "reddle"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
