@@ -1,0 +1,34 @@
+{
+  "name": "hexo-auto",
+  "title": "Auto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A panoramic cloud banner over an airy newspaper index with an integral profile rail.",
+  "license": "MIT",
+  "author": "autoload; Firekylin contributors",
+  "homepage": "https://github.com/autoload/hexo-theme-auto",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-auto"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-auto"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
