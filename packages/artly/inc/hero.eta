@@ -1,0 +1,15 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let art;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!art&&!locked&&valid(img))art={img,label:archive.title(),href:archive.permalink,date:archive.date('YYYY-MM-DD')};
+}
+%>
+<section class="artly-spread">
+ <% if(art){ %><a href="<%= art.href %>" aria-label="<%= art.label %>"><img src="<%= art.img %>" alt=""></a>
+ <div><h1><a href="<%= art.href %>"><%= art.label %></a></h1><time><%= art.date %></time></div>
+ <% }else{ %><div><h1><%= site.title() %></h1><p><%= site.description() %></p></div><% } %>
+</section>
