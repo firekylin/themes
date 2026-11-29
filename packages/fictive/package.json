@@ -1,0 +1,17 @@
+{
+  "name": "fictive",
+  "title": "Fictive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A warm-gray profile rail beside inset white articles with teal-edged dates.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/fictive/",
+  "firekylin": {
+    "type": "theme",
+    "id": "fictive"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
