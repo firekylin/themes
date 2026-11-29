@@ -1,0 +1,34 @@
+{
+  "name": "hexo-aero",
+  "title": "Aero Glass",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Glossy aqua cards, a translucent title bar and a bright glass-like journal.",
+  "license": "MIT",
+  "author": "5h1nnN; Firekylin contributors",
+  "homepage": "https://github.com/5h1nnN/hexo-theme-aero",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-aero"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-aero"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
