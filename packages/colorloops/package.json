@@ -1,0 +1,17 @@
+{
+  "name": "colorloops",
+  "title": "Colorloops",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A rainbow atlas of typographic links and native article dates.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/colorloops/",
+  "firekylin": {
+    "type": "theme",
+    "id": "colorloops"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
