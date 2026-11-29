@@ -1,0 +1,11 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><section class="ex-intro"><h1><%= cfg.authorName||site.title() %></h1><p><%= cfg.intro||site.description() %></p></section><% } %>
+  <div class="ex-layout"><section class="ex-latest"><h2>文章</h2><div class="post-list"><%~ include('./inc/list',{archive}) %></div></section>
+      <aside class="ex-sidebar" aria-label="浏览博客"><h2>浏览博客</h2>
+        <a href="/archives">按时间浏览 →</a><a href="/tags">按标签浏览 →</a><a href="/categories">按分类浏览 →</a>
+      </aside></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
