@@ -1,0 +1,17 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; const cloud=archive.archiveTitle ? null : await firekylin.widget('Widget_Metas_Tag_Cloud',{limit:5,ignoreZeroCount:true}); %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="mist-intro">
+<h1><span><%= site.title() %></span></h1>
+<% const intro = config.welcomeText || site.description(); if (intro) { %><p><%= intro %></p><% } %>
+</section>
+<% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<% if(!archive.archiveTitle){ %><div class="mist-grid"><section aria-labelledby="mist-recent"><h2 id="mist-recent">最新文章</h2><% } %>
+<%~ include('./inc/list',{archive}) %>
+<% if(!archive.archiveTitle){ %></section><aside class="mist-side" aria-label="站点概况与主题">
+<section><h2>站点概况</h2><p>文章总数 <strong><%= Number(archive.pagination?.count ?? archive.stack?.length ?? 0) %></strong></p><a href="/archives">文章归档</a></section>
+<section><h2>浏览主题</h2><nav aria-label="文章主题"><a href="/categories">分类</a><a href="/tags">全部标签</a><% if (cloud && cloud.have()) {while(cloud.next()){ %><a class="mist-tag" href="<%= cloud.permalink %>">#<%= cloud.row.name %></a><% }} %></nav></section>
+</aside></div><% } %>
+<% }) %>
