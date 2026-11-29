@@ -521,6 +521,20 @@
     },
     {
       "type": "theme",
+      "name": "bibliophile",
+      "id": "bibliophile",
+      "version": "0.1.0",
+      "title": "Bibliophile",
+      "description": "Book-like two-column blog with vertical navigation, warm paper and large italic article headings.",
+      "download": "https://github.com/firekylin/themes/releases/download/bibliophile-v0.1.0/bibliophile-0.1.0.zip",
+      "integrity": "sha512-IJUgTDB9h24doj38nV48JE7E7Sbh1soH4JVfUYdNwL5kXG3mMHjidlDoYv+EKxIsEzAwbz/0IHqPumfewLBU/A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/bibliophile/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "bilberry",
       "id": "bilberry",
       "version": "0.1.0",
@@ -5058,6 +5072,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/zola-andromeda-v0.1.0/zola-andromeda-0.1.0.zip",
       "integrity": "sha512-HjBoNhvLXhLDGklkRCAtcheWmWqVuJNj+Hr0G04z25o1SXzcK6sDOXBgwTFPFgfCeWp5rpJm3J2Qo3eHT6Z8ig==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-andromeda/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "zola-anemone",
+      "id": "zola-anemone",
+      "version": "0.1.0",
+      "title": "Anemone",
+      "description": "Anemone’s muted light and dark palettes, monospace reading column, and compact dated link lists.",
+      "download": "https://github.com/firekylin/themes/releases/download/zola-anemone-v0.1.0/zola-anemone-0.1.0.zip",
+      "integrity": "sha512-jU+qy0+QPMMGQx40QhsPT3YCxehZEUDSmio7QOiAJ4KO87CuQMaqsJOEBvkrrNbTIa64HHT160Fe/UeRa3SI3Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-anemone/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
