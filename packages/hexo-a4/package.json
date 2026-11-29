@@ -1,0 +1,34 @@
+{
+  "name": "hexo-a4",
+  "title": "A4",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paper-sheet reading layout, split-width mastheads, blue notes and a dated index.",
+  "license": "MIT",
+  "author": "HiNinoJay; Firekylin contributors",
+  "homepage": "https://github.com/HiNinoJay/hexo-theme-A4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-a4"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-a4"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
