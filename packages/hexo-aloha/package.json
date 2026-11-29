@@ -1,0 +1,34 @@
+{
+  "name": "hexo-aloha",
+  "title": "Aloha",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Teal toolbar and geometric, spacious blog cards with a sidebar search.",
+  "license": "MIT",
+  "author": "henryhuang; Firekylin contributors",
+  "homepage": "https://github.com/henryhuang/hexo-theme-aloha",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-aloha"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-aloha"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
