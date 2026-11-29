@@ -1,0 +1,13 @@
+<% const archive=firekylin.archive;
+  // ContentsWidget.push() has already percent-encoded each taxonomy path segment.
+  const taxonomySegment = value => {
+    const part = String(value || '');
+    return /^(?:[A-Za-z0-9!_~*'().-]|%[0-9a-f]{2})+$/i.test(part) &&
+      !/^(?:\.|%2e){1,2}$/i.test(part) ? part : '';
+  };
+ let count=0; while(archive.next()){count++; %>
+<article class="ang-item"><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2><div class="ang-meta"><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+<% for(const c of archive.row?.cate||[]){ const segment=taxonomySegment(c.pathname); if(!segment)continue; %><a href="/cate/<%= segment %>"><%= c.name %></a><% } %>
+<% for(const t of archive.row?.tag||[]){ const segment=taxonomySegment(t.pathname); if(!segment)continue; %><a href="/tag/<%= segment %>">#<%= t.name %></a><% } %>
+</div></article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>
