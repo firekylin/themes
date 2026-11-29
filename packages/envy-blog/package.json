@@ -1,0 +1,17 @@
+{
+  "name": "envy-blog",
+  "title": "Envy Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A restrained white magazine with a compact three-column story grid.",
+  "license": "GPL-2.0-or-later",
+  "author": "Precise Themes; Firekylin contributors",
+  "homepage": "https://github.com/precisethemes/envy-blog",
+  "firekylin": {
+    "type": "theme",
+    "id": "envy-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
