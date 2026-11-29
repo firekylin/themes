@@ -6,6 +6,8 @@ settings:
 
 importers:
 
+  packages/zzo: {}
+
   .:
     devDependencies:
       bootstrap:
@@ -42,15 +44,120 @@ importers:
         specifier: 0.64.0
         version: 0.64.0
 
+  packages/hugo-geekblog: {}
+
   packages/decent: {}
+
+  packages/affinity: {}
 
   packages/lanyon: {}
 
+  packages/silhouette-hugo: {}
+
   packages/m10c: {}
+
+  packages/inkblotty: {}
+
+  packages/chaplin: {}
 
   packages/alto: {}
 
+  packages/eksell: {}
+
+  packages/nofancy: {}
+
+  packages/github-style: {}
+  packages/hugo-tania: {}
+
+  packages/papercss-hugo-theme: {}
+  packages/hugo-theme-fuji: {}
+
+  packages/niello: {}
+  packages/hugo-theme-yuki: {}
+
+  packages/mediumish-gohugo-theme: {}
+  packages/hugo-theme-den: {}
+
+  packages/hugo-theme-tokiwa: {}
+  packages/hugo-rocinante: {}
+
+  packages/hugo-researcher: {}
+
+  packages/harbor: {}
+
+  packages/ronu-hugo-theme: {}
+
+  packages/zola-andromeda: {}
+
+  packages/bare-hugo-theme: {}
+
+  packages/hugo-theme-iris: {}
+
+  packages/material-design: {}
+
+  packages/jekyll-moon: {}
+
+  packages/blogpaper: {}
+
+  packages/hugo-blog-jeffprod: {}
+
+  packages/hugo-lamp: {}
+
+  packages/hugo-profile: {}
+
+  packages/simple-style: {}
+
+  packages/hugo-terrassa-theme: {}
+
+  packages/darksimplicity: {}
+
+  packages/npq-hugo: {}
+
+  packages/hugo-theme-prav: {}
+
+  packages/minimal-bootstrap-hugo-theme: {}
+
+  packages/zola-shadharon: {}
+
+  packages/hugo_eiio: {}
+
+  packages/hugo-fabric: {}
+
+  packages/ramium: {}
+
+  packages/hugo-tikva: {}
+
+  packages/devise: {}
+
+  packages/hugo-theme-sky: {}
+
+  packages/zola-radion: {}
+
+  packages/zola-blow: {}
+
+  packages/hugo-theme-chunky-poster: {}
+
+  packages/hugo-theme-simple-blog: {}
+
+  packages/zola-arabesque: {}
+
+  packages/zola-zolarwind: {}
+
+  packages/zola-zolanight: {}
+
+  packages/zola-vonge: {}
+
+
+
+  packages/hugo-material-blog: {}
+
+  packages/hugo-theme-hulga: {}
+
+  packages/hugo-theme-dream: {}
+
   packages/academic-cv: {}
+
+  packages/twentyseventeen: {}
 
   packages/solo: {}
 
@@ -58,7 +165,11 @@ importers:
 
   packages/adams: {}
 
+  packages/apostrophe-2: {}
+
   packages/london: {}
+
+  packages/twentytwenty: {}
 
   packages/ananke: {}
 
@@ -70,25 +181,55 @@ importers:
 
   packages/architect: {}
 
+  packages/twentysixteen: {}
+
   packages/digest: {}
+
+  packages/mcluhan: {}
 
   packages/argon: {}
 
+  packages/grid-side: {}
+
+  packages/ghostwriter: {}
+
+  packages/zola-tanuki: {}
+
   packages/aria: {}
+
+  packages/rowling: {}
 
   packages/bubble: {}
 
+  packages/davis: {}
+
+  packages/zola-zola-theme-hikari: {}
+
   packages/aurora: {}
+
+  packages/altofocus: {}
 
   packages/liebling: {}
 
   packages/bearblog: {}
 
+  packages/hitchcock: {}
+
   packages/blowfish: {}
+
+  packages/hugo-lithium-theme: {}
 
   packages/wave: {}
 
+  packages/dara: {}
+
   packages/butterfly: {}
+
+  packages/simplicity: {}
+
+  packages/slim: {}
+
+  packages/purehugo: {}
 
   packages/editorial: {}
 
@@ -96,17 +237,33 @@ importers:
 
   packages/cayman: {}
 
+  packages/lovecraft: {}
+
+  packages/bootstrap-bp-hugo-theme: {}
+
   packages/cactus: {}
 
   packages/roon: {}
 
+  packages/vienna: {}
+
+  packages/rams: {}
+
   packages/console: {}
 
+  packages/arabica: {}
+
+  packages/hugo-theme-nix: {}
+
   packages/congo: {}
+
+  packages/hoffman: {}
 
   packages/clarity: {}
 
   packages/cuckoo: {}
+
+  packages/baskerville: {}
 
   packages/diary: {}
 
@@ -118,15 +275,43 @@ importers:
 
   packages/corepress: {}
 
+  packages/aether: {}
+
+  packages/binario: {}
+
+  packages/future-imperfect: {}
+
+  packages/hpstr-hugo-theme: {}
+
+  packages/anatole: {}
+
+  packages/gazette: {}
+
+  packages/erblog: {}
+
+  packages/zola-coast: {}
+
+  packages/zola-block: {}
+
+  packages/zola-deepthought: {}
+
+  packages/zola-ergo: {}
+
   packages/massively: {}
 
   packages/clean-blog: {}
 
   packages/garfunkel: {}
 
+  packages/hugo-swift-theme: {}
+
   packages/cstate: {}
 
+  packages/radcliffe: {}
+
   packages/datagov: {}
+
+  packages/wp-hemingway: {}
 
   packages/docsy: {}
 
@@ -134,19 +319,31 @@ importers:
 
   packages/doks: {}
 
+  packages/libretto: {}
+
   packages/mainroad: {}
 
   packages/dux: {}
 
   packages/hugo-bootstrap: {}
 
+  packages/paperback: {}
+
+  packages/lingonberry: {}
+
   packages/edition: {}
+
+  packages/zola-dinkleberg: {}
+
+  packages/etch: {}
 
   packages/echo: {}
 
   packages/even: {}
 
   packages/bootstrap4: {}
+
+  packages/twentyten: {}
 
   packages/fantasy: {}
 
@@ -156,7 +353,11 @@ importers:
 
   packages/fluid: {}
 
+  packages/minimo: {}
+
   packages/minos: {}
+
+  packages/twentytwelve: {}
 
   packages/gokarna: {}
 
@@ -164,17 +365,29 @@ importers:
 
   packages/green-park-2: {}
 
+  packages/twentyeleven: {}
+
   packages/frost: {}
 
   packages/vitae: {}
 
+  packages/detox: {}
+
   packages/hermit: {}
+
+  packages/twentyfourteen: {}
 
   packages/hello-friend-ng: {}
 
   packages/hello-friend: {}
 
+  packages/hugo-pacman-theme: {}
+
   packages/hugo-book: {}
+
+  packages/hugo-theme-vec: {}
+
+  packages/strange-case: {}
 
   packages/hugo-coder: {}
 
@@ -182,19 +395,39 @@ importers:
 
   packages/headline: {}
 
+  packages/twentyfifteen: {}
+
   packages/hextra: {}
 
   packages/lagrange: {}
 
+  packages/zola-oceanic-zen: {}
+
+  packages/forty: {}
+
   packages/icarus: {}
+
+  packages/twentynineteen: {}
 
   packages/icefox: {}
 
+  packages/twentythirteen: {}
+
   packages/hamilton: {}
+
+  packages/hugo-nederburg-theme: {}
+
+  packages/hugotex: {}
+
+  packages/hugo-primer: {}
+
+  packages/hugo-sustain: {}
 
   packages/ink: {}
 
   packages/millennial: {}
+
+  packages/elephants: {}
 
   packages/indigo: {}
 
@@ -202,15 +435,27 @@ importers:
 
   packages/jasmine: {}
 
+  packages/smol: {}
+
   packages/jj: {}
+
+  packages/fukasawa: {}
 
   packages/centrarium: {}
 
   packages/joe: {}
 
+  packages/beyondnothing: {}
+
   packages/hydejack: {}
 
+  packages/independent-publisher-2: {}
+
   packages/kratos: {}
+
+  packages/hugo-cards: {}
+
+  packages/hugo-dusk: {}
 
   packages/basically-basic: {}
 
@@ -226,11 +471,19 @@ importers:
 
   packages/landscape: {}
 
+  packages/hugo-spectre-pixel-theme: {}
+
+  packages/zola-zola-pickles: {}
+
   packages/h2o: {}
 
   packages/learn: {}
 
+  packages/materialize-bp-hugo-theme: {}
+
   packages/merlot: {}
+
+  packages/publication: {}
 
   packages/material: {}
 
@@ -246,15 +499,55 @@ importers:
 
   packages/miracles: {}
 
+  packages/miyazaki: {}
+
   packages/anisina: {}
 
   packages/moonwalk: {}
 
+  packages/zola-simple-dev-blog: {}
+
+  packages/zola-seje2: {}
+
+  packages/edidor: {}
+
+  packages/ezhil: {}
+
+  packages/zola-press-start: {}
+
+  packages/zola-still: {}
+
+  packages/zola-serene: {}
+
+  packages/basicwebtheme: {}
+
+  packages/paperesque: {}
+
+  packages/pulp: {}
+
+  packages/solar-theme-hugo: {}
+
+  packages/zola-kangae: {}
+
+  packages/zola-hook: {}
+
+  packages/hugo-kiera: {}
+
   packages/moricolor: {}
+
+  packages/wp-hamilton: {}
+
+  packages/manis-hugo-theme: {}
 
   packages/astrofy: {}
 
+  packages/karuna: {}
+
   packages/mwordstar: {}
+
+  packages/base16: {}
+
+  packages/blonde: {}
 
   packages/nexmoe: {}
 
@@ -266,17 +559,31 @@ importers:
 
   packages/tabi: {}
 
+  packages/rebalance: {}
+
   packages/paper: {}
+
+  packages/hugo-frais: {}
+
+  packages/personal-web: {}
 
   packages/papermod: {}
 
   packages/paul: {}
 
+  packages/shoreditch: {}
+
   packages/pinghsu: {}
+
+  packages/redgood: {}
 
   packages/poole: {}
 
+  packages/dyad-2: {}
+
   packages/puock: {}
+
+  packages/hugo-theme-sk3: {}
 
   packages/risotto: {}
 
@@ -285,6 +592,8 @@ importers:
   packages/sakura: {}
 
   packages/sakurairo: {}
+
+  packages/papaya: {}
 
   packages/single: {}
 
@@ -298,11 +607,21 @@ importers:
 
   packages/story: {}
 
+  packages/zola-apollo: {}
+
+  packages/zola-dose: {}
+
+  packages/hugo-xmag: {}
+
   packages/svbtle: {}
 
   packages/susty: {}
 
   packages/tactile: {}
+
+  packages/er: {}
+
+  packages/ticky_tacky_dark: {}
 
   packages/terminal: {}
 
@@ -312,7 +631,13 @@ importers:
 
   packages/void: {}
 
+  packages/koji: {}
+
   packages/archer: {}
+
+  packages/hugo-theme-yinyang: {}
+
+  packages/internet-weblog: {}
 
   packages/zen: {}
 
@@ -320,9 +645,15 @@ importers:
 
   packages/suka: {}
 
+  packages/toujours: {}
+
   packages/midnight: {}
 
+  packages/hugo-theme-anubis: {}
+
   packages/pure: {}
+
+  packages/libre-2: {}
 
   packages/mdx: {}
 
@@ -330,11 +661,27 @@ importers:
 
   packages/lolimeow: {}
 
+  packages/hugo-hello-programmer-theme: {}
+
+  packages/origin-hugo-theme: {}
+
+  packages/zola-zola-henry: {}
+
+  packages/mero: {}
+
   packages/dope: {}
+
+  packages/axiom: {}
 
   packages/brave: {}
 
+  packages/wilson: {}
+
+  packages/hugotheme-vibrantshadows: {}
+
   packages/dreamcat: {}
+
+  packages/iwata: {}
 
   packages/bearsimple: {}
 
@@ -348,7 +695,11 @@ importers:
 
   packages/whiteglass: {}
 
+  packages/hugo-theme-mixedpaper: {}
+
   packages/sleek: {}
+
+  packages/twentytwentyone: {}
 
   packages/jekyll-now: {}
 
@@ -362,9 +713,17 @@ importers:
 
   packages/klise: {}
 
+  packages/polymer: {}
+
+  packages/min_night: {}
+
   packages/xmin: {}
 
+  packages/penscratch-2: {}
+
   packages/journal: {}
+
+  packages/onepress: {}
 
   packages/astropaper: {}
 
@@ -372,9 +731,15 @@ importers:
 
   packages/dawn: {}
 
+  packages/hugo-sugoi: {}
+
   packages/attila: {}
 
+  packages/hugo-piercer-theme: {}
+
   packages/casper: {}
+
+  packages/hugo-html5up-alpha: {}
 
   packages/noteworthy: {}
 
@@ -382,11 +747,27 @@ importers:
 
   packages/minimal-mistakes: {}
 
+  packages/roxo-hugo: {}
+
   packages/source: {}
 
   packages/so-simple: {}
 
+  packages/blackburn: {}
+
+  packages/shapez-theme: {}
+
+  packages/colordrop: {}
+
+  packages/ghazal: {}
+
+  packages/charaka-hugo-theme: {}
+
+  packages/portio-hugo: {}
+
   packages/chirpy: {}
+
+  packages/button-2: {}
 
   packages/monochrome: {}
 
@@ -396,23 +777,37 @@ importers:
 
   packages/type-on-strap: {}
 
+  packages/hugo-refresh: {}
+
   packages/tale: {}
 
   packages/text: {}
 
   packages/light: {}
 
+  packages/aafu: {}
+
   packages/minimal: {}
+
+  packages/canard: {}
 
   packages/minima: {}
 
+  packages/hugo-theme-dopetrope: {}
+
   packages/no-style-please: {}
+
+  packages/hugo-initio: {}
 
   packages/volantis: {}
 
   packages/tranquilpeak: {}
 
+  packages/illustratr: {}
+
   packages/webstack: {}
+
+  packages/lodestar: {}
 
 packages:
 
