@@ -1,0 +1,44 @@
+{
+  "name": "hugo-trainsh",
+  "title": "Trainsh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A retro 8-bit RPG blog with pixel-frame styling and persistent retro, light and dark modes.",
+  "license": "MIT",
+  "author": "Binbin Shen; Firekylin contributors",
+  "homepage": "https://github.com/binbinsh/hugo-trainsh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-trainsh"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-trainsh"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    },
+    {
+      "type": "text",
+      "name": "avatar",
+      "label": "头像 URL"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+.skip { position: absolute; top: -99rem; }
+.skip:focus { top: .5rem; z-index: 9; }
+.prose { min-width: 0; }
+.prose :is(img,picture,video,audio,iframe,svg), .attachment-media { max-width: 100%; }
+.prose :is(img,video,svg) { height: auto; }
+.prose :is(pre,table) { display: block; max-width: 100%; overflow: auto; }
+.prose :is(p,a), h1,h2,h3,h4, .native-nav li { overflow-wrap: anywhere; }
+.pagination,.entry-tags { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pagination { margin-block: 2rem; }
+.entry-tags { padding: 0; list-style: none; }
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-end: 2rem; }
+.search input { max-width: 100%; }
+body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;margin:0;list-style:none;} .native-nav a{color:inherit;}.palette-toggle{padding:.28rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;cursor:pointer;}.author-image{border-radius:50%;object-fit:cover;}.site-foot{margin:3rem auto 0;padding-block:1rem 2rem;border-top:1px solid var(--fk-rule,#ddd);}
+:root{background:var(--background-color);--fk-rule:var(--border-color);}
+.train-shell{width:100%;}
+.train-top{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;padding:.55rem;border-bottom:2px solid var(--fk-rule);}
+.train-brand{font-weight:750;color:var(--heading-color);flex:1;text-decoration:none;}
+.train-top nav{font-size:.9rem;}.train-top nav a{color:var(--link-color);}
+.train-select{font-size:.8rem;}.train-select select{font:inherit;color:var(--heading-color);background:var(--background-color);border:1px solid var(--fk-rule);}
+.train-intro,.train-entry{background:var(--input-bg);border:1px solid var(--fk-rule);padding:1rem;margin-block:1rem;}
+[data-theme="retro"] .train-intro,[data-theme="retro"] .train-entry{border-width:3px;box-shadow:var(--pixel-shadow);}
+.train-intro h1,.train-entry h2{margin:.1rem 0 .45rem;}.train-entry h2{font-size:1.25rem;}
+.train-entry time{font-size:.85rem;}.train-detail pre{padding:.85rem;}
+.train-detail .post-body a{text-decoration:underline;text-underline-offset:.15em;}
+@media(max-width:550px){.train-top nav{order:3;width:100%;}.train-top{padding-inline:0;}}
+
+body { margin-inline: auto; }
