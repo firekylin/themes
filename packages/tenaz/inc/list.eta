@@ -1,0 +1,18 @@
+<% const { archive, home } = firekylin; let position = 0; %>
+<section class="tenaz-list<%= home ? ' tenaz-front' : '' %>" aria-label="文章">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+    const n = ++position;
+  %>
+    <article class="tenaz-entry<%= home && n === 1 ? ' tenaz-lead' : '' %>">
+      <% if (cover) { %><a class="news-cover" href="<%= archive.permalink %>" tabindex="-1" aria-hidden="true"><img src="<%= src %>" alt=""></a><% } %>
+      <p class="news-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% if (!locked && archive.author('display_name')) { %> · <%= archive.author('display_name') %><% } %></p>
+      <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+      <% if (home && n === 1 && !locked && archive.row?.summary) { %><p class="news-summary"><%= archive.row.summary.replace(/<[^>]*>/g,'').trim() %></p><% } %>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>
