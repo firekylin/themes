@@ -1,0 +1,34 @@
+{
+  "name": "hugo-digital-garden-theme",
+  "title": "Digital Garden (Martins)",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sky-blue notebook rail with linked topic notes and dated cards.",
+  "license": "MIT",
+  "author": "Paul Martins; Firekylin contributors",
+  "homepage": "https://github.com/paulmartins/hugo-digital-garden-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-digital-garden-theme"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-digital-garden-theme"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
