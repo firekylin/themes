@@ -1,0 +1,22 @@
+<% const { archive } = firekylin; %>
+<section class="rac-stories" aria-label="文章">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+  %>
+    <article class="rac-story-card<%= cover ? ' has-cover' : '' %>">
+      <div class="rac-card-copy">
+        <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+        <div class="rac-meta">
+          <% if (!locked && archive.author('display_name')) { %><p>作者：<%= archive.author('display_name') %></p><% } %>
+          <% if (!locked && archive.row?.summary) { %><p><%= archive.row.summary.replace(/<[^>]*>/g, '').trim() %></p><% } %>
+          <a class="rac-link" href="<%= archive.permalink %>">阅读完整文章</a>
+        </div>
+      </div>
+      <% if (cover) { %><div class="rac-picture"><img src="<%= src %>" alt=""></div><% } %>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>还没有文章。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>
