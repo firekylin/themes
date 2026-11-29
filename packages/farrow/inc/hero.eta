@@ -1,0 +1,13 @@
+<%
+const {site}=firekylin;
+const cfg=site.themeConfig||{};
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+%>
+<section class="farrow-cover">
+ <% if(valid(cfg.backgroundImage)){ %><img class="farrow-backdrop" src="<%= cfg.backgroundImage %>" alt=""><% } %>
+ <div class="farrow-profile">
+  <% if(valid(cfg.portrait)){ %><img src="<%= cfg.portrait %>" alt=""><% } %>
+  <h1><%= site.title() %></h1><p><%= cfg.intro || site.description() %></p>
+  <a href="#farrow-journal">阅读日志</a><a href="/rss.xml">RSS</a>
+ </div>
+</section>

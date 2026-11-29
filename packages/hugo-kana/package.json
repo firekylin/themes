@@ -1,0 +1,34 @@
+{
+  "name": "hugo-kana",
+  "title": "Kana",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm brown reading and amber title rows in a strong dark column.",
+  "license": "MIT",
+  "author": "Chris Wiegman; Firekylin contributors",
+  "homepage": "https://github.com/ChrisWiegman/kana-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-kana"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-kana"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
