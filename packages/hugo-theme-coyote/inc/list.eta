@@ -1,0 +1,7 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){count++; %>
+<article class="cy-card">
+  <% const image=String(archive.row?.options?.featuredImage||''); if(/^(https?:\/\/|\/(?!\/))/i.test(image)){ %><img class="article__image" src="<%= image %>" loading="lazy" alt=""><% } %>
+  <h2 class="article__title"><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+  <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY/MM/DD') %></time>
+</article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>
