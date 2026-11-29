@@ -1,0 +1,17 @@
+{
+  "name": "bedrock",
+  "title": "Bedrock",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A green pixel-pattern journal with a native tips sidebar.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/bedrock/",
+  "firekylin": {
+    "type": "theme",
+    "id": "bedrock"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
