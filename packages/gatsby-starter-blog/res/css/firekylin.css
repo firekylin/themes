@@ -1,0 +1,12 @@
+.global-wrapper { box-sizing:border-box; width:100%; }
+.global-header { display:flex; gap:.65rem 1rem; flex-wrap:wrap; align-items:center; justify-content:space-between; margin-bottom:var(--spacing-8); }
+.global-header nav,.pagination,.search-form { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; }
+.main-heading { font-size:clamp(2.25rem,7vw,var(--fontSize-7)); margin-bottom:var(--spacing-4); }
+.bio { font-family:var(--font-heading); align-items:center; margin-bottom:var(--spacing-12); }
+.bio-avatar { width:50px; height:50px; aspect-ratio:1; object-fit:cover; }
+.bio-avatar.initial { display:grid; place-items:center; background:#eef5fb; color:var(--color-primary); font-size:1.4rem; font-weight:700; }
+.post-list-item time { font-size:.85rem; }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
