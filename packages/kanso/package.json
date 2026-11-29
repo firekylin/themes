@@ -1,0 +1,17 @@
+{
+  "name": "kanso",
+  "title": "Kanso",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact writing journal whose topics and timestamped stories share a narrow reading column.",
+  "license": "GPL-2.0-or-later",
+  "author": "Rich Tabor; Firekylin contributors",
+  "homepage": "https://github.com/richtabor/kanso",
+  "firekylin": {
+    "type": "theme",
+    "id": "kanso"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

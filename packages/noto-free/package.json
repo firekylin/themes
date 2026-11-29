@@ -1,0 +1,17 @@
+{
+  "name": "noto-free",
+  "title": "Noto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An independent scrapbook with expressive portrait cards, paper textures and upright editorial links.",
+  "license": "GPL-2.0-or-later",
+  "author": "Pixelgrade; Firekylin contributors",
+  "homepage": "https://github.com/pixelgrade/noto-free",
+  "firekylin": {
+    "type": "theme",
+    "id": "noto-free"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

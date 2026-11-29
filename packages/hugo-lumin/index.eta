@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const topicList=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="lmn-hero"><p class="lmn-section">阅读与记录</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="lmn-layout"><nav class="lmn-side" aria-label="文章索引"><strong>文章索引</strong><ul><% while(topicList.next()){ %><li><a href="<%= topicList.permalink %>"><%= topicList.row.name %> (<%= topicList.row.count %>)</a></li><% } %></ul></nav><section class="lmn-flow"><%~ include('./inc/list',{archive}) %></section></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

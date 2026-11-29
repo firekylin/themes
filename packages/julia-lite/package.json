@@ -1,0 +1,17 @@
+{
+  "name": "julia-lite",
+  "title": "Julia Lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An editorial kitchen notebook with a bright, varied mosaic of recipe-sized visual stories.",
+  "license": "GPL-2.0-or-later",
+  "author": "Pixelgrade; Firekylin contributors",
+  "homepage": "https://github.com/pixelgrade/julia-lite",
+  "firekylin": {
+    "type": "theme",
+    "id": "julia-lite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.cavatina-header,.cavatina-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.cavatina-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.cavatina-header nav a{text-decoration:none}
+.cavatina-header nav a:hover{text-decoration:underline}
+.cavatina-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.cavatina-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.cavatina-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.cavatina-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.cavatina-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.cavatina-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.cavatina-tile a:hover h2{text-decoration:underline}
+.cavatina-article,.cavatina-comments{width:min(730px,100%);margin:2rem auto}
+.cavatina-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.cavatina-heading p{font-size:.88rem;color:var(--quiet)}
+.cavatina-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.cavatina-comments:empty{display:none}
+.pagination,.cavatina-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.cavatina-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.cavatina-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cavatina-header,.cavatina-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.cavatina-grid{grid-template-columns:1fr}}
+:root{--paper:#fff;--ink:#202321;--quiet:#59615b;--accent:#254737;--line:#dee1de;--wide:min(1320px,calc(100% - 2rem));font:1.03rem/1.58 system-ui,sans-serif}
+.cavatina-header{align-items:baseline;padding:1.15rem 0;margin:0 auto .95rem}.site-title{font-size:1.22rem;letter-spacing:.04em;text-transform:none;font-weight:770}.cavatina-header ul{color:#5b665e;font-size:.82rem}.cavatina-editorial{display:grid;grid-template-columns:minmax(145px,27fr) minmax(0,73fr);align-items:center;gap:clamp(.9rem,5vw,3.7rem);padding:0 0 1.2rem;border-bottom:1px solid var(--line);margin:0 0 1.3rem}.cavatina-editorial header{grid-row:1;grid-column:1}.cavatina-editorial h1{font-size:clamp(1.65rem,4.5vw,4.2rem);letter-spacing:-.064em;line-height:1.04;font-weight:620;margin:.13em 0 .48em}.cavatina-editorial p{margin:.3rem 0;font-size:.91rem;color:#42564b}.cavatina-panorama{grid-column:2;grid-row:1}.cavatina-panorama img{display:block;width:100%;object-fit:cover;aspect-ratio:1.24}.cavatina-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}.cavatina-tile img{aspect-ratio:1.46}.cavatina-tile a,.cavatina-tile:not(.has-cover) a{padding:.2rem;text-align:left;background:none;min-height:0}.cavatina-tile h2{padding:0;font-size:clamp(1.03rem,2.45vw,1.75rem)}.entry-card time{font-size:.73rem;color:var(--quiet)}
+@media(max-width:680px){.cavatina-editorial,.cavatina-grid{grid-template-columns:1fr}.cavatina-panorama{grid-column:1;grid-row:2}.cavatina-header{margin-bottom:.65rem}}

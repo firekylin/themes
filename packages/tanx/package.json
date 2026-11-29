@@ -1,0 +1,17 @@
+{
+  "name": "tanx",
+  "title": "TanX",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet modern diary with a powder-paper intro and warm accent typography.",
+  "license": "GPL-2.0-or-later",
+  "author": "Phi Rhythmus; Firekylin contributors",
+  "homepage": "https://github.com/PhiRhythmus/Tanx",
+  "firekylin": {
+    "type": "theme",
+    "id": "tanx"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

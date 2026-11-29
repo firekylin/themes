@@ -1,0 +1,34 @@
+{
+  "name": "pelican-voce-grid",
+  "title": "Voce Grid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Text-first, visually restrained two-column journal with compact native topic links.",
+  "license": "MIT",
+  "author": "Ting, Fidente, Metcalfe and Lim; Firekylin contributors",
+  "homepage": "https://github.com/limbenjamin/voce",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pelican-voce-grid"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pelican-voce-grid"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

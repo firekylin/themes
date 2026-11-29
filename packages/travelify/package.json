@@ -1,0 +1,17 @@
+{
+  "name": "travelify",
+  "title": "Travelify",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A bright green masthead, large local travel story and readable stacked archive.",
+  "license": "GPL-2.0-or-later",
+  "author": "Colorlib; Firekylin contributors",
+  "homepage": "https://github.com/ColorlibHQ/Travelify",
+  "firekylin": {
+    "type": "theme",
+    "id": "travelify"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
