@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-xongyi <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-xongyi-header"><header class="fk-mast"><p class="fk-kicker"><%= site.description() %></p><a class="fk-logo" href="/"><%= site.title() %></a><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></header></div><div class="fk-xongyi-wrap"><% if(firekylin.ctx?.path === "/"){ %><section class="fk-xongyi-hero"><h1><%= site.title() %></h1><p><%= site.description() %></p><a href="#main">查看最新动态 →</a></section><nav class="fk-xongyi-quick" aria-label="快捷浏览"><a href="/archives">新闻归档</a><a href="/categories">栏目分类</a><a href="/search.html">站内搜索</a></nav><% } %><main id="main"><%~ block('content') %></main><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/xfm0797/hexo-theme-xongyi">Xongyi</a></span></footer></div>
+</body></html>
