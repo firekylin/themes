@@ -1,0 +1,39 @@
+{
+  "name": "am-writing-hugo-theme",
+  "title": "Am Writing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A writer’s shelf with a featured latest release, optional book-style covers and typographic blog entries.",
+  "license": "MIT",
+  "author": "Seb; Firekylin contributors",
+  "homepage": "https://github.com/Wivik/am-writing-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/am-writing-hugo-theme"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "am-writing-hugo-theme"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    }
+  ]
+}

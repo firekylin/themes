@@ -1,0 +1,28 @@
+<% const site = await firekylin.widget('Widget_Options'); const config = site.themeConfig; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>">
+<title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+<script defer src="<%= site.themeUrl('res/js/quick-search.js') %>"></script>
+</head><body class="astro-monograph">
+<a class="skip-link" href="#main">跳转到正文</a>
+<header class="masthead">
+<a class="site-title" href="/"><%= site.title() %></a>
+<nav aria-label="主导航">
+<% const seen = new Set(['/']); for (const item of [...site.navigation,{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) {
+ if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+<a href="<%= item.url %>"><%= item.label %></a>
+<% } %>
+</nav>
+<button type="button" id="quick-search-open" aria-keyshortcuts="Control+k Meta+k" hidden>快速搜索</button>
+</header>
+<dialog id="quick-search" aria-labelledby="quick-search-title">
+<h2 id="quick-search-title">快速搜索</h2>
+<form action="/search.html" method="get" role="search"><label for="quick-search-input">关键词</label><input autofocus id="quick-search-input" name="keyword" type="search" required><button type="submit">搜索</button></form>
+<form method="dialog"><button>关闭</button></form>
+</dialog>
+<main id="main" tabindex="-1"><%~ block('content') %></main>
+<footer><span><%= config.footerText || site.title() %></span><a href="/rss.xml">RSS</a></footer>
+</body></html>

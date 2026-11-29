@@ -1,0 +1,34 @@
+{
+  "name": "pelican-flex",
+  "title": "Flex",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A warm reading column paired with the unmistakable dark Flex navigation sidebar.",
+  "license": "MIT",
+  "author": "Alexandre Vicenzi; Firekylin contributors",
+  "homepage": "https://github.com/alexandrevicenzi/Flex",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pelican-flex"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pelican-flex"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

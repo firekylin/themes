@@ -1,0 +1,39 @@
+{
+  "name": "pelican-elegant",
+  "title": "Elegant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An understated project journal with a two-column landing and a compact recent-post ledger.",
+  "license": "MIT",
+  "author": "Contributors to Pelican-Elegant Project; Firekylin contributors",
+  "homepage": "https://github.com/Pelican-Elegant/elegant",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pelican-elegant"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pelican-elegant"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    },
+    {
+      "type": "text",
+      "name": "projectsLabel",
+      "label": "项目链接区标题"
+    }
+  ]
+}
