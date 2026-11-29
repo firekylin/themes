@@ -1,0 +1,34 @@
+{
+  "name": "grav-antimatter",
+  "title": "Antimatter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Original Grav’s full-width blue blog header, simple date stream and practical site rail.",
+  "license": "MIT",
+  "author": "Grav contributors; Firekylin contributors",
+  "homepage": "https://github.com/getgrav/grav-theme-antimatter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/grav-antimatter"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "grav-antimatter"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
