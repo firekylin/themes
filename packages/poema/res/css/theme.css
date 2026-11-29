@@ -1,0 +1,32 @@
+@font-face{font-family:Crimson;src:url(../fonts/crimson-text_normal_400.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Crimson;src:url(../fonts/crimson-text_italic_400.ttf) format("truetype");font-style:italic;font-display:swap}
+:root{--paper:#fff;--ink:#222;--quiet:#575757;--line:#dfdfdf;--reading:min(620px,calc(100% - 2rem));background:var(--paper);color:var(--ink);font:1.25rem/1.6 Crimson,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.13em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.poema-header,.poema-main,.poema-footer{width:var(--reading);margin:auto}
+.poema-header{border-bottom:1px solid var(--line);padding:clamp(2rem,6vw,4rem) 0 1.55rem}
+.site-title{display:inline-block;font-size:2.4rem;line-height:1.05;font-style:italic;font-weight:700;text-decoration:none}
+.poema-header ul{padding:0;margin:.8rem 0 0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;font-size:1.03rem}
+.poema-header nav a{text-decoration:none}
+.poema-header nav a:hover{text-decoration:underline}
+.poema-main{min-height:70vh;padding:1.1rem 0 3rem}
+.poema-stanza{border-bottom:1px solid var(--line);padding:clamp(1.65rem,5vw,3.1rem) 0}
+.poema-stanza h2,.poema-heading h1{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:400;line-height:1.14;margin:0 0 1.35rem}
+.poema-stanza h2 a{text-decoration:none}
+.poema-stanza h2 a:hover{text-decoration:underline}
+.stanza-excerpt{white-space:pre-line;line-height:1.53;margin:0 0 1.25rem}
+time,.poema-heading p{color:var(--quiet);font-size:.95rem;font-style:italic}
+.poema-cover{display:block;margin:1.75rem 0;width:100%}
+.poema-story{padding-top:2rem}
+.prose pre{overflow:auto;padding:1rem;background:#f4f4f4;font-size:.9rem}
+.prose table{display:block;overflow:auto}
+.pagination,.poema-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.7rem 1.5rem}
+.pagination{margin:1.8rem 0 0}
+.poema-footer,.poema-comments{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--quiet)}
+.poema-footer{font-size:.9rem}
+.poema-comments:empty{display:none}
