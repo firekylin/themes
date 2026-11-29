@@ -1,0 +1,17 @@
+{
+  "name": "zuki",
+  "title": "Zuki",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An editorial homepage with a white lead-story panel layered over optional artwork.",
+  "license": "GPL-2.0-or-later",
+  "author": "Elmastudio; Firekylin contributors",
+  "homepage": "https://github.com/elmastudio/zuki",
+  "firekylin": {
+    "type": "theme",
+    "id": "zuki"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
