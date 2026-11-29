@@ -1,0 +1,28 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const cfg=site.themeConfig || {};
+const nav=new Map((site.navigation || []).map(({url,label})=>[url,label]));
+for(const [url,label] of [['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]){
+  if(!nav.has(url) && !(url==='/archives' && nav.has('/archive'))) nav.set(url,label);
+}
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+%>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body><a class="skip" href="#main">跳转到正文</a>
+<div class="pierian-shell">
+  <header class="pierian-left">
+    <a href="/" class="site-title"><%= site.title() %></a>
+    <nav aria-label="主导航"><ul><% for(const [url,label] of nav){ if(valid(url)){ %><li><a href="<%= url %>"><%= label %></a></li><% }} %></ul></nav>
+  </header>
+  <main id="main" class="pierian-main"><%~ block('content') %></main>
+  <aside class="pierian-profile" aria-label="博客简介">
+    <% if (cfg.profileText || site.description()) { %><p><%= cfg.profileText || site.description() %></p><% } %>
+    <% if (valid(cfg.profileImage)) { %><img src="<%= cfg.profileImage %>" alt=""><% } %>
+    <a href="/rss.xml">RSS</a>
+  </aside>
+</div>
+<footer class="pierian-footer"><a href="https://wordpress.com/theme/pierian/">Pierian by Automattic</a></footer>
+</body></html>
