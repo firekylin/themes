@@ -1,0 +1,34 @@
+{
+  "name": "hexo-zebin",
+  "title": "Zebin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A translucent three-region writing desk, with an independent left profile and right indices.",
+  "license": "MIT",
+  "author": "ZebinGao; Firekylin contributors",
+  "homepage": "https://github.com/ZebinGao/hexo-theme-zebin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-zebin"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-zebin"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
