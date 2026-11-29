@@ -1,0 +1,9 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><section class="tl-profile"><h1><%= cfg.authorName||site.title() %></h1><p><%= cfg.intro||site.description() %></p></section><% } %>
+  <div class="tl-journal"><section class="tl-feed"><%~ include('./inc/list',{archive}) %></section>
+    <aside class="tl-side" aria-label="开发日志索引"><h2>索引</h2><a href="/archives">时间归档</a><a href="/categories">按分类</a><a href="/tags">按标签</a></aside></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
