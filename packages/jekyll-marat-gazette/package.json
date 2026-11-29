@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-marat-gazette",
+  "title": "Marat Gazette",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact, historically styled gazette with double rules and three equal columns of recent writing.",
+  "license": "MIT",
+  "author": "Jean-Philippe Coene; Firekylin contributors",
+  "homepage": "https://github.com/JohnCoene/marat",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-marat-gazette"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-marat-gazette"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
