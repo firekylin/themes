@@ -14719,6 +14719,20 @@
     },
     {
       "type": "theme",
+      "name": "mission-news",
+      "id": "mission-news",
+      "version": "0.1.0",
+      "title": "Mission News",
+      "description": "A black-and-white broadsheet with a lead story and two independently composed headline rails.",
+      "download": "https://github.com/firekylin/themes/releases/download/mission-news-v0.1.0/mission-news-0.1.0.zip",
+      "integrity": "sha512-CPNoaCWQCvEvJTyHYpN1HB/RQsHzzaKkRaer1PDH1Qk9Pnw28P9k2bFDoe9wEcJ4g5xpwB2/uFcOJl4/3xRZkw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/mission-news/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "miyazaki",
       "id": "miyazaki",
       "version": "0.1.0",
@@ -18028,6 +18042,20 @@
     },
     {
       "type": "theme",
+      "name": "tracks",
+      "id": "tracks",
+      "version": "0.1.0",
+      "title": "Tracks",
+      "description": "A charcoal reading stream with generous covers and centered white stories.",
+      "download": "https://github.com/firekylin/themes/releases/download/tracks-v0.1.0/tracks-0.1.0.zip",
+      "integrity": "sha512-qjgBUiOZX4f47u7SHvs8pRhc8apy/QKBvrm9ycrCr55xOPHox7FuZe81+WlnoakNSQo0VYiB2/RjPvqo6Ohf/g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/tracks/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "tranquilpeak",
       "id": "tranquilpeak",
       "version": "0.1.0",
@@ -18736,6 +18764,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/wp-hemingway-v0.1.0/wp-hemingway-0.1.0.zip",
       "integrity": "sha512-trU4P6mhwOnj7TIRYHw6lZwmR90wXU7IzzzJwjEkchXVNSJ6YIRIqrlMphjjug9xMOWL/jEicy38xWjy+zSpMw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/wp-hemingway/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "wp-norrsken",
+      "id": "wp-norrsken",
+      "version": "0.1.0",
+      "title": "Norrsken",
+      "description": "Centered monochrome writing mast, keyboard-friendly topic picker, and a uniform four-by-three editorial grid.",
+      "download": "https://github.com/firekylin/themes/releases/download/wp-norrsken-v0.1.0/wp-norrsken-0.1.0.zip",
+      "integrity": "sha512-rmB67CDFC+t7ZtCIRrwA23Ann82nU6PJ4zcWdd2qSNd/zabzHY9/wCmrucsRSDGEdTU7Nbe3Hd3+n3gealz4eA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/wp-norrsken/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
