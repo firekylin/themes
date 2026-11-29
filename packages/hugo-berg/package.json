@@ -1,0 +1,34 @@
+{
+  "name": "hugo-berg",
+  "title": "Berg",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open editorial cards and native categories in a responsive content shell.",
+  "license": "MIT",
+  "author": "Matus Stafura; Firekylin contributors",
+  "homepage": "https://github.com/matusstafura/berg-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-berg"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-berg"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
