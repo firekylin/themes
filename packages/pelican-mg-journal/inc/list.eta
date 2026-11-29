@@ -1,0 +1,9 @@
+<% const archive=firekylin.archive; let i=0; %>
+<% if(archive.have()){ %><ul class="entries content-list">
+<% while(archive.next()){ const first=i++===0; %>
+<li class="title-list<%= first?' mg-first':'' %>"><h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+<% const summary=archive.excerpt(first?300:135); if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+<% if(!first){ %><a class="mg-continue" href="<%= archive.permalink %>">阅读全文</a><% } %></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
