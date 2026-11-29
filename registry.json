@@ -311,6 +311,20 @@
     },
     {
       "type": "theme",
+      "name": "astro-ataraxia",
+      "id": "astro-ataraxia",
+      "version": "0.1.0",
+      "title": "Ataraxia",
+      "description": "Ataraxia’s accessible color scheme, blog cards, writing-first layout, and article contents.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-ataraxia-v0.1.0/astro-ataraxia-0.1.0.zip",
+      "integrity": "sha512-ez0WwsMkgU0XC1j3KG2rLkND6F7OuI4fS5nCA6XaqrocqtAzWOS+rb3syT4Hkmq8SI6BfzgIOg+ENuKxIsuO1g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-ataraxia/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "astro-nano",
       "id": "astro-nano",
       "version": "0.1.0",
@@ -557,6 +571,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/binario-v0.1.0/binario-0.1.0.zip",
       "integrity": "sha512-8Rf06zKG2U8EHAkCwV+1pDpHHanKw44MJd0g3zmtF4sKwfJFRZcY5A1vWWnG8hPBuD9MV7ZcdtujCn2KhyExfg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/binario/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "bitacora",
+      "id": "bitacora",
+      "version": "0.1.0",
+      "title": "Bitácora",
+      "description": "A teal-and-paper personal journal with narrow prose and a right author and recent-post sidebar.",
+      "download": "https://github.com/firekylin/themes/releases/download/bitacora-v0.1.0/bitacora-0.1.0.zip",
+      "integrity": "sha512-o8qf75xmJ/MqHgPSQ1ucyHwJdFps5jUtFqn9xguUaabGYpdltZnmrn1YqGUqDRIltOvO8eM1lcy0Osg1c4ItGQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/bitacora/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -1775,6 +1803,48 @@
     },
     {
       "type": "theme",
+      "name": "hexo-chan",
+      "id": "hexo-chan",
+      "version": "0.1.0",
+      "title": "Chan",
+      "description": "A monochrome photo-oriented blog with persistent sidebar and grayscale covers.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-chan-v0.1.0/hexo-chan-0.1.0.zip",
+      "integrity": "sha512-A7zmaqA3cvXPcJK86e3u+f2lrwEzvC0rdpu2mFI+bcgK1IDB+E8IDW/SIKnstRL95rXx6fwiIjwamehEw9Z0TQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-chan/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-fexo",
+      "id": "hexo-fexo",
+      "version": "0.1.0",
+      "title": "Fexo",
+      "description": "A minimalist personal homepage with a circular author mark, handwritten-inspired masthead and dated index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-fexo-v0.1.0/hexo-fexo-0.1.0.zip",
+      "integrity": "sha512-34Bn3blU3X47rInwaP2qFf4zAmI2Uvp5cI4t5g6M1H4vuf1Ei10q4BzHJ1OQzxD66O96IiYLKOatS7EkPtUdZw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-fexo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-mellow",
+      "id": "hexo-mellow",
+      "version": "0.1.0",
+      "title": "Mellow",
+      "description": "Material-inspired panels, colored masthead and outlined metadata chips.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-mellow-v0.1.0/hexo-mellow-0.1.0.zip",
+      "integrity": "sha512-Q94PrVf7X/FqVzGNcOsh6BndA/XXVYAcqiVgNax8oxrlSAotDPg3kNey+sBthyxIsUKAQEW3NEOfqFEk+4NO6A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-mellow/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-oranges",
       "id": "hexo-oranges",
       "version": "0.1.0",
@@ -1797,6 +1867,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-particlex-v0.1.0/hexo-particlex-0.1.0.zip",
       "integrity": "sha512-eqXFvuwH9xJ+NMjHMB1ymCXrYkc9/PS2JsSBQpsSjpXfGfDMQ6zjALKXz0JfeBWLF3d0hLT/OG2paLv2z9f8Dg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-particlex/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-shiro",
+      "id": "hexo-shiro",
+      "version": "0.1.0",
+      "title": "Shiro",
+      "description": "A whitespace-first reading theme with fine rules, ink accents and automatic dark colors.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-shiro-v0.1.0/hexo-shiro-0.1.0.zip",
+      "integrity": "sha512-XRs0P0+u2ATpAsyg2pLLDlu5AkTD08RpilARk05DynOaQWxWPx/F5cJWyd7+RGigVQO4unD4yYwfXVa8h3bkIQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-shiro/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -3141,6 +3225,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/light-v0.1.0/light-0.1.0.zip",
       "integrity": "sha512-RNsSJjyljNJ7PDBnOplyGOsDfvmNZNckOYaof/yxqOVQXE4aELsdyR5B6nqh58/VGx0SjojGI9p4NfUMMPBYXg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/light/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "lightbi-hugo",
+      "id": "lightbi-hugo",
+      "version": "0.1.0",
+      "title": "Lightbi",
+      "description": "Content-first cards, serif titles and an adaptive dark palette.",
+      "download": "https://github.com/firekylin/themes/releases/download/lightbi-hugo-v0.1.0/lightbi-hugo-0.1.0.zip",
+      "integrity": "sha512-LS+5+n6Q8QCLT+W7a145SKOoXcfvus++qCwpA0rkU/vpkRIan2TAUKrFmQNet0E3f77Byah2E0Ipmf6f1rkoGg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/lightbi-hugo/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -5198,6 +5296,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/zen-v0.1.0/zen-0.1.0.zip",
       "integrity": "sha512-egjRj0Bo+D1Zi3g1HtnI7E8MzvShkBwdlPoyqUN9UzxwUYWFTLDqrgVlPZ040xqIvCAKD4nlP6PfOANu23KUag==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zen/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "zola-abridge",
+      "id": "zola-abridge",
+      "version": "0.1.0",
+      "title": "Abridge",
+      "description": "Abridge’s orange accents, lightweight excerpts, and desktop article index.",
+      "download": "https://github.com/firekylin/themes/releases/download/zola-abridge-v0.1.0/zola-abridge-0.1.0.zip",
+      "integrity": "sha512-WI5U/5ET1n8VPXo5k+8JTNUpHTNQCG/f/PBNGOUFVmvW4BD5yVa0TrVZDdAPsMPxoB3DbUc/fsomdpmS8mBSuA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-abridge/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
