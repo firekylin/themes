@@ -46,7 +46,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
   await new ThemeInstaller({
     themesPath: path.join(site, 'themes'), backupPath: path.join(site, 'backups'),
     firekylinVersion: coreRequire('./package.json').version
-  }).install(fs.readFileSync(path.join(root, 'dist', name + '-0.1.0.zip')));
+  }).install(fs.readFileSync(path.join(root, 'dist', name + '-' + require(path.join(root, 'packages', name, 'package.json')).version + '.zip')));
   db = new Database(path.join(site, 'data/firekylin.sqlite'));
   const option = db.prepare('INSERT INTO fk_options(key,value) VALUES (?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value');
   option.run('theme', name);
