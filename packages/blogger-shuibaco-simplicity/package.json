@@ -1,0 +1,34 @@
+{
+  "name": "blogger-shuibaco-simplicity",
+  "title": "Simplicity by Shuibaco",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet Japanese-style writing notebook with a framed tab row and powder-blue article links.",
+  "license": "MIT",
+  "author": "shuibaco; Firekylin contributors",
+  "homepage": "https://github.com/shuibaco/blogger-theme-simplicity",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/blogger-shuibaco-simplicity"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "blogger-shuibaco-simplicity"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
