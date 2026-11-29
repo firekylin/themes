@@ -1,0 +1,34 @@
+{
+  "name": "hexo-paperwhite",
+  "title": "Paperwhite for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "High-contrast serif reading with a centered site title and long breathing space.",
+  "license": "MIT",
+  "author": "aeilot; Firekylin contributors",
+  "homepage": "https://github.com/aeilot/hexo-theme-paperwhite",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-paperwhite"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-paperwhite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
