@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-hcz-material",
+  "title": "HCZ Material",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Notebook-style material blog with a framed timeline, date labels and native pagination.",
+  "license": "MIT",
+  "author": "Ashutosh Chaudhary; Firekylin contributors",
+  "homepage": "https://github.com/codeasashu/hcz-jekyll-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-hcz-material"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-hcz-material"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
