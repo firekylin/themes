@@ -1,0 +1,40 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (!archive.archiveTitle && (archive.pagination?.currentPage || 1) === 1) { %>
+<section class="index-body">
+  <h1 class="welcome"><%= site.themeConfig.welcomeText || site.title() %></h1>
+  <p><%= site.description() %></p>
+  <div class="btn-list">
+    <a class="btn btn-read" href="#articles">阅读文章</a>
+    <a class="btn btn-about" href="/archives">浏览归档</a>
+  </div>
+  <% const latest = archive.stack[0]; if (latest) { %>
+  <div class="latest-post">最新文章 <a class="latest-link" href="<%= archive.permalinkFor(latest) %>"><%= latest.title %></a></div>
+  <section class="glass-card" aria-label="本页发布日历">
+    <div class="heatmap-wrapper">
+      <h2 class="heatmap-title">本页发布日历</h2>
+      <% const counts = {};
+         for (const post of archive.stack) {
+           const date = typeof post.create_time === 'string' ? post.create_time.slice(0,10) : post.create_time instanceof Date && Number.isFinite(+post.create_time) ? new Date(+post.create_time - post.create_time.getTimezoneOffset()*60000).toISOString().slice(0,10) : '';
+           if (/^\d{4}-\d{2}-\d{2}$/.test(date)) counts[date] = (counts[date] || 0) + 1;
+         }
+         const days = Object.keys(counts).sort();
+         const end = Date.parse(days.at(-1)); if (Number.isFinite(end)) { %>
+      <div class="heatmap-content"><ol class="heatmap-grid">
+        <% for (let n=27; n>=0; n--) { const day = new Date(end - n * 86400000).toISOString().slice(0,10); const count=counts[day] || 0; %>
+          <li class="heatmap-cell heatmap-lv<%= Math.min(4,count) %>" title="<%= day %>：<%= count %> 篇"><span class="sr-text"><%= day %>：<%= count %> 篇</span></li>
+        <% } %>
+      </ol></div>
+      <% } else { %><p>暂无日期。</p><% } %>
+    </div>
+  </section>
+  <% } %>
+</section>
+<% } %>
+<section id="articles">
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %><h2>文章列表</h2><% } %>
+  <% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+  <%~ include('./inc/list', {archive}) %>
+</section>
+<% }) %>

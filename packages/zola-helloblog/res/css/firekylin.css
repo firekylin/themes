@@ -1,0 +1,29 @@
+*,*::before,*::after { box-sizing:border-box; }
+body { margin:0; background:var(--g-bg); color:var(--g-text); font:1rem/1.6 system-ui,sans-serif; }
+.index-page { min-height:100vh; }
+.index-head { height:auto; min-height:64px; flex-wrap:wrap; margin-inline:auto; max-width:78rem; }
+.index-head .logo { height:auto; }
+.index-head .logo p { margin:0; }
+.index-head .index-nav { margin-inline-start:auto; flex-wrap:wrap; }
+.index-head a { text-decoration:none; color:inherit; }
+main { max-width:64rem; margin:1.5rem auto 2.5rem; padding-inline:1rem; }
+.index-body { text-align:center; }
+.index-body h1,.index-body p { margin:0; }
+.index-body .welcome { height:auto; color:var(--g-text); }
+.index-body .btn { text-decoration:none; }
+.index-body .latest-link { color:inherit; text-decoration:underline; }
+.glass-card { padding:1rem; }
+.heatmap-grid { padding:0; margin:0; list-style:none; }
+.heatmap-cell { cursor:default; }
+#articles { margin-top:2rem; }
+footer { text-align:center; padding:1rem; color:var(--g-text); }
+.post-content img,.attachment-media :is(img,video,audio),.post-content iframe { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+.pagination,.search-form { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; justify-content:center; }
+.toc-container[hidden] { display:none; }
+.sr-text,.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important; } }
+/* Use start alignment when the pager overflows so "上一页" is always reachable. */
+.pager-nav { justify-content:flex-start; justify-content:safe center; }
