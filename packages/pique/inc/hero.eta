@@ -1,0 +1,18 @@
+<%
+const {site,archive}=firekylin;
+const portraits=[];
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const image=archive.row?.options?.featuredImage;
+ if(portraits.length<3 && !locked && valid(image))portraits.push({image,title:archive.title(),path:archive.permalink});
+}
+%>
+<header class="pique-lead<%= portraits.length?' has-image':'' %>">
+ <% if(portraits.length){ %><img src="<%= portraits[0].image %>" alt=""><% } %>
+ <div class="pique-brand"><p><%= site.title() %></p><h1><%= site.description() || site.title() %></h1>
+ <a href="#pique-stories">阅读文章</a><a href="/archives">浏览归档</a></div>
+</header>
+<% if(portraits.length>1){ %><section class="pique-scenes" aria-label="更多故事"><% for(const p of portraits.slice(1)){ %>
+ <article class="pique-scene"><img src="<%= p.image %>" alt=""><h2><a href="<%= p.path %>"><%= p.title %></a></h2></article>
+<% } %></section><% } %>
