@@ -42,3 +42,9 @@ main{min-width:0}
 .fk-tapestry-shell .fk-footer{grid-column:1/-1}
 @media(max-width:950px){.fk-tapestry-shell .fk-post-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.fk-tapestry-shell{display:block}.fk-tapestry-rail .fk-theme-nav a{width:auto}.fk-tapestry-rail .fk-profile{display:none}.fk-tapestry-shell .fk-post-list{grid-template-columns:1fr}}
+
+/* Listings sit directly on the dark frame; their actual cards retain dark ink. */
+.fk-tapestry-shell main:has(.fk-post-list){color:#f2f4f8}
+.fk-tapestry-shell main:has(.fk-post-list) a{color:#e0ecff}
+.fk-tapestry-shell main:has(.fk-post-list) .fk-tapestry-entry article{color:var(--fg)}
+.fk-tapestry-shell main:has(.fk-post-list) .fk-tapestry-entry article a{color:var(--theme)}

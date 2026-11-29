@@ -101,6 +101,7 @@ async function verify() {
     await context.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
     const page = await context.newPage();
     const checks = [];
+    const contrastChecks = [];
     const routes = ['/', '/?page=2', '/post/note-1.html', '/page/about.html', '/attachment/image-file.html', '/archives', '/categories', '/tags', '/cate/notes', '/tag/life', '/search.html?keyword=quiet'];
     for (const width of [1440, 390]) {
       await page.setViewportSize({ width, height: 880 });
@@ -109,6 +110,31 @@ async function verify() {
         assert.equal(response.status(), 200, route);
         assert(await page.locator('#main').isVisible(), route);
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), route + ' overflows viewport');
+        let targets;
+        if (route.startsWith('/search')) targets = ['main h1', 'main label', '.fk-tapestry-entry h2 a'];
+        if (route.startsWith('/cate/') || route.startsWith('/tag/')) targets = ['main h1', '.fk-tapestry-entry h2 a'];
+        if (route === '/archives') targets = ['main h1', 'main .fk-date-row time', 'main .fk-date-row a'];
+        if (targets) {
+          for (const selector of targets) {
+            const item = page.locator(selector).first();
+            assert(await item.isVisible(), route + ' has no ' + selector);
+            const contrast = await item.evaluate(node => {
+              const channels = color => color.match(/[\d.]+/g).map(Number);
+              const lum = ([r,g,b]) => [r,g,b].map(v => v / 255).map(v => v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
+                .reduce((sum, value, i) => sum + value * [0.2126, 0.7152, 0.0722][i], 0);
+              const ink = lum(channels(getComputedStyle(node).color));
+              for (let parent = node; parent; parent = parent.parentElement) {
+                const paper = channels(getComputedStyle(parent).backgroundColor);
+                if (paper[3] === 0) continue;
+                const ground = lum(paper);
+                return (Math.max(ink, ground) + 0.05) / (Math.min(ink, ground) + 0.05);
+              }
+              throw new Error('No opaque background ancestor');
+            });
+            assert(contrast >= 4.5, route + ' ' + selector + ' contrast=' + contrast.toFixed(2));
+            contrastChecks.push({ route, width, selector, ratio: Number(contrast.toFixed(2)) });
+          }
+        }
         checks.push({ route, width, status: response.status() });
       }
       await page.goto(origin);
@@ -127,7 +153,7 @@ async function verify() {
       await page.goto(origin + '/attachment/image-file.html');
       assert.equal(await page.locator('.fk-media a[download]').count(), 1);
     }
-    const report = { theme: pkg.title, core: cr('./package.json').version, coreRevision: execFileSync('git', ['-C', core, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(), browser: browser.version(), checks, limits: ['Local SQLite with network requests blocked.', 'Remote comment login/submission and live upstream pixel parity not tested.'] };
+    const report = { theme: pkg.title, core: cr('./package.json').version, coreRevision: execFileSync('git', ['-C', core, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(), browser: browser.version(), checks, contrastChecks, limits: ['Local SQLite with network requests blocked.', 'Remote comment login/submission and live upstream pixel parity not tested.'] };
     fs.writeFileSync(path.join(__dirname, 'report.json'), JSON.stringify(report, null, 2) + '\n');
     console.log(JSON.stringify(report));
   } finally {
