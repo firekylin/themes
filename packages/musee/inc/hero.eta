@@ -1,0 +1,5 @@
+<% const {site,tags}=firekylin; %>
+<section class="musee-curator">
+ <div><h1><%= site.title() %></h1><p><%= site.description() %></p></div>
+ <% if(tags?.have()){ %><nav aria-label="展览主题"><ul><% while(tags.next()){ %><li><a href="<%= tags.permalink %>"><%= tags.title() %></a></li><% } %></ul></nav><% } %>
+</section>
