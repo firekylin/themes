@@ -1,0 +1,34 @@
+{
+  "name": "hexo-melancholia",
+  "title": "Melancholia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reading journal with an illustrated-like book jacket and a clear chapter index.",
+  "license": "MIT",
+  "author": "yife68; Firekylin contributors",
+  "homepage": "https://github.com/yife68/Hexo-Theme-Melancholia",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-melancholia"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-melancholia"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
