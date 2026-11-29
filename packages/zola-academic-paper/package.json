@@ -1,0 +1,48 @@
+{
+  "name": "zola-academic-paper",
+  "title": "Academic Paper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A scientific publishing theme with prominent paper headings, bylines and downloadable resource buttons.",
+  "license": "MIT",
+  "author": "Alexander Terenin; Firekylin contributors",
+  "homepage": "https://github.com/aterenin/academic-paper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-academic-paper"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-academic-paper"
+  },
+  "engines": {
+    "firekylin": ">=2.19.3"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "researchByline",
+      "label": "首页作者／机构",
+      "help": "可选，显示在项目标题下方。"
+    },
+    {
+      "type": "textarea",
+      "name": "researchLinks",
+      "label": "文章资源按钮",
+      "help": "每行一条：文章 URL 别名 | 按钮名称 | 站内绝对路径或 HTTP(S) 链接。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

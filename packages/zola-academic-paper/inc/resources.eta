@@ -1,0 +1,12 @@
+<% const {config, pathname} = firekylin; const resources = [];
+   for (const line of String(config?.researchLinks || '').split(/\r?\n/)) {
+     const [slug, label, ...tail] = line.split('|');
+     const url = tail.join('|').trim();
+     if (slug.trim() === pathname && label?.trim() && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(url)) resources.push({label:label.trim(),url});
+   }
+%>
+<% if (resources.length) { %>
+<div class="research-links" aria-label="相关资源">
+  <% for (const resource of resources) { %><a class="btn" href="<%= resource.url %>"><%= resource.label %></a><% } %>
+</div>
+<% } %>
