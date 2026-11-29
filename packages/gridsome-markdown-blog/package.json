@@ -1,0 +1,34 @@
+{
+  "name": "gridsome-markdown-blog",
+  "title": "Gridsome Markdown Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact Markdown-style blog with dark headings, green links and an open single-column index.",
+  "license": "MIT",
+  "author": "Gridsome; Firekylin contributors",
+  "homepage": "https://github.com/gridsome/gridsome-starter-markdown-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/gridsome-markdown-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "gridsome-markdown-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
