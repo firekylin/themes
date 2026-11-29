@@ -1,0 +1,14 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="writing-intro">
+  <h1><% const words = site.title().trim().split(/\s+/); const split = Math.ceil(words.length / 2); const extraTitle = config.titleSecondLine; %><span><%= extraTitle ? site.title() : words.slice(0, split).join(' ') %></span><% if (extraTitle || words.length > 1) { %> <span><%= extraTitle || words.slice(split).join(' ') %></span><% } %></h1>
+  <% const intro = config.welcomeText || site.description(); if (intro) { %><p><%= intro %></p><% } %>
+  <a class="intro-link" href="#writing">阅读文章 ↓</a>
+</section>
+<h2 class="writing-label" id="writing">最新文章</h2>
+<% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>
