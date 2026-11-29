@@ -1,0 +1,21 @@
+<% const {archive,kind}=firekylin; %>
+<% if(archive.next()){const title=String(archive.title()||"");const ribbon=kind==='post'&&Array.from(title).length<=46;
+ const upright=/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(title); %>
+<article class="post ensemble-article<%= ribbon?' ensemble-ribbon':'' %>">
+ <header class="ensemble-title post-header"><h1 class="<%= upright?'ensemble-cjk':'' %>"><%= title %></h1></header>
+ <div class="ensemble-reading">
+ <% if(kind==='post'){ %><div class="ensemble-byline">
+   <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+   <% const author=archive.author('display_name'); if(author){ %><span> · <%= author %></span><% } %>
+ </div><% } %>
+ <div class="post-content">
+ <% if(kind==='attachment'){ %><%~ include('./media',{archive}) %><% } %>
+ <%~ archive.content() %>
+ </div>
+ <% if(archive.row.tag?.length){ %><ul class="post-tags" aria-label="标签">
+ <% for(const tag of archive.row.tag){ %><li><a class="tag" href="/tag/<%= tag.pathname %>">#<%= tag.name %></a></li><% } %>
+ </ul><% } %>
+ <%~ firekylin.comment({title:'评论'}) %>
+ </div>
+</article>
+<% } else { %><h1>暂无内容</h1><% } %>
