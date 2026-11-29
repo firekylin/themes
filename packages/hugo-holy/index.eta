@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><section class="holy-intro"><h1><%= cfg.authorName||site.title() %></h1><p><%= cfg.intro||site.description() %></p></section><% } %>
+  <section class="holy-feed"><h2>文章</h2><%~ include('./inc/list',{archive}) %></section>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
