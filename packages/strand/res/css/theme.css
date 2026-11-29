@@ -1,0 +1,31 @@
+@font-face{font-family:Jakarta;src:url(../fonts/plus-jakarta-sans_normal_600.ttf) format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:Newsreader;src:url(../fonts/newsreader_normal_400.ttf) format("truetype");font-display:swap}
+:root{--paper:#fff;--red:#c11b25;--ink:#1e1e1e;--quiet:#595959;--line:#e4d9d9;background:var(--paper);color:var(--ink);font:1.18rem/1.55 Newsreader,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.45rem;background:white;z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.strand-shell{display:grid;grid-template-columns:minmax(13rem,22%) minmax(0,1fr);min-height:90vh}
+.strand-sidebar{position:sticky;top:0;align-self:start;min-height:100svh;background:var(--red);color:white;padding:clamp(1.15rem,4vw,3.5rem) clamp(1rem,2.4vw,2.2rem)}
+.site-title{font:600 clamp(1.65rem,4vw,3.7rem)/1.08 Jakarta,system-ui,sans-serif;letter-spacing:-.045em;text-decoration:none}
+.strand-sidebar .intro{margin:1.25rem 0}
+.strand-subscribe{display:block;text-align:center;background:white;color:#9e1720;padding:.6rem .5rem;margin:1.4rem 0;font:600 .85rem/1.4 Jakarta,system-ui,sans-serif;text-decoration:none}
+.strand-subscribe:hover,.strand-sidebar nav a:hover{text-decoration:underline}
+.strand-sidebar ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.35rem .9rem;font-size:.92rem}
+.strand-main{width:min(840px,calc(100% - 2rem));margin:0 auto;padding:clamp(2rem,7vw,5.6rem) 0 3rem}
+.strand-entry{padding:0 0 1.8rem;margin:0 0 2.65rem;border-bottom:1px solid var(--line)}
+.strand-entry time,.entry-meta{color:var(--quiet);font:.85rem/1.4 system-ui,sans-serif}
+.strand-entry h2,.article-heading{color:var(--red);font:600 clamp(1.8rem,4vw,3.15rem)/1.1 Jakarta,system-ui,sans-serif;letter-spacing:-.025em;margin:.5rem 0}
+.strand-entry h2 a{text-decoration:none}
+.strand-entry h2 a:hover{text-decoration:underline}
+.standfirst{margin:.7rem 0 .4rem}
+.strand-meta{font-size:.95rem}
+.prose pre{overflow:auto;padding:1rem;background:#faf4f2}
+.prose table{display:block;overflow:auto}
+.strand-comments:empty{display:none}
+.pagination{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.strand-footer{border-top:1px solid var(--line);text-align:right;padding:1rem;font-size:.9rem}
+@media(max-width:700px){.strand-shell{grid-template-columns:1fr}.strand-sidebar{position:relative;min-height:0}}
