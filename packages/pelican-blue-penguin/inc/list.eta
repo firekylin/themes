@@ -1,0 +1,12 @@
+<% const archive = firekylin.archive; let currentDay; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+  <% while (archive.next()) {
+      const day = archive.date('YYYY-MM-DD'); if (day !== currentDay) { currentDay = day; %>
+      <li class="penguin-date"><time datetime="<%= day %>"><%= day %></time></li><% } %>
+    <li class="title-list">
+      <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+      <div><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a><% const summary = archive.excerpt(110); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %></div>
+    </li>
+  <% } %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>
