@@ -2285,6 +2285,20 @@
     },
     {
       "type": "theme",
+      "name": "chronus",
+      "id": "chronus",
+      "version": "0.1.0",
+      "title": "Chronus",
+      "description": "An editorial lead and four compact stories above a clean reading list.",
+      "download": "https://github.com/firekylin/themes/releases/download/chronus-v0.1.0/chronus-0.1.0.zip",
+      "integrity": "sha512-XPI9DiwLHRz2HD+fUE5x/t4mCQ0B16/W8qEkAJmJ6SXoj1B4rZ//Se7sbeXPKOrAkSl1m8r+VbI/Of/G1t+qSg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/chronus/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "chyrp-akarui",
       "id": "chyrp-akarui",
       "version": "0.1.0",
