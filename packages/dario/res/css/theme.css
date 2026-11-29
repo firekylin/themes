@@ -22,3 +22,4 @@ body .dario-row{width:min(100%,620px);display:flex;flex-wrap:wrap;gap:.55rem;pad
 .dario-detail .detail-header{padding:0;}.dario-detail .detail-header div{padding:0;justify-content:start;}
 .dario-detail .post-body a,.dario-list a{text-decoration:underline;text-underline-offset:.15em;}
 @media(max-width:570px){.dario-header nav{order:3;width:100%;}.dario-shell{padding-inline:1rem;}.dario-intro{margin-block:1.1rem;}}
+.dario-heading { overflow-wrap: anywhere; }

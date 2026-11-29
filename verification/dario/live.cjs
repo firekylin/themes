@@ -58,7 +58,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
   const row = (type, title, slug, isPublic = 1, options = {}) => seed.run(type, title, slug,
     '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
     'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
-  row(0, 'Note: Letters from the mountains', 'letters');
+  row(0, 'Note: Letters from the mountains and observations from a very long afternoon on the hillside', 'letters');
   for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i);
   row(0, 'PRIVATE_FIXTURE', 'private-fixture', 0);
   row(1, 'About this notebook', 'about');
@@ -117,6 +117,16 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
       }
       if (route.startsWith('/post/')) {
         assert(await page.locator('.post-body pre').isVisible());
+        if (width === 390) {
+          const title = page.getByRole('heading', {name: 'Note: Letters from the mountains and observations from a very long afternoon on the hillside'});
+          const visible = await title.evaluate(el => {
+            const cs = getComputedStyle(el);
+            return el.scrollWidth <= el.clientWidth + 1 && el.clientHeight > 1.5 * Number.parseFloat(cs.lineHeight)
+              && cs.textOverflow !== 'ellipsis' && cs.whiteSpace !== 'nowrap';
+          });
+          assert(visible, 'long article title wraps fully on mobile');
+        }
+
         assert.equal(await page.locator('[data-fixture-link]').evaluate(el => getComputedStyle(el).textDecorationLine), 'underline');
         assert(await page.locator('.post-body video').evaluate(el => el.getBoundingClientRect().width <= el.parentElement.getBoundingClientRect().width+1));
         await page.screenshot({path: path.join(__dirname, 'post-' + width + '.png')});

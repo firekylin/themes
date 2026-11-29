@@ -14,7 +14,7 @@ body,
   transition: background-color 0.2s, color 0.2s;
 }
 
-header h1 a {
+.dario-header h1 a {
   display: block;
   inline-size: 140px;
   font-family: var(--font-family-base), serif;
@@ -301,8 +301,8 @@ header > div {
   min-block-size: 44px; /* Add this */
 }
 
-header h1,
-header h1 a {
+.dario-header h1,
+.dario-header h1 a {
   font-family: var(--font-family-base), serif;
   font-weight: 600;
   font-size: 1.2em;
@@ -316,17 +316,17 @@ header h1 a {
   padding-block-start: 2px;
 }
 
-header h1 {
+.dario-header h1 {
   flex: 0 1 250px;
   min-inline-size: 0;
 }
 
-header h1 a {
+.dario-header h1 a {
   text-decoration: none;
   color: inherit;
 }
 
-header h1 a:hover {
+.dario-header h1 a:hover {
   text-decoration: none;
 }
 
