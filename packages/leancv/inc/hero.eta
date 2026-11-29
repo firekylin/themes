@@ -1,0 +1,13 @@
+<%
+const {site}=firekylin;
+const cfg=site.themeConfig||{};
+const img=String(cfg.portrait||'');
+const portrait=/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(img);
+%>
+<section class="leancv-profile">
+ <div><h1><%= cfg.professionalTitle || site.title() %></h1><p><%= cfg.bio || site.description() %></p>
+ <% if(cfg.experience){ %><h2>经验</h2><p class="leancv-experience"><%= cfg.experience %></p><% } %>
+ <a href="#leancv-journal">阅读日志</a>
+ </div>
+ <figure class="leancv-portrait" aria-hidden="true"><% if(portrait){ %><img src="<%= img %>" alt=""><% }else{ %><span></span><% } %></figure>
+</section>
