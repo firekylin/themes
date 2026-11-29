@@ -1,12 +1,16 @@
 {
   "name": "fictionary",
   "title": "Fictionary",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "A yellow literary archive with hairline rules and a book-jacket article masthead.",
   "license": "GPL-2.0-or-later",
   "author": "Automattic; Firekylin contributors",
   "homepage": "https://wordpress.com/theme/fictionary/",
   "firekylin": { "type": "theme", "id": "fictionary" },
-  "engines": { "firekylin": ">=2.17.1" }
+  "engines": { "firekylin": ">=2.17.1" },
+  "configElements": [
+    {"type":"textarea","name":"homeIntro","label":"首页大标题","help":"可选。默认取站点描述。"},
+    {"type":"text","name":"logoUrl","label":"网站标记 URL","help":"可选。使用 HTTPS 或站点内路径。"}
+  ]
 }

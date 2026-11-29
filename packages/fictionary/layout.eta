@@ -1,5 +1,7 @@
 <%
 const site = await firekylin.widget('Widget_Options');
+const valid = url => /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+const logo = site.themeConfig?.logoUrl;
 const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
 for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['/tags','标签'], ['/search.html','搜索']]) {
   if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
@@ -11,11 +13,14 @@ for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['
 <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
 <body>
 <a class="skip" href="#main">跳转到正文</a>
-<header class="fiction-header"><a class="site-title" href="/"><%= site.title() %></a>
+<header class="fiction-header">
+  <a class="site-mark" href="/" aria-label="首页"><% if (valid(logo)) { %><img src="<%= logo %>" alt=""><% } else { %><span aria-hidden="true"></span><% } %></a>
+  <a class="site-title" href="/"><%= site.title() %></a>
+  <details class="fiction-menu"><summary aria-label="主导航"><span aria-hidden="true">☰</span></summary>
   <nav aria-label="主导航"><ul>
-    <% for (const [url, label] of nav) { if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''))) { %>
+    <% for (const [url, label] of nav) { if (valid(url)) { %>
       <li><a href="<%= url %>"><%= label %></a></li><% }} %>
-  </ul></nav>
+  </ul></nav></details>
 </header>
 <main id="main" class="fiction-main"><%~ block('content') %></main>
 <footer class="fiction-footer"><span><%= site.description() %></span><a href="https://wordpress.com/theme/fictionary/">Fictionary by Automattic</a></footer>
