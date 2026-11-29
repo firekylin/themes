@@ -7,7 +7,8 @@ settings:
 importers:
 
   packages/hugo-blog-awesome: {}
-  packages/hugo-theme-nightfall: {}
+  packages/hugo-flex: {}
+  packages/lightbi-hugo: {}
   packages/zzo: {}
 
   .:
@@ -61,6 +62,8 @@ importers:
   packages/inkblotty: {}
 
   packages/chaplin: {}
+
+  packages/hexo-fexo: {}
 
   packages/alto: {}
 
@@ -145,6 +148,8 @@ importers:
 
   packages/hugo-theme-chunky-poster: {}
 
+  packages/hugo-theme-nightfall: {}
+
   packages/hugo-theme-simple-blog: {}
 
   packages/zola-arabesque: {}
@@ -178,6 +183,8 @@ importers:
   packages/london: {}
 
   packages/twentytwenty: {}
+
+  packages/hexo-shiro: {}
 
   packages/ananke: {}
 
@@ -285,7 +292,11 @@ importers:
 
   packages/corepress: {}
 
+  packages/hexo-mellow: {}
+
   packages/aether: {}
+
+  packages/bitacora: {}
 
   packages/binario: {}
 
@@ -356,6 +367,8 @@ importers:
   packages/twentyten: {}
 
   packages/fantasy: {}
+
+  packages/fictionary: {}
 
   packages/firekylin: {}
 
@@ -619,6 +632,8 @@ importers:
 
   packages/zola-apollo: {}
 
+  packages/zola-abridge: {}
+
   packages/zola-dose: {}
 
   packages/hugo-xmag: {}
@@ -720,6 +735,8 @@ importers:
 
   packages/bulletin: {}
 
+  packages/hexo-chan: {}
+
   packages/archie: {}
 
   packages/hexo-particlex: {}
@@ -741,6 +758,8 @@ importers:
   packages/onepress: {}
 
   packages/astropaper: {}
+
+  packages/astro-ataraxia: {}
 
   packages/meme: {}
 
