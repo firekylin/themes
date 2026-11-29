@@ -1,0 +1,16 @@
+{
+  "name": "bitacora",
+  "title": "Bitácora",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A teal-and-paper personal journal with narrow prose and a right author and recent-post sidebar.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/bitacora/",
+  "firekylin": { "type": "theme", "id": "bitacora" },
+  "engines": { "firekylin": ">=2.17.1" },
+  "configElements": [
+    {"type":"text","name":"headerSubtitle","label":"页眉副标题","help":"可选。显示在站点标题下方。"},
+    {"type":"textarea","name":"authorBio","label":"侧栏作者介绍","help":"可选。默认沿用站点描述。"}
+  ]
+}

@@ -1,0 +1,37 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['/tags','标签'], ['/search.html','搜索']]) {
+  if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
+}
+const valid = url => /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+const recent = await firekylin.widget('Widget_Contents_Post_Recent', { pageSize: 5 });
+const about = site.themeConfig?.authorBio || site.description();
+%>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>"><link rel="alternate" type="application/rss+xml" href="/rss.xml">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body><a class="skip" href="#main">跳转到正文</a>
+<div class="bitacora-shell">
+  <header class="journal-header">
+    <div class="journal-masthead"><div class="masthead-label">
+      <a class="site-title" href="/"><%= site.title() %></a>
+      <% if (site.themeConfig?.headerSubtitle) { %><span class="site-subtitle"><%= site.themeConfig.headerSubtitle %></span><% } %>
+    </div></div>
+    <nav aria-label="主导航"><ul>
+      <% for (const [url, label] of nav) { if (valid(url)) { %><li><a href="<%= url %>"><%= label %></a></li><% }} %>
+    </ul></nav>
+  </header>
+  <div class="journal-layout">
+    <main id="main" class="journal-main"><%~ block('content') %></main>
+    <aside class="journal-sidebar" aria-label="博客信息">
+      <% if (about) { %><section><h2>关于</h2><p class="bio"><%= about %></p></section><% } %>
+      <% if (recent.have()) { %><section><h2>近期文章</h2><ul>
+        <% while (recent.next()) { %><li><a href="<%= recent.permalink %>"><%= recent.title() %></a></li><% } %>
+      </ul></section><% } %>
+      <section><h2>订阅</h2><a href="/rss.xml">RSS 订阅</a></section>
+    </aside>
+  </div>
+  <footer class="journal-footer"><span><%= site.title() %></span><a href="https://wordpress.com/theme/bitacora/">Bitácora by Automattic</a></footer>
+</div></body></html>
