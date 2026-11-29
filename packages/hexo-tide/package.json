@@ -1,0 +1,34 @@
+{
+  "name": "hexo-tide",
+  "title": "Tide for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A navigation rail, compact top bar and roomy editorial reading column.",
+  "license": "MIT",
+  "author": "bianyukun1213; Firekylin contributors",
+  "homepage": "https://github.com/bianyukun1213/hexo-theme-tide",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-tide"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-tide"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "hugo-dahai-notes",
+  "title": "Dahai Notes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mobile-oriented notebook with a distinct native lead note and roomy editorial cards.",
+  "license": "MIT",
+  "author": "dahai; Firekylin contributors",
+  "homepage": "https://github.com/zdev0x/hugo-theme-note",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-dahai-notes"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-dahai-notes"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

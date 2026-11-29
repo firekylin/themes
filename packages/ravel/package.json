@@ -1,0 +1,17 @@
+{
+  "name": "ravel",
+  "title": "Ravel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark, uneven landscape of photos and expressive written notes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Justin Tadlock; Firekylin contributors",
+  "homepage": "https://github.com/justintadlock/ravel",
+  "firekylin": {
+    "type": "theme",
+    "id": "ravel"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

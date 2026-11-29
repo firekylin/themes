@@ -1,0 +1,34 @@
+{
+  "name": "eleventy-wisp-journal",
+  "title": "Wisp Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An uncluttered sans-serif journal with simple titles and native search shortcuts.",
+  "license": "MIT",
+  "author": "Adam DJ Brett; Firekylin contributors",
+  "homepage": "https://github.com/adamdjbrett/11ty-wisp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventy-wisp-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventy-wisp-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "webman-modern",
+  "title": "Modern by WebMan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark, teal-lined creative journal with a wide feature and bold photo excerpts.",
+  "license": "GPL-3.0-only",
+  "author": "WebMan Design; Firekylin contributors",
+  "homepage": "https://github.com/webmandesign/modern",
+  "firekylin": {
+    "type": "theme",
+    "id": "webman-modern"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

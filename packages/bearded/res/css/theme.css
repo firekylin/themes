@@ -1,0 +1,36 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.bearded-header,.bearded-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.bearded-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.bearded-header nav a{text-decoration:none}
+.bearded-header nav a:hover{text-decoration:underline}
+.bearded-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.bearded-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.bearded-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.bearded-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.bearded-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.bearded-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.bearded-tile a:hover h2{text-decoration:underline}
+.bearded-article,.bearded-comments{width:min(730px,100%);margin:2rem auto}
+.bearded-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.bearded-heading p{font-size:.88rem;color:var(--quiet)}
+.bearded-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.bearded-comments:empty{display:none}
+.pagination,.bearded-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.bearded-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.bearded-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bearded-header,.bearded-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.bearded-grid{grid-template-columns:1fr}}
+:root{--paper:#f4f8f7;--ink:#202c2b;--quiet:#465450;--accent:#006357;--line:#ceddda;--wide:min(1220px,calc(100% - 1.7rem));font:1rem/1.6 system-ui,sans-serif}
+.bearded-header{align-items:center;border-bottom:1px solid var(--line);margin:0 auto .9rem;padding:1.05rem 0}.site-title{text-transform:none;font-size:1.55rem;letter-spacing:-.05em;font-weight:830}.bearded-banner{min-height:clamp(15rem,37vw,28rem);position:relative;isolation:isolate;background:#078c76;color:#fff;overflow:hidden;padding:clamp(1.3rem,7vw,5rem);margin:0}.bearded-banner h1{font-size:clamp(2.1rem,6vw,5.2rem);font-weight:830;line-height:1.1;max-width:13ch;letter-spacing:-.062em;margin:0 0 .5em;text-shadow:0 2px 6px #075650}.bearded-banner a{background:#173634;color:#fff;text-decoration:none;padding:.45rem .9rem;display:inline-block;border-radius:.2rem}.orbit{position:absolute;width:min(30vw,18rem);min-width:9rem;aspect-ratio:1;right:3%;bottom:2%;z-index:-1;border-radius:50%;background:#10616a;box-shadow:-14px -9px 0 #209e82;filter:drop-shadow(0 15px 0 #086c66)}.orbit::before{content:"";display:block;position:absolute;width:70%;height:9%;top:40%;left:13%;background:#d5efe7;border-radius:70%;transform:rotate(-32deg)}.bearded-links{display:flex;justify-content:space-around;flex-wrap:wrap;background:#243735;color:#f6fff8;padding:.7rem;gap:.5rem;margin:0 0 1.2rem}.bearded-links a{color:inherit;padding:.3rem .65rem}.bearded-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}.bearded-tile{background:#fff;border-bottom:2px solid #84b8ad}.bearded-tile img{aspect-ratio:1.65}.bearded-tile .entry-card{padding:.6rem .6rem .85rem}.bearded-tile h2{padding:0;font-size:clamp(1.1rem,2.35vw,1.54rem)}.entry-card time{font-size:.73rem;color:var(--quiet)}
+@media(max-width:705px){.bearded-header{align-items:flex-start}.bearded-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:345px){.bearded-grid{grid-template-columns:1fr}}

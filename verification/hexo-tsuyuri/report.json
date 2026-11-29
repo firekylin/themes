@@ -1,0 +1,122 @@
+{
+  "theme": "Tsuyuri",
+  "core": "2.19.3",
+  "coreRevision": "53e2c8bc68f5ebdcad8eaa87f707e1436ef0d3d0",
+  "browser": "131.0.6778.0",
+  "checks": [
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/?page=2",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/post/note-1.html",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/page/about.html",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/attachment/image-file.html",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/archives",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/categories",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/tags",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/cate/notes",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/tag/life",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/search.html?keyword=quiet",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/?page=2",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/post/note-1.html",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/page/about.html",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/attachment/image-file.html",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/archives",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/categories",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/tags",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/cate/notes",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/tag/life",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "route": "/search.html?keyword=quiet",
+      "width": 390,
+      "status": 200
+    }
+  ],
+  "limits": [
+    "Local SQLite with network requests blocked.",
+    "Remote comment login/submission and live upstream pixel parity not tested."
+  ]
+}

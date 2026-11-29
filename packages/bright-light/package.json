@@ -1,0 +1,17 @@
+{
+  "name": "bright-light",
+  "title": "Bright Light",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A denim and lime plain-text journal with quiet summaries and a scrolling browse rail.",
+  "license": "GPL-2.0-or-later",
+  "author": "Sudar; Firekylin contributors",
+  "homepage": "https://github.com/sudar/bright-light",
+  "firekylin": {
+    "type": "theme",
+    "id": "bright-light"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

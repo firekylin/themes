@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.caramel-header,.caramel-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.caramel-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.caramel-header nav a{text-decoration:none}
+.caramel-header nav a:hover{text-decoration:underline}
+.caramel-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.caramel-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.caramel-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.caramel-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.caramel-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.caramel-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.caramel-tile a:hover h2{text-decoration:underline}
+.caramel-article,.caramel-comments{width:min(730px,100%);margin:2rem auto}
+.caramel-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.caramel-heading p{font-size:.88rem;color:var(--quiet)}
+.caramel-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.caramel-comments:empty{display:none}
+.pagination,.caramel-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.caramel-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.caramel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.caramel-header,.caramel-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.caramel-grid{grid-template-columns:1fr}}
+:root{--paper:#f3ead3;--ink:#423631;--quiet:#5c483e;--accent:#a6304f;--line:#dbcdb6;--wide:min(1280px,calc(100% - 1.6rem));font:1.055rem/1.64 Georgia,serif}
+.caramel-frame{display:grid;grid-template-columns:minmax(128px,18fr) minmax(0,82fr);gap:clamp(.8rem,3vw,2rem);width:var(--wide);margin:auto;align-items:start}.caramel-header{width:100%;margin:0;flex-direction:column;align-items:flex-start;padding:2.25rem .5rem 1.15rem 0;gap:.85rem;color:#992748}.site-title{font-size:1.43rem;text-transform:none;letter-spacing:.045em}.caramel-header ul{flex-direction:column;font:650 .84rem system-ui,sans-serif;gap:.4rem}.caramel-main{width:100%;min-width:0;padding-top:1rem}.caramel-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;margin:0 0 1.2rem}.caramel-features a{display:flex;flex-direction:column;gap:.32rem;text-decoration:none;color:#8a2c46}.caramel-features img{aspect-ratio:2.15;display:block;object-fit:cover;width:100%}.caramel-features span{font-size:.8rem;font-style:italic;line-height:1.2}.caramel-features a:only-child{grid-column:1/-1}.caramel-grid{display:block;border-top:1px solid var(--line);padding:.5rem 0 0}.caramel-tile{border-bottom:1px solid var(--line);padding:.6rem 0 .85rem;margin:0 0 .55rem}.caramel-tile a,.caramel-tile:not(.has-cover) a{display:flex;flex-direction:row;align-items:flex-start;background:none;text-align:left;padding:0;min-height:0;gap:.95rem}.caramel-tile img{width:25%;flex:0 0 25%;aspect-ratio:1.55}.caramel-tile h2{font-size:clamp(1.2rem,2.7vw,1.85rem);font-weight:610;color:#992748;padding:0}.entry-card time{font-size:.77rem;color:var(--quiet);font-family:system-ui,sans-serif}.entry-dek{margin:.3rem 0;color:var(--quiet)}.caramel-heading h1{color:#8f2d49;font-size:clamp(2rem,5vw,3.5rem)}
+@media(max-width:690px){.caramel-frame{grid-template-columns:1fr}.caramel-header{padding:1.1rem 0 0;gap:.55rem}.caramel-header ul{flex-direction:row;flex-wrap:wrap}.caramel-main{padding:0}}
