@@ -1,0 +1,39 @@
+@font-face{font-family:Alegreya;src:url(../fonts/alegreya_regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(../fonts/alegreya-sans_regular.ttf) format("truetype");font-display:swap}
+:root{--paper:#f2f0ea;--ink:#023e47;--brown:#7a5e2f;--teal:#097889;--line:#c9c3b1;background:var(--paper);color:var(--ink);font:1.2rem/1.55 Alegreya,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+img,video,audio{max-width:100%;height:auto}
+a{color:var(--brown);text-underline-offset:.12em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+.bitacora-shell{width:min(948px,calc(100% - 2.2rem));margin:auto}
+.journal-header{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:2.2rem 0 4rem}
+.site-title{font-size:clamp(2.4rem,5.9vw,4.5rem);line-height:1.1;color:var(--ink);text-decoration:none;letter-spacing:-.025em}
+.journal-header ul{display:flex;flex-wrap:wrap;gap:.3rem 1rem;list-style:none;margin:0;padding:0;font:1rem/1.5 "Alegreya Sans",sans-serif}
+.journal-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:clamp(1.75rem,8vw,6rem);min-height:65vh}
+.journal-sidebar{font-size:1.04rem}
+.journal-sidebar h2{font:1rem/1.4 "Alegreya Sans",sans-serif;letter-spacing:.15em;text-transform:uppercase;margin:0 0 .7rem}
+.journal-sidebar section{margin:0 0 2.6rem}
+.journal-sidebar ul{padding:0;margin:0;list-style:none}
+.journal-sidebar li{margin-bottom:.36rem}
+.bio{white-space:pre-line}
+.journal-entry{margin-bottom:3.75rem}
+.journal-entry h2,.journal-story-head h1{margin:.2rem 0 1rem;font-size:clamp(1.9rem,4vw,3.5rem);font-weight:400;line-height:1.04}
+.journal-entry h2 a{color:var(--ink);text-decoration:none}
+.journal-entry h2 a:hover{text-decoration:underline}
+time{font:1rem/1.4 "Alegreya Sans",sans-serif;color:var(--brown)}
+.entry-cover,.story-cover{display:block;margin:0 0 1.3rem}
+.entry-cover img,.story-cover{width:100%;aspect-ratio:4/3;object-fit:cover}
+.read-more{white-space:normal}
+.journal-terms{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font:1rem/1.5 "Alegreya Sans",sans-serif}
+.journal-terms a,.journal-sidebar a{color:var(--teal)}
+.prose{margin-bottom:1.5rem}
+.prose pre{overflow:auto;padding:1rem;background:#e4e1d7}
+.prose table{display:block;overflow:auto}
+.pagination{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:1.5rem 0}
+.journal-comments:empty{display:none}
+.journal-comments,.journal-footer{border-top:1px solid var(--line);padding-top:1rem}
+.journal-footer{margin:2rem 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem;font:1rem/1.5 "Alegreya Sans",sans-serif}
+@media(max-width:730px){.journal-header{align-items:start;flex-direction:column;padding:1.5rem 0 2.2rem}.journal-layout{grid-template-columns:1fr}.journal-sidebar{border-top:1px solid var(--line);padding-top:1.25rem}}
