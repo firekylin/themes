@@ -1,0 +1,45 @@
+{
+  "name": "hexo-love-timeline",
+  "title": "Love Timeline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Soft rose writing theme with an optional date milestone and a native timeline journal.",
+  "license": "MIT",
+  "author": "jiehua1995; Firekylin contributors",
+  "homepage": "https://github.com/jiehua1995/hexo-theme-love",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-love-timeline"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-love-timeline"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    },
+    {
+      "type": "text",
+      "name": "milestoneTitle",
+      "label": "时间线标题"
+    },
+    {
+      "type": "text",
+      "name": "milestoneDate",
+      "label": "起始日期（YYYY-MM-DD，可选）",
+      "help": "起始日期以 UTC 午夜为日界线。"
+    }
+  ]
+}
