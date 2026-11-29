@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.suffusion-header,.suffusion-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.suffusion-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.suffusion-header nav a{text-decoration:none}
+.suffusion-header nav a:hover{text-decoration:underline}
+.suffusion-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.suffusion-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.suffusion-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.suffusion-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.suffusion-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.suffusion-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.suffusion-tile a:hover h2{text-decoration:underline}
+.suffusion-article,.suffusion-comments{width:min(730px,100%);margin:2rem auto}
+.suffusion-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.suffusion-heading p{font-size:.88rem;color:var(--quiet)}
+.suffusion-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.suffusion-comments:empty{display:none}
+.pagination,.suffusion-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.suffusion-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.suffusion-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.suffusion-header,.suffusion-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.suffusion-grid{grid-template-columns:1fr}}
+:root{--paper:#f7f7f7;--ink:#303235;--quiet:#5c6266;--accent:#425255;--line:#d3d5d5;--wide:min(1210px,calc(100% - 1.5rem));font:1rem/1.58 system-ui,sans-serif}
+.suffusion-header{background:linear-gradient(#f4f4f4,#e8e9e9);border:1px solid var(--line);padding:1.2rem .95rem;margin-bottom:.6rem;align-items:center}.site-title{font-size:1.58rem;letter-spacing:0;text-transform:none;font-weight:640}.suffusion-frame{margin:auto;display:grid;grid-template-columns:minmax(0,3.65fr) minmax(180px,1fr);gap:.7rem;width:var(--wide)}.suffusion-main{width:100%;min-width:0;background:white;border:1px solid var(--line);padding:.6rem}.suffusion-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:.56rem}.suffusion-tile{border:1px solid #dedfe0;background:#f9f9f9;padding:.3rem}.suffusion-tile:nth-child(1 of .has-cover){grid-column:span 2;grid-row:span 2}.suffusion-tile img{aspect-ratio:1.17}.suffusion-tile:nth-child(1 of .has-cover) img{aspect-ratio:1.12}.suffusion-tile h2{padding:0;font-size:clamp(1.02rem,2vw,1.45rem);font-weight:650}.suffusion-tile .entry-card{padding:.35rem}.entry-card time{font-size:.73rem;color:#555b5d}.suffusion-rail section{border:1px solid var(--line);background:#fff;margin:0 0 .7rem;padding:.7rem}.suffusion-rail h2{font-size:1rem;margin:0 0 .5rem;background:#eef0f0;padding:.32rem}.suffusion-rail label{display:block;font-size:.83rem}.suffusion-rail input{width:100%;font:inherit;padding:.26rem;border:1px solid #969fa1}.suffusion-rail button{background:#505a5c;color:white;border:0;padding:.3rem .58rem;margin:.4rem 0 0;font:inherit}
+@media(max-width:710px){.suffusion-frame{grid-template-columns:1fr}.suffusion-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.suffusion-tile:nth-child(1 of .has-cover){grid-column:span 2;grid-row:auto}.suffusion-rail{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}.suffusion-header{align-items:flex-start}}

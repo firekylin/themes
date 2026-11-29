@@ -1,0 +1,34 @@
+{
+  "name": "pelican-burrito",
+  "title": "Burrito",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Classic text blog with a larger lead article, separated story summaries and compact dates.",
+  "license": "BSD-3-Clause",
+  "author": "Jon Chen; Firekylin contributors",
+  "homepage": "https://github.com/fly/burrito",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pelican-burrito"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pelican-burrito"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

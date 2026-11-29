@@ -1,0 +1,5 @@
+# Upstream and notices
+
+- [Acard](https://github.com/sungwx/hexo-theme-acard/tree/3164f012462e94d936b249745a4ac20939a7b5f1) (3164f012462e94d936b249745a4ac20939a7b5f1), MIT. The original copyright and permissions are reproduced in LICENSE.
+- Firekylin markup and CSS adapt the pinned upstream layout and colors. Original third-party libraries, fonts, icons and demo images are not copied.
+- No photographs, demo data, logos, icon fonts, or upstream script dependencies distributed. New screenshots use locally generated fixture content. Firekylin adaptation uses MIT.
