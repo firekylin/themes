@@ -77,7 +77,7 @@ m.build_theme(d, r, m.theme_files(d))
   }
   for (const [i, [title,slug]] of rows.entries()) {
     add(title, slug, {date:'2026-10-' + (28-i) + ' 12:00:00',
-      content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
+      content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><p id="long-prose">' + 'prose_token_'.repeat(80) + '</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
   }
   add('About the notebook','about',{type:1});
   add('Hidden Fixture','private',{public:0});
@@ -106,7 +106,7 @@ m.build_theme(d, r, m.theme_files(d))
       const response = await fetch(origin+route);
       assert.equal(response.status,200,route);
       const html = await response.text();
-      assert.match(html,/<main id="main">/);
+      assert.match(html,/<main\b[^>]*\bid="main"[^>]*>/);
       assert.doesNotMatch(html,/Hidden Fixture|Unpublished Fixture|undefined/,route);
     }
     console.log('11 installed SQLite HTTP routes passed (browser not run)');
@@ -148,6 +148,19 @@ m.build_theme(d, r, m.theme_files(d))
     assert.equal(await page.locator('.attachment-media a[download]').innerText(),'Illustration');
     assert(await page.locator('.attachment-media img').evaluate(img => img.complete && img.naturalWidth > 0));
   }
+  await page.setViewportSize({width:320,height:844});
+  await page.goto(origin+'/post/hello.html');
+  const wrapping = await page.evaluate(() => {
+    const prose = document.querySelector('#long-prose');
+    const pre = document.querySelector('.post-content pre');
+    return {
+      property: getComputedStyle(prose).overflowWrap,
+      pageFits: document.documentElement.scrollWidth <= innerWidth + 1,
+      proseFits: prose.scrollWidth <= prose.clientWidth + 1,
+      codeScrolls: pre.scrollWidth > pre.clientWidth,
+    };
+  });
+  assert.deepEqual(wrapping,{property:'anywhere',pageFits:true,proseFits:true,codeScrolls:true});
   await page.goto(origin);
   await page.locator('#theme-toggle').click();
   assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');

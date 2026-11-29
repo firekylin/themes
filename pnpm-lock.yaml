@@ -7,6 +7,7 @@ settings:
 importers:
 
   packages/hugo-blog-awesome: {}
+  packages/hugo-flex: {}
   packages/lightbi-hugo: {}
   packages/zzo: {}
 
@@ -50,6 +51,8 @@ importers:
 
   packages/decent: {}
 
+  packages/hexo-frame: {}
+
   packages/affinity: {}
 
   packages/lanyon: {}
@@ -86,6 +89,8 @@ importers:
   packages/hugo-rocinante: {}
 
   packages/hugo-researcher: {}
+
+  packages/hugo-explore: {}
 
   packages/harbor: {}
 
@@ -147,6 +152,8 @@ importers:
 
   packages/hugo-theme-chunky-poster: {}
 
+  packages/hugo-theme-nightfall: {}
+
   packages/hugo-theme-simple-blog: {}
 
   packages/zola-arabesque: {}
@@ -172,6 +179,8 @@ importers:
   packages/solo: {}
 
   packages/akina: {}
+
+  packages/hexo-vexo: {}
 
   packages/adams: {}
 
@@ -207,6 +216,8 @@ importers:
 
   packages/zola-tanuki: {}
 
+  packages/hexo-hiker: {}
+
   packages/aria: {}
 
   packages/rowling: {}
@@ -217,7 +228,11 @@ importers:
 
   packages/zola-zola-theme-hikari: {}
 
+  packages/hexo-nlvi: {}
+
   packages/aurora: {}
+
+  packages/hexo-typography: {}
 
   packages/altofocus: {}
 
@@ -253,6 +268,8 @@ importers:
 
   packages/bootstrap-bp-hugo-theme: {}
 
+  packages/hexo-hipaper: {}
+
   packages/cactus: {}
 
   packages/roon: {}
@@ -284,6 +301,8 @@ importers:
   packages/diaspora: {}
 
   packages/bibliophile: {}
+
+  packages/hexo-pln: {}
 
   packages/bilberry: {}
 
@@ -345,9 +364,13 @@ importers:
 
   packages/hugo-bootstrap: {}
 
+  packages/hugo-noir: {}
+
   packages/paperback: {}
 
   packages/lingonberry: {}
+
+  packages/didone: {}
 
   packages/edition: {}
 
@@ -489,6 +512,8 @@ importers:
 
   packages/hugoplate: {}
 
+  packages/geologist: {}
+
   packages/landscape: {}
 
   packages/hugo-spectre-pixel-theme: {}
@@ -539,6 +564,8 @@ importers:
 
   packages/zola-serene: {}
 
+  packages/zola-helloblog: {}
+
   packages/basicwebtheme: {}
 
   packages/paperesque: {}
@@ -559,6 +586,8 @@ importers:
 
   packages/manis-hugo-theme: {}
 
+  packages/astro-erudite: {}
+
   packages/astrofy: {}
 
   packages/karuna: {}
@@ -570,6 +599,8 @@ importers:
   packages/blonde: {}
 
   packages/nexmoe: {}
+
+  packages/astro-chiri: {}
 
   packages/astro-nano: {}
 
@@ -699,6 +730,8 @@ importers:
 
   packages/brave: {}
 
+  packages/livro: {}
+
   packages/wilson: {}
 
   packages/hugotheme-vibrantshadows: {}
@@ -726,9 +759,9 @@ importers:
 
   packages/twentytwentyone: {}
 
-  packages/jekyll-yat: {}
-
   packages/jekyll-now: {}
+
+  packages/jekyll-yat: {}
 
   packages/contrast: {}
 
@@ -776,6 +809,8 @@ importers:
 
   packages/noteworthy: {}
 
+  packages/not-much: {}
+
   packages/fuwari: {}
 
   packages/minimal-mistakes: {}
@@ -816,11 +851,15 @@ importers:
 
   packages/tale: {}
 
+  packages/temple: {}
+
   packages/text: {}
 
   packages/hexo-aircloud: {}
 
   packages/light: {}
+
+  packages/lowkey: {}
 
   packages/aafu: {}
 

@@ -24,4 +24,4 @@ main { padding-block:2rem; }
 a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
 /* Keep the standalone Eta wrappers bounded at every viewport. */
 .wrapper { width:100%; box-sizing:border-box; min-width:0; max-width:min(100%,920px); }
-.post,.post-content { min-width:0; max-width:100%; overflow-wrap:anywhere; }
+.post,.post .post-content { min-width:0; max-width:100%; overflow-wrap:anywhere; }

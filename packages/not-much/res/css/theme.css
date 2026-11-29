@@ -1,0 +1,25 @@
+:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+.skip { position: absolute; top: -99rem; }
+.skip:focus { top: .5rem; z-index: 9; }
+.prose { min-width: 0; }
+.prose :is(img,picture,video,audio,iframe,svg), .attachment-media { max-width: 100%; }
+.prose :is(img,video,svg) { height: auto; }
+.prose :is(pre,table) { display: block; max-width: 100%; overflow: auto; }
+.prose :is(p,a), h1,h2,h3,h4, .native-nav li { overflow-wrap: anywhere; }
+.pagination,.entry-tags { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pagination { margin-block: 2rem; }
+.entry-tags { padding: 0; list-style: none; }
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-end: 2rem; }
+.search input { max-width: 100%; }
+body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;margin:0;list-style:none;} .native-nav a{color:inherit;}.palette-toggle{padding:.28rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;cursor:pointer;}.author-image{border-radius:50%;object-fit:cover;}.site-foot{margin:3rem auto 0;padding-block:1rem 2rem;border-top:1px solid var(--fk-rule,#ddd);}
+:root{--fk-rule:#949ca7;} .dark{--fk-rule:#4a524b;}
+.nm-shell{width:min(100% - 2.2rem, 720px);margin-inline:auto;}
+.nm-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:3.8rem;}
+.nm-top a{font-family:system-ui,sans-serif;font-size:.9rem;}
+.nm-hero{margin-block:1.65rem 2.1rem;}.nm-hero h1{text-transform:uppercase;line-height:1.12;font-size:clamp(1.65rem,6vw,3.35rem);letter-spacing:.015em;margin:0;}
+.nm-hero .lead{font-size:1.15rem;}
+.nm-posts{display:grid;gap:.75rem;}.nm-post{padding-block:.2rem .55rem;border-bottom:1px solid var(--fk-rule);}
+.nm-post time{font: .73rem system-ui,sans-serif;}.nm-post h2{margin:.3rem 0;font-size:1.2rem;}
+.nm-post .entry-summary{margin:.18rem 0 0;}.nm-detail h1{text-transform:uppercase;}
+:root:not(.dark) .nm-shell a{--primary-variant:#a51d3f;--primary:#74152c;}
+@media(max-width:560px){.nm-top{padding-top:1.2rem;}.nm-top nav{max-width:83%;}}

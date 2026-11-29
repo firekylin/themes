@@ -1,0 +1,30 @@
+:root{--paper:#28262c;--ink:#f5f0e5;--surface:#45424a;--muted:#d8d0c4;--reading:min(600px,calc(100% - 2rem));background:var(--paper);color:var(--ink);color-scheme:dark;font:1rem/1.6 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.13em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--surface);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.geo-header,.geo-footer{display:flex;justify-content:space-between;gap:1.25rem;align-items:center;padding:1.5rem max(1rem,4vw);font-size:.95rem}
+.geo-brand{display:flex;gap:1em;align-items:baseline}
+.site-title{text-decoration:none;text-transform:uppercase;letter-spacing:.04em;font-weight:650;white-space:normal}
+.geo-brand span{font-size:.9em;color:var(--muted)}
+.geo-header ul{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem .95rem;padding:0;margin:0}
+.geo-header nav a{text-decoration:none}
+.geo-header a:hover{text-decoration:underline}
+.geo-main{width:var(--reading);min-height:75vh;margin:auto;padding:clamp(3rem,10vw,10rem) 0 3rem}
+.geo-main h1,.geo-entry h2{font-weight:650;line-height:1.15;letter-spacing:-.02em;font-size:clamp(2rem,4vw,3.4rem);margin:0 0 1rem}
+.geo-main h1{margin-bottom:1.35rem}
+.geo-entry{margin-bottom:clamp(3.5rem,8vw,7.5rem)}
+.geo-entry .entry-cover,.geo-cover{display:block;margin:1.5rem 0}
+.geo-entry .entry-cover img,.geo-cover{display:block;width:100%;aspect-ratio:8/5;object-fit:cover;background:var(--ink)}
+.geo-entry .read-more{margin-left:.25em}
+.geo-meta,.geo-story-title p{color:var(--muted);font-size:.86rem}
+.prose{font:1.11rem/1.65 system-ui,sans-serif}
+.prose pre{overflow:auto;padding:1rem;background:var(--surface)}
+.prose table{display:block;overflow:auto}
+.pagination{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:1.5rem}
+.geo-comments:empty{display:none}
+.geo-comments,.geo-footer{border-top:1px solid var(--surface);padding-top:1rem}
+@media(max-width:650px){.geo-header,.geo-footer,.geo-brand{align-items:start;flex-direction:column;gap:.35rem}}

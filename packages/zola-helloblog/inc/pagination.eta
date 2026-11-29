@@ -1,0 +1,12 @@
+<% const {archive} = firekylin; const p = archive.pagination; %>
+<% if (p && p.totalPages > 1) { %>
+<nav class="btn-area" aria-label="分页">
+  <div class="pager-nav">
+  <% if (p.currentPage > 1) { %><a class="page-side" rel="prev" href="<%= archive.pageUrl(p.currentPage - 1) %>">上一页</a><% } else { %><span class="page-side page-disabled" aria-disabled="true">上一页</span><% } %>
+  <% const first = Math.max(1, Math.min(p.currentPage - 2, p.totalPages - 4)); for (let n = first; n <= Math.min(first+4, p.totalPages); n++) { %>
+    <a class="page-num<%= n === p.currentPage ? ' page-on' : '' %>" href="<%= archive.pageUrl(n) %>"<% if (n === p.currentPage) { %> aria-current="page"<% } %>><%= n %></a>
+  <% } %>
+  <% if (p.currentPage < p.totalPages) { %><a class="page-side" rel="next" href="<%= archive.pageUrl(p.currentPage + 1) %>">下一页</a><% } else { %><span class="page-side page-disabled" aria-disabled="true">下一页</span><% } %>
+  </div>
+</nav>
+<% } %>

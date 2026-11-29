@@ -1,0 +1,36 @@
+{
+  "name": "zola-helloblog",
+  "title": "Helloblog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Helloblog Sakura glass palette, greeting, publishing heatmap and rounded cards.",
+  "license": "MIT",
+  "author": "Cnkrru; Firekylin contributors",
+  "homepage": "https://github.com/Cnkrru/zola-theme-helloblog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-helloblog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-helloblog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

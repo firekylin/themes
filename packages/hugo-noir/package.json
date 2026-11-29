@@ -1,0 +1,44 @@
+{
+  "name": "hugo-noir",
+  "title": "Hugo Noir",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal blog cards with a prominent profile and a high-contrast dark palette.",
+  "license": "MIT",
+  "author": "Pranam Shetty; Firekylin contributors",
+  "homepage": "https://github.com/prxshetty/hugo-noir",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-noir"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-noir"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    },
+    {
+      "type": "text",
+      "name": "avatar",
+      "label": "头像 URL"
+    }
+  ]
+}

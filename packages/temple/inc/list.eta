@@ -1,0 +1,7 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){count++; %>
+<article class="tp-entry"><h2 class="post-list"><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2><div class="footnote">
+  <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+  <% const terms=[...(archive.row?.tag||[]).map(t=>['tag',t]),...(archive.row?.cate||[]).map(t=>['cate',t])]; for(const [kind,term] of terms){ %>
+    · <a href="/<%= kind %>/<%= encodeURIComponent(term.pathname) %>"><%= term.name %></a>
+  <% } %></div></article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>
