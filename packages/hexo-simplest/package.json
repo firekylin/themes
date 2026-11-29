@@ -1,0 +1,34 @@
+{
+  "name": "hexo-simplest",
+  "title": "Simplest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Swig-era reading journal with amber date tabs, coral markers and ruled entries.",
+  "license": "MIT",
+  "author": "dnxbf321; Firekylin contributors",
+  "homepage": "https://github.com/dnxbf321/hexo-theme-simplest",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-simplest"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-simplest"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

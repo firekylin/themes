@@ -1,0 +1,19 @@
+<%
+const {site,archive,cats}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let cover;
+const titles=[];
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!cover&&!locked&&valid(img))cover=img;
+ if(titles.length<3&&!locked)titles.push({title:archive.title(),url:archive.permalink,date:archive.date('YYYY-MM-DD')});
+}
+%>
+<section class="textbook-learn">
+ <% if(cover){ %><img src="<%= cover %>" alt=""><% } %><div><h1><%= site.title() %></h1><p><%= site.description() %></p>
+ <% if(cats?.have()){ %><nav aria-label="学习主题"><ul><% while(cats.next()){ %><li><a href="<%= cats.permalink %>"><%= cats.title() %></a></li><% } %></ul></nav><% } %></div>
+</section>
+<% if(titles.length){ %><section class="textbook-lecture" aria-label="阅读"><% for(const title of titles){ %>
+ <article><time><%= title.date %></time><h2><a href="<%= title.url %>"><%= title.title %></a></h2></article>
+<% } %></section><% } %>

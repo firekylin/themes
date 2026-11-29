@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="vlm-hero"><p class="vlm-section">图纸 / 索引</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="vlm-sheet"><div class="vlm-rail" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div><section class="vlm-flow"><%~ include('./inc/list',{archive}) %></section></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

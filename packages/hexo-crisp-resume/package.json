@@ -1,0 +1,49 @@
+{
+  "name": "hexo-crisp-resume",
+  "title": "Crisp Resume & Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact author profile and editable résumé sections alongside a complete native journal.",
+  "license": "MIT",
+  "author": "crispgm; Firekylin contributors",
+  "homepage": "https://github.com/crispgm/resume",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-crisp-resume"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-crisp-resume"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    },
+    {
+      "type": "textarea",
+      "name": "profileAbout",
+      "label": "个人简介"
+    },
+    {
+      "type": "textarea",
+      "name": "profileExperience",
+      "label": "经历"
+    },
+    {
+      "type": "textarea",
+      "name": "profileProjects",
+      "label": "项目"
+    }
+  ]
+}

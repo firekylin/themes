@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const cfg = site.themeConfig || {};
+const date = /^(?:19\d{2}|20\d{2})-\d{2}-\d{2}$/.test(cfg.milestoneDate || '') ? new Date(cfg.milestoneDate + 'T00:00:00Z') : null;
+const isValid = date && Number.isFinite(+date) && date.toISOString().slice(0,10) === cfg.milestoneDate && +date <= Date.now();
+ %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+<section class="fk-love-milestone">
+  <h1><%= cfg.milestoneTitle || '那些值得记住的日子' %></h1>
+  <% if (isValid) { %><p><time datetime="<%= cfg.milestoneDate %>"><%= cfg.milestoneDate %></time> 至今 <strong class="fk-love-days"><%= Math.floor((Date.now() - +date) / 86400000) %> 天</strong></p><% } %>
+</section>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>

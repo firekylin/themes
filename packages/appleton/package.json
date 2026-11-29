@@ -1,0 +1,24 @@
+{
+  "name": "appleton",
+  "title": "Appleton",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A light photo journal with an independent, panoramic feature.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/appleton/",
+  "firekylin": {
+    "type": "theme",
+    "id": "appleton"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "首页艺术标题"
+    }
+  ]
+}
