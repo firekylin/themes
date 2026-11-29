@@ -1,0 +1,2 @@
+<% const {site}=firekylin; %>
+<section class="surrealist-dream"><h1><%= site.title() %></h1><p><%= site.description() %></p><a href="#surrealist-notes">阅读笔记</a></section>

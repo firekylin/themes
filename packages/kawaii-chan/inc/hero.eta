@@ -1,0 +1,6 @@
+<% const {site}=firekylin; %>
+<section class="kawaii-chan-intro">
+ <div class="kawaii-chan-awning"><span aria-hidden="true">✦</span><h1><%= site.title() %></h1></div>
+ <p><%= site.themeConfig?.intro || site.description() || site.title() %></p>
+ <a href="#kawaii-chan-journal">阅读日志 ↓</a>
+</section>

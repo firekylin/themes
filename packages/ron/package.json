@@ -1,0 +1,24 @@
+{
+  "name": "ron",
+  "title": "Ron",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A charcoal design-reader with offset native art and text.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/ron/",
+  "firekylin": {
+    "type": "theme",
+    "id": "ron"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "首页标题"
+    }
+  ]
+}
