@@ -1067,6 +1067,20 @@
     },
     {
       "type": "theme",
+      "name": "dario",
+      "id": "dario",
+      "version": "0.1.0",
+      "title": "Dario",
+      "description": "A calm serif journal with a warm-paper reading column and unadorned post links.",
+      "download": "https://github.com/firekylin/themes/releases/download/dario-v0.1.0/dario-0.1.0.zip",
+      "integrity": "sha512-S1z8lhwjgmuHCC127Q9miEh0PeccPRtaVFLnDGgOsw5bDnREOOl1vbvUmZBvT9Z0KE73gcaC40OYahoxEw9g+Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/dario/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "dark-academia",
       "id": "dark-academia",
       "version": "0.1.0",
@@ -1985,6 +1999,34 @@
     },
     {
       "type": "theme",
+      "name": "hexo-icalm",
+      "id": "hexo-icalm",
+      "version": "0.1.0",
+      "title": "Icalm",
+      "description": "Monochrome writing theme with a fixed graphical profile sidebar and serif prose.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-icalm-v0.1.0/hexo-icalm-0.1.0.zip",
+      "integrity": "sha512-Mv/GdAJYIxWR7ZFrOGxV+wS3iawx9y8oAnTmdx2Kel3xN5pfJRZSDCqaM4Y3U6kmwN7ElfGNpG+HpMSmMlMSBQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-icalm/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-inside",
+      "id": "hexo-inside",
+      "version": "0.1.0",
+      "title": "Inside",
+      "description": "Flat journal with dashboard sidebar, restrained gray cards and an adaptive slate palette.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-inside-v0.1.0/hexo-inside-0.1.0.zip",
+      "integrity": "sha512-GX5Az03umpYDOx1L0mmYTbuGhzycvqlS5p14P4Qh5cM32ZCyulmapm0eWd1+uN7GJLgwjF5KRbhrxCAzsVYTBQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-inside/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-laughing",
       "id": "hexo-laughing",
       "version": "0.1.0",
@@ -2147,6 +2189,48 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-vexo-v0.1.0/hexo-vexo-0.1.0.zip",
       "integrity": "sha512-DzVryQeedemMb7VGrooFs0E2VwnXf9KlX8BaPwclI7uhv6C1KrOSsQ6gLQjmk++REz4bDnZkG6FCy9io2thuRw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-vexo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-vsc4t",
+      "id": "hexo-vsc4t",
+      "version": "0.1.0",
+      "title": "VSC4T",
+      "description": "Dark editor workbench with a file-explorer navigation rail and terminal-like article previews.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-vsc4t-v0.1.0/hexo-vsc4t-0.1.0.zip",
+      "integrity": "sha512-XfeYqodRcW2APXdMhDqlq83vNqckiqI2lDjRRfxDb8J+QM8ySvQwbO5ivnBPSSby3I2+dOHsiDCqQ6nFUEZJBw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-vsc4t/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-warmpaper",
+      "id": "hexo-warmpaper",
+      "version": "0.1.0",
+      "title": "WarmPaper",
+      "description": "Terracotta ink, warm grid paper and an inviting reading column.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-warmpaper-v0.1.0/hexo-warmpaper-0.1.0.zip",
+      "integrity": "sha512-TtHGmsUrmNUS5fbSotqMeRAn57bzhkPCwmZvtb4dqEnkjblR4xmLcCIhrPpRgGP5Uhyrj9F94qDL0BDIwInB5w==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-warmpaper/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-yet-the-books",
+      "id": "hexo-yet-the-books",
+      "version": "0.1.0",
+      "title": "Yet The Books",
+      "description": "A bookshelf index where real categories are books and entries become chapter lists.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-yet-the-books-v0.1.0/hexo-yet-the-books-0.1.0.zip",
+      "integrity": "sha512-CWKxyyjtgiUntyVqcysbG9nxpYCNTjg76Olpx30vvUPbsrCmLNTrpc8WXBmINj2FzSOS+t8aAG0rZht2QQcwfQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-yet-the-books/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
