@@ -1,0 +1,36 @@
+{
+  "name": "jekyll-dinky",
+  "title": "Dinky",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dinky’s charcoal project sidebar, crimson navigation buttons, warm white and serif headings.",
+  "license": "CC0-1.0",
+  "author": "GitHub Pages Themes contributors; Firekylin contributors",
+  "homepage": "https://github.com/pages-themes/dinky",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-dinky"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-dinky"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "侧栏介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}
