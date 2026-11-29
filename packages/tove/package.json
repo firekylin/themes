@@ -1,0 +1,17 @@
+{
+  "name": "tove",
+  "title": "Tove",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pastel café story grid with friendly curved borders and a lavender navigation.",
+  "license": "GPL-2.0-only",
+  "author": "Anders Norén; Firekylin contributors",
+  "homepage": "https://github.com/andersnoren/tove",
+  "firekylin": {
+    "type": "theme",
+    "id": "tove"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
