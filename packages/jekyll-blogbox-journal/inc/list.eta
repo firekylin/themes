@@ -1,0 +1,17 @@
+<% const {archive,displayCovers}=firekylin; %>
+<% if (archive.have()) { %><ul class="content-list entries blogbox-stream">
+<% while (archive.next()) {
+ const row=archive.row, locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const cover=displayCovers&&!locked&&row.options?.featuredImage;
+ const coverOk=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover);
+ const summary=archive.excerpt(220); %>
+  <li class="title-list blogbox-entry"><article>
+    <% if(coverOk){ %><img class="blogbox-cover" src="<%= cover %>" alt="" loading="lazy"><% } %>
+    <div class="blogbox-sheet">
+      <h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+      <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+      <% if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+    </div>
+  </article></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

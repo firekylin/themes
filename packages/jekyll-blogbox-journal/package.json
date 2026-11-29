@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-blogbox-journal",
+  "title": "BlogBox Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A graphite journal with a green masthead, large article covers and separate white reading sheets.",
+  "license": "MIT",
+  "author": "Just Good Themes; Firekylin contributors",
+  "homepage": "https://github.com/JustGoodThemes/BlogBox-Jekyll-Theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-blogbox-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-blogbox-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
