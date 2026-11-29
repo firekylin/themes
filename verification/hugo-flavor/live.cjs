@@ -57,7 +57,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
   const date = '2026-11-12 10:00:00';
   const row = (type, title, slug, isPublic = 1, options = {}) => seed.run(type, title, slug,
     '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
-    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><h3 id="found-anchor">Existing anchor</h3><h3>Field notes</h3><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A short quote.</p></blockquote><ul><li>First note</li></ul><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
+    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><h3 id="found-anchor">Existing anchor</h3><h3>Field notes</h3><div id="metadata-anchor">An existing non-heading target</div><h3 id="metadata-anchor">Colliding heading</h3><h3 id="duplicate-anchor">First recorded heading</h3><h3 id="duplicate-anchor">Second recorded heading</h3><span id="fvr-heading-1">Reserved generated spelling</span><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A short quote.</p></blockquote><ul><li>First note</li></ul><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
   row(0, 'Note: Letters from the mountains', 'letters');
   for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i);
   row(0, 'PRIVATE_FIXTURE', 'private-fixture', 0);
@@ -142,6 +142,20 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
         assert.equal(destinations.length,2);assert.notEqual(destinations[0],destinations[1]);
         await outline.getByRole('link',{name:'Field notes'}).first().click();
         assert.equal(new URL(page.url()).hash,destinations[0]);
+        const firstRecorded=outline.getByRole('link',{name:'First recorded heading'});
+        const secondRecorded=outline.getByRole('link',{name:'Second recorded heading'});
+        assert.equal(await firstRecorded.getAttribute('href'),'#duplicate-anchor');
+        const secondFragment=await secondRecorded.getAttribute('href');
+        assert.notEqual(secondFragment,'#duplicate-anchor');
+        await secondRecorded.click();
+        assert.equal(new URL(page.url()).hash,secondFragment);
+        assert.equal(await page.locator(':target').textContent(),'Second recorded heading');
+        assert.equal(await page.locator('div#metadata-anchor').textContent(),'An existing non-heading target');
+        const collidingHeading=outline.getByRole('link',{name:'Colliding heading'});
+        assert.notEqual(await collidingHeading.getAttribute('href'),'#metadata-anchor');
+        await collidingHeading.click();
+        assert.equal(await page.locator(':target').textContent(),'Colliding heading');
+        assert.equal(await page.locator('#fvr-heading-1').textContent(),'Reserved generated spelling');
         assert(await page.locator('.post-body pre').isVisible());
         assert(await page.locator('.post-body li').isVisible());
         assert.equal(await page.locator('[data-fixture-link]').evaluate(el=>getComputedStyle(el).textDecorationLine),'underline');
