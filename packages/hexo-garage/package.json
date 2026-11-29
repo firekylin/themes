@@ -1,0 +1,34 @@
+{
+  "name": "hexo-garage",
+  "title": "Garage for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark, editorial keynote entrance with a split profile and native writing list.",
+  "license": "MIT",
+  "author": "qpwlkq; Firekylin contributors",
+  "homepage": "https://github.com/qpwlkq/hexo-theme-garage",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-garage"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-garage"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
