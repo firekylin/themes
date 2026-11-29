@@ -1,0 +1,17 @@
+<% const { archive } = firekylin; %>
+<section class="geo-list" aria-label="文章">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+  %>
+    <article class="geo-entry">
+      <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+      <% if (cover) { %><a class="entry-cover" href="<%= archive.permalink %>" tabindex="-1" aria-hidden="true"><img src="<%= src %>" alt=""></a><% } %>
+      <% if (!locked && archive.row?.summary) { %><p><%= archive.row.summary.replace(/<[^>]*>/g, '').trim() %> <a class="read-more" href="<%= archive.permalink %>">继续阅读</a></p><% } %>
+      <p class="geo-meta"><time><%= archive.date("YYYY-MM-DD") %></time><% if (!locked && archive.author("display_name")) { %> · <%= archive.author("display_name") %><% } %></p>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>
