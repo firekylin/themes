@@ -1487,6 +1487,20 @@
     },
     {
       "type": "theme",
+      "name": "eleventy-duo",
+      "id": "eleventy-duo",
+      "version": "0.1.0",
+      "title": "Eleventy Duo",
+      "description": "Eleventy Duo’s monochrome masthead, oversized intro and line-separated editorial summaries.",
+      "download": "https://github.com/firekylin/themes/releases/download/eleventy-duo-v0.1.0/eleventy-duo-0.1.0.zip",
+      "integrity": "sha512-hQ1rKaa/IivOIOasB3HCPb/bjgZMOmT4s1fePoKlEQuQCxcmr7Pys0Qtym+srDFLF3998WxOPk7EU4SNY0AIDw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/eleventy-duo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "eleventy-hylia",
       "id": "eleventy-hylia",
       "version": "0.1.0",
@@ -1741,6 +1755,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/garfunkel-v0.1.0/garfunkel-0.1.0.zip",
       "integrity": "sha512-ItV/f8y4BLEyOA79WsSO0kAv09mOgDW6JNkD0yUbwyJr4ytktCwUok6pAZDDsBD160WMwJMegMeLzJON5IjAJQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/garfunkel/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "gatsby-lumen",
+      "id": "gatsby-lumen",
+      "version": "0.1.0",
+      "title": "Gatsby Lumen",
+      "description": "Lumen’s rose-accented feed, circular sidebar profile and responsive split layout.",
+      "download": "https://github.com/firekylin/themes/releases/download/gatsby-lumen-v0.1.0/gatsby-lumen-0.1.0.zip",
+      "integrity": "sha512-TcRovo1v3ww8NKIWpssMYrzbg3G7RowuRtSy2691ng7ebp/xBbQ6NyiAgJbnKsTMIyV1vLjnRZDDe+Bo//b4Ww==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/gatsby-lumen/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -3217,6 +3245,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-theme-sam",
+      "id": "hugo-theme-sam",
+      "version": "0.1.0",
+      "title": "Call me Sam",
+      "description": "Blue-gray single-column typography with a distinct oversized navigation splash.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-theme-sam-v0.1.0/hugo-theme-sam-0.1.0.zip",
+      "integrity": "sha512-oufLhVDLqGyKsLSg4V/Fuc6sEx0mhpUpRbJ1aBGwFnyUUzjSiWbylkoi1AcuMFYYBFEbD0gJbvRnrtXzoHG3Eg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-theme-sam/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-theme-serial-programmer",
       "id": "hugo-theme-serial-programmer",
       "version": "0.1.0",
@@ -4597,6 +4639,20 @@
     },
     {
       "type": "theme",
+      "name": "moviescript",
+      "id": "moviescript",
+      "version": "0.1.0",
+      "title": "Moviescript",
+      "description": "A script-writer's blog with slender rules, a production card, scene numbers and monospaced metadata.",
+      "download": "https://github.com/firekylin/themes/releases/download/moviescript-v0.1.0/moviescript-0.1.0.zip",
+      "integrity": "sha512-TU8u3tMq24WkG6Kc6AOsuDGcF4iRA8BuUts24zZj9QasGhgkuWatf8o+u4dvWVYk5dMKCsTGjp4VtQYKRR7i2g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/moviescript/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "mwordstar",
       "id": "mwordstar",
       "version": "0.1.0",
@@ -4672,6 +4728,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/nofancy-v0.1.1/nofancy-0.1.1.zip",
       "integrity": "sha512-0yJIXjTnZ0oW+0IO7/gTYy6iCGvOBgwQbNxQfvNo4MGr1IkiXYEV7ZHCFs9dLQqrtWxKWJ8kd1QGpOBH4Tjuyw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/nofancy/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "nook",
+      "id": "nook",
+      "version": "0.1.0",
+      "title": "Nook",
+      "description": "A home-and-craft blog with a ribbon masthead, recipe/editorial display and a personal right sidebar.",
+      "download": "https://github.com/firekylin/themes/releases/download/nook-v0.1.0/nook-0.1.0.zip",
+      "integrity": "sha512-OCDGnJ8u1Ceojqk7FrRxvAKu8nZdCcgZ5RLeCseXVj2PLYuUF5Z4OZJMa0pKgcLFQK139m99jxCRKEij9O1HMw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/nook/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -5078,6 +5148,20 @@
     },
     {
       "type": "theme",
+      "name": "raconteur",
+      "id": "raconteur",
+      "version": "0.1.0",
+      "title": "Raconteur",
+      "description": "A cobalt-and-pink storytelling theme with vertical rails and alternating, full-height editorial diptychs.",
+      "download": "https://github.com/firekylin/themes/releases/download/raconteur-v0.1.0/raconteur-0.1.0.zip",
+      "integrity": "sha512-UY/XC+R32u1ExCmuWBUL3vdIHAoymShnY69lO1t5KnsrN0LPT1UvBHYkFRrKvhLQBc4BrwvHQwl6MWsNEcwV7g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/raconteur/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "radcliffe",
       "id": "radcliffe",
       "version": "0.1.0",
@@ -5086,6 +5170,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/radcliffe-v0.1.0/radcliffe-0.1.0.zip",
       "integrity": "sha512-QBHEv0n3tRf6W1owhawzSOZyvK6weQvgG81CiipPx6hAiSRLP3GESPgkvT2ZLA257NtbiO+cdEkKLWFS5rf0hQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/radcliffe/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "rainfall",
+      "id": "rainfall",
+      "version": "0.1.0",
+      "title": "Rainfall",
+      "description": "A Swiss-inspired orange photo magazine with large issue lettering and sharply ruled editorial columns.",
+      "download": "https://github.com/firekylin/themes/releases/download/rainfall-v0.1.0/rainfall-0.1.0.zip",
+      "integrity": "sha512-1pwTsGFDev83hg/9YtVIdLQ90VxDE3QYE4peRW6wanU9BHdrkM8XjxGFuPgSjU2CCBQ4B53+zgTasbbnkW8CXA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/rainfall/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -5240,6 +5338,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/ruby-v0.1.0/ruby-0.1.0.zip",
       "integrity": "sha512-a+0qZd6U8sOEy32yZM3vmag173zRlSQbfpkcUREAcCZYto33LkBpOyRf445VSKQr1/HoeHGxWGsO2w75NrU7JA==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/ruby/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "rusty-typewriter",
+      "id": "rusty-typewriter",
+      "version": "0.1.0",
+      "title": "Rusty Typewriter",
+      "description": "Rust-red accents, lightweight journal typography and year-grouped headlines with dates.",
+      "download": "https://github.com/firekylin/themes/releases/download/rusty-typewriter-v0.1.0/rusty-typewriter-0.1.0.zip",
+      "integrity": "sha512-I/KsJwr8oJF4vA9LC0oofs8ZqnYNGW3jigc0tqM7CpdTJPB1KdB/ncx9n/KiGOjXsgL8l92Sgi875Yld/QuGEg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/rusty-typewriter/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -5522,6 +5634,20 @@
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/stack/screenshot.png",
       "engines": {
         "firekylin": ">=2.16.0"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "stargazer-layout",
+      "id": "stargazer-layout",
+      "version": "0.1.0",
+      "title": "Stargazer Layout",
+      "description": "A star-toned reading layout with soft cards and a native quick-navigation control.",
+      "download": "https://github.com/firekylin/themes/releases/download/stargazer-layout-v0.1.0/stargazer-layout-0.1.0.zip",
+      "integrity": "sha512-cHmsE0CblJYb4kWUZSkbinHZvYZcQl4KeMV9huBDp4MtNisqYP2DbuPpS14vZN1UCYiXQE5LQ2F5e88RlEmGRQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/stargazer-layout/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
       }
     },
     {
