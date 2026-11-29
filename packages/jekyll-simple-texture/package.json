@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-simple-texture",
+  "title": "Simple Texture",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Textured editorial sheet, stacked navigation and a year-by-year writing ledger.",
+  "license": "MIT",
+  "author": "Yi Zeng; Firekylin contributors",
+  "homepage": "https://github.com/yizeng/jekyll-theme-simple-texture",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-simple-texture"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-simple-texture"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
