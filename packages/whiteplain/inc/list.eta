@@ -1,0 +1,8 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){count++; %>
+<article class="article">
+  <h2 class="article-title"><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+  <ul class="article-meta"><li class="article-meta-date"><time><%= archive.date('YYYY-MM-DD') %></time></li></ul>
+  <div class="article-content"><p><%= archive.excerpt(265) %></p></div>
+  <div class="article-readmore"><a href="<%= archive.permalink %>">继续阅读…</a></div><div class="article-floatclear"></div>
+</article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>
