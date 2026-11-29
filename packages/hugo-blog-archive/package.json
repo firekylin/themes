@@ -1,0 +1,34 @@
+{
+  "name": "hugo-blog-archive",
+  "title": "Blog Archive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Date histogram and month links derived from one native Firekylin archive.",
+  "license": "MIT",
+  "author": "Diego Zamboni; Firekylin contributors",
+  "homepage": "https://github.com/zzamboni/hugo-blog-archive",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-blog-archive"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-blog-archive"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

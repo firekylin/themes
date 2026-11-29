@@ -1,0 +1,17 @@
+{
+  "name": "noah-lite",
+  "title": "Noah Lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A restrained portrait-led editorial gallery with staggered cover framing.",
+  "license": "GPL-2.0-or-later",
+  "author": "Pixelgrade; Firekylin contributors",
+  "homepage": "https://github.com/pixelgrade/noah-lite",
+  "firekylin": {
+    "type": "theme",
+    "id": "noah-lite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "identity",
+  "title": "Identity",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark personal profile journal with a panoramic lead and an ordinary reading sidebar.",
+  "license": "GPL-2.0-or-later",
+  "author": "Michael Van Den Berg; Firekylin contributors",
+  "homepage": "https://github.com/michaelvandenberg/Identity",
+  "firekylin": {
+    "type": "theme",
+    "id": "identity"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

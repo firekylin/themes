@@ -1,0 +1,34 @@
+{
+  "name": "hexo-gstyle",
+  "title": "GStyle",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A clean cobalt bar, title banners and a metadata-oriented reading rail.",
+  "license": "MIT",
+  "author": "wayou; Firekylin contributors",
+  "homepage": "https://github.com/wayou/hexo-theme-gstyle",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-gstyle"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-gstyle"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

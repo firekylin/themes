@@ -1,0 +1,17 @@
+{
+  "name": "twentytwentyfive",
+  "title": "Twenty Twenty-Five",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A structured, white editorial journal with extended excerpts and quiet article metadata.",
+  "license": "GPL-2.0-or-later",
+  "author": "The WordPress team; Firekylin contributors",
+  "homepage": "https://github.com/WordPress/twentytwentyfive",
+  "firekylin": {
+    "type": "theme",
+    "id": "twentytwentyfive"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
