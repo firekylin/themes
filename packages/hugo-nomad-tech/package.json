@@ -1,0 +1,34 @@
+{
+  "name": "hugo-nomad-tech",
+  "title": "Nomad Tech",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A high-contrast blue-violet technical site with glassless modular notes.",
+  "license": "MIT",
+  "author": "m03315; Firekylin contributors",
+  "homepage": "https://github.com/m03315/nomad-tech",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-nomad-tech"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-nomad-tech"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
