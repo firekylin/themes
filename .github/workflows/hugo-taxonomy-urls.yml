@@ -1,0 +1,47 @@
+name: Hugo taxonomy URL regression
+on:
+  pull_request:
+    paths:
+      - 'test/hugo-taxonomy-urls.test.js'
+      - 'test/hugo-taxonomy-themes.json'
+      - 'verification/hugo-taxonomy-urls/**'
+      - '.github/workflows/hugo-taxonomy-urls.yml'
+permissions:
+  contents: read
+jobs:
+  mounted-cases:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: firekylin/firekylin
+          ref: ae71b610ed2dcb6e992366bc06080ec51805042c
+          path: .verification-core
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: pnpm install --frozen-lockfile
+        working-directory: .verification-core
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
+      - name: Verify all templates against native ContentsWidget
+        run: node --test test/hugo-taxonomy-urls.test.js
+        env:
+          FIREKYLIN_CORE_PATH: ${{ github.workspace }}/.verification-core
+      - name: Build, install, and navigate four representative themes
+        run: |
+          for theme in whiteplain hugo-theme-coyote hugo-theme-texify hugo-nuno; do
+            node verification/hugo-taxonomy-urls/live.cjs "$theme"
+          done
+        env:
+          FIREKYLIN_CHECKOUT: ${{ github.workspace }}/.verification-core
+          PLAYWRIGHT_MODULE: ${{ github.workspace }}/node_modules/playwright-core
+          CHROMIUM_PATH: /usr/bin/google-chrome
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hugo-taxonomy-browser-evidence
+          path: verification/hugo-taxonomy-urls/*.png

@@ -1,0 +1,25 @@
+{
+  "name": "castcore",
+  "title": "CastCore",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet native podcast-style essay and episode list, with optional local audio.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/castcore/",
+  "firekylin": {
+    "type": "theme",
+    "id": "castcore"
+  },
+  "engines": {
+    "firekylin": ">=2.19.2"
+  },
+  "themeFields": [
+    {
+      "name": "episodeAudio",
+      "type": "text",
+      "label": "单集音频 URL",
+      "help": "可选。填同站上传的音频路径或公开 HTTPS 音频文件链接。"
+    }
+  ]
+}
