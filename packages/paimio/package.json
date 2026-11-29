@@ -1,0 +1,17 @@
+{
+  "name": "paimio",
+  "title": "Paimio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet asymmetrical blue notebook for architecture and design.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/paimio/",
+  "firekylin": {
+    "type": "theme",
+    "id": "paimio"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

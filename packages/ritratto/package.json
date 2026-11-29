@@ -1,0 +1,29 @@
+{
+  "name": "ritratto",
+  "title": "Ritratto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A literary red portrait panel and bibliographic grid.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/ritratto/",
+  "firekylin": {
+    "type": "theme",
+    "id": "ritratto"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    },
+    {
+      "type": "text",
+      "name": "coverImage",
+      "label": "作者肖像 URL"
+    }
+  ]
+}

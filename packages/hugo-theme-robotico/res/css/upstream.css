@@ -1,0 +1,11 @@
+a {
+    color: #5188ef;
+    transition: color 0.1s cubic-bezier(0.47, 0, 0.75, 0.72);
+    -webkit-transition: color 0.1s cubic-bezier(0.47, 0, 0.75, 0.72);
+    -moz-transition: color 0.1s cubic-bezier(0.47, 0, 0.75, 0.72);
+    -ms-transition: color 0.1s cubic-bezier(0.47, 0, 0.75, 0.72);
+    -o-transition: color 0.1s cubic-bezier(0.47, 0, 0.75, 0.72);
+}
+a:hover {
+    color: #7e7ef7;
+}

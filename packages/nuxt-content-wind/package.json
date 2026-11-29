@@ -1,0 +1,34 @@
+{
+  "name": "nuxt-content-wind",
+  "title": "Content Wind",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact Content Wind portfolio journal with emerald reading accents and native page navigation.",
+  "license": "MIT",
+  "author": "Sébastien Chopin; Firekylin contributors",
+  "homepage": "https://github.com/atinux/content-wind",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/nuxt-content-wind"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "nuxt-content-wind"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

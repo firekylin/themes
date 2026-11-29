@@ -1,0 +1,28 @@
+/* assets/css/main.css */
+:root {
+  --swiss-paper: #F4F4F0;
+  --carbon-black: #111213;
+  --concrete-gray: #5E5E5E;
+  --safety-red: #E62B1E;
+  --blueprint-blue: #0055FF;
+  --border-color: rgba(115, 115, 115, 0.4);
+  --border-light: rgba(115, 115, 115, 0.15);
+  --border-ultra-light: rgba(17, 18, 19, 0.40);
+  --bg-overlay: rgba(255, 255, 255, 0.35);
+  --bg-overlay-2: rgba(17, 18, 19, 0.10);
+  --footer-border: #E5E5E5;
+}
+
+[data-theme="dark"] {
+  --swiss-paper: #111213;
+  --carbon-black: #EAEAEA;
+  --concrete-gray: #A0A0A0;
+  --safety-red: #FF4440;
+  --blueprint-blue: #4488FF;
+  --border-color: rgba(255, 255, 255, 0.12);
+  --border-light: rgba(255, 255, 255, 0.06);
+  --border-ultra-light: rgba(255, 255, 255, 0.15);
+  --bg-overlay: rgba(30, 30, 30, 0.4);
+  --bg-overlay-2: rgba(244, 244, 240, 0.1);
+  --footer-border: #2A2A2A;
+}

@@ -1,0 +1,24 @@
+{
+  "name": "muscat",
+  "title": "Muscat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A geometric acid-green writing journal with an oversized editorial lead.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/muscat/",
+  "firekylin": {
+    "type": "theme",
+    "id": "muscat"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}

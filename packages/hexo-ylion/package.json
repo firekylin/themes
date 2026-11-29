@@ -1,0 +1,34 @@
+{
+  "name": "hexo-ylion",
+  "title": "Ylion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A left-side notebook with vertical image-and-excerpt rows and a spare white toolbar.",
+  "license": "MIT",
+  "author": "GeekaholicLin; Firekylin contributors",
+  "homepage": "https://github.com/GeekaholicLin/hexo-theme-ylion",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-ylion"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-ylion"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

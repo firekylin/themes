@@ -1,0 +1,17 @@
+{
+  "name": "otis",
+  "title": "Otis",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A navy typographic front door with full-width navigation rows.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/otis/",
+  "firekylin": {
+    "type": "theme",
+    "id": "otis"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

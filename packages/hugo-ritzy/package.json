@@ -1,0 +1,34 @@
+{
+  "name": "hugo-ritzy",
+  "title": "Ritzy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simple serif headings, understated metadata and an editorial list with no JavaScript requirements.",
+  "license": "MIT",
+  "author": "Dominik Ritzenhoff; Firekylin contributors",
+  "homepage": "https://github.com/ddritzenhoff/ritzy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-ritzy"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-ritzy"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

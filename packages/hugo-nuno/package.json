@@ -1,0 +1,34 @@
+{
+  "name": "hugo-nuno",
+  "title": "Nuno",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm dark notebook with icon-free navigation and a keyboard-accessible search shortcut.",
+  "license": "MIT",
+  "author": "that-daniel; Firekylin contributors",
+  "homepage": "https://github.com/that-daniel/nuno",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-nuno"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-nuno"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

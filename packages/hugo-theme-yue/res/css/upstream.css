@@ -1,0 +1,331 @@
+:root {
+  /* Font */
+  --font-family: sans-serif;
+  --base-font-size: 18px;
+  --line-height: 1.5;
+
+  /* Layout */
+  --body-min-margin: 16px; /* Left margin and right margin */
+  --body-available-width: calc(
+    100% - 2 * var(--body-min-margin)
+  ); /* Mobile width */
+  --body-max-width: 768px; /* Desktop width */
+
+  /* Color, see https://github.com/morhetz/gruvbox */
+  /* Light theme */
+  --background-color-light: #fbf1c7;
+  --background-color1-light: #ebdbb2;
+  --foreground-color-light: #3c3836;
+  --foreground-color3-light: #665c54;
+  --accent-color-light: #af3a03;
+
+  /* Dark theme */
+  --background-color-dark: #282828;
+  --background-color1-dark: #3c3836;
+  --foreground-color-dark: #ebdbb2;
+  --foreground-color3-dark: #bdae93;
+  --accent-color-dark: #fe8019;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.body {
+  margin: 0;
+}
+
+/* Avoid overflow */
+svg,
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* List */
+.menu__list,
+.translation-list,
+.pagination {
+  list-style-type: none;
+  padding-inline-start: 0;
+}
+
+/* Task list */
+ul:has(> li > input[type="checkbox"]) {
+  list-style-type: none;
+  padding-inline-start: 1em;
+}
+
+blockquote {
+  margin: 0;
+}
+
+/*
+On mobile, set max width and min margins
+On desktop, set fixed width and max margins
+*/
+.body {
+  width: min(var(--body-available-width), var(--body-max-width));
+  margin-inline: auto;
+}
+
+/* Global */
+.html {
+  font-size: var(--base-font-size); /* rem */
+}
+
+.body {
+  font-family: var(--font-family);
+  line-height: var(--line-height);
+}
+
+p,
+ul,
+ol,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  /* Break long words */
+  overflow-wrap: break-word;
+}
+
+.toc {
+  margin-block: 1rem;
+}
+
+.toc__summary {
+  font-weight: bolder;
+  cursor: pointer;
+}
+
+blockquote {
+  padding: 0.5rem;
+}
+
+hr {
+  border: none;
+  height: 1px;
+}
+
+figure {
+  margin-inline: 0;
+}
+
+/* Heading anchor link */
+.heading__anchor {
+  display: none;
+}
+.heading:hover > .heading__anchor {
+  display: inline;
+}
+
+/* Table */
+.table-wrapper {
+  /* Horizontal scrollbar for table */
+  overflow-x: auto;
+  /* Margin */
+  margin-block: 1rem;
+
+  & > table {
+    /* Override global word-break, don't break Chinese/Japanese/Korean (CJK) text */
+    word-break: keep-all;
+    /* Style */
+    border-collapse: collapse;
+  }
+
+  & > table :is(td, th) {
+    padding: 0.5rem;
+    text-align: start;
+  }
+}
+
+/* Menu and language selector */
+.menu__list {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.menu__link--active {
+  font-weight: bolder;
+}
+
+/* Paginator */
+.pagination {
+  display: flex;
+  gap: 1rem;
+}
+
+.page-item.active {
+  font-weight: bolder;
+}
+
+/* Page nav */
+.page-nav {
+  display: flex;
+  flex-direction: column;
+  margin-block: 1rem;
+}
+
+/* Make [section post title / term post title] close to date info */
+.section-post-title,
+.term-post-title {
+  margin-block-end: 0;
+}
+
+/* Make home post title close to summary */
+.home-post-title {
+  margin-block-end: 0;
+}
+
+/* Make summary close to home post title */
+.summary {
+  margin-block-start: 0;
+}
+
+/* Inline code */
+:not(pre) > code {
+  padding-inline: 0.25rem;
+}
+
+/*
+Fenced code block (with line number, with language): div.highlight > div.chroma > table.lntable > tbody > tr > td.lntd > pre.chroma > code.language-javascript
+Fenced code block (without line number, with language): div.highlight > pre.chroma > code.language-javascript
+Fenced code block (without line number, without language) / indented code block: pre > code
+*/
+
+/* Code block with specified language */
+div.highlight {
+  /* Horizontal scrollbar */
+  overflow-x: auto;
+  /* Prevent two code blocks sticking together */
+  margin-block: 1rem;
+}
+
+/* With line number */
+/* Prevent italic character overflowing */
+div.highlight > div.chroma > table.lntable {
+  padding-inline-end: 0.4rem; /* same as line number's padding */
+}
+
+/* Without line number */
+/* Prevent italic character overflowing (padding-inline-end doesn't work on Firefox Linux 128.0 and Chrome Linux 126.0.6478.182) */
+div.highlight > pre.chroma {
+  padding-inline: 0.4rem;
+}
+
+/* Code block [without specified language / indented with 4 spaces] */
+pre:not(.chroma) {
+  /* Horizontal scrollbar */
+  overflow-x: auto;
+  padding-block: 1rem;
+  padding-inline: 0.4rem; /* padding-inline-end doesn't work on Firefox Linux 128.0 */
+}
+
+pre {
+  /* Smaller font size */
+  font-size: 0.875rem;
+}
+
+.footer {
+  font-size: smaller;
+  margin-block-start: 1rem;
+}
+
+/* Color, see https://github.com/morhetz/gruvbox */
+
+/* Light theme by default */
+:root {
+  --background-color: var(--background-color-light); /* body */
+  --background-color1: var(
+    --background-color1-light
+  ); /* blockquote, code block, border, table, hr */
+  --foreground-color: var(--foreground-color-light); /* text */
+  --foreground-color3: var(--foreground-color3-light); /* figcaption */
+  --accent-color: var(--accent-color-light); /* link, blockquote */
+}
+
+/* Override variables for dark theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-color: var(--background-color-dark);
+    --background-color1: var(--background-color1-dark);
+    --foreground-color: var(--foreground-color-dark);
+    --foreground-color3: var(--foreground-color3-dark);
+    --accent-color: var(--accent-color-dark);
+  }
+}
+
+/* Set color */
+.body {
+  background-color: var(--background-color);
+  color: var(--foreground-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--foreground-color);
+}
+
+a {
+  color: var(--accent-color);
+}
+
+.header {
+  border-bottom: 1px solid var(--background-color1);
+}
+
+.footer {
+  border-top: 1px solid var(--background-color1);
+}
+
+blockquote {
+  background-color: var(--background-color1);
+
+  [dir="rtl"] & {
+    border-right: 0.5rem solid var(--accent-color);
+  }
+
+  [dir="ltr"] & {
+    border-left: 0.5rem solid var(--accent-color);
+  }
+}
+
+/* Don't apply inline code's style to code block */
+:not(pre) > code {
+  background-color: var(--background-color1);
+}
+
+hr {
+  background: var(--background-color1);
+}
+
+/* Table */
+table {
+  background-color: var(--background-color1);
+}
+
+td,
+th {
+  border: 1px solid var(--background-color);
+}
+
+/* Figure */
+figcaption {
+  color: var(--foreground-color3);
+}

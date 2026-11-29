@@ -1,0 +1,24 @@
+{
+  "name": "loudness",
+  "title": "Loudness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A bold cyan design journal opening with free-form graphic shapes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/loudness/",
+  "firekylin": {
+    "type": "theme",
+    "id": "loudness"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}

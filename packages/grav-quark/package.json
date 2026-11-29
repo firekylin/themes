@@ -1,0 +1,34 @@
+{
+  "name": "grav-quark",
+  "title": "Quark",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A lightweight modern Grav card-based blog with a checked violet accent.",
+  "license": "MIT",
+  "author": "Trilby Media; Firekylin contributors",
+  "homepage": "https://github.com/getgrav/grav-theme-quark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/grav-quark"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "grav-quark"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

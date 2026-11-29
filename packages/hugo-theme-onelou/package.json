@@ -1,0 +1,34 @@
+{
+  "name": "hugo-theme-onelou",
+  "title": "Onelou",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered CJK index, dotted-fine link rows and an understated topic menu.",
+  "license": "MIT",
+  "author": "寒云清语; Firekylin contributors",
+  "homepage": "https://github.com/jyygithub/hugo-theme-onelou",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-theme-onelou"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-theme-onelou"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

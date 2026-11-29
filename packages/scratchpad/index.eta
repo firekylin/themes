@@ -1,0 +1,24 @@
+<%
+layout('./layout');
+const site=await firekylin.widget('Widget_Options');
+const archive=await firekylin.widget('Widget_Archive',{type:'index'});
+const home=archive.pageUrl(1).split('?')[0]==='/' && !['category','tag','author','search'].some(kind=>archive.is(kind)) && (!archive.pagination||archive.pagination.currentPage===1);
+const cats=home?await firekylin.widget('Widget_Metas_Category_List'):null;
+%>
+<% block('title',()=>{%><%= archive.archiveTitle || site.title() %><%}) %>
+<% block('content',()=>{%>
+<% if(home){ %>
+ <div class="scratchpad-intro"><h1><%= site.title() %></h1><p><%= site.description() %></p></div>
+ <div class="scratchpad-layout">
+    <div><%~ include('./inc/list',{archive}) %></div>
+    <aside class="scratchpad-desk">
+     <form role="search" method="get" action="/search.html"><label for="scratchpad-search">搜索本站</label><input type="search" id="scratchpad-search" name="keyword" required><button type="submit">搜索</button></form>
+     <% if(cats.have()){ %><section><h2>分类</h2><ul><% while(cats.next()){ %><li><a href="<%= cats.permalink %>"><%= cats.title() %></a></li><% } %></ul></section><% } %>
+     <a href="/rss.xml">订阅 RSS</a>
+    </aside>
+ </div>
+<% }else{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <%~ include('./inc/list',{archive}) %>
+<% } %>
+<%}) %>

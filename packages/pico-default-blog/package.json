@@ -1,0 +1,39 @@
+{
+  "name": "pico-default-blog",
+  "title": "Pico Default Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A vivid teal masthead and simple center column with a setting for the upstream widescreen layout.",
+  "license": "MIT",
+  "author": "The Pico Community; Firekylin contributors",
+  "homepage": "https://github.com/picocms/pico-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pico-default-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pico-default-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    },
+    {
+      "type": "switch",
+      "name": "widescreen",
+      "label": "宽屏版式"
+    }
+  ]
+}

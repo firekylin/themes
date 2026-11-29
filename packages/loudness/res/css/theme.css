@@ -1,0 +1,45 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.loudness-header,.loudness-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.loudness-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.loudness-header nav a{text-decoration:none}
+.loudness-header nav a:hover{text-decoration:underline}
+.loudness-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.loudness-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.loudness-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.loudness-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.loudness-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.loudness-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.loudness-tile a:hover h2{text-decoration:underline}
+.loudness-article,.loudness-comments{width:min(730px,100%);margin:2rem auto}
+.loudness-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.loudness-heading p{font-size:.88rem;color:var(--quiet)}
+.loudness-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.loudness-comments:empty{display:none}
+.pagination,.loudness-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.loudness-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.loudness-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.loudness-header,.loudness-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.loudness-grid{grid-template-columns:1fr}}
+:root{--paper:#39f7f7;--ink:#091213;--quiet:#163636;--line:#0f7374;--wide:min(1290px,calc(100% - 3rem))}
+.loudness-header{padding:1rem 0}.site-title{font-size:1.2rem;font-weight:850;letter-spacing:-.045em}
+.loudness-hero{min-height:min(78vh,52rem);display:flex;flex-direction:column;justify-content:center;gap:1rem;padding:2rem 0;border-bottom:1px solid var(--line);margin-bottom:2rem}
+.loudness-art{position:relative;width:min(90%,53rem);height:clamp(11rem,43vw,28rem);margin:0 auto;isolation:isolate}
+.loudness-soft{position:absolute;left:0;top:5%;width:57%;height:76%;border-radius:46% 53% 71% 32% / 51% 64% 21% 43%;transform:rotate(-22deg);background:repeating-radial-gradient(ellipse at 10% 30%,#fff 3px,#fff 5px,#b1dedc 6px,#fff 8px);box-shadow:inset 0 0 3rem #fdfdfb}
+.loudness-dot{position:absolute;right:1%;top:16%;width:29%;aspect-ratio:1;border-radius:50%;background:#000}
+.loudness-wire{position:absolute;border:2px solid #121d20;left:31%;top:42%;width:49%;height:47%;border-radius:53% 39% 63% 41% / 81% 52% 53% 57%;transform:rotate(-24deg);z-index:-1}
+.loudness-intro{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.loudness-intro h1{margin:0;font-size:clamp(1.5rem,4vw,3.2rem);max-width:26ch;line-height:1.03;font-weight:800}
+.loudness-intro a,.loudness-tile a{color:#f6ffff;background:#091213;padding:.55rem 1rem}
+.loudness-tile:not(.has-cover) a,.prose pre{background:#bdfafa;color:#102326}
+.loudness-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.loudness-tile img{aspect-ratio:16/10}
+@media(max-width:650px){:root{--wide:calc(100% - 2rem)}.loudness-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.loudness-hero{min-height:54vh}}

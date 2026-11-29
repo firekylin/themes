@@ -1,0 +1,6 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){const lead=count++===0; %>
+<article class="sn-entry<%= lead?' sn-lead':'' %>">
+<% if(lead){ %><p class="sn-label">推荐</p><% } %>
+<h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><p><%= archive.excerpt(205) %></p>
+</article><% } if(!count){ %><p>暂无文章。</p><% } %>

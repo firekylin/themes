@@ -1,0 +1,9 @@
+:root {
+  --accent-dark: #e8b04b;
+  --accent-light: #9a5b12;
+  --font: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --pad-x: 64px;
+  --maxw: 1280px;
+  --nav-h: 60px; /* 36px controls + 12px padding each side */
+}
