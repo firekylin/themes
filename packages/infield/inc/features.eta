@@ -1,0 +1,23 @@
+<%
+const {archive}=firekylin;
+const cards=[];
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+while(archive.next()){
+ const locked=archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title()==='此内容被密码保护';
+ if(!locked && cards.length<3){
+   const image=archive.row?.options?.featuredImage;
+   cards.push({title:archive.title(),href:archive.permalink,image:valid(image)?image:''});
+ }
+}
+%>
+<% if(cards.length){ %>
+ <section class="infield-features" aria-label="焦点新闻">
+  <div class="infield-flag">焦点新闻</div>
+  <div class="infield-grid count-<%= cards.length %>"><% for(const card of cards){ %>
+   <article><a href="<%= card.href %>">
+    <% if(card.image){ %><img src="<%= card.image %>" alt=""><% } %>
+    <h2><%= card.title %></h2>
+   </a></article>
+  <% } %></div>
+ </section>
+<% } %>
