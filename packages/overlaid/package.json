@@ -1,0 +1,24 @@
+{
+  "name": "overlaid",
+  "title": "Overlaid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A terracotta editorial home with typography scrolling over a single pinned image.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/overlaid/",
+  "firekylin": {
+    "type": "theme",
+    "id": "overlaid"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "coverImage",
+      "label": "首页封面 URL"
+    }
+  ]
+}
