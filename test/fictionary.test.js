@@ -54,3 +54,9 @@ test('Fictionary restores the magazine cover only at home and uses native post r
     assert.doesNotMatch(await render('fictionary',page,{...data,config}), /fiction-intro|fiction-entry fiction-feature/);
   }
 });
+
+test('Fictionary leaves shared index fallbacks narrow for the filtered archives', async () => {
+  for (const [kind,request] of [['cate','/cate/notes'],['tag','/tag/life'],['author','/author/writer'],['search','/search.html?keyword=notes']]) {
+    assert.doesNotMatch(await render('fictionary','index',{config:{homeIntro:'A'},kind,request}), /fiction-intro|fiction-home/,kind);
+  }
+});
