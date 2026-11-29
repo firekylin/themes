@@ -1,0 +1,13 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let panoramic;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!panoramic&&!locked&&valid(img))panoramic={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="leeway-editorial"><header><h1><%= site.themeConfig?.intro || site.title() %></h1><p><%= site.description() %></p></header>
+ <% if(panoramic){ %><a class="leeway-panorama" href="<%= panoramic.href %>" aria-label="<%= panoramic.title %>"><img src="<%= panoramic.img %>" alt=""></a><% } %>
+</section>
