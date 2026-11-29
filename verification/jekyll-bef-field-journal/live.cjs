@@ -115,7 +115,7 @@ m.build_theme(d, r, m.theme_files(d))
     console.log('11 installed SQLite HTTP routes passed (browser not run)');
     return;
   }
-  browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH || '/usr/bin/chromium',args:['--no-sandbox']});
+  browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH || '/usr/bin/chromium',ignoreDefaultArgs:['--hide-scrollbars'],args:['--no-sandbox','--disable-features=OverlayScrollbar']});
   const context = await browser.newContext({colorScheme:'light'});
   await context.route('**/*', route => route.request().url().startsWith(origin) ? route.continue() : route.abort());
   const page = await context.newPage();
@@ -132,17 +132,28 @@ m.build_theme(d, r, m.theme_files(d))
       const response = await page.goto(origin+route);
       assert.equal(response.status(),200,route);
       assert.equal(await page.locator('main').count(),1,route);
-      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+1), 'Viewport overflow: ' + route);
+      const viewport = await page.evaluate(() => ({
+        scroll:document.documentElement.scrollWidth, client:document.documentElement.clientWidth
+      }));
+      assert.equal(viewport.scroll,viewport.client,route+': '+JSON.stringify(viewport));
       assert.doesNotMatch(await page.locator('main').innerText(),/Hidden Fixture|Unpublished Fixture|undefined/,route);
     }
     await page.goto(origin);
+    await page.addStyleTag({content:'html { overflow-y: scroll; scrollbar-gutter: stable; }'});
+    const bounds = await page.locator('.bef-intro').evaluate(e => {
+      const root=document.documentElement, rect=e.getBoundingClientRect();
+      return {viewport:innerWidth, client:root.clientWidth, scroll:root.scrollWidth,left:rect.left,right:rect.right};
+    });
+    assert.ok(bounds.viewport-bounds.client>=8, 'classic scrollbar fixture was not active: '+JSON.stringify(bounds));
+    assert.equal(bounds.scroll,bounds.client,JSON.stringify(bounds));
+    assert.ok(Math.abs(bounds.left)<=1 && Math.abs(bounds.right-bounds.client)<=1, JSON.stringify(bounds));
     assert.equal(await page.locator('.title-list').count(),4);
     assert(await page.locator('.bef-intro h1').isVisible());
     const intro=await page.locator('.bef-intro').boundingBox();
     const mosaic=await page.locator('.bef-chapters').boundingBox();
     const cells=await page.locator('.bef-tile').evaluateAll(es=>es.map(e=>{const r=e.getBoundingClientRect(); return {x:r.x,y:r.y,w:r.width,h:r.height}}));
     assert.equal(cells.length,4);
-    assert.ok(intro.width>=width-2 && intro.width>mosaic.width && mosaic.y>intro.y+intro.height);
+    assert.ok(Math.abs(intro.width-bounds.client)<=1 && intro.width>mosaic.width && mosaic.y>intro.y+intro.height);
     assert.ok(cells.every(c=>Math.abs(c.w-c.h)<2));
     if(width===1440){assert.ok(cells[0].x<cells[1].x&&cells[1].x<cells[2].x&&cells[0].y===cells[2].y&&cells[3].y>cells[0].y);}
     else assert.equal(new Set(cells.map(c=>c.x)).size,1);
@@ -181,7 +192,7 @@ m.build_theme(d, r, m.theme_files(d))
   assert.match(await plain.locator('main').innerText(),/A small library/);
   await nojs.close();
   assert.deepEqual(browserErrors,[]);
-  console.log('22 installed SQLite browser routes; dated list, search, pagination, home presentation, article markup and attachments verified');
+  console.log('22 installed SQLite browser routes, including exact document edges with classic scrollbars at 1440px and 390px');
 })().catch(error => {
   console.error(error);
   process.exitCode = 1;
