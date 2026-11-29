@@ -1,0 +1,24 @@
+{
+  "name": "tronar",
+  "title": "Tronar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An evocative landscape masthead and asymmetrical editorial list.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/tronar/",
+  "firekylin": {
+    "type": "theme",
+    "id": "tronar"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "coverImage",
+      "label": "首页封面 URL"
+    }
+  ]
+}
