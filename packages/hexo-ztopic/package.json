@@ -1,0 +1,34 @@
+{
+  "name": "hexo-ztopic",
+  "title": "Ztopic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A slate-blue header with italic site subheading and overlapping magazine-style cards.",
+  "license": "MIT",
+  "author": "zo-ly; Firekylin contributors",
+  "homepage": "https://github.com/zo-ly/hexo-theme-ztopic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-ztopic"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-ztopic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
