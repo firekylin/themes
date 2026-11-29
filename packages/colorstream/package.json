@@ -1,0 +1,17 @@
+{
+  "name": "colorstream",
+  "title": "Colorstream",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark color-indexed archive pairing native photos and timestamps.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/colorstream/",
+  "firekylin": {
+    "type": "theme",
+    "id": "colorstream"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

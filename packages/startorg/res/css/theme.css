@@ -1,0 +1,41 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.startorg-header,.startorg-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.startorg-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.startorg-header nav a{text-decoration:none}
+.startorg-header nav a:hover{text-decoration:underline}
+.startorg-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.startorg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.startorg-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.startorg-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.startorg-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.startorg-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.startorg-tile a:hover h2{text-decoration:underline}
+.startorg-article,.startorg-comments{width:min(730px,100%);margin:2rem auto}
+.startorg-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.startorg-heading p{font-size:.88rem;color:var(--quiet)}
+.startorg-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.startorg-comments:empty{display:none}
+.pagination,.startorg-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.startorg-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.startorg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.startorg-header,.startorg-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.startorg-grid{grid-template-columns:1fr}}
+:root{--paper:#eeeef0;--ink:#243438;--quiet:#35514e;--line:#8aaba6;--wide:min(1320px,calc(100% - 2.5rem))}
+.startorg-header{padding:.8rem 0;background:#141e20;color:#ecfbf8;box-shadow:0 0 0 100vmax #141e20;clip-path:inset(0 -100vmax)}.site-title{text-transform:none;letter-spacing:.03em;font-weight:700;font-size:1.06rem}.startorg-main{width:100%}
+.startorg-stage{display:grid;align-items:end;position:relative;isolation:isolate;min-height:min(78vh,56rem);padding:clamp(1.3rem,6vw,5.4rem);background:#334a44;color:#f9fffb}
+.startorg-stage img,.startorg-stage::after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.startorg-stage img{filter:saturate(.62) grayscale(.29)}.startorg-stage::after{content:"";background:linear-gradient(0deg,#13292ae9,#15212230);z-index:-1}
+.startorg-stage div{max-width:57rem}.startorg-stage h1{font-size:clamp(2.5rem,6.8vw,7rem);line-height:.92;font-weight:690;letter-spacing:-.054em;margin:0}.startorg-stage p{font-size:clamp(.94rem,2.2vw,1.45rem);max-width:46ch}
+.startorg-stage a{display:inline-block;background:#6addb4;color:#0c3128;padding:.45rem .82rem;margin:.3rem .4rem 0 0;border-radius:2rem}
+.startorg-grid,.startorg-main>.pagination,.startorg-main>h1,.startorg-main>form,.startorg-main>ul{width:var(--wide);margin:2.4rem auto}.startorg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.startorg-tile img{aspect-ratio:4/3}.startorg-tile:not(.has-cover) a,.prose pre{background:#dfe9e2}
+.startorg-article,.startorg-comments{width:min(730px,calc(100% - 2rem))}
+@media(max-width:630px){.startorg-stage{min-height:67vh}.startorg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

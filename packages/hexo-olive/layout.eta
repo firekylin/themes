@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-olive <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-olive-shell"><div class="fk-olive-toolbar"><header class="fk-mast"><p class="fk-kicker"><%= site.description() %></p><a class="fk-logo" href="/"><%= site.title() %></a><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></header></div><div class="fk-olive-grid"><aside class="fk-olive-shortcuts" aria-label="文章索引"><a href="/archives">文章归档</a><a href="/categories">分类索引</a><a href="/tags">标签索引</a></aside><main id="main"><%~ block('content') %></main><aside class="fk-olive-panel"><aside class="fk-profile" aria-label="博客介绍"><span class="fk-monogram" aria-hidden="true"><%= site.title().slice(0,1) %></span><h2><%= cfg.authorName || site.title() %></h2><p><%= site.description() %></p><a href="/rss.xml">RSS</a></aside><nav aria-label="阅读工具"><a href="/search.html">搜索文章</a><a href="/archives">查看存档</a><a href="/rss.xml">订阅博客</a></nav></aside></div><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/zhangolve/hexo-theme-olive">Olive for Hexo</a></span></footer></div>
+</body></html>
