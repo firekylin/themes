@@ -1,0 +1,34 @@
+{
+  "name": "hexo-pureblue",
+  "title": "PureBlue",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deep panoramic masthead with bold centered identity, blue details and overlapping story cards.",
+  "license": "MIT",
+  "author": "Chorer; Firekylin contributors",
+  "homepage": "https://github.com/Chorer/hexo-theme-PureBlue",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-pureblue"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-pureblue"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
