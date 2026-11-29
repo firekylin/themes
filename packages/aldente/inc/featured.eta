@@ -1,0 +1,28 @@
+<%
+const { site, archive } = firekylin;
+const cfg = site.themeConfig || {};
+const valid = url => /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+const cards = String(cfg.categories || '').split(/\r?\n/).map(line => line.split('|').map(part => part.trim()))
+  .filter(([label, url]) => label && /^\/cate\/[^/\s\\?#]+$/.test(url || '')).slice(0,3)
+  .map(([label, url, image]) => ({label, url, image}));
+if (!cards.length) {
+  while (archive.next()) {
+    if (cards.length >= 3 || archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护') continue;
+    cards.push({label:archive.title(),url:archive.permalink,image:archive.row?.options?.featuredImage});
+  }
+}
+%>
+<% if (cards.length) { %>
+  <section class="recipe-spotlight" aria-label="精选"><div class="spotlight-grid">
+    <% for (const {label,url,image} of cards) { %>
+      <a class="spotlight-card" href="<%= url %>">
+        <% if (valid(image)) { %><img src="<%= image %>" alt=""><% } %>
+        <span><%= label %></span>
+      </a>
+    <% } %>
+  </div></section>
+<% } %>
+<section class="recipe-subscribe"><div>
+  <div><h2><%= cfg.subscribeTitle || '关注新菜谱' %></h2><p><%= cfg.subscribeText || '通过你喜欢的阅读器订阅后续更新。' %></p></div>
+  <a href="/rss.xml">RSS 订阅</a>
+</div></section>

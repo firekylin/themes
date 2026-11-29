@@ -1,0 +1,48 @@
+@font-face{font-family:Raleway;src:url(../fonts/raleway_normal_700.ttf) format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:Cormorant;src:url(../fonts/cormorant-garamond_normal_400.ttf) format("truetype");font-display:swap}
+:root{--paper:#fff;--ink:#202020;--cream:#fff6e9;--canvas:#f7f7f7;--line:#dad5ce;--wide:min(1200px,calc(100% - 2rem));--reading:min(730px,calc(100% - 2rem));background:var(--paper);color:var(--ink);font:1.22rem/1.55 Cormorant,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--cream);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.aldente-header{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1rem;align-items:center;padding:0 max(1rem,calc((100% - 1200px)/2)) 1rem}
+.aldente-header nav{grid-column:1/-1;grid-row:1;background:var(--cream);padding:.6rem 0;margin-bottom:.9rem}
+.aldente-header ul{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;padding:0;margin:0;list-style:none}
+.aldente-header nav a,.site-title{font:700 .9rem/1.4 Raleway,system-ui,sans-serif;text-transform:uppercase;text-decoration:none}
+.aldente-header nav a:hover{text-decoration:underline}
+.site-title{font-size:clamp(1.3rem,3.6vw,2.1rem)}
+.recipe-search{display:flex;gap:.35rem;align-items:center;font:700 .82rem/1.4 Raleway,system-ui,sans-serif}
+.recipe-search label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.recipe-search input{font:inherit;inline-size:min(25vw,11rem);padding:.25rem .35rem;border:1px solid #655d58}
+.recipe-search button{font:inherit;background:var(--ink);color:white;border:0;padding:.35rem .6rem}
+.aldente-main{min-height:75vh}
+.recipe-spotlight{background:var(--canvas);padding:clamp(1rem,5vw,4rem) 0}
+.spotlight-grid{width:var(--wide);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,2vw,1.5rem);margin:auto}
+.spotlight-card{display:flex;flex-direction:column;text-align:center;background:white;text-decoration:none;font:700 1rem/1.4 Raleway,system-ui,sans-serif}
+.spotlight-card span{padding:.5rem .25rem}
+.spotlight-card:hover span{text-decoration:underline}
+.spotlight-card img,.recipe-tile img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.recipe-subscribe{background:#111;color:white;padding:1.4rem 0}
+.recipe-subscribe > div{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.recipe-subscribe :where(h2,p){margin:0}
+.recipe-subscribe a{font:700 1rem/1.3 Raleway,system-ui,sans-serif;background:white;color:#111;padding:.6rem .9rem;text-decoration:none}
+.recipe-subscribe a:hover{text-decoration:underline}
+.recipe-grid{width:var(--wide);margin:2.5rem auto 1rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem}
+.recipe-tile h2{font-size:1.4rem;margin:.16em 0;line-height:1.13}
+.recipe-tile h2 a{text-decoration:none}
+.recipe-tile h2 a:hover{text-decoration:underline}
+.recipe-tile img{aspect-ratio:3/4}
+.recipe-tile time{font:700 .75rem/1.4 Raleway,system-ui,sans-serif}
+.recipe-article,.recipe-comments,.aldente-main > :where(h1,ul,p,form){width:var(--reading);margin:2rem auto}
+.recipe-heading h1{font-size:clamp(2.3rem,5vw,4.8rem);line-height:1.05;margin:.2em 0}
+.recipe-cover{width:100%;max-height:68vh;object-fit:cover}
+.prose pre{overflow:auto;padding:1rem;background:var(--cream)}
+.prose table{display:block;overflow:auto}
+.recipe-comments:empty{display:none}
+.pagination,.aldente-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;width:var(--wide);margin:1.5rem auto}
+.aldente-footer{border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:750px){.recipe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.spotlight-card{font-size:.82rem}}
+@media(max-width:420px){.recipe-subscribe > div{align-items:start;flex-direction:column}.recipe-grid{gap:.85rem}}

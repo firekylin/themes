@@ -1,0 +1,16 @@
+<% const { archive } = firekylin; %>
+<section class="recipe-grid" aria-label="菜谱">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+  %>
+    <article class="recipe-tile">
+      <% if (cover) { %><a class="recipe-cover-link" href="<%= archive.permalink %>" tabindex="-1" aria-hidden="true"><img src="<%= src %>" alt=""></a><% } %>
+      <time><%= archive.date('YYYY-MM-DD') %></time>
+      <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂时没有菜谱。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>
