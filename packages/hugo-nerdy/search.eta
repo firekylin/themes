@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'}); %>
+<% block('title',()=>{ %><%= '搜索 · '+site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <h1>搜索</h1>
+<form class="search" action="/search.html" method="get" role="search">
+  <label for="keyword">关键词</label>
+  <input id="keyword" name="keyword" value="<%= archive.keyword %>" required>
+  <button type="submit">搜索</button>
+</form>
+  
+  <section class="nrd-flow"><table class="nrd-index"><thead><tr><th scope="col">日期</th><th scope="col">文章与摘要</th></tr></thead><tbody><%~ include('./inc/list',{archive}) %></tbody></table></section>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
