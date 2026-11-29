@@ -1,0 +1,39 @@
+{
+  "name": "rusty-typewriter",
+  "title": "Rusty Typewriter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rust-red accents, lightweight journal typography and year-grouped headlines with dates.",
+  "license": "MIT",
+  "author": "Matheus Queiroz; Firekylin contributors",
+  "homepage": "https://github.com/math-queiroz/rusty-typewriter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/rusty-typewriter"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "rusty-typewriter"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    }
+  ]
+}
