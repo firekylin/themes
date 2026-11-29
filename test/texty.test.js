@@ -55,3 +55,11 @@ test('Texty makes headings accessible without showing them above summaries and h
   assert.doesNotMatch(html,/demo\.jpg/);
   assert.doesNotMatch(await render('texty','index',{kind:'author',request:'/author/writer'}),/body class="texty-inverse"/);
 });
+
+test('Texty decodes entities once and still emits escaped visible excerpts', async () => {
+  const ctx=context('texty','index');
+  (await ctx.widget('Widget_Archive')).stack[0].summary='<p>It is caf&eacute; &amp; tea &#x1F3F8; &lt;note&gt; and &amp;lt;.</p>';
+  const html=await new Eta({views:path.join(__dirname,'../packages/texty'),varName:'firekylin'}).renderAsync('index',ctx);
+  assert.match(html,/It is café &amp; tea 🏸 &lt;note&gt; and &amp;lt;\./);
+  assert.doesNotMatch(html,/caf&amp;eacute;|<note>/);
+});
