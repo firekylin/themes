@@ -1,0 +1,16 @@
+<%
+const {site,archive}=firekylin;
+const cfg=site.themeConfig||{};
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let hero;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const image=archive.row?.options?.featuredImage;
+ if(!hero && !locked && valid(image)){hero={image,title:archive.title(),url:archive.permalink};}
+}
+const src=valid(cfg.coverImage)?cfg.coverImage:hero?.image;
+%>
+<section class="tronar-lead<%= src?' has-image':'' %>">
+ <% if(src){ %><img src="<%= src %>" alt=""><% } %>
+ <div><h1><% if(hero){ %><a href="<%= hero.url %>"><%= hero.title %></a><% }else{ %><%= site.title() %><% } %></h1></div>
+</section>
