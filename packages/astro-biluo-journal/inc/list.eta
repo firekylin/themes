@@ -1,0 +1,10 @@
+<% const archive=firekylin.archive; let index=0; const home=firekylin.home === true; %>
+<% if(archive.have()){ %><ul class="entries content-list">
+<% while(archive.next()) { const head=home && index++ === 0; %>
+<li class="title-list <%= head?'biluo-lead':'biluo-row' %>">
+<% if(head){ %><div class="biluo-banner" aria-hidden="true"></div><p class="biluo-kicker">最新文章</p><% } %>
+<div><h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<% const excerpt=archive.excerpt(132); if(excerpt){ %><p class="entry-summary"><%= excerpt %></p><% } %></div>
+<time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+</li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
