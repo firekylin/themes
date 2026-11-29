@@ -1481,6 +1481,20 @@
     },
     {
       "type": "theme",
+      "name": "garfunkel",
+      "id": "garfunkel",
+      "version": "0.1.0",
+      "title": "Garfunkel",
+      "description": "Garfunkel’s prominent title band, raised white cards, Fira Sans/Playfair Display/Crimson Text typography and three-column feed. Demo background photo omitted.",
+      "download": "https://github.com/firekylin/themes/releases/download/garfunkel-v0.1.0/garfunkel-0.1.0.zip",
+      "integrity": "sha512-ItV/f8y4BLEyOA79WsSO0kAv09mOgDW6JNkD0yUbwyJr4ytktCwUok6pAZDDsBD160WMwJMegMeLzJON5IjAJQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/garfunkel/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "gazette",
       "id": "gazette",
       "version": "0.1.0",
