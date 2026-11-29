@@ -1,0 +1,34 @@
+{
+  "name": "astro-official-blog",
+  "title": "Astro Official Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A translucent and electric-indigo starter with a full-width lead above a two-column gallery.",
+  "license": "MIT",
+  "author": "Fred K. Schott; Firekylin contributors",
+  "homepage": "https://github.com/withastro/astro/tree/d5af08b89ffd1dd0bafe6eb08be8cb7d821a021b/examples/blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-official-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-official-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

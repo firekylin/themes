@@ -1,0 +1,24 @@
+{
+  "name": "lexionic",
+  "title": "Lexionic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A split literary feature introducing a native review and writing archive.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/lexionic/",
+  "firekylin": {
+    "type": "theme",
+    "id": "lexionic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "首页精选标题"
+    }
+  ]
+}

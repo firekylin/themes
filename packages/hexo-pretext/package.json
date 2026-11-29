@@ -1,0 +1,34 @@
+{
+  "name": "hexo-pretext",
+  "title": "Pretext for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Very plain reading, a light typography rail and a small original animated ASCII illustration.",
+  "license": "MIT",
+  "author": "YingmuZ; Firekylin contributors",
+  "homepage": "https://github.com/YingmuZ/hexo-theme-pretext-with-ascii-bunny",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-pretext"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-pretext"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

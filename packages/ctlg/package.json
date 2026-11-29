@@ -1,0 +1,17 @@
+{
+  "name": "ctlg",
+  "title": "CTLG",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An oversized violet catalogue title and useful two-column native blog.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/ctlg/",
+  "firekylin": {
+    "type": "theme",
+    "id": "ctlg"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
