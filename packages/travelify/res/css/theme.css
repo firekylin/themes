@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.travelify-header,.travelify-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.travelify-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.travelify-header nav a{text-decoration:none}
+.travelify-header nav a:hover{text-decoration:underline}
+.travelify-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.travelify-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.travelify-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.travelify-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.travelify-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.travelify-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.travelify-tile a:hover h2{text-decoration:underline}
+.travelify-article,.travelify-comments{width:min(730px,100%);margin:2rem auto}
+.travelify-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.travelify-heading p{font-size:.88rem;color:var(--quiet)}
+.travelify-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.travelify-comments:empty{display:none}
+.pagination,.travelify-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.travelify-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.travelify-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.travelify-header,.travelify-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.travelify-grid{grid-template-columns:1fr}}
+:root{--paper:#e7ece6;--ink:#2a322e;--quiet:#52665b;--accent:#216843;--line:#d2dcd1;--wide:min(1200px,calc(100% - 1.75rem));font:1rem/1.59 system-ui,sans-serif}
+.travelify-header{display:block;padding:1.08rem .75rem 0;background:#fff;border-top:5px solid #49a36b;margin-bottom:.75rem}.site-title{font-size:1.7rem;text-transform:none;color:#2e7950;letter-spacing:-.02em}.travelify-header ul{margin-top:.7rem;padding:.45rem .59rem;background:#2a734a;color:#fff;font-weight:650}.travelify-frame{width:var(--wide);margin:auto;display:grid;grid-template-columns:minmax(0,3.4fr) minmax(185px,1fr);gap:.8rem}.travelify-main{width:100%;min-width:0}.travelify-editorial{position:relative;display:grid;align-items:end;justify-items:end;min-height:clamp(15rem,34vw,28rem);margin-bottom:.95rem;background:#425852;isolation:isolate;color:white}.travelify-editorial header{position:relative;background:#213634eb;padding:clamp(.8rem,3vw,1.55rem);margin:.75rem;max-width:min(430px,84%);pointer-events:none}.travelify-editorial h1{font-size:clamp(1.65rem,3.5vw,2.9rem);margin:.1em 0;line-height:1.1}.travelify-editorial p{margin:.4rem 0;color:#edf5ed}.travelify-panorama{position:absolute;inset:0;z-index:-1}.travelify-panorama img{width:100%;height:100%;object-fit:cover;display:block}.travelify-grid{display:block}.travelify-tile{padding:.6rem;background:#fff;margin:0 0 .65rem;border-bottom:1px solid var(--line)}.travelify-tile a,.travelify-tile:not(.has-cover) a{display:flex;flex-direction:row;align-items:flex-start;padding:.2rem;background:none;text-align:left;min-height:0;gap:.65rem}.travelify-tile img{width:29%;flex:0 0 29%;aspect-ratio:1.48}.travelify-tile h2{font-size:clamp(1.16rem,2.35vw,1.72rem);padding:0}.entry-card time{color:#356946;font-size:.74rem}.entry-dek{font-size:.9rem;margin:.34rem 0;color:var(--quiet)}.travelify-sidebar section{background:#fff;padding:.68rem;margin:0 0 .65rem;border-top:2px solid #66a478}.travelify-sidebar h2{font-size:1.03rem;margin:.11rem 0 .46rem}.travelify-sidebar label{display:block}.travelify-sidebar input{width:100%;font:inherit;border:1px solid #93a095;padding:.27rem}.travelify-sidebar button{background:#24653e;color:white;border:0;font:inherit;margin:.38rem 0;padding:.3rem .6rem}
+@media(max-width:735px){.travelify-frame{grid-template-columns:1fr}.travelify-sidebar{display:grid;gap:.58rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}}
