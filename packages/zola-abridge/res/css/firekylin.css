@@ -1,0 +1,11 @@
+.skip-link { position:absolute; top:0; left:-9999px; padding:.7rem; z-index:4; background:var(--c1); }
+.skip-link:focus { left:0; }
+header .desc { margin-left:.5rem; }
+main > div { min-width:0; flex:1; }
+.summary-post { margin:0 0 1.5rem; border-bottom:1px solid var(--c4); }
+.summary-post time,.post-header time { font-size:.9rem; color:var(--f1); }
+.post-content img,.attachment-media :is(img,video,audio),.post-content iframe { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+.pagination,.search-form { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; }
+.toc-container[hidden] { display:none; }

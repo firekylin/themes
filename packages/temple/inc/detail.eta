@@ -1,5 +1,5 @@
 <% const archive=firekylin.archive; %>
-<article class="tp-detail">
+<article class="post tp-detail">
   <header class="detail-header">
     <h1 class="post-title"><%= archive.title() %></h1>
     <% if(firekylin.kind!=='page'){ %><div class="footnote"><time><%= archive.date('YYYY-MM-DD') %></time><% const author=archive.author(); if(author){ %> · <%= author %><% } %></div><% } %>

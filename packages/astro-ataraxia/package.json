@@ -1,0 +1,36 @@
+{
+  "name": "astro-ataraxia",
+  "title": "Ataraxia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ataraxia’s accessible color scheme, blog cards, writing-first layout, and article contents.",
+  "license": "MIT",
+  "author": "Iñaki Calvo; Firekylin contributors",
+  "homepage": "https://github.com/inakicalvo/astro-ataraxia-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-ataraxia"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-ataraxia"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

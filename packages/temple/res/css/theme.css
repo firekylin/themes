@@ -23,3 +23,5 @@ body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display
 .tp-entry .footnote{margin:.15rem 0;padding:0;}
 .tp-detail pre{padding:1rem;}
 @media(max-width:550px){.nav-menu nav{order:3;width:100%;}.tp-shell{width:calc(100% - 1.6rem);}}
+/* Keep inline links distinguishable without relying on their palette color. */
+.tp-detail .post-body a { text-decoration: underline; text-underline-offset: .15em; }
