@@ -1,0 +1,34 @@
+{
+  "name": "hugo-mako",
+  "title": "Mako",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Retro two-panel workspace with distinct native topic and chronological windows.",
+  "license": "MIT",
+  "author": "Phil Watson; Firekylin contributors",
+  "homepage": "https://github.com/Eraph/hugo-theme-mako",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-mako"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-mako"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
