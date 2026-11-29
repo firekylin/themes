@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-sparrow",
+  "title": "Sparrow by Lingyi Hu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Green-accented microblog with three recent entries, plain dated rows and native breadcrumbs.",
+  "license": "MIT",
+  "author": "Lingyi Hu; Firekylin contributors",
+  "homepage": "https://github.com/lingxz/sparrow",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-sparrow"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-sparrow"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
