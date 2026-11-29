@@ -1,0 +1,34 @@
+{
+  "name": "hugo-engawa",
+  "title": "Engawa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Soft Japanese-inspired rail and a quiet, whitespace-led long-form reading path.",
+  "license": "MIT",
+  "author": "Gaijin Blog / Engawa theme contributors; Firekylin contributors",
+  "homepage": "https://github.com/gaijinblog/engawa",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-engawa"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-engawa"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

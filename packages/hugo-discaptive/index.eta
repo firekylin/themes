@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const tagCloud=await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="dcp-hero"><p class="dcp-section">开发笔记</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="dcp-layout"><nav class="dcp-tags" aria-label="按标签筛选"><h2>按标签筛选</h2><ul><% while(tagCloud.next()){ %><li><a href="<%= tagCloud.permalink %>"><%= tagCloud.row.name %></a> (<%= tagCloud.row.count %>)</li><% } %></ul></nav><section class="dcp-flow"><%~ include('./inc/list',{archive}) %></section></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
