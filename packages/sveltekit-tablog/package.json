@@ -1,0 +1,34 @@
+{
+  "name": "sveltekit-tablog",
+  "title": "Tablog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A sparse editorial blog with a large current entry, a separated archive and a ruled chapter index.",
+  "license": "MIT",
+  "author": "Jakub Pelák; Firekylin contributors",
+  "homepage": "https://github.com/lemmon/tablog-svelte",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/sveltekit-tablog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "sveltekit-tablog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
