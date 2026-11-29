@@ -1,0 +1,34 @@
+{
+  "name": "hugo-hikaeme",
+  "title": "HikaeMe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Accent underline navigation and chronological timeline-based reader.",
+  "license": "MIT",
+  "author": "htnabe; Firekylin contributors",
+  "homepage": "https://github.com/htnabe/HikaeMe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-hikaeme"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-hikaeme"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
