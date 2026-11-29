@@ -1,0 +1,34 @@
+{
+  "name": "hexo-hollow",
+  "title": "Hollow for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quiet monochrome fragments with a split-aside site identity and small typographic markers.",
+  "license": "MIT",
+  "author": "ch1oechao; Firekylin contributors",
+  "homepage": "https://github.com/ch1oechao/hexo-theme-hollow",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-hollow"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-hollow"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

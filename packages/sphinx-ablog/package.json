@@ -1,0 +1,34 @@
+{
+  "name": "sphinx-ablog",
+  "title": "ABlog for Sphinx",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Alabaster author rail, plain dated writing, understated rules and narrow technical prose.",
+  "license": "MIT AND BSD-3-Clause",
+  "author": "Ahmet Bakan and The SunPy Developers; Firekylin contributors",
+  "homepage": "https://github.com/sunpy/ablog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/sphinx-ablog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "sphinx-ablog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

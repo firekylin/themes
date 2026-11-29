@@ -1,0 +1,10 @@
+<%
+const {site,archive}=firekylin;
+const cfg=site.themeConfig||{};
+const image=String(cfg.portrait||'');
+const valid=/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(image);
+%>
+<section class="alter-stage">
+ <div><h1><%= site.title() %></h1><p><%= cfg.intro || site.description() %></p><%~ include('./list',{archive}) %></div>
+ <figure class="alter-portrait" aria-hidden="true"><% if(valid){ %><img src="<%= image %>" alt=""><% }else{ %><span></span><% } %></figure>
+</section>

@@ -1,0 +1,43 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.pique-header,.pique-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.pique-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.pique-header nav a{text-decoration:none}
+.pique-header nav a:hover{text-decoration:underline}
+.pique-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.pique-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.pique-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.pique-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.pique-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.pique-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.pique-tile a:hover h2{text-decoration:underline}
+.pique-article,.pique-comments{width:min(730px,100%);margin:2rem auto}
+.pique-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.pique-heading p{font-size:.88rem;color:var(--quiet)}
+.pique-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.pique-comments:empty{display:none}
+.pagination,.pique-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.pique-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.pique-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pique-header,.pique-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.pique-grid{grid-template-columns:1fr}}
+:root{color-scheme:dark;--paper:#233331;--ink:#edf6f2;--line:#7f9894;--quiet:#d1e3df;--wide:min(1240px,calc(100% - 2.5rem))}
+.pique-header{padding:.92rem 0}.site-title{color:#f8faf9;border:1px solid currentColor;padding:.12em .44em;letter-spacing:.07em}.pique-main{width:100%}
+.pique-lead,.pique-scene{isolation:isolate;position:relative;display:grid;place-items:center;overflow:hidden;background:#304445;text-align:center;padding:1.5rem;min-height:30rem}
+.pique-lead.has-image{min-height:clamp(28rem,78vh,56rem)}.pique-lead img,.pique-scene img{position:absolute;width:100%;height:100%;object-fit:cover;z-index:-2;inset:0;filter:saturate(.7)}
+.pique-lead::after,.pique-scene::after{content:"";position:absolute;inset:0;z-index:-1;background:#182c2cd1}
+.pique-brand{width:min(54rem,100%);padding:clamp(1.4rem,4vw,3.5rem);border:1px solid #d6efeba6;color:#f8ffff}
+.pique-brand p{font-size:clamp(1rem,3vw,2.1rem);font-weight:820;margin:0 auto 1.2rem;width:max-content;max-width:100%;padding:.25rem .6rem;border:2px solid currentColor;letter-spacing:.13em;text-transform:uppercase}
+.pique-brand h1,.pique-scene h2{font:italic clamp(1.8rem,5.2vw,5rem)/1.06 Georgia,serif;margin:0 auto 1.4rem;max-width:19ch}.pique-brand a{display:inline-block;margin:.2rem .35rem;padding:.45rem 1.1rem;background:#bbd7dd;color:#213335;border-radius:2rem;font-size:.9rem}
+.pique-scenes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pique-scene{min-height:clamp(12rem,37vh,27rem)}.pique-scene h2{font-size:clamp(1.15rem,3.6vw,3.2rem)}
+.pique-grid,.pique-main>.pagination,.pique-main>h1,.pique-main>ul,.pique-main>form{width:var(--wide);margin:2rem auto}.pique-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pique-tile:not(.has-cover) a,.prose pre{background:#304445}.pique-article,.pique-comments{width:min(730px,calc(100% - 2rem))}
+@media(max-width:630px){.pique-scenes{grid-template-columns:1fr}.pique-lead.has-image{min-height:min(33rem,70vh)}.pique-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

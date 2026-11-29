@@ -1,0 +1,12 @@
+<% const {archive}=firekylin; %>
+<section class="lineup-grid" aria-label="文章索引">
+ <% while(archive.next()){ %>
+  <article class="lineup-row">
+   <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+   <p><%= archive.author('display_name') || '—' %></p>
+   <time><%= archive.date('YYYY.MM.DD') %></time>
+  </article>
+ <% } %>
+ <% if(!archive.have()){ %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>

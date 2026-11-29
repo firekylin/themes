@@ -1,0 +1,43 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.cookbook-header,.cookbook-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.cookbook-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.cookbook-header nav a{text-decoration:none}
+.cookbook-header nav a:hover{text-decoration:underline}
+.cookbook-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.cookbook-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.cookbook-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.cookbook-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.cookbook-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.cookbook-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.cookbook-tile a:hover h2{text-decoration:underline}
+.cookbook-article,.cookbook-comments{width:min(730px,100%);margin:2rem auto}
+.cookbook-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.cookbook-heading p{font-size:.88rem;color:var(--quiet)}
+.cookbook-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.cookbook-comments:empty{display:none}
+.pagination,.cookbook-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.cookbook-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.cookbook-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cookbook-header,.cookbook-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.cookbook-grid{grid-template-columns:1fr}}
+:root{--paper:#f04c1b;--ink:#251510;--line:#752711;--quiet:#39231d;--wide:min(1340px,calc(100% - 2rem))}
+.cookbook-header{padding:1rem 0}.site-title{letter-spacing:0;color:#222;font-size:1.1rem}
+.cookbook-spread{padding:clamp(1rem,5vw,3rem) 0 1rem;display:grid;grid-template-columns:1.5fr 1fr;gap:1rem;align-items:center}
+.cookbook-spread h1{color:#fff9d7;font-size:clamp(2.55rem,8vw,8rem);line-height:.79;letter-spacing:-.083em;text-transform:uppercase;font-weight:930;max-width:12ch;margin:0}
+.cookbook-spread p{border-left:1px solid var(--line);padding-left:1em;margin:0;font-size:clamp(.98rem,2vw,1.58rem);max-width:26ch;font-weight:650}
+.cookbook-plates{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem;margin:1rem 0 0}
+.cookbook-plates a{display:block;transform:rotate(-5deg) scale(.88);border:5px solid #fff0c2;border-radius:45%;overflow:hidden;background:#fff0c2}
+.cookbook-plates a:nth-child(even){transform:rotate(4deg) scale(.88)}.cookbook-plates img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:45%}
+.cookbook-topics{background:#231814;color:#fff3dc;padding:.7rem 1rem}.cookbook-topics ul{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:0;padding:0;list-style:none}
+.cookbook-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:1rem 0}.cookbook-tile a{background:#2b1813;color:#fff3dc;padding:.6rem}.cookbook-tile img{aspect-ratio:1.24}.cookbook-tile:not(.has-cover) a{background:#2b1813}.prose pre{background:#ffccab}
+@media(max-width:640px){.cookbook-spread{grid-template-columns:1fr}.cookbook-plates{grid-template-columns:repeat(2,minmax(0,1fr))}.cookbook-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

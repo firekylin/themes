@@ -1,0 +1,34 @@
+{
+  "name": "mkdocs-material-blog",
+  "title": "Material for MkDocs Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Solid indigo bar and archive/category navigation for an engineering journal.",
+  "license": "MIT",
+  "author": "Martin Donath; Firekylin contributors",
+  "homepage": "https://github.com/squidfunk/mkdocs-material",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/mkdocs-material-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "mkdocs-material-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

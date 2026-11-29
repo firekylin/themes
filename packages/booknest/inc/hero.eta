@@ -1,0 +1,3 @@
+<% const {site}=firekylin; %>
+<section class="booknest-heading"><h1><%= site.themeConfig?.intro || site.title() %></h1></section>
+<p class="booknest-standfirst"><%= site.description() %></p>

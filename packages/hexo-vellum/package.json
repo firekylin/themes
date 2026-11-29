@@ -1,0 +1,34 @@
+{
+  "name": "hexo-vellum",
+  "title": "Vellum",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Subdued paper reading, small sage navigation tokens and date-coded journal indexes.",
+  "license": "MIT",
+  "author": "cayzlh; Firekylin contributors",
+  "homepage": "https://github.com/cayzlh/hexo-theme-vellum",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-vellum"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-vellum"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
