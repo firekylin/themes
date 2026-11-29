@@ -1,0 +1,19 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive',{type:'index'}); const config=site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (!archive.archiveTitle && (archive.pagination?.currentPage || 1) === 1) { %>
+<section class="pure-profile">
+  <% if (/^(?:\/(?!\/)|https?:\/\/)/i.test(config.profilePicture || '')) { %><img class="portrait" src="<%= config.profilePicture %>" alt=""><% } else { %>
+    <span class="portrait portrait-initial" aria-hidden="true"><%= [...(config.authorName || site.title())][0] || 'P' %></span>
+  <% } %>
+  <h1><%= config.authorName || site.title() %></h1>
+  <p><%= site.description() %></p>
+  <a href="#posts" class="profile-pill">●　阅读文章</a>
+</section>
+<% if (config.welcomeText) { %><section class="pure-section"><h2>关于</h2><p><%= config.welcomeText %></p></section><% } %>
+<% } %>
+<section class="pure-section" id="posts">
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %><h2>文章</h2><% } %>
+  <div><% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %><%~ include('./inc/list',{archive}) %></div>
+</section>
+<% }) %>

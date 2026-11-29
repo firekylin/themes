@@ -1,0 +1,3 @@
+# Notices
+
+Astro Theme Pure is by cworld1 and contributors and is licensed under Apache License 2.0. Source: https://github.com/cworld1/astro-theme-pure/tree/ed7d65b424333271955ba2ff8e9d8832a6bbdfb4. The original `src/assets/styles/app.css` is copied verbatim as `upstream-palette.css`; it supplies the light/dark palette. The newly written Eta/CSS UI adapts the Astro landing page’s profile and section design to Firekylin. No reference-theme code, demo articles and imagery, social icon sets, fonts, or analytics are copied. This is not the unrelated [Hexo Pure](https://github.com/cofess/hexo-theme-pure) project.

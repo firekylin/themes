@@ -1,0 +1,27 @@
+/* Firekylin adaptation of the profile and section layout in upstream index.astro. */
+body { max-width:52rem; padding-inline:1.15rem; margin:0 auto; background:hsl(var(--background)); color:hsl(var(--foreground)); font:1rem/1.65 system-ui,sans-serif; overflow-wrap:anywhere; }
+a { color:inherit; text-underline-offset:.18em; }
+.pure-header,.pure-header nav { display:flex; flex-wrap:wrap; align-items:center; gap:.55rem 1rem; }
+.pure-header { justify-content:space-between; min-height:4.3rem; border-bottom:1px solid hsl(var(--border)); }
+.site-title { font-weight:650; text-decoration:none; }
+.pure-header button,.profile-pill { color:inherit; background:hsl(var(--background)); border:1px solid hsl(var(--border)); border-radius:999px; padding:.22rem .7rem; font:inherit; text-decoration:none; }
+.pure-profile { text-align:center; padding:2.8rem 0 2.2rem; }
+.pure-profile h1 { margin:.7rem 0 .25rem; font-size:1.85rem; font-weight:550; }
+.pure-profile p { color:hsl(var(--muted-foreground)); margin:0 0 1rem; }
+.pure-profile .portrait { display:inline-grid; place-items:center; border-radius:50%; width:6.5rem; height:6.5rem; border:1px solid hsl(var(--border)); padding:.18rem; object-fit:cover; }
+.portrait-initial { font-size:2.2rem; color:hsl(var(--primary)); background:hsl(var(--muted)); }
+.pure-section { display:grid; grid-template-columns:8rem minmax(0,1fr); gap:1rem; margin:1.4rem auto; max-width:43rem; }
+.pure-section :is(h1,h2,p),.post-preview-list { margin:0; }
+.post-preview-list { list-style:none; padding:0; }
+.title-list { display:flex; gap:.5rem; align-items:baseline; justify-content:space-between; padding:.5rem 0; border-bottom:1px solid hsl(var(--border)); }
+.title-list time,.pure-footer { color:hsl(var(--muted-foreground)); font-size:.9rem; }
+.title-list time { white-space:nowrap; }
+.pure-footer { margin:3rem 0 1rem; text-align:center; }
+.pagination,.search-form { display:flex; flex-wrap:wrap; gap:.7rem; align-items:center; }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+.toc-container[hidden] { display:none; }
+.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+@media(max-width:36rem) { .pure-section { grid-template-columns:minmax(0,1fr); gap:.45rem; } }

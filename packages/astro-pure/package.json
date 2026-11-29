@@ -1,0 +1,48 @@
+{
+  "name": "astro-pure",
+  "title": "Astro Pure",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered personal profile, pill actions, and split-heading article rows inspired by Astro Pure.",
+  "license": "Apache-2.0",
+  "author": "cworld1 and contributors; Firekylin contributors",
+  "homepage": "https://github.com/cworld1/astro-theme-pure",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-pure"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-pure"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "profilePicture",
+      "label": "首页头像",
+      "help": "站内绝对路径或 HTTP(S) 地址。"
+    },
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "首页作者名",
+      "help": "留空使用站点标题。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}
