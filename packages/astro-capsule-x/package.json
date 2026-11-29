@@ -1,0 +1,34 @@
+{
+  "name": "astro-capsule-x",
+  "title": "Capsule X",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Floating capsule navigation above a centered gradient introduction and stacked writing tiles.",
+  "license": "Apache-2.0",
+  "author": "wangjacks; Firekylin contributors",
+  "homepage": "https://github.com/wangjacks/capsule-x",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-capsule-x"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-capsule-x"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
