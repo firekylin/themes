@@ -1,0 +1,24 @@
+{
+  "name": "kawaii-chan",
+  "title": "Kawaii-Chan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cheerful pink journal with cobalt scallops and tiny original decorative shapes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/kawaii-chan/",
+  "firekylin": {
+    "type": "theme",
+    "id": "kawaii-chan"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页欢迎语"
+    }
+  ]
+}
