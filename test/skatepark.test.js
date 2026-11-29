@@ -55,3 +55,8 @@ test('skatepark homepage design section is not injected into archives', async ()
     assert.doesNotMatch(html, /class="skatepark-intro"/);
   }
 });
+
+test('Skatepark no-cover card overrides the base image-free palette at equal specificity', () => {
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/skatepark/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.skatepark-tile:not\(\.has-cover\) a\{background:#232d1e;color:#fff\}/);
+});
