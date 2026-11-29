@@ -1,0 +1,34 @@
+{
+  "name": "zola-doordarshan-notebook",
+  "title": "Doordarshan Notebook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A framed retro Indian notebook with a geometric divider, archive links and native recent writing.",
+  "license": "MIT",
+  "author": "Rohan Verma; Firekylin contributors",
+  "homepage": "https://github.com/oddship/doordarshan-zola",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-doordarshan-notebook"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-doordarshan-notebook"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
