@@ -1,0 +1,12 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><section class="noir-profile">
+  <% if(/^(https?:\/\/|\/(?!\/))/i.test(String(cfg.avatar||''))){ %><img class="author-image" src="<%= cfg.avatar %>" alt="" width="88" height="88"><% } %>
+  <h1 class="noir-name"><%= cfg.authorName||site.title() %></h1>
+  <p class="noir-description"><%= cfg.intro||site.description() %></p>
+</section><% } %>
+  <section class="noir-feed"><h2>最近文章</h2><div class="noir-grid"><%~ include('./inc/list',{archive}) %></div></section>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
