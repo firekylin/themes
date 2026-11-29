@@ -1,0 +1,17 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+const visible=[];
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(visible.length<2 && !locked && valid(img))visible.push({img,title:archive.title(),url:archive.permalink});
+}
+%>
+<section class="vitrum-lead">
+ <h1><%= site.themeConfig?.intro || site.description() || site.title() %></h1>
+ <p><a href="/archives">浏览作品</a><a href="/rss.xml">订阅 RSS</a></p>
+ <% if(visible.length){ %><div class="vitrum-feature"><% for(const item of visible){ %>
+  <a href="<%= item.url %>"><img src="<%= item.img %>" alt=""><span><%= item.title %></span></a>
+ <% } %></div><% } %>
+</section>

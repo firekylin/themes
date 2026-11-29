@@ -1,0 +1,24 @@
+{
+  "name": "stitchery",
+  "title": "Stitchery",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A sage craft journal with native arched photo triptychs.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/stitchery/",
+  "firekylin": {
+    "type": "theme",
+    "id": "stitchery"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+const picks=[];
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const image=archive.row?.options?.featuredImage;
+ if(picks.length<3 && !locked && valid(image))picks.push({image,title:archive.title(),url:archive.permalink});
+}
+%>
+<section class="stitchery-mast"><h1><%= site.title() %></h1>
+<% if(picks.length){ %><div class="stitchery-arches"><% for(const p of picks){ %>
+ <a href="<%= p.url %>" aria-label="<%= p.title %>"><img src="<%= p.image %>" alt=""></a>
+<% } %></div><% } %>
+<h2>关于本站</h2><p><%= site.themeConfig?.intro || site.description() %></p></section>

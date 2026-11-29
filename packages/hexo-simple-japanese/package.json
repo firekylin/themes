@@ -1,0 +1,34 @@
+{
+  "name": "hexo-simple-japanese",
+  "title": "Simple Japanese",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A navy-topped Japanese reading journal with monochrome lead images and ruled story teasers.",
+  "license": "MIT",
+  "author": "mitsuruog; Firekylin contributors",
+  "homepage": "https://github.com/mitsuruog/hexo-theme-simple-japanese",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-simple-japanese"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-simple-japanese"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -87,6 +87,8 @@ m.build_theme(d, r, m.theme_files(d))
   })});
   fs.writeFileSync(path.join(site,'themes',theme,'res','fixture.svg'),
     '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210"><rect width="400" height="210" fill="#b4475a"/></svg>');
+  db.prepare('UPDATE fk_post SET summary=? WHERE pathname=?').run(
+    '<p>AT&amp;T, &lt;3 &mdash; &#x1F3F8; &amp;lt;b&amp;gt;</p>','hello');
   db.exec(`
     INSERT INTO fk_cate(name,pathname) VALUES ('随笔','notes');
     INSERT INTO fk_post_cate(post_id,cate_id) SELECT id,(SELECT id FROM fk_cate WHERE pathname='notes') FROM fk_post WHERE pathname='hello';
@@ -135,6 +137,9 @@ m.build_theme(d, r, m.theme_files(d))
     await page.goto(origin);
     assert.equal(await page.locator('.h-entry .p-name.u-url').count(),4);
     assert.equal(await page.locator('.h-entry .dt-published').count(),4);
+    const excerpt = page.locator('.h-entry .p-summary').first();
+    assert.equal(await excerpt.innerText(),'AT&T, <3 — 🏸 &lt;b&gt;');
+    assert.equal(await excerpt.locator('b').count(),0);
     assert(await page.locator('.elev-intro h1').isVisible());
     assert.equal(await page.locator('.title-list time').first().innerText(),'2026-10-28');
     await page.screenshot({path:path.join(__dirname,'home-'+width+'.png')});

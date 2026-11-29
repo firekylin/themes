@@ -1,0 +1,24 @@
+{
+  "name": "sketch",
+  "title": "Sketch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A classic white project portfolio with a labelled scrolling feature gallery.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/sketch/",
+  "firekylin": {
+    "type": "theme",
+    "id": "sketch"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}

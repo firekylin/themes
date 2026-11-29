@@ -1,0 +1,43 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.ritratto-header,.ritratto-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.ritratto-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.ritratto-header nav a{text-decoration:none}
+.ritratto-header nav a:hover{text-decoration:underline}
+.ritratto-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.ritratto-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.ritratto-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.ritratto-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.ritratto-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.ritratto-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.ritratto-tile a:hover h2{text-decoration:underline}
+.ritratto-article,.ritratto-comments{width:min(730px,100%);margin:2rem auto}
+.ritratto-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.ritratto-heading p{font-size:.88rem;color:var(--quiet)}
+.ritratto-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.ritratto-comments:empty{display:none}
+.pagination,.ritratto-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.ritratto-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.ritratto-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ritratto-header,.ritratto-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.ritratto-grid{grid-template-columns:1fr}}
+:root{--paper:#f4f6f3;--ink:#9f2027;--quiet:#801b21;--line:#c58282;--wide:min(1230px,calc(100% - 2.5rem))}
+.ritratto-header{padding:.85rem 0}.site-title{font-size:1.05rem;letter-spacing:.095em}.ritratto-main{width:100%}
+.ritratto-portrait{position:relative;background:#b72831;color:white;padding:clamp(2rem,8vw,5.5rem) max(1.2rem,calc((100% - 1230px)/2));display:grid;align-items:center;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1.2rem}
+.ritratto-portrait h1{font:500 clamp(2.6rem,8vw,8rem)/.94 Georgia,serif;margin:0 0 .25em;letter-spacing:-.063em}
+.ritratto-portrait p{max-width:46ch}.ritratto-portrait a{margin-right:.45rem}
+.ritratto-portrait img,.ritratto-portrait figure{width:100%;min-width:0;aspect-ratio:4/5;object-fit:cover;display:block;margin:0;background:#302327}
+.ritratto-portrait figure{position:relative;overflow:hidden;background:linear-gradient(142deg,#4b2828,#2b292d 47%,#d0b3ac 48%,#403030 85%)}.ritratto-portrait figure span{position:absolute;width:40%;aspect-ratio:1;left:30%;top:21%;border:1px solid #ffe3db;border-radius:50%}
+.ritratto-grid,.ritratto-main>.pagination,.ritratto-main>h1,.ritratto-main>ul,.ritratto-main>form,.ritratto-main>p{width:var(--wide);margin-left:auto;margin-right:auto}.ritratto-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:3rem;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.ritratto-tile{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:1rem}.ritratto-tile:not(.has-cover) a{padding:0;text-align:left;min-height:auto;height:auto;background:none}.ritratto-tile h2{padding:0;font-size:clamp(1.18rem,2.5vw,2rem)}.ritratto-tile time{font-size:.8rem}
+.ritratto-article,.ritratto-comments{width:min(730px,calc(100% - 2rem))}
+@media(max-width:640px){.ritratto-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1.7rem}.ritratto-portrait{grid-template-columns:1fr}}
