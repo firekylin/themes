@@ -106,6 +106,12 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
     for (const route of paths) {
       assert.equal((await page.goto(origin + route)).status(), 200, route);
       assert.equal(await page.locator('#main').count(), 1, route);
+      const gap = await page.evaluate(() => {
+        const header = document.querySelector('.fp-top').getBoundingClientRect();
+        const content = document.querySelector('#main').getBoundingClientRect();
+        return content.top - header.bottom;
+      });
+      assert(gap >= -1, route + ' header obscures page contents at ' + width + 'px');
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), route + ' overflow');
       if (route === '/') {
         assert.equal(await page.locator('.fp-feed .fp-entry').count(), 10);
