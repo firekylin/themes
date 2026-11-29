@@ -1,0 +1,19 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-tree <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-tree-toolbar"><header class="fk-mast"><p class="fk-kicker"><%= site.description() %></p><a class="fk-logo" href="/"><%= site.title() %></a><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></header></div><div class="fk-tree-shell"><aside class="fk-tree-rail" aria-label="分类树"><form action="/search.html" method="get" role="search"><label for="rail-keyword">搜索</label><input id="rail-keyword" name="keyword" required placeholder="关键词"><button>搜索</button></form><% const branches = await firekylin.widget('Widget_Metas_Category_List'); %>
+<% if (branches.have()) { %><ul class="fk-tree-branches">
+<% while (branches.next()) { const branch=branches.row; %>
+<li><% if (branch.children?.length) { %>
+<details><summary><%= branch.name %></summary><a href="<%= branches.permalink %>">查看分类：<%= branch.name %></a>
+<%~ include('./inc/branch', {children: branch.children}) %></details>
+<% } else { %><a href="<%= branches.permalink %>"><%= branch.name %></a><% } %></li>
+<% } %></ul><% } %></aside><main id="main"><%~ block('content') %></main></div><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/wujun234/hexo-theme-tree">Tree for Hexo</a></span></footer>
+</body></html>
