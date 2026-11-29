@@ -1,0 +1,30 @@
+{
+  "theme": "exford",
+  "origin": "disposable SQLite fixture",
+  "browser": "131.0.6778.0",
+  "width": [
+    1200,
+    390
+  ],
+  "routes": [
+    "/",
+    "/?page=2",
+    "/post/entry-0.html",
+    "/post/private.html",
+    "/page/about.html",
+    "/cate/reading",
+    "/tag/journal",
+    "/archives",
+    "/search.html?keyword=reading"
+  ],
+  "checks": [
+    "zip install",
+    "native HTML on every listed route",
+    "locked fixture absent",
+    "centered header and full-width hero with CTA",
+    "no horizontal overflow",
+    "JavaScript disabled",
+    "local cover loads",
+    "hero only on first homepage"
+  ]
+}

@@ -1,0 +1,38 @@
+:root{--ink:#111;--accent:#23883d;--line:#d9ded8;--reading:min(680px,calc(100% - 2rem));background:white;color:var(--ink);font:1.08rem/1.6 "Source Serif Pro",Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:.13em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .65rem;background:#eef5ef;z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.exford-header{text-align:center;padding:clamp(2rem,7vw,5rem) 1rem 2.7rem;font-family:"Source Sans Pro",system-ui,sans-serif}
+.site-title{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:700;text-decoration:none;color:inherit;line-height:1.12}
+.tagline{font-size:.95rem;color:#555;margin:.5rem auto 1.2rem;max-width:55ch}
+.exford-header ul{display:flex;justify-content:center;flex-wrap:wrap;gap:.3rem 1.35rem;list-style:none;padding:0;margin:0;font-size:1rem}
+.exford-header nav a{text-decoration:none;font-weight:650}
+.exford-header nav a:hover{text-decoration:underline}
+.exford-main{min-height:70vh}
+.exford-main>:where(h1,p,ul,form),.exford-list,.exford-article,.pagination,.exford-comments{width:var(--reading);margin-inline:auto}
+.exford-hero{position:relative;display:grid;place-items:center;isolation:isolate;min-height:min(65vh,34rem);padding:3rem 1rem;text-align:center;color:white;background:#24452f;font-family:"Source Sans Pro",system-ui,sans-serif}
+.exford-hero img{z-index:-2;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.exford-hero::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.5);z-index:-1}
+.hero-copy{max-width:65ch}
+.hero-copy h1{font-size:clamp(2.3rem,6vw,4.9rem);line-height:1.08;margin:0}
+.hero-copy p{font-size:clamp(1rem,2vw,1.35rem)}
+.hero-cta{display:inline-block;background:white;color:#14271c;font-weight:700;padding:.55rem .85rem;border-radius:.16rem;text-decoration:none}
+.hero-cta:hover{text-decoration:underline}
+.exford-list,.exford-article{padding:clamp(2rem,6vw,4.25rem) 0 1.25rem}
+.exford-entry{margin-bottom:4rem}
+.exford-entry h2,.exford-story-title h1{font:650 clamp(2rem,5vw,3.4rem)/1.15 "Source Sans Pro",system-ui,sans-serif;letter-spacing:-.03em;margin:0 0 .7rem}
+.exford-entry h2 a{text-decoration:none;color:var(--ink)}
+.exford-entry h2 a:hover{text-decoration:underline}
+.exford-meta,.exford-story-title p{color:#555;font-size:.86rem}
+.entry-cover img,.exford-cover{display:block;width:100%;max-height:58vh;object-fit:cover}
+.prose pre{overflow:auto;padding:1rem;background:#eef5ef}
+.prose table{display:block;overflow:auto}
+.pagination,.exford-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.pagination{margin-block:1rem 2rem}
+.exford-comments:empty{display:none}
+.exford-comments,.exford-footer{border-top:1px solid var(--line);padding-top:1rem}
+.exford-footer{width:min(1000px,calc(100% - 2rem));margin:2rem auto;font:1rem/1.5 system-ui,sans-serif}
