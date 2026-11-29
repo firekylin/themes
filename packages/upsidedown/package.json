@@ -1,0 +1,17 @@
+{
+  "name": "upsidedown",
+  "title": "Upsidedown",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A newspaper-like journal with bold headline rows and date columns.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/upsidedown/",
+  "firekylin": {
+    "type": "theme",
+    "id": "upsidedown"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
