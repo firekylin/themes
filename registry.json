@@ -815,6 +815,20 @@
     },
     {
       "type": "theme",
+      "name": "astro-kepler-blog",
+      "id": "astro-kepler-blog",
+      "version": "0.1.0",
+      "title": "Kepler Blog",
+      "description": "Navy and orange journal with orbital banner, strong offset borders and three-column note cards.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-kepler-blog-v0.1.0/astro-kepler-blog-0.1.0.zip",
+      "integrity": "sha512-d0U6+TktAPgAxjcmCef/DYMQIxcKFSYCF68lc8KrCPqswnfpw2WiQFWlXBhtuodmGspG0TpPmFq8PLtTlT4KKQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-kepler-blog/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "astro-long-section-journal",
       "id": "astro-long-section-journal",
       "version": "0.1.0",
@@ -10595,6 +10609,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-nojs",
+      "id": "hugo-nojs",
+      "version": "0.1.0",
+      "title": "NoJS",
+      "description": "Plain tinted semantic reader and native post navigation with JavaScript disabled.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-nojs-v0.1.0/hugo-nojs-0.1.0.zip",
+      "integrity": "sha512-GSXpDmAn3uGTDgUYv91hNV7rptADAIn/nvBGy7G3SxKcHEhPkY5Lx5loXoakoZlpzE01dB/dHGThYlEmSstK2A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-nojs/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-nomad-tech",
       "id": "hugo-nomad-tech",
       "version": "0.1.1",
@@ -13179,6 +13207,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/jekyll-flexible-journal-v0.1.0/jekyll-flexible-journal-0.1.0.zip",
       "integrity": "sha512-x/xta+to50kqio+JlmAqTY9bF8KRc9d/pDWdp/LFUgOWKJKjsbxGLt8Mn+g05KJBGGiMA7XTeJ4KMHI6CyLyOg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-flexible-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "jekyll-galada-journal",
+      "id": "jekyll-galada-journal",
+      "version": "0.1.0",
+      "title": "Galada Journal",
+      "description": "Nocturnal editorial blog with a lead story, paired cover cards and a dedicated browse column.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-galada-journal-v0.1.0/jekyll-galada-journal-0.1.0.zip",
+      "integrity": "sha512-Yatyzcb4s2uvRHCD7dWkneXgQt5OKELNyQnHDNvdl9QVQgvbZiCYLNCQBMHxwyU9kVGkUm3Fn7MFL1d94n1R5w==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-galada-journal/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -16726,6 +16768,20 @@
     },
     {
       "type": "theme",
+      "name": "semicolon",
+      "id": "semicolon",
+      "version": "0.1.0",
+      "title": "Semicolon",
+      "description": "A white magazine columns layout with a blue native reading sidebar.",
+      "download": "https://github.com/firekylin/themes/releases/download/semicolon-v0.1.0/semicolon-0.1.0.zip",
+      "integrity": "sha512-1ScYkpPPhueG219LqfCK0jyy9uY9JH64LieSOlE3yN/X8gNngJ9bZkIa1Hc6TYGwDVVt+8yEp3Ej0R8h5mNRlQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/semicolon/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "sempress",
       "id": "sempress",
       "version": "0.1.0",
@@ -16846,6 +16902,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/silk-lite-v0.1.0/silk-lite-0.1.0.zip",
       "integrity": "sha512-9NkKDEurI008ZF5spEIdDSdZcoo5bJryUP94NMLhJNhbCay9EqMpPrxipXFovYPLe6mJwG3OTVBPyNiANDkhAw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/silk-lite/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "simple-days",
+      "id": "simple-days",
+      "version": "0.1.0",
+      "title": "Simple Days",
+      "description": "Cyan editorial labels, broad lead image and compact triplet reading cards.",
+      "download": "https://github.com/firekylin/themes/releases/download/simple-days-v0.1.0/simple-days-0.1.0.zip",
+      "integrity": "sha512-1lbPvhsRh3pMMZa7LcnTaykhnZEr5yccRIGvOf8AE1QLiSbE+ixAylUaNmONKxchQIXaUT8dAd7JlbdtmveWRg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/simple-days/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
