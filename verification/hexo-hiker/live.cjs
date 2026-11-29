@@ -116,6 +116,12 @@ async function verify() {
       assert((await hero.text()).includes('<svg'));
       await page.goto(origin);
       assert.equal(await page.locator('.fk-post-list > li').count(), 4);
+      const feed = page.getByRole('link', { name: 'RSS', exact: true });
+      assert.equal(await feed.getAttribute('href'), '/rss.html');
+      const rss = await fetch(origin + await feed.getAttribute('href'));
+      assert.equal(rss.status, 200);
+      assert.match(await rss.text(), /<(?:rss|feed)(?:\s|>)/);
+
       assert.equal(await page.locator('.pagination a[rel="next"]').count(), 1);
       await page.screenshot({ path: path.join(__dirname, 'home-' + width + '.png') });
       await page.locator('.pagination a[rel="next"]').click();
