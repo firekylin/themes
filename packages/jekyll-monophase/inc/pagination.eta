@@ -1,0 +1,7 @@
+<% const pagination = firekylin.archive.pagination; %>
+<% if (pagination && pagination.totalPages > 1) { %>
+<nav class="pagination" aria-label="分页">
+  <% if (pagination.currentPage < pagination.totalPages) { %><a class="pagination-item older" rel="next" href="<%= firekylin.archive.pageUrl(pagination.currentPage + 1) %>">较早的文章</a><% } else { %><span class="pagination-item older" aria-disabled="true">较早的文章</span><% } %>
+  <% if (pagination.currentPage > 1) { %><a class="pagination-item newer" rel="prev" href="<%= firekylin.archive.pageUrl(pagination.currentPage - 1) %>">较新的文章</a><% } else { %><span class="pagination-item newer" aria-disabled="true">较新的文章</span><% } %>
+</nav>
+<% } %>

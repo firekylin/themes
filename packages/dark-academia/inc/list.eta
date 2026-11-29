@@ -1,0 +1,23 @@
+<% const { archive } = firekylin; %>
+<section class="academia-list" aria-label="文章">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+  %>
+    <article class="academia-entry<%= cover ? ' has-cover' : '' %>">
+      <% if (cover) { %><a class="entry-cover" href="<%= archive.permalink %>" tabindex="-1" aria-hidden="true"><img src="<%= src %>" alt=""></a><% } %>
+      <div class="entry-text">
+        
+        <p class="entry-meta"><%= archive.date('YYYY-MM-DD') %>
+         <% for (const cat of locked ? [] : archive.row?.cate || []) { %> · <a href="/cate/<%= encodeURIComponent(cat.pathname) %>"><%= cat.name %></a><% } %>
+        </p>
+        <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+        <% if (!locked && archive.row?.summary) { %><p class="entry-excerpt"><%= archive.row.summary.replace(/<[^>]*>/g, '').trim() %></p><% } %>
+        <a class="entry-next" href="<%= archive.permalink %>" aria-label="阅读：<%= archive.title() %>">→</a>
+      </div>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>
