@@ -1,0 +1,17 @@
+{
+  "name": "ollie",
+  "title": "Ollie",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A lavender editorial introduction and softly bordered publishing cards.",
+  "license": "GPL-3.0-or-later",
+  "author": "Mike McAlister; Firekylin contributors",
+  "homepage": "https://github.com/OllieWP/ollie",
+  "firekylin": {
+    "type": "theme",
+    "id": "ollie"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

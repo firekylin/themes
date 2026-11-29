@@ -1,0 +1,44 @@
+{
+  "name": "hugo-duality",
+  "title": "Duality",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Two native, user-selectable and configurable reading voices over the unchanged article index.",
+  "license": "MIT",
+  "author": "Shivanand Velmurugan; Firekylin contributors",
+  "homepage": "https://github.com/shiva/hugo-duality",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-duality"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-duality"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "voiceWork",
+      "label": "默认视角简介"
+    },
+    {
+      "type": "text",
+      "name": "voiceLab",
+      "label": "实验室视角简介"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "hexo-hsad",
+  "title": "HSAD",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm editorial paper, a sticky art-shaped profile rail, and a timestamp timeline.",
+  "license": "MIT",
+  "author": "watanabe-hsad; Firekylin contributors",
+  "homepage": "https://github.com/watanabe-hsad/hexo-theme-hsad",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-hsad"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-hsad"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

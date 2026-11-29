@@ -1,0 +1,34 @@
+{
+  "name": "hexo-jian",
+  "title": "Jian",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact high-contrast personal notebook with publication cards and clean labeled metadata.",
+  "license": "MIT",
+  "author": "JianCSS; Firekylin contributors",
+  "homepage": "https://github.com/JianCSS/Hexo-theme-Jian",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-jian"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-jian"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

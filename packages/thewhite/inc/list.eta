@@ -1,0 +1,16 @@
+<% const { archive } = firekylin; %>
+<section class="thewhite-grid" aria-label="文章列表">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+  %>
+    <article class="thewhite-tile">
+      <a href="<%= archive.permalink %>">
+        <h2 dir="auto"><%= archive.title() %></h2><% if (!locked) { %><time dir="ltr"><%= archive.date('YYYY-MM-DD') %></time><% } %>
+      </a>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>

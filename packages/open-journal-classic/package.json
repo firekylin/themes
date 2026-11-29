@@ -1,0 +1,17 @@
+{
+  "name": "open-journal-classic",
+  "title": "Open Journal Classic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The classic newspaper blog layout with a dated badge and a pale reading sidebar.",
+  "license": "GPL-3.0-only",
+  "author": "Craig Cook; Mozilla contributors; Firekylin contributors",
+  "homepage": "https://github.com/mozilla/One-Mozilla-blog",
+  "firekylin": {
+    "type": "theme",
+    "id": "open-journal-classic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

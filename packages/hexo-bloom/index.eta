@@ -1,0 +1,10 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const categories=await firekylin.widget('Widget_Metas_Category_List'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<h1><%= archive.archiveTitle || '阅读笔记' %></h1>
+<% if(!archive.archiveTitle){ %>
+<nav class="fk-bloom-topics" aria-label="栏目"><% for(let count=0; count<6 && categories.next(); count++){ %><a href="<%= categories.permalink %>"><span><%= categories.row.name %></span><% if(Number.isFinite(categories.row.count)){ %><span class="fk-bloom-count"><%= categories.row.count %></span><% } %></a><% } %></nav>
+<h2>最近文章</h2><% } %>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>

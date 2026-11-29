@@ -1,0 +1,17 @@
+{
+  "name": "teahouse",
+  "title": "Teahouse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark-red personal journal with compact date tags and readable stories.",
+  "license": "GPL-2.0-only",
+  "author": "老赵 / zhw2590582; Firekylin contributors",
+  "homepage": "https://github.com/zhw2590582/Teahouse-Wordpress-Theme",
+  "firekylin": {
+    "type": "theme",
+    "id": "teahouse"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
