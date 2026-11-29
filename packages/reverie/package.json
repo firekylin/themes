@@ -1,0 +1,15 @@
+{
+  "name":"reverie",
+  "title":"Reverie",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A painterly Newsreader journal with layered color fields and season-specific reading palettes.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/reverie/",
+  "firekylin":{"type":"theme","id":"reverie"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"season","label":"季节配色","help":"填写 spring（默认）、summer、fall 或 winter。"}
+  ]
+}
