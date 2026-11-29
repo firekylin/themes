@@ -1,0 +1,34 @@
+{
+  "name": "hugo-mostafa",
+  "title": "Mostafa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Single-column multimedia-friendly notebook with native archive and attachment links.",
+  "license": "MIT",
+  "author": "Mostafa Mirmousavi; Firekylin contributors",
+  "homepage": "https://github.com/ariosavi/mostafa-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-mostafa"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-mostafa"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

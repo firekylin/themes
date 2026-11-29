@@ -1,0 +1,34 @@
+{
+  "name": "hugo-blogge",
+  "title": "Blogge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Creative editorial showcase with native article headlining and a light reading pane.",
+  "license": "MIT",
+  "author": "StaticMania; Firekylin contributors",
+  "homepage": "https://github.com/StaticMania/blogge-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-blogge"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-blogge"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

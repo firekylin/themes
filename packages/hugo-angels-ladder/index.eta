@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const allTopics=await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="ang-hero"><p class="ang-label">最近文章</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <nav class="ang-filters" aria-label="标签筛选"><% while(allTopics.next()){ %><a href="<%= allTopics.permalink %>">#<%= allTopics.row.name %></a><% } %></nav><section class="ang-flow"><%~ include('./inc/list',{archive}) %></section>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

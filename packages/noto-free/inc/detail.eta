@@ -1,0 +1,36 @@
+<% const { archive, found, kind } = firekylin; %>
+<% if (found) { %>
+  <% const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+     const src = String(archive.row?.options?.featuredImage || '');
+     const cover = kind === 'post' && !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src); %>
+  <article class="noto-free-article">
+    <header class="noto-free-heading<%= cover ? ' has-cover' : '' %>">
+
+
+      <h1><%= archive.title() %></h1>
+      <% if (kind === 'post' && !locked) { %><p><time><%= archive.date('YYYY-MM-DD') %></time> · <%= archive.author('display_name') %></p><% } %>
+    </header>
+    <% if (cover) { %><img class="noto-free-cover" src="<%= src %>" alt=""><% } %>
+    <div class="prose" id="post-content">
+      <% if (kind === 'attachment') {
+        const media = archive.row?.options?.attachment || {};
+        const url = String(media.url || '');
+        const mime = String(media.mime || '');
+        if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(url)) {
+      %>
+        <% if (mime.startsWith('image/')) { %><img src="<%= url %>" alt="<%= archive.title() %>">
+        <% } else if (mime.startsWith('audio/')) { %><audio controls preload="metadata" src="<%= url %>"></audio>
+        <% } else if (mime.startsWith('video/')) { %><video controls preload="metadata" src="<%= url %>"></video><% } %>
+        <p><a href="<%= url %>" download><%= media.name || archive.title() %></a></p>
+      <% }} %>
+      <%~ archive.content() %>
+    </div>
+    <% if (kind === 'post' && !locked) {
+      const adjacent = [archive.row?.prev, archive.row?.next].filter(item => item?.pathname);
+      if (adjacent.length) {
+    %>
+      <nav class="pagination" aria-label="相邻文章"><% for (const item of adjacent) { %><a href="<%= archive.permalinkFor(item) %>"><%= item.title %></a><% } %></nav>
+    <% }} %>
+  </article>
+  <div class="noto-free-comments"><%~ firekylin.comment({ title: '评论' }) %></div>
+<% } else { %><p>暂无内容。</p><% } %>

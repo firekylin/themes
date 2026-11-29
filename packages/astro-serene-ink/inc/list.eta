@@ -1,0 +1,7 @@
+<% const archive = firekylin.archive; let grouping=''; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+<% while (archive.next()) { %>
+<% const month=archive.date('YYYY-MM'); if (grouping !== month) { grouping=month; %><li class="serene-month"><h2><%= month %></h2></li><% } %>
+<li class="title-list"><h3><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h3><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><% const summary=archive.excerpt(125); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

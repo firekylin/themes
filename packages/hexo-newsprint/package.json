@@ -1,0 +1,34 @@
+{
+  "name": "hexo-newsprint",
+  "title": "Newsprint for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ink-red mast, warm print paper and ruled dates for an East Asian reading journal.",
+  "license": "GPL-3.0-only",
+  "author": "shincurry; Firekylin contributors",
+  "homepage": "https://github.com/shincurry/hexo-theme-newsprint",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-newsprint"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-newsprint"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

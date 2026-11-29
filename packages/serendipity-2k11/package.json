@@ -1,0 +1,34 @@
+{
+  "name": "serendipity-2k11",
+  "title": "Serendipity 2k11",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Classic framed journal with a blue strip and a separate archive index.",
+  "license": "BSD-3-Clause",
+  "author": "Matthias Mees, Veit Lehmann and Serendipity project; Firekylin contributors",
+  "homepage": "https://github.com/s9y/Serendipity/tree/15212b5f275fb942a92dde58c5f811e027b9e587/templates/2k11",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/serendipity-2k11"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "serendipity-2k11"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

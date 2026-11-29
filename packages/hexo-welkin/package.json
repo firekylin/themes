@@ -1,0 +1,34 @@
+{
+  "name": "hexo-welkin",
+  "title": "Welkin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A frosted glass archive stage and a separate paper-like reading surface.",
+  "license": "MIT",
+  "author": "ZenithSeraph; Firekylin contributors",
+  "homepage": "https://github.com/ZenithSeraph/hexo-theme-welkin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-welkin"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-welkin"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

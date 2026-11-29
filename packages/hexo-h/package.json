@@ -1,0 +1,34 @@
+{
+  "name": "hexo-h",
+  "title": "H for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Date and category led cards, a light gray field and secondary taxonomy rail.",
+  "license": "MIT",
+  "author": "0x2E; Firekylin contributors",
+  "homepage": "https://github.com/0x2E/hexo-theme-h",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-h"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-h"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

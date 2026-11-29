@@ -1,0 +1,34 @@
+{
+  "name": "hugo-cocoa",
+  "title": "Cocoa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sparse post list, year stamps and a compact reading column.",
+  "license": "MIT",
+  "author": "Nishanth Shanmugham; Firekylin contributors",
+  "homepage": "https://github.com/nishanths/cocoa-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-cocoa"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-cocoa"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
