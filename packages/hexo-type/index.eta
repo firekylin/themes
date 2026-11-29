@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+<nav class="fk-type-quick" aria-label="快速入口"><a href="/archives">归档</a><a href="/categories">分类</a><a href="/tags">标签</a></nav>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>

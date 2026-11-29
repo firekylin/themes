@@ -1,0 +1,34 @@
+{
+  "name": "hexo-geek",
+  "title": "Geek for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Midnight centered terminal portrait with console type, index dates and simple true-native links.",
+  "license": "MIT",
+  "author": "sanjinhub; Firekylin contributors",
+  "homepage": "https://github.com/sanjinhub/hexo-theme-geek",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-geek"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-geek"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

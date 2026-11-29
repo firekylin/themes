@@ -1,0 +1,17 @@
+{
+  "name": "kansei",
+  "title": "Kansei",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A pale monochrome photographic review with an asymmetrical caption.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/kansei/",
+  "firekylin": {
+    "type": "theme",
+    "id": "kansei"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

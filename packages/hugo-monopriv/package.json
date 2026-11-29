@@ -1,0 +1,34 @@
+{
+  "name": "hugo-monopriv",
+  "title": "MonoPriv",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Privacy-minded simple writing with a black letterpress header and monochrome date rows.",
+  "license": "MIT",
+  "author": "Sai Karthik; Firekylin contributors",
+  "homepage": "https://gitlab.com/kskarthik/monopriv",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-monopriv"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-monopriv"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

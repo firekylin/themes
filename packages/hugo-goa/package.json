@@ -1,0 +1,34 @@
+{
+  "name": "hugo-goa",
+  "title": "Goa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered personal profile, soft editorial notes and close reading.",
+  "license": "MIT",
+  "author": "Raj Shenoy and Papyrus Apps; Firekylin contributors",
+  "homepage": "https://github.com/shenoydotme/hugo-goa",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-goa"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-goa"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
