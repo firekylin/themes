@@ -1,0 +1,34 @@
+{
+  "name": "gatsby-chronoblog",
+  "title": "Chronoblog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dated feed for notes, links, articles, and other entries with inline topic badges.",
+  "license": "MIT",
+  "author": "Ivan Ganev; Firekylin contributors",
+  "homepage": "https://github.com/Chronoblog/gatsby-theme-chronoblog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/gatsby-chronoblog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "gatsby-chronoblog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
