@@ -1,0 +1,12 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="kepler-intro">
+<h1><%= site.title() %></h1>
+<% const intro = config.welcomeText || site.description(); if (intro) { %><p><%= intro %></p><% } %>
+<a class="kepler-archive" href="/archives">阅读文章 →</a><span class="kepler-orbit" aria-hidden="true"></span></section><nav class="kepler-browse" aria-label="浏览文章"><a href="/categories">分类</a><a href="/tags">标签</a><a href="/search.html">搜索</a></nav>
+<% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>
