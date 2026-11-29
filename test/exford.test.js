@@ -58,3 +58,12 @@ test('Exford shows a configurable homepage hero, not on pagination or article de
   assert.doesNotMatch(await render('exford','post',{config}), /class="exford-hero"/);
   assert.doesNotMatch(await render('exford','index',{config:{heroTitle:'A',heroImage:'javascript:bad',heroCtaUrl:'//invalid.site',heroCtaLabel:'No'}}), /javascript:bad|invalid\.site/);
 });
+
+test('Exford does not show homepage hero when a filtered list uses the shared index', async () => {
+  const config = {heroTitle:'Homepage only'};
+  for (const [kind,request] of [['cate','/cate/notes'],['tag','/tag/life'],['author','/author/writer'],['search','/search.html?keyword=notes']]) {
+    assert.doesNotMatch(await render('exford','index',{config,kind,request}), /class="exford-hero"/,kind);
+  }
+  assert.doesNotMatch(await render('exford','index',{config,kind:'author'}), /class="exford-hero"/);
+  assert.match(await render('exford','index',{config,request:'/?ref=sample'}), /class="exford-hero"/);
+});
