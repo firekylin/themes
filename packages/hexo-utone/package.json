@@ -1,0 +1,34 @@
+{
+  "name": "hexo-utone",
+  "title": "Utone",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Left portrait and a spare date-led reading index with a quiet monochrome rhythm.",
+  "license": "MIT",
+  "author": "shixiaohu2206; Firekylin contributors",
+  "homepage": "https://github.com/shixiaohu2206/hexo-theme-utone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-utone"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-utone"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

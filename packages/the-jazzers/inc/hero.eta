@@ -1,0 +1,15 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let cover;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!cover&&!locked&&valid(img))cover={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="the-jazzers-sleeve">
+ <% if(cover){ %><img src="<%= cover.img %>" alt=""><% } %>
+ <h1><%= site.title() %><span aria-hidden="true"><%= site.title() %><br><%= site.title() %><br><%= site.title() %></span></h1>
+ <% if(cover){ %><a href="<%= cover.href %>" aria-label="<%= cover.title %>">阅读精选</a><% } %>
+</section>

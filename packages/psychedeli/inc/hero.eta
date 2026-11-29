@@ -1,0 +1,6 @@
+<% const {site}=firekylin; %>
+<section class="psychedeli-feature">
+ <h1><%= site.title() %></h1><p><%= site.description() %></p>
+ <figure aria-hidden="true"><span class="psychedeli-orbit"></span><span class="psychedeli-sun"></span></figure>
+ <a href="/archives">进入归档</a>
+</section>

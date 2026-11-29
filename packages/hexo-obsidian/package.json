@@ -1,0 +1,34 @@
+{
+  "name": "hexo-obsidian",
+  "title": "Obsidian for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark atmospheric journal with cobalt-cyan typography and a native reading canvas.",
+  "license": "MIT",
+  "author": "bennyxguo; Firekylin contributors",
+  "homepage": "https://github.com/bennyxguo/hexo-theme-obsidian",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-obsidian"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-obsidian"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

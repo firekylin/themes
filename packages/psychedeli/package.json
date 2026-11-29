@@ -1,0 +1,17 @@
+{
+  "name": "psychedeli",
+  "title": "PsycheDeli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An electric geometric magazine with print-zine typography.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/psychedeli/",
+  "firekylin": {
+    "type": "theme",
+    "id": "psychedeli"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

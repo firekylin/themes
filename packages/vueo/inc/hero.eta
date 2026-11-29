@@ -1,0 +1,2 @@
+<% const {site}=firekylin; %>
+<section class="vueo-intro"><h1><%= site.title() %></h1><p><%= site.description() %></p><a href="/archives">查看作品</a></section>

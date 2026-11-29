@@ -1,0 +1,17 @@
+{
+  "name": "koinonia",
+  "title": "Koinonia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A patchwork of genuine posts and local categories across dark and cyan panels.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/koinonia/",
+  "firekylin": {
+    "type": "theme",
+    "id": "koinonia"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
