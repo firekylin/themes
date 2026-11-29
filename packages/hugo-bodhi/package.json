@@ -1,0 +1,44 @@
+{
+  "name": "hugo-bodhi",
+  "title": "Bodhi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A green two-column masthead and sidebar navigation tree, with a focused editorial pane.",
+  "license": "MIT",
+  "author": "Rohan Verma; Firekylin contributors",
+  "homepage": "https://github.com/rhnvrm/bodhi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-bodhi"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-bodhi"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    },
+    {
+      "type": "text",
+      "name": "avatar",
+      "label": "头像 URL"
+    }
+  ]
+}
