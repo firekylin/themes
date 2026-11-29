@@ -1,0 +1,34 @@
+{
+  "name": "hexo-doc",
+  "title": "Doc for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Documentation-focused browsing, a muted topic rail and plain, readable technical sheets.",
+  "license": "MIT",
+  "author": "zalando-incubator; Firekylin contributors",
+  "homepage": "https://github.com/zalando-incubator/hexo-theme-doc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-doc"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-doc"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
