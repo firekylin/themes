@@ -1,0 +1,14 @@
+<% const archive=firekylin.archive; let number=0; %>
+<% if(archive.have()){ %><ul class="entries content-list">
+ <% while(archive.next()){const row=archive.row; const titleId='blek-post-title-'+(++number);
+ const locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const cover=!locked&&row.options?.featuredImage;
+ const valid=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+ <li class="title-list blek-panel">
+ <a class="content-link" href="<%= archive.permalink %>" aria-labelledby="<%= titleId %>">
+ <span class="blek-plate" aria-hidden="true"><% if(valid){ %><img class="blek-cover" src="<%= cover %>" alt="" loading="lazy"><% } else { %><i></i><% } %></span>
+ <span class="blek-title" id="<%= titleId %>"><%= archive.title() %></span>
+ <span class="blek-body"><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+ <% const summary=archive.excerpt(150); if(summary){ %><span class="entry-summary"><%= summary %></span><% } %>
+ </span></a></li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+ <%~ include('./pagination',{archive}) %>
