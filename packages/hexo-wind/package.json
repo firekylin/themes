@@ -1,0 +1,34 @@
+{
+  "name": "hexo-wind",
+  "title": "Wind for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A white, airy notebook with lean centered navigation and a lightly ruled reading list.",
+  "license": "MIT",
+  "author": "voezy; Firekylin contributors",
+  "homepage": "https://github.com/voezy/hexo-theme-wind",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-wind"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-wind"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
