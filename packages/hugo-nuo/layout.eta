@@ -1,0 +1,26 @@
+<% const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; %>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/upstream.css') %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  
+</head>
+<body >
+  <a class="skip" href="#main">跳到正文</a>
+<header class="site-header nuo-sidebar">
+      <% if(/^(https?:\/\/|\/(?!\/))/i.test(String(cfg.avatar||''))){ %><img class="author-image" src="<%= cfg.avatar %>" alt="" width="88" height="88"><% } %>
+      <a class="title" href="/"><%= cfg.authorName||site.title() %></a>
+      <p class="subtitle"><%= cfg.intro||site.description() %></p>
+      <nav class="site-menu" aria-label="主导航"><ul class="native-nav menu-list"><% const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for(const item of site.navigation||[]){ if(/^(https?:\/\/|\/(?!\/))/i.test(String(item.url||'')))links.set(item.url,item.label); }
+for(const [url,label] of links){ %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+    </header>
+    <main id="main" class="main nuo-main"><%~ block('content') %></main>
+    <footer class="nuo-foot site-foot"><p><%= cfg.footerText||site.description() %></p><small><%= cfg.authorName||site.title() %> · <a href="https://github.com/laozhu/hugo-nuo">Nuo</a></small></footer>
+</body>
+</html>

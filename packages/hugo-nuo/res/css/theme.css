@@ -1,0 +1,26 @@
+:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+.skip { position: absolute; top: -99rem; }
+.skip:focus { top: .5rem; z-index: 9; }
+.prose { min-width: 0; }
+.prose :is(img,picture,video,audio,iframe,svg), .attachment-media { max-width: 100%; }
+.prose :is(img,video,svg) { height: auto; }
+.prose :is(pre,table) { display: block; max-width: 100%; overflow: auto; }
+.prose :is(p,a), h1,h2,h3,h4, .native-nav li { overflow-wrap: anywhere; }
+.pagination,.entry-tags { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pagination { margin-block: 2rem; }
+.entry-tags { padding: 0; list-style: none; }
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-end: 2rem; }
+.search input { max-width: 100%; }
+body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;margin:0;list-style:none;} .native-nav a{color:inherit;}.palette-toggle{padding:.28rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;cursor:pointer;}.author-image{border-radius:50%;object-fit:cover;}.site-foot{margin:3rem auto 0;padding-block:1rem 2rem;border-top:1px solid var(--fk-rule,#ddd);}
+:root{--fk-rule:#e6e7ec;}body{background:#fafbfc;}
+.nuo-sidebar .title{display:block;font-size:1.9rem;font-weight:740;margin:1rem 0 .45rem;}
+.nuo-sidebar .subtitle{margin-bottom:.85rem;}
+.nuo-sidebar .native-nav{justify-content:center;gap:.4rem .7rem;}
+.nuo-sidebar .author-image{margin-top:1rem;}
+.nuo-main{padding:1.65rem 2.25rem;}.nuo-feed{max-width:740px;}
+.nuo-entry{padding:1rem 0 1.4rem;border-bottom:1px solid var(--fk-rule);}
+.nuo-entry h2{font-size:1.55rem;margin:.2rem 0;}.nuo-entry time{font-size:.83rem;color:#46506b;}
+.nuo-entry p{margin:.45rem 0;}.nuo-entry a.nuo-more,.nuo-detail .post-body a{text-decoration:underline;color:#155e9d;}
+.nuo-detail pre{background:#f1f4f8;padding:1rem;}
+.nuo-foot{margin-inline:20rem 2rem;}
+@media(max-width:780px){.nuo-sidebar{position:static;width:100%;padding:1rem;}.nuo-main{margin:0;width:100%;padding:1rem;}.nuo-foot{margin-inline:1rem;}.nuo-sidebar .author-image{width:48px;height:48px;}}
