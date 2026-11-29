@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="intro collage"><h1><% for(const word of String(site.title()||'').split(/\s+/).filter(Boolean)){ %><span><%= word %></span> <% } %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="list"><%~ include('./inc/list',{archive}) %></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
