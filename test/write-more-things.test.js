@@ -54,3 +54,8 @@ test('write-more-things keeps the home feature off archive routes', async () => 
     assert.doesNotMatch(await render('write-more-things','index',{request,currentPage:request.includes('page=') ? 2 : 1}), /class="write-more-things-intro"/);
   }
 });
+
+test('Write More Things detail metadata uses the adaptive muted color', () => {
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/write-more-things/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.write-more-things-heading p\{color:var\(--dim\)\}/);
+});
