@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-marlow <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-marlow-shell"><header class="fk-mast"><p class="fk-kicker"><%= site.description() %></p><a class="fk-logo" href="/"><%= site.title() %></a><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></header><div class="fk-marlow-cols"><aside class="fk-marlow-about"><h2>关于</h2><p><%= cfg.authorName || site.title() %></p><p><%= site.description() %></p></aside><main id="main"><%~ block('content') %></main><aside class="fk-marlow-projects"><h2>站内链接</h2><nav aria-label="站内链接"><% for (const item of site.navigation || []){ if(typeof item.url === "string" && item.url.startsWith("/") && !item.url.startsWith("//") && !item.url.includes(String.fromCharCode(92))){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %><a href="/categories">全部分类</a></nav></aside></div><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/longdivision/hexo-theme-marlow">Marlow</a></span></footer></div>
+</body></html>
