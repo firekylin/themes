@@ -1,0 +1,34 @@
+{
+  "name": "hexo-milo",
+  "title": "Milo for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A warm thumbnail-right reading list and small profile panel, with a designed system dark palette.",
+  "license": "MIT",
+  "author": "twhao; Firekylin contributors",
+  "homepage": "https://github.com/twhao/hexo-theme-milo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-milo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-milo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

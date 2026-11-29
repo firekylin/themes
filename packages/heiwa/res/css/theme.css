@@ -1,0 +1,39 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.heiwa-header,.heiwa-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.heiwa-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.heiwa-header nav a{text-decoration:none}
+.heiwa-header nav a:hover{text-decoration:underline}
+.heiwa-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.heiwa-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.heiwa-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.heiwa-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.heiwa-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.heiwa-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.heiwa-tile a:hover h2{text-decoration:underline}
+.heiwa-article,.heiwa-comments{width:min(730px,100%);margin:2rem auto}
+.heiwa-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.heiwa-heading p{font-size:.88rem;color:var(--quiet)}
+.heiwa-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.heiwa-comments:empty{display:none}
+.pagination,.heiwa-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.heiwa-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.heiwa-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.heiwa-header,.heiwa-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.heiwa-grid{grid-template-columns:1fr}}
+:root{--paper:#fff;--ink:#282724;--quiet:#585650;--line:#b9b6ab;--wide:min(1320px,calc(100% - 3rem));font:1.04rem/1.38 Georgia,serif}
+.heiwa-header{padding:.9rem 0}.site-title{font-family:Georgia,serif;text-transform:none;font-size:1.03rem;letter-spacing:0}
+.heiwa-studio{padding:clamp(1.65rem,5vw,4.65rem) 0 2rem;max-width:61rem}
+.heiwa-studio h1{font-size:clamp(2.25rem,6.1vw,6.7rem);line-height:.99;letter-spacing:-.063em;font-weight:500;margin:0 0 1em;max-width:24ch}
+.heiwa-studio>a{font-size:.94rem}.heiwa-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.5rem,1.8vw,1.5rem)}.heiwa-tile img{aspect-ratio:4/3}
+.heiwa-tile h2{font-size:clamp(1.1rem,2.5vw,1.85rem);font-weight:500;padding:0}.heiwa-tile:not(.has-cover) a,.prose pre{background:#f0eeeb}
+@media(max-width:650px){:root{--wide:calc(100% - 2rem)}.heiwa-grid{grid-template-columns:1fr}}

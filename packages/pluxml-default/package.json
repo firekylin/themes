@@ -1,0 +1,34 @@
+{
+  "name": "pluxml-default",
+  "title": "PluXml Default",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The original PluXml blue-grey layout with navigation, an article stream and a narrow publication rail.",
+  "license": "GPL-3.0-only",
+  "author": "PluXml contributors; Firekylin contributors",
+  "homepage": "https://github.com/pluxml/PluXml/tree/6b62ed2ecd2be5e4de578d8f3408b7e751ebf60a/themes/defaut",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pluxml-default"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pluxml-default"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

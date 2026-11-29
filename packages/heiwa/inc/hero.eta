@@ -1,0 +1,2 @@
+<% const {site}=firekylin; %>
+<section class="heiwa-studio"><h1><%= site.themeConfig?.intro || site.description() || site.title() %></h1><a href="#heiwa-work">查看作品 ↓</a></section>

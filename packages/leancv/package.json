@@ -1,0 +1,39 @@
+{
+  "name": "leancv",
+  "title": "LeanCV",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cobalt split personal profile and native writing journal.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/leancv/",
+  "firekylin": {
+    "type": "theme",
+    "id": "leancv"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "professionalTitle",
+      "label": "职业标题"
+    },
+    {
+      "type": "textarea",
+      "name": "bio",
+      "label": "简介"
+    },
+    {
+      "type": "textarea",
+      "name": "experience",
+      "label": "经历"
+    },
+    {
+      "type": "text",
+      "name": "portrait",
+      "label": "肖像 URL"
+    }
+  ]
+}

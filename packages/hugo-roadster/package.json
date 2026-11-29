@@ -1,0 +1,34 @@
+{
+  "name": "hugo-roadster",
+  "title": "Roadster",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Strong red accent versus white publishing column, ruled upper masthead and simple entries.",
+  "license": "MIT",
+  "author": "Mansoor Barri; Firekylin contributors",
+  "homepage": "https://github.com/mansoorbarri/roadster",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-roadster"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-roadster"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
