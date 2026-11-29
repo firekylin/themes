@@ -1,0 +1,34 @@
+{
+  "name": "hexo-cxo",
+  "title": "Cxo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A textured midnight profile band above a bright, spacious story index.",
+  "license": "MIT",
+  "author": "Longlongyu; Firekylin contributors",
+  "homepage": "https://github.com/Longlongyu/hexo-theme-Cxo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-cxo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-cxo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
