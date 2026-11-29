@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="fk-epsilon-intro"><span aria-hidden="true"><%= site.title().slice(0,1) %></span><div><h1><%= site.title() %></h1><p><%= site.description() %></p></div></section><% } %>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>

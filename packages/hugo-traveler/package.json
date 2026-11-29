@@ -1,0 +1,34 @@
+{
+  "name": "hugo-traveler",
+  "title": "Traveler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Native trip sections and a chronological field notebook without maps.",
+  "license": "MIT",
+  "author": "Robert Robinson; Firekylin contributors",
+  "homepage": "https://github.com/rmrobinson/hugo-traveler",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-traveler"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-traveler"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

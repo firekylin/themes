@@ -1,0 +1,34 @@
+{
+  "name": "hugo-bota",
+  "title": "Bota",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered personal timeline summaries with a native RSS link.",
+  "license": "MIT",
+  "author": "Justin Harringa; Firekylin contributors",
+  "homepage": "https://github.com/justinharringa/bota-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-bota"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-bota"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
