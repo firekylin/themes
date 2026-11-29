@@ -1,0 +1,22 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['/tags','标签'], ['/search.html','搜索']]) {
+  if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<header class="geo-header"><div class="geo-brand"><a class="site-title" href="/"><%= site.title() %></a><span><%= site.description() %></span></div>
+  <nav aria-label="主导航"><ul>
+    <% for (const [url, label] of nav) { if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''))) { %>
+      <li><a href="<%= url %>"><%= label %></a></li><% }} %>
+  </ul></nav>
+</header>
+<main id="main" class="geo-main"><%~ block('content') %></main>
+<footer class="geo-footer"><span><%= site.description() %></span><a href="https://wordpress.com/theme/geologist/">Geologist by Automattic</a></footer>
+</body></html>
