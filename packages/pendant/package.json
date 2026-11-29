@@ -1,0 +1,17 @@
+{
+  "name": "pendant",
+  "title": "Pendant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A high-contrast black and white editorial spread.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/pendant/",
+  "firekylin": {
+    "type": "theme",
+    "id": "pendant"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

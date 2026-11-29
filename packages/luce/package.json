@@ -1,0 +1,39 @@
+{
+  "name": "luce",
+  "title": "Luce",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A studio bio and journal with a soft yellow editorial edge.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/luce/",
+  "firekylin": {
+    "type": "theme",
+    "id": "luce"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "headline",
+      "label": "作者标题"
+    },
+    {
+      "type": "textarea",
+      "name": "bio",
+      "label": "简介"
+    },
+    {
+      "type": "textarea",
+      "name": "experience",
+      "label": "经历"
+    },
+    {
+      "type": "textarea",
+      "name": "services",
+      "label": "专长"
+    }
+  ]
+}

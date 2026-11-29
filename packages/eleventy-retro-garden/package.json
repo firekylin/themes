@@ -1,0 +1,34 @@
+{
+  "name": "eleventy-retro-garden",
+  "title": "Retro Garden",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An early-web personal garden with a deck of color-coded content windows.",
+  "license": "MIT",
+  "author": "Retro Garden contributors; Firekylin contributors",
+  "homepage": "https://github.com/kylereddoch/retro-garden-eleventy-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventy-retro-garden"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventy-retro-garden"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

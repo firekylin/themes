@@ -1,0 +1,2 @@
+<% const {site}=firekylin; %>
+<section class="remote-lead"><h1><%= site.themeConfig?.intro || site.description() || site.title() %></h1></section>

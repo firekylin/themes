@@ -1,0 +1,34 @@
+{
+  "name": "hexo-last",
+  "title": "Last for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blue-gray profile and card grid with native covers and adaptive system dark surfaces.",
+  "license": "MIT",
+  "author": "DyingDown; Firekylin contributors",
+  "homepage": "https://github.com/DyingDown/hexo-theme-last",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-last"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-last"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

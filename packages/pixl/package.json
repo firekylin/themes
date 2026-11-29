@@ -1,0 +1,17 @@
+{
+  "name": "pixl",
+  "title": "Pixl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A lavender web notebook of inline dated stories.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/pixl/",
+  "firekylin": {
+    "type": "theme",
+    "id": "pixl"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

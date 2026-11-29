@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="vdg-hero"><p class="vdg-section">数字花园 / NOTES</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="vdg-garden"><aside class="vdg-tree" aria-label="花园目录"><details open><summary>花园目录</summary><ul><li><a href="/archives">全部笔记</a><ul><li><a href="/categories">主题分类</a></li><li><a href="/tags">标签</a></li></ul></li></ul></details></aside><section class="vdg-flow"><%~ include('./inc/list',{archive}) %></section></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

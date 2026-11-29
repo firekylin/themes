@@ -1,0 +1,5 @@
+<% const archive = firekylin.archive; if(archive.have()){ %>
+<ul class="fk-post-list"><% while(archive.next()){ %>
+<li class="fk-yin-entry"><article><% const writer = archive.author(); if(writer){ %><p class="fk-yin-byline"><span aria-hidden="true"><%= Array.from(writer)[0] %></span><%= writer %></p><% } %><h2><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a></h2><p><%= archive.excerpt(240) %></p><div class="fk-yin-actions"><div class="fk-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% for(const cate of archive.row.cate || []) { %><a href="/cate/<%= cate.pathname %>"><%= cate.name %></a> <% } %></div><details><summary>操作</summary><a href="<%= archive.permalink %>">阅读全文</a></details></div></article></li>
+<% } %></ul>
+<% } else { %><p class="fk-empty">暂无文章。</p><% } %>
