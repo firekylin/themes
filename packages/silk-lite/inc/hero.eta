@@ -1,0 +1,11 @@
+<%
+const {archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+const stories=[];
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=String(archive.row?.options?.featuredImage||'');
+ if(stories.length<2&&!locked&&valid(img))stories.push({img,title:archive.title(),href:archive.permalink});
+}
+%>
+<% if(stories.length){ %><section class="silk-lite-features" aria-label="精选文章"><% for(const item of stories){ %><a href="<%= item.href %>"><img src="<%= item.img %>" alt=""><span><%= item.title %></span></a><% } %></section><% } %>
