@@ -1,0 +1,17 @@
+{
+  "name": "kiore-moana",
+  "title": "Kiore Moana",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An airy coastal journal with a centered introduction and broad, clean photographs.",
+  "license": "GPL-2.0-or-later",
+  "author": "Elmastudio; Firekylin contributors",
+  "homepage": "https://github.com/elmastudio/kiore-moana",
+  "firekylin": {
+    "type": "theme",
+    "id": "kiore-moana"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
