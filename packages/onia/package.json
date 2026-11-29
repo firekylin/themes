@@ -1,0 +1,17 @@
+{
+  "name": "onia",
+  "title": "Onia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A split editorial introduction and alternating monochrome story panels.",
+  "license": "GPL-2.0-or-later",
+  "author": "amin7; Firekylin contributors",
+  "homepage": "https://github.com/amin-abir/onia",
+  "firekylin": {
+    "type": "theme",
+    "id": "onia"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
