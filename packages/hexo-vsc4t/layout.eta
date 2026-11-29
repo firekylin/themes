@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-vsc4t <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-editor"><header class="fk-editor-title"><span aria-hidden="true" class="fk-editor-lights">● ● ●</span><a class="fk-logo" href="/"><%= site.title() %></a><span class="fk-editor-window">发布工作台</span></header><div class="fk-editor-panel"><aside aria-label="资源管理器" class="fk-editor-rail"><strong>资源管理器</strong><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav><form action="/search.html" method="get" role="search"><label for="rail-keyword">搜索</label><input id="rail-keyword" name="keyword" required placeholder="关键词"><button>搜索</button></form></aside><div class="fk-editor-view"><div class="fk-editor-file" aria-hidden="true">▧　文章浏览</div><main id="main"><%~ block('content') %></main></div></div><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/B143KC47/VSC4T">VSC4T</a></span></footer></div>
+</body></html>
