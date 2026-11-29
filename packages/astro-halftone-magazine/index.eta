@@ -1,0 +1,15 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; const lead = archive.stack[0];
+  const locked = !lead || !archive.have() || lead.password_protected || lead.options?.postPasswordHash || lead.title === '此内容被密码保护';
+  const cover = !locked && lead.options?.featuredImage;
+  const hasCover = typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="halftone-intro"><% if (hasCover) { %><img class="halftone-cover" src="<%= cover %>" alt="" fetchpriority="high"><% } %>
+<h1><%= site.title() %></h1>
+<% const intro = config.welcomeText || site.description(); if (intro) { %><p><%= intro %></p><% } %>
+<a class="halftone-archive" href="/archives">过去的报道</a></section>
+<% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>
