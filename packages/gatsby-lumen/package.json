@@ -1,0 +1,48 @@
+{
+  "name": "gatsby-lumen",
+  "title": "Gatsby Lumen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lumen’s rose-accented feed, circular sidebar profile and responsive split layout.",
+  "license": "MIT",
+  "author": "Alex Shelepenok; Firekylin contributors",
+  "homepage": "https://github.com/alxshelepenok/lumen/tree/e112818e95f28d74846565df380381b8ea534baf",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/gatsby-lumen"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "gatsby-lumen"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "profilePicture",
+      "label": "作者头像地址",
+      "help": "站内绝对路径或 HTTP(S) 地址。"
+    },
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名",
+      "help": "留空使用网站标题。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}
