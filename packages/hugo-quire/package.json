@@ -1,0 +1,34 @@
+{
+  "name": "hugo-quire",
+  "title": "Quire",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Magazine white layout with distinct tile heights and native article previews.",
+  "license": "MIT",
+  "author": "themes.dev; Firekylin contributors",
+  "homepage": "https://github.com/themesdev/hugo-theme-quire",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-quire"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-quire"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

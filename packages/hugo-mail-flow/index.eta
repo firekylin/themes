@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="mfl-hero"><p class="mfl-section">收件箱 · 文章</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="mfl-layout"><nav class="mfl-tools" aria-label="收件箱索引"><strong>收件箱索引</strong><ul><li><a href="/archives">归档</a></li><li><a href="/categories">分类</a></li><li><a href="/tags">标签</a></li></ul></nav><section class="mfl-flow"><%~ include('./inc/list',{archive}) %></section><aside class="mfl-pane"><strong>阅读区</strong><p>选择一篇文章开始阅读。</p><a href="/search.html">查找文章</a></aside></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

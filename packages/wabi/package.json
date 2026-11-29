@@ -1,0 +1,17 @@
+{
+  "name": "wabi",
+  "title": "Wabi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A readable personal journal with soft sky panels and strong headlines.",
+  "license": "GPL-2.0-or-later",
+  "author": "Rich Tabor; Firekylin contributors",
+  "homepage": "https://github.com/richtabor/wabi",
+  "firekylin": {
+    "type": "theme",
+    "id": "wabi"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

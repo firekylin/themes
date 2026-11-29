@@ -1,0 +1,12 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const homeLead = archive.pageUrl(1).split('?')[0] === '/' && !archive.archiveTitle && (archive.pagination?.currentPage || 1) === 1;
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+<% if (homeLead) { %><section class="suki-opener"><h1><%= site.description() || site.title() %></h1></section><nav class="suki-modules" aria-label="阅读目录"><a href="/archives"><span>01</span>文章归档</a><a href="/categories"><span>02</span>分类目录</a><a href="/tags"><span>03</span>标签索引</a></nav><% } %>
+  <%~ include('./inc/list', { archive }) %>
+<% }) %>

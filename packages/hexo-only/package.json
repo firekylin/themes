@@ -1,0 +1,34 @@
+{
+  "name": "hexo-only",
+  "title": "Only",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A fullscreen-style quiet navy welcome screen opening into clean editorial reading.",
+  "license": "GPL-3.0-only",
+  "author": "lazzzis; Firekylin contributors",
+  "homepage": "https://github.com/lazzzis/hexo-theme-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-only"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-only"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

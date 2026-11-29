@@ -1,0 +1,17 @@
+{
+  "name": "bjork",
+  "title": "Björk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quietly modern writer site with a persistent side rail and angled intro.",
+  "license": "GPL-2.0-only",
+  "author": "Anders Norén; Firekylin contributors",
+  "homepage": "https://github.com/andersnoren/bjork",
+  "firekylin": {
+    "type": "theme",
+    "id": "bjork"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

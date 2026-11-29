@@ -1,0 +1,34 @@
+{
+  "name": "hexo-starry",
+  "title": "Starry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark compact reading stack under a crisp starry sky, with rows of post metadata.",
+  "license": "GPL-3.0-only",
+  "author": "meethigher; Firekylin contributors",
+  "homepage": "https://github.com/meethigher/hexo-theme-starry",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-starry"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-starry"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
