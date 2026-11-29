@@ -1,0 +1,18 @@
+:root{color-scheme:dark;--ink:#fff;--paper:#101010;--line:#3d3d3d;--muted:#dadada;--measure:min(1040px,calc(100% - 3rem));background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}a{color:inherit;text-underline-offset:.18em}
+:where(a,summary,input,button):focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;background:var(--paper);padding:.5rem 1rem;transform:translateY(-200%);z-index:2}.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.saison-header,.saison-footer,.saison-main{width:var(--measure);margin:auto}
+.saison-header,.saison-footer{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.3rem 1.2rem;padding:1.5rem 0}
+.site-title{font:1.7rem/1.1 Georgia,serif;text-decoration:none}.tagline{color:var(--muted);font-size:.76rem;flex:1 1 25ch}
+.saison-header ul,.pagination{display:flex;gap:1.05rem;list-style:none;padding:0;margin:0;flex-wrap:wrap}.saison-header nav{font-size:.82rem}
+.saison-main{min-height:68vh}.saison-intro{margin:clamp(3rem,9vw,7rem) 0 3.5rem}
+.saison-intro h1{max-width:31ch;font-size:clamp(1.75rem,4.3vw,3.25rem);font-weight:400;line-height:1.12;margin:0 0 1.3rem}
+.saison-intro img{width:100%;max-height:min(63vh,40rem);display:block;object-fit:cover}
+.saison-grid{border-top:1px solid var(--line)}.saison-tile{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:1rem 0}.saison-tile h2{font-size:clamp(1.1rem,2.4vw,1.625rem);font-weight:500;margin:0}
+time,.saison-footer,.pagination{font-size:.875rem;color:var(--muted)}time{font-variant-numeric:tabular-nums;flex:none}.pagination{margin:1.4rem 0}.saison-footer{margin-top:2rem;border-top:1px solid var(--line)}
+.saison-story,.saison-article,.saison-comments,.saison-main>.entry,.prose{max-width:72ch;margin-left:auto;margin-right:auto}.saison-main>h1{font-size:clamp(2rem,7vw,4rem);line-height:1.1}
+pre{overflow:auto;padding:1rem;background:#252525}table{display:block;overflow:auto}
+@media(max-width:510px){:root{--measure:calc(100% - 2rem)}.saison-tile{display:block}.saison-header nav{width:100%}}

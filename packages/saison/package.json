@@ -1,0 +1,29 @@
+{
+  "name": "saison",
+  "title": "Saison",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A nocturnal food and reading journal with a spacious editorial opening.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/saison/",
+  "firekylin": {
+    "type": "theme",
+    "id": "saison"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "coverImage",
+      "label": "首页封面 URL"
+    },
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}
