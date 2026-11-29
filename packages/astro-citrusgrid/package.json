@@ -1,0 +1,34 @@
+{
+  "name": "astro-citrusgrid",
+  "title": "CitrusGrid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A citrus graph-paper reader with asymmetric article action tabs and a compact site profile.",
+  "license": "MIT",
+  "author": "rightdoor; Firekylin contributors",
+  "homepage": "https://github.com/rightdoor/citrus-grid",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-citrusgrid"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-citrusgrid"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
