@@ -1,0 +1,17 @@
+{
+  "name": "namba",
+  "title": "Namba",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A writing lane with a compact navigation rail and turquoise date badges.",
+  "license": "GPL-2.0-or-later",
+  "author": "Elmastudio; Firekylin contributors",
+  "homepage": "https://github.com/elmastudio/namba",
+  "firekylin": {
+    "type": "theme",
+    "id": "namba"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
