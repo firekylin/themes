@@ -1,0 +1,34 @@
+{
+  "name": "hugo-brewm",
+  "title": "Brewm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Golden-ratio serif editorial, native disclosure navigation and a reading-focused layout.",
+  "license": "MIT",
+  "author": "foxihd; Firekylin contributors",
+  "homepage": "https://github.com/foxihd/hugo-brewm",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-brewm"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-brewm"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
