@@ -1,0 +1,40 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.zoologist-header,.zoologist-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.zoologist-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.zoologist-header nav a{text-decoration:none}
+.zoologist-header nav a:hover{text-decoration:underline}
+.zoologist-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.zoologist-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.zoologist-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.zoologist-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.zoologist-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.zoologist-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.zoologist-tile a:hover h2{text-decoration:underline}
+.zoologist-article,.zoologist-comments{width:min(730px,100%);margin:2rem auto}
+.zoologist-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.zoologist-heading p{font-size:.88rem;color:var(--quiet)}
+.zoologist-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.zoologist-comments:empty{display:none}
+.pagination,.zoologist-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.zoologist-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.zoologist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zoologist-header,.zoologist-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.zoologist-grid{grid-template-columns:1fr}}
+:root{--paper:#fff;--ink:#1f2619;--line:#bbbba6;--quiet:#425220;--wide:min(1150px,calc(100% - 2rem))}
+.zoologist-header{margin-bottom:clamp(2rem,6vw,4.3rem);padding:.8rem 0}.site-title{font-weight:750;font-size:.93rem;letter-spacing:.077em}
+.zoologist-grid{display:block;max-width:38rem;margin:auto}.zoologist-specimen{padding:0 0 3rem;margin:0 0 2.5rem;border-bottom:1px solid var(--line)}
+.zoologist-specimen h2{font-size:clamp(1.65rem,4.6vw,2.65rem);line-height:1.04;margin:0 0 .8em;letter-spacing:-.035em}
+.zoologist-specimen figure{width:90%;margin:0 auto 1.6rem;padding:.65rem;background:#f1f1dc}
+.zoologist-specimen img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.zoologist-specimen p{margin:.8rem 0;font:1.05rem/1.5 Georgia,serif}.zoologist-specimen time{font-size:.82rem;color:var(--quiet);font-style:italic}
+.prose pre{background:#f1f1dc}
