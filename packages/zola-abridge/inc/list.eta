@@ -1,11 +1,20 @@
-<% const archive = firekylin.archive; %>
+<% const archive = firekylin.archive;
+   // Markdown escapes text inside HTML summaries. Decode once, then let Eta escape the resulting plain text.
+   const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:'\u00a0'};
+   const plain = html => html.replace(/<[^>]*>/g,'').replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi, (text, entity) => {
+     const name = entity.toLowerCase();
+     if (name[0] !== '#') return entities[name];
+     const code = name[1] === 'x' ? Number.parseInt(name.slice(2),16) : Number.parseInt(name.slice(1),10);
+     return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : '\ufffd';
+   });
+%>
 <div class="posts">
 <% if (archive.have()) { while (archive.next()) { %>
   <article class="summary-post">
     <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
     <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
     <div class="sum"><p>
-    <% if (archive.row.summary) { %><%= archive.row.summary.replace(/<[^>]*>/g,'') %><% } %>
+    <% if (archive.row.summary) { %><%= plain(archive.row.summary) %><% } %>
     <a href="<%= archive.permalink %>" aria-label="阅读全文：<%= archive.title() %>">… 阅读全文</a>
     </p></div>
   </article>

@@ -49,3 +49,15 @@ test('Abridge renders native attachment media', async () => {
     assert.match(html, /href="\/uploads\/fixture" download>Sample file/);
   }
 });
+
+test('Abridge decodes rendered summary HTML exactly once before escaping listing and search excerpts', async () => {
+  const eta = new Eta({views:path.join(__dirname,'../packages',theme), varName:'firekylin'});
+  for (const route of ['index','search']) {
+    const ctx = context(theme, route, {request: route === 'index' ? '/' : '/search.html?keyword=tom'});
+    const archive = await ctx.widget('Widget_Archive');
+    archive.stack[0].summary = '<p>Tom &amp; Jerry &lt;b&gt; &#x1F3F8; &#39; &amp;lt; &nbsp;</p>';
+    const html = await eta.renderAsync(route, ctx);
+    assert.match(html, /Tom &amp; Jerry &lt;b&gt; 🏸 (?:&#39;|&#x27;|&#039;) &amp;lt; \u00a0/);
+    assert.doesNotMatch(html, /Tom &amp;amp; Jerry|Tom &amp; Jerry <b>/);
+  }
+});
