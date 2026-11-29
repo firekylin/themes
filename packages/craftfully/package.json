@@ -1,0 +1,17 @@
+{
+  "name": "craftfully",
+  "title": "Craftfully",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A pastel magazine for handmade articles and do-it-yourself journals.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/craftfully/",
+  "firekylin": {
+    "type": "theme",
+    "id": "craftfully"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
