@@ -1,0 +1,17 @@
+{
+  "name": "retro-fitted",
+  "title": "Retro-fitted",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A beige and rust editorial column with framed stories and narrow browse rails.",
+  "license": "GPL-2.0-only",
+  "author": "Justin Tadlock; Firekylin contributors",
+  "homepage": "https://github.com/justintadlock/retro-fitted",
+  "firekylin": {
+    "type": "theme",
+    "id": "retro-fitted"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

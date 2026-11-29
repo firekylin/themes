@@ -1,0 +1,34 @@
+{
+  "name": "hexo-mingyue",
+  "title": "Mingyue",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Traditional book-leaf reading with vertical text, bracketed titles and a parchment palette.",
+  "license": "MIT",
+  "author": "aeilot; Firekylin contributors",
+  "homepage": "https://github.com/aeilot/hexo-theme-mingyue",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-mingyue"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-mingyue"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

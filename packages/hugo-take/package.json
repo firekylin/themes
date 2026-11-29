@@ -1,0 +1,34 @@
+{
+  "name": "hugo-take",
+  "title": "Take",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark accessible writing area with compact Japanese editorial categories and counted tags.",
+  "license": "MIT",
+  "author": "takeokunn; Firekylin contributors",
+  "homepage": "https://github.com/takeokunn/hugo-take-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-take"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-take"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

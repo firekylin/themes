@@ -1,0 +1,34 @@
+{
+  "name": "hexo-simplelayout",
+  "title": "SimpleLayout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compact dark header, clear blue action links and a ruled sidebar.",
+  "license": "MIT",
+  "author": "zqinmiao; Firekylin contributors",
+  "homepage": "https://github.com/zqinmiao/hexo-theme-simpleLayout",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-simplelayout"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-simplelayout"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

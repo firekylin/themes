@@ -1,0 +1,34 @@
+{
+  "name": "hexo-taco",
+  "title": "Taco",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A black name badge and narrow ruled journal with date-first metadata.",
+  "license": "MIT",
+  "author": "thepabloaguilar; Firekylin contributors",
+  "homepage": "https://github.com/thepabloaguilar/hexo-theme-taco",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-taco"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-taco"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

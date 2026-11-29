@@ -1,0 +1,34 @@
+{
+  "name": "wagtail-bakery-blog",
+  "title": "Bakery Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm editorial page, native tags and a bakery-inspired collection of stories.",
+  "license": "BSD-3-Clause",
+  "author": "Torchbox and contributors; Firekylin contributors",
+  "homepage": "https://github.com/wagtail/bakerydemo/tree/890285b95dcf980215ab9e9942d64ed2b47c48c3/bakerydemo/templates/blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/wagtail-bakery-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "wagtail-bakery-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

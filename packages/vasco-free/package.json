@@ -1,0 +1,17 @@
+{
+  "name": "vasco-free",
+  "title": "Vasco",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cyan reading profile with asymmetric portrait feature and compact story modules.",
+  "license": "GPL-2.0-or-later",
+  "author": "Pixelgrade; Firekylin contributors",
+  "homepage": "https://github.com/pixelgrade/vasco-free",
+  "firekylin": {
+    "type": "theme",
+    "id": "vasco-free"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
