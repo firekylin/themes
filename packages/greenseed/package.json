@@ -1,0 +1,17 @@
+{
+  "name": "greenseed",
+  "title": "Greenseed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cream editorial scrapbook with offset specimen artwork.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/greenseed/",
+  "firekylin": {
+    "type": "theme",
+    "id": "greenseed"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
