@@ -155,6 +155,21 @@ m.build_theme(d, r, m.theme_files(d))
   await page.emulateMedia({colorScheme:'dark'});
   assert.notEqual(await getBackground(),light);
   await page.screenshot({path:path.join(__dirname,'dark-390.png')});
+  for (let n = 0; n < 20; n++) add('Pager fixture ' + n, 'pager-' + n, {date:'2026-08-20 12:00:00'});
+  await page.setViewportSize({width:320,height:844});
+  await page.goto(origin+'/?page=3');
+  const pager = page.locator('.pager-nav');
+  assert.equal(await pager.locator('.page-num').count(),5);
+  const reachable = await pager.evaluate(el => {
+    const prev = el.querySelector('a[rel=prev]');
+    const next = el.querySelector('a[rel=next]');
+    const bounds = el.getBoundingClientRect();
+    el.scrollLeft = 0;
+    const start = prev.getBoundingClientRect().left >= bounds.left - 1;
+    el.scrollLeft = el.scrollWidth;
+    return {overflow: el.scrollWidth > el.clientWidth, start, end: next.getBoundingClientRect().right <= bounds.right + 1};
+  });
+  assert.deepEqual(reachable,{overflow:true,start:true,end:true});
   await context.close();
   const nojs = await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
   const plain = await nojs.newPage();

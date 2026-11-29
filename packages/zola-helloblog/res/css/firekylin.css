@@ -25,3 +25,5 @@ footer { text-align:center; padding:1rem; color:var(--g-text); }
 .sr-text,.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important; } }
+/* Use start alignment when the pager overflows so "上一页" is always reachable. */
+.pager-nav { justify-content:flex-start; justify-content:safe center; }

@@ -6,6 +6,7 @@ settings:
 
 importers:
 
+  packages/hugo-blog-awesome: {}
   packages/zzo: {}
 
   .:
@@ -87,7 +88,7 @@ importers:
 
   packages/ronu-hugo-theme: {}
 
-  packages/zola-helloblog: {}
+  packages/jekyll-monophase: {}
 
   packages/zola-andromeda: {}
 
@@ -112,6 +113,8 @@ importers:
   packages/simple-style: {}
 
   packages/hugo-terrassa-theme: {}
+
+  packages/dark-academia: {}
 
   packages/darksimplicity: {}
 
@@ -353,6 +356,8 @@ importers:
 
   packages/fantasy: {}
 
+  packages/fictionary: {}
+
   packages/firekylin: {}
 
   packages/cupper: {}
@@ -524,6 +529,8 @@ importers:
   packages/zola-still: {}
 
   packages/zola-serene: {}
+
+  packages/zola-helloblog: {}
 
   packages/basicwebtheme: {}
 
@@ -718,6 +725,8 @@ importers:
 
   packages/archie: {}
 
+  packages/hexo-particlex: {}
+
   packages/pixyll: {}
 
   packages/klise: {}
@@ -803,6 +812,8 @@ importers:
   packages/minimal: {}
 
   packages/canard: {}
+
+  packages/hexo-oranges: {}
 
   packages/minima: {}
 

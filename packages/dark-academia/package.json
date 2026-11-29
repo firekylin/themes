@@ -1,0 +1,15 @@
+{
+  "name": "dark-academia",
+  "title": "Dark Academia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A literary split-screen theme with a sticky dark masthead and a warm typeset reading column.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/dark-academia/",
+  "firekylin": { "type": "theme", "id": "dark-academia" },
+  "engines": { "firekylin": ">=2.17.1" },
+  "configElements": [
+    {"type":"text","name":"sidebarArtwork","label":"侧栏背景图 URL","help":"可选。使用 HTTPS 或站点内路径。未配置时显示暖黑色渐变。"}
+  ]
+}
