@@ -1,0 +1,12 @@
+<% const archive=firekylin.archive;
+  const onHome=archive.archiveType==='index'&&!archive.archiveTitle&&(archive.pagination?.currentPage||1)===1;
+  const slideCount=onHome&&Array.isArray(archive.stack)?Math.min(3,archive.stack.length):0;
+  let count=0;
+%>
+<% if(slideCount){ %><section class="mtk-slides" aria-label="近期文章">
+<h2>近期文章</h2>
+<% if(slideCount>1){ %><nav aria-label="选择近期文章"><% for(let i=0;i<slideCount;i++){ %><a href="#mtk-story-<%= i+1 %>" aria-label="阅读第 <%= i+1 %> 条"> <%= i+1 %> </a><% } %></nav><% } %>
+<ol class="mtk-track"><% for(let i=0;i<slideCount&&archive.next();i++){count++; %>
+<li id="mtk-story-<%= i+1 %>"><article class="mtk-item opening"><h3><a href="<%= archive.permalink %>"><%= archive.title() %></a></h3><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><p class="entry-summary"><%= archive.excerpt(190) %></p></article></li><% } %></ol></section><% } %>
+<% while(archive.next()){count++; %><article class="mtk-item"><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><p class="entry-summary"><%= archive.excerpt(190) %></p></article><% } %>
+<% if(!count){ %><p>暂无文章。</p><% } %>
