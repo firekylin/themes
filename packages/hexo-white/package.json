@@ -1,0 +1,34 @@
+{
+  "name": "hexo-white",
+  "title": "White for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An understated pale newsfeed with square avatar marks and compact optional thumbnails.",
+  "license": "Apache-2.0",
+  "author": "FuShaoLei; Firekylin contributors",
+  "homepage": "https://github.com/FuShaoLei/hexo-theme-white",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-white"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-white"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
