@@ -1,0 +1,34 @@
+{
+  "name": "hexo-bamboo",
+  "title": "Bamboo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nature-inspired wide masthead and feature cards with leafy green accents.",
+  "license": "MIT",
+  "author": "yuang01; Firekylin contributors",
+  "homepage": "https://github.com/yuang01/hexo-theme-bamboo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-bamboo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-bamboo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
