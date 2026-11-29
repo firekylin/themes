@@ -1,0 +1,7 @@
+<% const archive=firekylin.archive; let last=''; while(archive.next()){const year=archive.date('YYYY'); if(last!==year) { if(last){ %></ol></section><% } last=year; %>
+<section class="bento-year"><h2><%= year %></h2><ol><% } %>
+<li><a href="<%= archive.permalink %>"><%= archive.title() %></a><small>
+<time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('MM-DD') %></time>
+<% for(const t of archive.row?.tag||[]){ %><a href="/tag/<%= encodeURIComponent(t.pathname) %>"><%= t.name %></a><% } %>
+</small></li>
+<% } if(last){ %></ol></section><% }else{ %><p>暂无文章。</p><% } %>
