@@ -1,0 +1,34 @@
+{
+  "name": "hexo-random",
+  "title": "Random for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered frosted profile and fully local, rotating illustrated wallpapers behind the story list.",
+  "license": "MIT",
+  "author": "stiekel; Firekylin contributors",
+  "homepage": "https://github.com/stiekel/hexo-theme-random",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-random"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-random"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
