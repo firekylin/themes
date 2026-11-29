@@ -1,0 +1,34 @@
+{
+  "name": "vuepress-official-blog",
+  "title": "VuePress Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The official VuePress blog design with large serif titles, metadata and excerpts in one calm narrow column.",
+  "license": "MIT",
+  "author": "ULIVZ; Firekylin contributors",
+  "homepage": "https://github.com/vuepress/vuepress-theme-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/vuepress-official-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "vuepress-official-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
