@@ -1,0 +1,6 @@
+<% const {site,categories}=firekylin; %>
+<header class="ctlg-mark"><h1><%= site.title() %><span aria-hidden="true">.</span></h1><p><%= site.description() %></p></header>
+<section class="ctlg-shortcuts"><h2>目录</h2><nav aria-label="目录链接"><ul>
+<li><a href="/archives">文章归档</a></li><li><a href="/tags">标签</a></li>
+<% if(categories?.have()){while(categories.next()){ %><li><a href="<%= categories.permalink %>"><%= categories.title() %></a></li><% }} %>
+</ul></nav></section>

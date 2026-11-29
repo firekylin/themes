@@ -1,0 +1,31 @@
+{
+  "theme": "ctlg",
+  "origin": "disposable SQLite fixture",
+  "browser": "131.0.6778.0",
+  "width": [
+    1200,
+    390
+  ],
+  "routes": [
+    "/",
+    "/?page=2",
+    "/post/entry-0.html",
+    "/post/private.html",
+    "/page/about.html",
+    "/cate/reading",
+    "/tag/journal",
+    "/author/fixture-admin",
+    "/archives",
+    "/search.html?keyword=reading"
+  ],
+  "checks": [
+    "zip install",
+    "native HTML on every listed route",
+    "locked fixture absent",
+    "usable date-linked native blog posts, real category links and escaped text behind catalogue masthead",
+    "no horizontal overflow",
+    "JavaScript disabled",
+    "local cover loads",
+    "scope where applicable"
+  ]
+}
