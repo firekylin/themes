@@ -1,0 +1,29 @@
+{
+  "name": "raw",
+  "title": "RAW",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A framed brutalist portfolio and news journal.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/raw/",
+  "firekylin": {
+    "type": "theme",
+    "id": "raw"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "coverImage",
+      "label": "首页封面 URL"
+    },
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}
