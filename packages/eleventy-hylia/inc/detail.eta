@@ -1,0 +1,23 @@
+<% const {archive, kind} = firekylin; %>
+<% if (archive.next()) { %>
+<article class="post">
+  <header class="post-header">
+    <% if (kind === 'post') { %>
+      <time datetime="<%= archive.date('YYYY-MM-DD') %>">发布于 <span class="accent-data"><%= archive.date('YYYY-MM-DD') %></span></time>
+      <% const author = archive.author('display_name'); if (author) { %><p class="post-author">作者 <span class="accent-data"><%= author %></span></p><% } %>
+    <% } %>
+    <h1><%= archive.title() %></h1>
+  </header>
+  <nav class="toc-container" aria-label="本文目录" hidden><h2>本文目录</h2><ul></ul></nav>
+  <div class="post-content">
+    <% if (kind === 'attachment') { %><%~ include('./media', {archive}) %><% } %>
+    <%~ archive.content() %>
+  </div>
+  <% if (archive.row.tag?.length) { %>
+    <ul class="post-tags" aria-label="标签">
+      <% for (const tag of archive.row.tag) { %><li><a class="tag" href="/tag/<%= tag.pathname %>">#<%= tag.name %></a></li><% } %>
+    </ul>
+  <% } %>
+  <%~ firekylin.comment({title:'评论'}) %>
+</article>
+<% } else { %><h1>暂无内容</h1><% } %>
