@@ -1,0 +1,44 @@
+{
+  "name": "not-much",
+  "title": "not-much",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An understated serif theme with an uppercase hero, compact date-first rows and restrained accents.",
+  "license": "MIT",
+  "author": "Giosuè Sulipano; Firekylin contributors",
+  "homepage": "https://github.com/imgios/not-much",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/not-much"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "not-much"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    },
+    {
+      "type": "text",
+      "name": "avatar",
+      "label": "头像 URL"
+    }
+  ]
+}
