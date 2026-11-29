@@ -1,0 +1,34 @@
+{
+  "name": "bludit-flavor",
+  "title": "Flavor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A mint-accented journal with inline native search and a free-flowing date index.",
+  "license": "MIT",
+  "author": "Diego Najar and Bludit contributors; Firekylin contributors",
+  "homepage": "https://github.com/bludit/bludit/tree/f86f41ed7c0cbd4740652a8755413e926ed68f2e/bl-themes/flavor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/bludit-flavor"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "bludit-flavor"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
