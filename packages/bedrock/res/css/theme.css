@@ -1,0 +1,43 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.bedrock-header,.bedrock-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.bedrock-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.bedrock-header nav a{text-decoration:none}
+.bedrock-header nav a:hover{text-decoration:underline}
+.bedrock-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.bedrock-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.bedrock-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.bedrock-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.bedrock-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.bedrock-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.bedrock-tile a:hover h2{text-decoration:underline}
+.bedrock-article,.bedrock-comments{width:min(730px,100%);margin:2rem auto}
+.bedrock-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.bedrock-heading p{font-size:.88rem;color:var(--quiet)}
+.bedrock-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.bedrock-comments:empty{display:none}
+.pagination,.bedrock-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.bedrock-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.bedrock-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bedrock-header,.bedrock-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.bedrock-grid{grid-template-columns:1fr}}
+:root{color-scheme:dark;--paper:#315b25;--ink:#eef7e9;--quiet:#d2e4c5;--line:#91bc69;--wide:min(1170px,calc(100% - 2.5rem));font:1rem/1.48 system-ui,sans-serif}
+body{background-color:#315b25;background-image:repeating-conic-gradient(#bfd58e12 0 25%,#132a1150 0 50%);background-size:24px 24px}
+.bedrock-header,.bedrock-footer{background:#162013;padding:.9rem 1rem;box-shadow:0 0 0 .18rem #233820}
+.site-title{letter-spacing:.06em;font:850 1.18rem/1.05 ui-monospace,monospace}.bedrock-main{background:#17221a;box-shadow:0 0 0 .28rem #203920,inset 0 0 0 .12rem #70a158;padding:1rem;margin:2rem auto}
+.bedrock-front{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(13rem,1fr);gap:1rem}.bedrock-front h1,.bedrock-rail h2{font:780 1rem/1.12 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em;margin:.9rem 0}
+.bedrock-grid{grid-template-columns:1fr;gap:.4rem}.bedrock-tile{border:1px dashed #83a86f;background:#263526;padding:.44rem;min-width:0}.bedrock-tile a{display:grid;grid-template-columns:minmax(5rem,1fr) minmax(0,2fr);gap:.5rem;align-items:center}
+.bedrock-tile img{aspect-ratio:5/3}.bedrock-tile h2{font-size:1.05rem;padding:0;font-weight:740}.bedrock-tile time{font-size:.74rem;color:var(--quiet)}
+.bedrock-tile:not(.has-cover) a{display:block;text-align:left;background:#354831;min-height:unset;padding:.4rem}
+.bedrock-rail>*{background:#2b4029;border:2px solid #72885d;margin:0 0 .75rem;padding:.7rem}.bedrock-rail ul{padding-left:1.7rem}.bedrock-rail form{display:grid;gap:.35rem}.bedrock-rail input{min-width:0}
+.prose pre{background:#253822}
+@media(max-width:690px){:root{--wide:calc(100% - 1.5rem)}.bedrock-front{grid-template-columns:1fr}.bedrock-main{padding:.7rem}}
