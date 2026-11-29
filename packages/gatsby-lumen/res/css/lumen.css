@@ -1,0 +1,186 @@
+html {
+  font-size: 100;
+}
+
+body {
+  background: hsl(var(--color-background));
+  color: hsl(var(--color-foreground));
+  font-family: -apple-system, "BlinkMacSystemFont", "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.625;
+  margin: 0 0 0 calc(100vw - 100%);
+  text-rendering: optimizelegibility;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+h2,
+h1,
+h3,
+h4,
+h5,
+h6 {
+  font-family: -apple-system, "BlinkMacSystemFont", "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 40px;
+  line-height: 52px;
+  margin-top: 104px;
+  margin-bottom: 26px;
+}
+
+h2 {
+  font-size: 27px;
+  line-height: 39px;
+  margin-top: 52px;
+  margin-bottom: 13px;
+}
+
+h3 {
+  font-size: 22px;
+  line-height: 26px;
+  margin-top: 52px;
+  margin-bottom: 13px;
+}
+
+h4 {
+  font-size: 19.2px;
+  line-height: 26px;
+  margin-top: 39px;
+  margin-bottom: 13px;
+}
+
+h5 {
+  font-size: 16px;
+  line-height: 26px;
+  margin-top: 65px;
+  margin-bottom: 13px;
+}
+
+h6 {
+  font-size: 16px;
+  line-height: 26px;
+  margin-top: 65px;
+  margin-bottom: 13px;
+}
+
+img {
+  border: 0;
+  display: block;
+  max-width: 100%;
+}
+
+hr {
+  background-image: linear-gradient(to bottom, transparent 1px, transparent 11px, hsl(var(--color-foreground)) 11px, hsl(var(--color-foreground)) 15px, transparent 15px, transparent 26px);
+  background-size: 100% 26px;
+  border: 0;
+  color: hsl(var(--color-foreground));
+  display: block;
+  height: 26px;
+  margin: 52px auto;
+  width: 100px;
+}
+
+a {
+  color: hsl(var(--color-foreground));
+  text-decoration: none;
+}
+a:hover, a:focus, a:active {
+  color: hsl(var(--color-primary));
+}
+
+b,
+strong {
+  font-weight: 600;
+}
+
+ul {
+  list-style: square;
+  margin-bottom: 26px;
+}
+ul li {
+  margin-bottom: 10px;
+  padding: 0 5px;
+}
+
+p {
+  line-height: 26px;
+  margin-bottom: 26px;
+}
+
+blockquote {
+  font-style: italic;
+  padding: 0;
+  text-align: center;
+}
+
+figure {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+figcaption {
+  line-height: 19.5px;
+  margin-top: 6.5px;
+  color: hsl(var(--color-foreground));
+  font-size: 14px;
+  font-style: italic;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 685px) {
+  figure.float-left,
+  figure.float-right {
+    max-width: 310px;
+    padding: 0px 26px 0px;
+  }
+  .float-right {
+    float: right;
+  }
+  .float-left {
+    float: left;
+  }
+}
+:root {
+  color-scheme: light;
+  --color-background: 0 0% 100%;
+  --color-foreground: 240 7% 11%;
+  --color-muted: 240 6% 96%;
+  --color-muted-foreground: 240 6% 46.1%;
+  --color-border: 240 2% 89%;
+  --color-primary: 342 100% 47%;
+  --color-primary-foreground: 240 4% 98%;
+  --color-secondary: 240 6% 96%;
+  --color-secondary-foreground: 240 2% 17%;
+  --color-accent: 240 6% 96%;
+  --color-accent-foreground: 240 2% 17%;
+  --color-destructive: 342 100% 47%;
+  --color-destructive-foreground: 240 7% 11%;
+  --color-positive: 162 52% 53%;
+  --color-positive-foreground: 240 7% 11%;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-background: 240 7% 11%;
+  --color-foreground: 240 4% 98%;
+  --color-muted: 240 4% 17%;
+  --color-muted-foreground: 240 4% 66%;
+  --color-border: 240 4% 17%;
+  --color-primary: 342 100% 74%;
+  --color-primary-foreground: 240 4% 98%;
+  --color-secondary: 240 4% 17%;
+  --color-secondary-foreground: 240 4% 98%;
+  --color-accent: 240 4% 17%;
+  --color-accent-foreground: 240 4% 98%;
+  --color-destructive: 342 100% 74%;
+  --color-destructive-foreground: 240 7% 11%;
+  --color-positive: 162 52% 53%;
+  --color-positive-foreground: 240 7% 11%;
+}
