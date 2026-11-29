@@ -1,0 +1,80 @@
+@import './fonts.css';
+
+:root {
+  color-scheme: light;
+  --paper: #f5f3f1;
+  --ink: #000;
+  --muted: #6d6466;
+  --tonal: #edebe9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Albura, Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+a { color: inherit; text-underline-offset: .2em; }
+a:hover { color: var(--muted); }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: .75rem;
+  padding: .35rem .7rem;
+  background: var(--paper);
+  transform: translateY(-160%);
+}
+.skip:focus { transform: none; }
+
+.book-shell {
+  inline-size: min(calc(100% - 3rem), 1100px);
+  margin-inline: auto;
+  padding-inline: min(2.5vw, 30px);
+  padding-block: clamp(3rem, 7vw, 6rem) 2rem;
+}
+.book-logo { display: inline-block; margin-block-end: 24px; }
+.book-logo img { border-radius: 50%; object-fit: cover; display: block; }
+
+.book-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+  gap: min(7.3vw, 80px);
+  align-items: start;
+}
+.book-reading { min-width: 0; max-width: 620px; overflow-wrap: anywhere; }
+.book-header { min-width: 0; overflow-wrap: anywhere; }
+.site-title { margin: 0 0 30px; font-size: .96rem; font-weight: 545; text-transform: uppercase; letter-spacing: .04em; }
+.site-title a, .book-header nav a, .book-entry h2 a { text-decoration: none; }
+.book-header nav a:hover, .book-entry h2 a:hover { text-decoration: underline; }
+.book-header nav { font-size: .9rem; letter-spacing: .04em; text-transform: uppercase; }
+.book-header nav ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 20px; }
+.book-entry { margin-block-end: 70px; }
+.book-entry h2 { margin: 0 0 12px; font-size: clamp(1.7rem, 4vw, 2.25rem); line-height: 1.2; font-weight: 545; }
+.entry-meta { margin: 0; color: var(--muted); font-size: .9rem; text-transform: uppercase; letter-spacing: .04em; }
+.entry-meta a:not(:last-child) { margin-inline-end: .5em; }
+.article-heading { margin: 0 0 16px; font-size: clamp(2.2rem, 6vw, 3.75rem); line-height: 1.08; font-style: italic; font-weight: 400; }
+.prose { font-size: clamp(1.15rem, 2.5vw, 1.45rem); line-height: 1.4; }
+.prose img, .prose picture, .prose video, .prose audio, .prose iframe, .prose figure { display: block; max-width: 100%; }
+.prose img, .prose video { height: auto; }
+.prose figure { margin-inline: 0; }
+.prose table, .prose pre { display: block; max-width: 100%; overflow-x: auto; }
+.prose pre { background: var(--tonal); padding: 1rem; border: 1px solid var(--muted); font-size: .9rem; }
+.pagination { display: flex; justify-content: space-between; gap: 1rem; margin-block: 3.75rem 1rem; }
+.search-form { display: flex; gap: .5rem; flex-wrap: wrap; align-items: baseline; margin-block-end: 2.5rem; }
+.search-form input, .search-form button { font: inherit; max-width: 100%; }
+.book-footer { border-top: 1px solid var(--muted); margin-top: 5rem; padding-top: 1rem; display: flex; gap: .5rem 1rem; flex-wrap: wrap; font-size: .9rem; }
+
+@media (max-width: 700px) {
+  .book-shell { inline-size: calc(100% - 2.5rem); padding-inline: 0; }
+  .book-columns { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .book-header nav ul { gap: .5rem; }
+  .site-title { margin-bottom: 1rem; }
+  .book-footer { margin-top: 3rem; }
+}
