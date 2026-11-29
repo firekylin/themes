@@ -1,0 +1,20 @@
+<% const {archive,frontPage}=firekylin; let i=0; %>
+<% if (archive.have()) { %><ul class="content-list entries <%= frontPage?'ledger-panel':'' %>">
+<% while (archive.next()) {
+ const slot=!frontPage?'regular':i===0?'lead':i===1?'second':'latest';
+ const row=archive.row, locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const cover=(slot==='lead'||slot==='second')&&!locked&&row.options?.featuredImage;
+ const coverOk=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover);
+ const summary=slot!=='latest'?archive.excerpt(slot==='lead'?175:100):'';
+%>
+  <% if(frontPage && i===2){ %><li class="ledger-rail"><h2 class="ledger-rail-label">更多报道</h2><ul><% } i++; %>
+  <li class="title-list ledger-card <%= slot %>"><article>
+    <% if(coverOk){ %><img class="ledger-cover" src="<%= cover %>" alt="" loading="lazy"><% } %>
+    <% if(frontPage && slot!=='latest'){ %><p class="ledger-role"><%= slot==='lead'?'头条':'焦点' %></p><% } %>
+    <% if(slot==='latest'){ %><h3><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h3>
+    <% } else { %><h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2><% } %>
+    <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+    <% if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+  </article></li>
+<% } if(frontPage && i>2){ %></ul></li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

@@ -1,0 +1,34 @@
+{
+  "name": "emdash-masthead-ledger",
+  "title": "Masthead Ledger",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A newspaper ledger with a monumental nameplate, native topic bar and a broad lead flanked by two editorial rails.",
+  "license": "MIT",
+  "author": "ondelva; Firekylin contributors",
+  "homepage": "https://github.com/ondelva/astro-theme-masthead",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/emdash-masthead-ledger"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "emdash-masthead-ledger"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
