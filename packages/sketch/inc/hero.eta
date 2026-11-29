@@ -1,0 +1,19 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+const visual=[];
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(visual.length<3 && !locked && valid(img))visual.push({img,title:archive.title(),url:archive.permalink});
+}
+%>
+<section class="sketch-feature" aria-label="作品精选">
+<% if(site.themeConfig?.intro || site.description()){ %><p><%= site.themeConfig?.intro || site.description() %></p><% } %>
+<% if(visual.length){ %>
+ <% if(visual.length>1){ %><nav class="sketch-controls" aria-label="切换精选"><ol><% visual.forEach(({title},i)=>{ %><li><a href="#sketch-slide-<%= i+1 %>" aria-label="<%= title %>"><%= i+1 %></a></li><% }); %></ol></nav><% } %>
+ <div class="sketch-reel" tabindex="0"><% visual.forEach(({img,title,url},i)=>{ %>
+   <article id="sketch-slide-<%= i+1 %>"><a href="<%= url %>"><img src="<%= img %>" alt=""><span><%= title %></span></a></article>
+ <% }); %></div>
+<% } %>
+</section>
