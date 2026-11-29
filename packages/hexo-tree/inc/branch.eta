@@ -1,0 +1,6 @@
+<ul>
+<% for (const child of firekylin.children || []) { %>
+  <li><a href="/cate/<%= child.pathname %>"><%= child.name %></a>
+  <% if (child.children?.length) { %><%~ include('./branch', {children: child.children}) %><% } %></li>
+<% } %>
+</ul>
