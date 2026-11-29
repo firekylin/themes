@@ -1,0 +1,27 @@
+.fk-yat-header { padding:.9rem 0; }
+.fk-yat-header .wrapper,.fk-yat-header nav { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.8rem; }
+.fk-yat-header .site-brand { font-weight:700; color:inherit; }
+.fk-yat-header #theme-toggle { font:inherit; color:inherit; background:transparent; border:1px solid #888; border-radius:.3rem; }
+.fk-yat-banner.page-banner { position:relative; display:grid; align-items:center; height:clamp(15rem,45vw,36rem); background:linear-gradient(125deg,#202333,#32475a 60%,#56423a); overflow:hidden; }
+.fk-yat-banner > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.fk-yat-banner:has(>img)::before { content:''; position:absolute; z-index:1; inset:0; background:#0007; }
+.fk-yat-banner > .wrapper { position:relative; z-index:2; padding-block:1.5rem; }
+.fk-yat-banner .page-banner-inner { text-align:center; }
+.fk-yat-banner .page-banner-heading { color:#fff; margin-bottom:.5rem; font-size:clamp(1.6rem,5vw,3.2rem); }
+.fk-yat-banner .page-banner-subheading { color:#fff; font-size:clamp(1rem,2.6vw,1.4rem); }
+main { padding-block:2rem; }
+.title-list { border-bottom:1px solid #8886; padding-block:.9rem; }
+.title-list h2 { margin-bottom:.25rem; }
+.title-list time { color:#666; }
+[data-theme="dark"] { color-scheme:dark; } [data-theme="dark"] .title-list time { color:#bbb; }
+.fk-yat-footer { padding-block:1rem; border-top:1px solid #8886; }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+.pagination,.search-form { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem; }
+.toc-container[hidden] { display:none; }
+.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+/* Keep the standalone Eta wrappers bounded at every viewport. */
+.wrapper { width:100%; box-sizing:border-box; min-width:0; max-width:min(100%,920px); }
+.post,.post .post-content { min-width:0; max-width:100%; overflow-wrap:anywhere; }

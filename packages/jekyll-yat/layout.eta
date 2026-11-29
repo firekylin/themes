@@ -1,0 +1,26 @@
+<% const site = await firekylin.widget('Widget_Options'); const config = site.themeConfig; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<script>
+  let preference;
+  try { preference = localStorage.getItem('yat-theme'); } catch {}
+  document.documentElement.dataset.theme = ['light','dark'].includes(preference) ? preference : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/yat.css') %>"><link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+<script defer src="<%= site.themeUrl('res/js/site.js') %>"></script><script defer src="<%= site.themeUrl('res/js/toc.js') %>"></script>
+</head><body>
+<a class="skip-link" href="#main">跳转到正文</a>
+<header class="fk-yat-header"><div class="wrapper"><a class="site-brand" href="/"><%= site.title() %></a>
+  <nav aria-label="主导航">
+    <% const seen = new Set(['/']); for (const item of [...site.navigation,{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) { if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+      <a href="<%= item.url %>"><%= item.label %></a>
+    <% } %>
+    <button id="theme-toggle" type="button" aria-label="切换亮暗配色" hidden>◐</button>
+  </nav>
+</div></header>
+<%~ block('banner') %>
+<main class="wrapper" id="main"><%~ block('content') %></main>
+<footer class="fk-yat-footer"><div class="wrapper"><%= config.footerText || site.title() %> · <a href="/rss.xml">RSS</a> · <a href="https://github.com/jeffreytse/jekyll-theme-yat">YAT</a></div></footer>
+</body></html>
