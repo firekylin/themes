@@ -1,0 +1,34 @@
+{
+  "name": "ghost-aesto",
+  "title": "Aesto for Firekylin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Asymmetric lead story, compact subsequent cards and a linked native topic row.",
+  "license": "MIT",
+  "author": "Inoryum Ltd; Firekylin contributors",
+  "homepage": "https://github.com/Inoryum-Ltd/aesto",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/ghost-aesto"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "ghost-aesto"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
