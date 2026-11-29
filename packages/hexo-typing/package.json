@@ -1,0 +1,34 @@
+{
+  "name": "hexo-typing",
+  "title": "Typing for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quiet navy navigation, spacious framed introduction and numbered story rhythm.",
+  "license": "MIT",
+  "author": "geekplux; Firekylin contributors",
+  "homepage": "https://github.com/geekplux/hexo-theme-typing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-typing"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-typing"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
