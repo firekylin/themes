@@ -1,0 +1,34 @@
+{
+  "name": "astro-tearsheet-digest",
+  "title": "Tearsheet Digest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public trade-journal digest with a large lead, numbered dispatches and a clean issues archive.",
+  "license": "MIT",
+  "author": "ondelva; Firekylin contributors",
+  "homepage": "https://github.com/ondelva/astro-theme-tearsheet",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-tearsheet-digest"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-tearsheet-digest"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
