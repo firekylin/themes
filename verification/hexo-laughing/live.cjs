@@ -76,7 +76,7 @@ async function verify() {
       '一封写给春天的信',
       'Five minutes before sunset',
     ];
-    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
+    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre><video class="fixture-video" width="1280" height="720" controls preload="metadata" src="/themes/' + slug + '/res/preview-fixture.webm"></video>';
     for (const [i, title] of titles.entries()) {
       const day = '2026-11-' + (20 - i) + ' 10:00:00';
       insert.run(0, title, 'note-' + (i + 1), '<p>记录日常里的思考。Writing down the things worth noticing.</p>', '', prose, day, day, i === 0 ? JSON.stringify({ featuredImage: '/themes/' + slug + '/res/preview-fixture.svg' }) : '{}');
@@ -88,6 +88,9 @@ async function verify() {
     }));
     db.exec("INSERT OR IGNORE INTO fk_cate(name,pathname) VALUES ('随笔','notes'); INSERT OR IGNORE INTO fk_tag(name,pathname) VALUES ('生活','life'); INSERT OR IGNORE INTO fk_post_cate(post_id,cate_id) SELECT id,(SELECT id FROM fk_cate WHERE pathname='notes') FROM fk_post WHERE type=0; INSERT OR IGNORE INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE pathname='life') FROM fk_post WHERE type=0;");
     fs.writeFileSync(path.join(site, 'themes', slug, 'res/preview-fixture.svg'), '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80"><rect fill="#b9d9d9" width="120" height="80"/><circle cx="91" cy="25" r="12" fill="#ebc0a0"/><path d="M0 72 43 25 90 72 111 44 120 59V80H0Z" fill="#46657c"/></svg>');
+    // Three frames of generated 32×18 teal video; no media downloaded.
+    const videoFixture = Buffer.from('GkXfo59ChoEBQveBAULygQRC84EIQoKEd2VibUKHgQJChYECGFOAZwEAAAAAAAIdEU2bdLpNu4tTq4QVSalmU6yBoU27i1OrhBZUrmtTrIHWTbuMU6uEElTDZ1OsggEjTbuMU6uEHFO7a1OsggIH7AEAAAAAAABZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVSalmsCrXsYMPQkBNgIxMYXZmNjEuNy4xMDNXQYxMYXZmNjEuNy4xMDNEiYhAXgAAAAAAABZUrmvIrgEAAAAAAAA/14EBc8WIf6liDRgVItCcgQAitZyDdW5kiIEAhoVWX1ZQOYOBASPjg4QCYloA4JCwgSC6gRKagQJVsIRVuYEBElTDZ0B/c3OfY8CAZ8iZRaOHRU5DT0RFUkSHjExhdmY2MS43LjEwM3Nz2mPAi2PFiH+pYg0YFSLQZ8ilRaOHRU5DT0RFUkSHmExhdmM2MS4xOS4xMDEgbGlidnB4LXZwOWfIoUWjiERVUkFUSU9ORIeTMDA6MDA6MDAuMTIwMDAwMDAwAB9DtnXa54EAo6uBAACAgkmDQgAB8AEWADgkHBhCAAAwYAAAGL///cU2////+un/////RRwAo5OBACgAhgBAkpwASUAAAyAAAENAo5OBAFAAhgBAkpwASsAAAyAAAENAHFO7a5G7j7OBALeK94EB8YIBqPCBAw==', 'base64');
+    fs.writeFileSync(path.join(site, 'themes', slug, 'res/preview-fixture.webm'), videoFixture);
     server = spawn(process.execPath, [path.join(core, 'bin/firekylin.js')], { cwd: site, stdio: ['ignore', 'ignore', 'pipe'] });
     let stderr = '';
     server.stderr.on('data', data => { stderr += data; });
@@ -119,6 +122,11 @@ async function verify() {
       await page.waitForURL('**/?page=2');
       await page.goto(origin + '/post/note-1.html');
       assert.equal(await page.locator('.fk-prose h2').textContent(), '阅读与记录');
+      const video = page.locator('.fixture-video');
+      await page.waitForFunction(() => document.querySelector('.fixture-video').videoWidth === 32, null, { timeout: 5000 });
+      const { width: videoWidth, height: videoHeight } = await video.boundingBox();
+      assert(videoWidth < 1280 && Math.abs(videoWidth / videoHeight - 16 / 9) < 0.02,
+        'real 16:9 video scales its explicit height when width is constrained');
       await page.screenshot({ path: path.join(__dirname, 'post-' + width + '.png') });
       await page.goto(origin + '/attachment/image-file.html');
       assert.equal(await page.locator('.fk-media a[download]').count(), 1);

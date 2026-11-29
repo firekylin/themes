@@ -12,7 +12,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid curre
 .pagination{justify-content:center;padding:2rem 0}
 .fk-prose :is(img,svg,iframe,video,audio),.fk-media :is(img,video,audio),.fk-cover{max-width:100%}
 .fk-cover{display:block;object-fit:cover;height:auto}
-.fk-prose img,.fk-media img{height:auto}
+.fk-prose :is(img,video),.fk-media :is(img,video){height:auto}
 .fk-date-row time{white-space:nowrap}
 .fk-prose :is(pre,table){display:block;max-width:100%;overflow:auto}
 .fk-prose pre,.fk-prose pre code{white-space:pre}
