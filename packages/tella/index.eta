@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><section class="te-slider" data-hero-slider aria-label="博客导览">
+   <div class="te-slide te-slide-1" data-slide><h1><%= cfg.authorName||site.title() %></h1><p><%= cfg.intro||site.description() %></p><a href="#te-news">阅读最新文章</a></div>
+   <div class="te-slide te-slide-2" data-slide><h2>文章归档</h2><p>按时间回顾全部文章。</p><a href="/archives">打开归档</a></div>
+   <div class="te-slide te-slide-3" data-slide><h2>浏览主题</h2><p>按类别找到感兴趣的内容。</p><a href="/categories">浏览分类</a></div>
+   <div class="te-slider-controls" data-controls hidden><button type="button" data-direction="-1" aria-label="上一张">‹</button><span data-slide-status aria-live="polite"></span><button type="button" data-direction="1" aria-label="下一张">›</button></div>
+</section><% } %>
+  <section id="te-news"><h2>最近文章</h2><div class="te-grid"><%~ include('./inc/list',{archive}) %></div></section>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
