@@ -1,0 +1,44 @@
+{
+  "name": "lowkey",
+  "title": "Lowkey",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hugo’s personal notebook design, with a large author masthead and subdued editorial feed.",
+  "license": "MIT",
+  "author": "Nixentric; Firekylin contributors",
+  "homepage": "https://github.com/nixentric/Lowkey-Hugo-Theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/lowkey"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "lowkey"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    },
+    {
+      "type": "text",
+      "name": "avatar",
+      "label": "头像 URL"
+    }
+  ]
+}
