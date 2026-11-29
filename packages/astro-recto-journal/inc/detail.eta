@@ -1,0 +1,24 @@
+<% const {archive, kind} = firekylin; %>
+<% if (archive.next()) { %>
+<% const bodyContent=archive.content(); %>
+<article class="post">
+  <header class="post-header">
+    <% if (kind === 'post') { %>
+      <time datetime="<%= archive.date('YYYY-MM-DD') %>">发布于 <span class="accent-data"><%= archive.date('YYYY-MM-DD') %></span></time>
+      <% const bodyText = String(bodyContent || '').replace(/<[^>]*>/g, ' ').trim(); if (bodyText && !archive.row.password_protected && archive.title() !== '此内容被密码保护') { const units = (bodyText.match(/[\p{Script=Han}]/gu)||[]).length + (bodyText.replace(/[\p{Script=Han}]/gu,' ').match(/[\p{L}\p{N}]+/gu)||[]).length; if(units) { %><span class="recto-reading">约 <%= Math.max(1, Math.ceil(units / 260)) %> 分钟阅读</span><% } } %>
+      <% const author = archive.author('display_name'); if (author) { %><p class="post-author">作者 <span class="accent-data"><%= author %></span></p><% } %>
+    <% } %>
+    <h1><%= archive.title() %></h1>
+  </header>
+  <div class="post-content">
+    <% if (kind === 'attachment') { %><%~ include('./media', {archive}) %><% } %>
+    <%~ bodyContent %>
+  </div>
+  <% if (archive.row.tag?.length) { %>
+    <ul class="post-tags" aria-label="标签">
+      <% for (const tag of archive.row.tag) { %><li><a class="tag" href="/tag/<%= tag.pathname %>">#<%= tag.name %></a></li><% } %>
+    </ul>
+  <% } %>
+  <%~ firekylin.comment({title:'评论'}) %>
+</article>
+<% } else { %><h1>暂无内容</h1><% } %>
