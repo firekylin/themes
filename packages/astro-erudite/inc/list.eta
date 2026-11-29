@@ -1,0 +1,21 @@
+<% const archive = firekylin.archive;
+   const named = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:'\u00a0'};
+   const plain = html => html.replace(/<[^>]*>/g,'').replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi, (text, entity) => {
+     const name=entity.toLowerCase();
+     if (name[0] !== '#') return named[name];
+     const n=name[1] === 'x' ? Number.parseInt(name.slice(2),16) : Number.parseInt(name.slice(1),10);
+     return n>0 && n<=0x10ffff && !(n>=0xd800 && n<=0xdfff) ? String.fromCodePoint(n) : '\ufffd';
+   });
+%>
+<% if (archive.have()) { %>
+<ul class="editorial-list">
+<% while (archive.next()) { %>
+  <li class="title-list">
+    <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+    <% if (archive.row.summary) { %><p><%= plain(archive.row.summary) %></p><% } %>
+  </li>
+<% } %>
+</ul>
+<% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>
