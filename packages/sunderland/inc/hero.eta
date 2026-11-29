@@ -1,0 +1,16 @@
+<%
+const {site,archive}=firekylin;
+let top;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!top&&!locked&&valid(img))top={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="sunderland-stage">
+ <% if(top){ %><img src="<%= top.img %>" alt=""><% } %>
+ <h1><%= site.title() %></h1>
+ <% if(top){ %><a class="sunderland-lead" href="<%= top.href %>"><%= top.title %></a><% } %>
+ <div><p><%= site.description() %></p><a href="#sunderland-blog">阅读文章 ↓</a></div>
+</section>
