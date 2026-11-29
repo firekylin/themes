@@ -1,0 +1,10 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('hero', () => { if(!archive.archiveTitle){ %>
+<section class="fk-voice-hero"><svg viewBox="0 0 70 40" class="fk-wave" aria-hidden="true"><path d="M1 20h11l4-9 6 18 6-14 6 7 6-21 6 34 5-24 5 12h13"/></svg><div><h1><%= site.title() %></h1><p><%= site.description() %></p></div></section>
+<% } }) %>
+<% block('content', () => { %>
+<% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>
