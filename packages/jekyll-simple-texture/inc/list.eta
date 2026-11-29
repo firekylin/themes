@@ -1,0 +1,3 @@
+<% const a=firekylin.archive; let previous=null; while(a.next()){const year=a.date('YYYY'); if(year!==previous){ if(previous!==null){ %></ul></section><% } %><section class="year-group"><h2 class="ledger-year"><%= year %></h2><ul><% previous=year; } %>
+<li><a href="<%= a.permalink %>"><%= a.title() %></a><time datetime="<%= a.date('YYYY-MM-DD') %>"><%= a.date('YYYY-MM-DD') %></time></li>
+<% } if(previous!==null){ %></ul></section><% }else{ %><p>暂无文章。</p><% } %>
