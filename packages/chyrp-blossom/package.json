@@ -1,0 +1,34 @@
+{
+  "name": "chyrp-blossom",
+  "title": "Blossom",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Petal-white articles, muted beige reading canvas, ribbon-blue navigation and soft pink accents.",
+  "license": "BSD-3-Clause",
+  "author": "Daniel Pimley; Firekylin contributors",
+  "homepage": "https://github.com/xenocrat/chyrp-lite/tree/2a20e02686ab1364a64a52f51bdb14b2b568edd9/themes/blossom",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/chyrp-blossom"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "chyrp-blossom"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
