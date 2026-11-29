@@ -1,0 +1,6 @@
+<% const {site}=firekylin; const c=site.themeConfig || {}; %>
+<header class="dossier-profile">
+ <div class="dossier-name"><h1><%= site.title() %></h1>
+ <% if(c.professionalTitle){ %><p><%= c.professionalTitle %></p><% } %></div>
+ <% if(c.profileText || site.description()){ %><p class="dossier-bio"><%= c.profileText || site.description() %></p><% } %>
+</header>
