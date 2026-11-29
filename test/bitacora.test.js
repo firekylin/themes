@@ -59,3 +59,9 @@ test('Bitácora keeps featured images for safe covers and skips covers and excer
   assert.match(html, /src="\/uploads\/featured.jpg"/);
   assert.doesNotMatch(html, /javascript:untrusted|hidden.jpg|Private summary marker/);
 });
+
+test('Bitácora includes the centred masthead and escapes a configured subtitle', async () => {
+  const html = await render('bitacora', 'index', {config:{headerSubtitle:'Daily <notes>'}});
+  assert.match(html, /class="journal-masthead"/);
+  assert.match(html, /class="site-subtitle">Daily &lt;notes&gt;/);
+});
