@@ -1,0 +1,34 @@
+{
+  "name": "hexo-huzerovo",
+  "title": "Huzerovo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A monochrome reading desk with stacked rows and pagination at both ends.",
+  "license": "GPL-3.0-only",
+  "author": "Huzerovo; Firekylin contributors",
+  "homepage": "https://github.com/Huzerovo/hexo-theme-huzerovo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-huzerovo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-huzerovo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,system-ui,sans-serif);line-height:1.6}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.125em}
+:focus-visible{outline:2px solid var(--link);outline-offset:.22em}
+.skip-link{position:absolute;left:1rem;top:-6rem;background:var(--bg);padding:.55rem}
+.skip-link:focus{top: .55rem;z-index:1}
+.masthead,main,footer{width:min(calc(100% - 2.5rem),var(--width,52rem));margin-inline:auto}
+.masthead{display:flex;align-items:baseline;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.masthead nav,.pagination,footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.site-title{font-weight:750;text-decoration:none;color:var(--ink)}
+main{padding-block:2.1rem 3rem;min-height:65vh;overflow-wrap:anywhere}
+main h1{margin:.2em 0;line-height:1.12;font-size:clamp(2rem,6vw,3.4rem);font-family:var(--display,var(--font,system-ui,sans-serif))}
+.entries{list-style:none;padding:0;margin:0}
+.content-meta,time,.entry-summary,.post-author{color:var(--muted)}
+.entry-summary,.post-author{margin:.3rem 0 0}
+.content-link{font-size:1.1rem;font-weight:650}
+.pagination{margin-top:2rem;align-items:center;justify-content:space-between}
+footer{padding-block:1.4rem 2rem;justify-content:space-between;border-top:1px solid var(--rule);color:var(--muted)}
+input,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:.35rem;padding:.4rem .55rem;max-width:100%}
+form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.post-content{margin-block:1.6rem;min-width:0}
+.post-content pre,.post-content .table-scroll{overflow:auto;max-width:100%}
+.post-content :is(img,video,iframe,audio){max-width:100%}
+.post-content :is(img,video){height:auto}
+.post-content blockquote{border-inline-start:.2rem solid var(--rule);margin-inline:0;padding-inline:1rem;color:var(--muted)}
+.post-tags{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0}
+.attachment-media :is(img,video,audio){max-width:100%}
+.attachment-media :is(img,video){height:auto}
+:root{--bg:#f7f8f5;--ink:#253327;--link:#386849;--rule:#c2d1c2;--muted:#4e6354;--width:66rem;--display:Georgia,serif}
+.masthead{border-bottom:1px solid var(--rule);align-items:center}
+.site-title{font:750 1.45rem Georgia,serif}
+.s9y-timeline-intro{text-align:center;padding-bottom:1.35rem}
+.s9y-timeline-intro h1{font-size:clamp(1.9rem,5vw,3.25rem)}
+.s9y-timeline-archive{font-size:.83rem}
+.entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.55rem 3rem;position:relative;align-items:start}
+.entries::before{content:"";position:absolute;inset:0 auto 0 calc(50% - 1px);border-inline-start:2px solid var(--rule)}
+.timeline-month{grid-column:1/-1;text-align:center;z-index:0}
+.timeline-month span{display:inline-block;background:#e0eade;border:1px solid var(--rule);border-radius:2rem;padding:.25rem .65rem;color:var(--link);font:600 .84rem ui-monospace,monospace}
+.title-list{position:relative;min-width:0}
+.title-list.timeline-right{margin-top:1.9rem}
+.title-list::after{position:absolute;content:"";width:.7rem;height:.7rem;border-radius:50%;background:#749d7a;top:1.4rem;right:-1.88rem}
+.title-list.timeline-right::after{right:auto;left:-1.88rem}
+.s9y-timeline-card-link{display:block;text-decoration:none;color:var(--ink);background:white;border:1px solid var(--rule);border-radius:.5rem;overflow:hidden}
+.s9y-timeline-card-link:hover .content-link{text-decoration:underline;color:var(--link)}
+.s9y-timeline-cover{display:block;width:100%;height:auto;aspect-ratio:3/1.15;object-fit:cover}
+.s9y-timeline-art{background:linear-gradient(135deg,#e1ebd2,#bdd2bc,#aac4b0)}
+.s9y-timeline-card-body{padding:.75rem .95rem}
+.s9y-timeline-card-body .content-link{font:700 1.28rem/1.2 Georgia,serif;margin:.22rem 0}
+.s9y-timeline-card-body time{font-size:.8rem}
+@media(max-width:650px){.entries{display:block;padding-left:.95rem}.entries::before{left:0}.timeline-month{text-align:left;margin-bottom:.6rem}.title-list,.title-list.timeline-right{margin:.55rem 0}.title-list::after,.title-list.timeline-right::after{left:-1.27rem;right:auto;width:.58rem;height:.58rem}}

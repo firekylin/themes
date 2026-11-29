@@ -1,0 +1,34 @@
+{
+  "name": "astro-modular-journal",
+  "title": "Modular Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Flexible card index with native topic chips, RSS and optional story images.",
+  "license": "MIT",
+  "author": "David V. Kimball; Firekylin contributors",
+  "homepage": "https://github.com/davidvkimball/astro-modular",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-modular-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-modular-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

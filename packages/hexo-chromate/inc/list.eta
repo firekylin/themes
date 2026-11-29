@@ -1,0 +1,5 @@
+<% const archive = firekylin.archive; if(archive.have()){ %>
+<ul class="fk-post-list"><% while(archive.next()){ %>
+<li class="fk-chromate-entry"><article><% const cover = archive.row?.options?.featuredImage; const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护'; if(!locked && typeof cover === 'string' && /^(?:https?:\/\/|\/(?![\/\\]))/i.test(cover)){ %><img class="fk-cover" src="<%= cover %>" alt="" loading="lazy"><% } %><div class="fk-chromate-copy"><h2><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a></h2><div class="fk-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% for(const cate of archive.row.cate || []) { %><a href="/cate/<%= cate.pathname %>"><%= cate.name %></a> <% } %></div><p><%= archive.excerpt(240) %></p></div></article></li>
+<% } %></ul>
+<% } else { %><p class="fk-empty">暂无文章。</p><% } %>

@@ -1,0 +1,5 @@
+<% const archive = firekylin.archive; if(archive.have()){ %>
+<ul class="fk-post-list"><% while(archive.next()){ %>
+<li class="fk-xongyi-entry"><article><div class="fk-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% for(const cate of archive.row.cate || []) { %><a href="/cate/<%= cate.pathname %>"><%= cate.name %></a> <% } %></div><h2><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a></h2><p><%= archive.excerpt(240) %></p><a href="<%= archive.permalink %>">查看详情 →</a></article></li>
+<% } %></ul>
+<% } else { %><p class="fk-empty">暂无文章。</p><% } %>

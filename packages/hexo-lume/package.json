@@ -1,0 +1,34 @@
+{
+  "name": "hexo-lume",
+  "title": "Lume for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An orange-ink sticker notebook with deckled cards, purple accents and a responsive reading grid.",
+  "license": "MIT",
+  "author": "xiaoming-crypto; Firekylin contributors",
+  "homepage": "https://github.com/xiaoming-crypto/hexo-theme-lume",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-lume"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-lume"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

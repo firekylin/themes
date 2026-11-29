@@ -1,0 +1,34 @@
+{
+  "name": "hugo-inkwell",
+  "title": "Inkwell",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Retro writing cover masthead in sepia paper and native article grid.",
+  "license": "MIT",
+  "author": "Scholar 7r; Firekylin contributors",
+  "homepage": "https://github.com/scholar7r/Inkwell",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-inkwell"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-inkwell"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "dw-minion",
+  "title": "DW Minion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A charcoal navigation strip, tabbed pale editorial modules and ordinary right rail.",
+  "license": "GPL-3.0-only",
+  "author": "DesignWall; Firekylin contributors",
+  "homepage": "https://github.com/designwall/dw-minion",
+  "firekylin": {
+    "type": "theme",
+    "id": "dw-minion"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

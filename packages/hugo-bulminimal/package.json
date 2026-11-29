@@ -1,0 +1,34 @@
+{
+  "name": "hugo-bulminimal",
+  "title": "Bulminimal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Color masthead and stacked article cards with obvious native reading links.",
+  "license": "MIT",
+  "author": "Tehuel Torres Baldi; Firekylin contributors",
+  "homepage": "https://github.com/tehuel/bulminimal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-bulminimal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-bulminimal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
