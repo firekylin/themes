@@ -1,0 +1,15 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let feature;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!feature&&!locked&&valid(img))feature={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="bute-expedition">
+ <% if(feature){ %><img src="<%= feature.img %>" alt=""><% } %>
+ <div><h1><%= site.themeConfig?.intro || site.description() || site.title() %></h1>
+ <% if(feature){ %><a href="<%= feature.href %>">展开这篇旅行笔记</a><% } %><a href="#bute-stories">查看全部文章</a></div>
+</section>
