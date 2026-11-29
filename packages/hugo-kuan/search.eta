@@ -1,4 +1,4 @@
-<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'});  const categories=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'}); %>
 <% block('title',()=>{ %><%= '搜索 · '+site.title() %><% }) %>
 <% block('content',()=>{ %>
   <h1>搜索</h1>
