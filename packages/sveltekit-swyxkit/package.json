@@ -1,0 +1,34 @@
+{
+  "name": "sveltekit-swyxkit",
+  "title": "SwyxKit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A developer blog with a skewed warm title highlight and gradient article cards.",
+  "license": "MIT",
+  "author": "swyx; Firekylin contributors",
+  "homepage": "https://github.com/swyxio/swyxkit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/sveltekit-swyxkit"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "sveltekit-swyxkit"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
