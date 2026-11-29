@@ -1,0 +1,34 @@
+{
+  "name": "hexo-shiro",
+  "title": "Shiro",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A whitespace-first reading theme with fine rules, ink accents and automatic dark colors.",
+  "license": "MIT",
+  "author": "Acris; Firekylin contributors",
+  "homepage": "https://github.com/Acris/hexo-theme-shiro",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-shiro"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-shiro"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
