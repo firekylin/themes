@@ -1,0 +1,10 @@
+<% const archive = firekylin.archive; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+  <% while (archive.next()) { %>
+    <li class="title-list"><span class="blek-frame" aria-hidden="true"></span>
+      <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+      <div class="blek-details"><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a><% const summary = archive.excerpt(110); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %></div>
+    </li>
+  <% } %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>
