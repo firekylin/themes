@@ -1,0 +1,10 @@
+{
+  "name":"strand","title":"Strand","version":"0.1.0","private":true,
+  "description":"A split newsletter-style blog with a red sticky subscribe rail and a generously spaced writing column.",
+  "license":"GPL-2.0-or-later","author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/strand/",
+  "firekylin":{"type":"theme","id":"strand"},"engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"textarea","name":"newsletterText","label":"订阅简介","help":"可选。默认沿用站点描述。"}
+  ]
+}
