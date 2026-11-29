@@ -1,0 +1,14 @@
+<%
+const {site,archive,categories}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+const dishes=[];
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const image=archive.row?.options?.featuredImage;
+ if(dishes.length<4&&!locked&&valid(image))dishes.push({image,title:archive.title(),url:archive.permalink});
+}
+%>
+<header class="cookbook-spread"><h1><%= site.title() %></h1><p><%= site.description() %></p>
+ <% if(dishes.length){ %><div class="cookbook-plates"><% for(const dish of dishes){ %><a href="<%= dish.url %>" aria-label="<%= dish.title %>"><img src="<%= dish.image %>" alt=""></a><% } %></div><% } %>
+</header>
+<% if(categories?.have()){ %><nav class="cookbook-topics" aria-label="文章分类"><ul><% while(categories.next()){ %><li><a href="<%= categories.permalink %>"><%= categories.title() %></a></li><% } %></ul></nav><% } %>

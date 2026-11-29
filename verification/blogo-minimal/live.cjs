@@ -157,6 +157,14 @@ m.build_theme(d, r, m.theme_files(d))
   await plain.getByRole('button',{name:'搜索'}).click();
   await plain.waitForURL('**/search.html?keyword=library');
   assert.match(await plain.locator('main').innerText(),/A small library/);
+  for (const route of routes.filter(route => route !== '/')) {
+    await plain.goto(origin+route);
+    const home = plain.locator('.masthead .site-title[href="/"]');
+    assert(await home.isVisible(), 'Missing visible home link: ' + route);
+    await home.click();
+    await plain.waitForURL(origin+'/');
+    assert(await plain.locator('.blogo-intro h1').isVisible(), route);
+  }
   await nojs.close();
   assert.deepEqual(browserErrors,[]);
   console.log('22 installed SQLite browser routes; dated list, search, pagination, home presentation, article markup and attachments verified');

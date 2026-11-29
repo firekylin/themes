@@ -1,0 +1,44 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.craftfully-header,.craftfully-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.craftfully-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.craftfully-header nav a{text-decoration:none}
+.craftfully-header nav a:hover{text-decoration:underline}
+.craftfully-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.craftfully-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.craftfully-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.craftfully-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.craftfully-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.craftfully-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.craftfully-tile a:hover h2{text-decoration:underline}
+.craftfully-article,.craftfully-comments{width:min(730px,100%);margin:2rem auto}
+.craftfully-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.craftfully-heading p{font-size:.88rem;color:var(--quiet)}
+.craftfully-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.craftfully-comments:empty{display:none}
+.pagination,.craftfully-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.craftfully-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.craftfully-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.craftfully-header,.craftfully-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.craftfully-grid{grid-template-columns:1fr}}
+:root{--paper:#fff9ed;--ink:#282822;--line:#d8c8ab;--quiet:#5b574a;--wide:min(1280px,calc(100% - 2.25rem))}
+.craftfully-header{padding:.9rem 0;border-top:.5rem solid #fff0c4;border-bottom:1px solid var(--line);margin-top:.6rem}
+.site-title{letter-spacing:0;text-transform:none;font-size:1.28rem;font-weight:740}
+.craftfully-ribbon{padding:1rem 0 1.4rem}.craftfully-ribbon h1{font:650 clamp(1.7rem,4vw,3rem)/1 Georgia,serif;margin:0}.craftfully-ribbon p{font-size:.87rem;color:var(--quiet)}
+.craftfully-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}.craftfully-tile a{position:relative;display:grid;min-height:15rem;align-content:end;isolation:isolate}
+.craftfully-tile img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-1}
+.craftfully-label{padding:.62rem;margin:.58rem;background:#fffbf1;border-top:3px solid #fab9c8;color:#272822}
+.craftfully-label h2{font:700 clamp(1rem,2.7vw,1.9rem)/1 Georgia,serif;padding:0}.craftfully-label time{color:#753b53;font-size:.7rem}
+.craftfully-tile:nth-child(3n+2) .craftfully-label{border-color:#bed7a7}.craftfully-tile:nth-child(3n+3) .craftfully-label{border-color:#f8d991}
+.craftfully-tile:not(.has-cover) a{background:#e8d8c3;padding:0;min-height:15rem;text-align:left;justify-content:stretch}.craftfully-discover{padding:.7rem 0 1.2rem;border-block:1px solid var(--line);margin-top:2.4rem;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.craftfully-discover p{flex:1 1 12rem;margin:0;font-family:Georgia,serif}.craftfully-discover a{background:#fbe0e9;color:#633946;border-radius:2rem;padding:.3rem .7rem;font-size:.83rem}
+@media(max-width:700px){.craftfully-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.craftfully-tile a,.craftfully-tile:not(.has-cover) a{min-height:11rem}}

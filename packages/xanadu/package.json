@@ -1,0 +1,17 @@
+{
+  "name": "xanadu",
+  "title": "Xanadu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A scarlet and paper literary anthology with generous serif reading.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/xanadu/",
+  "firekylin": {
+    "type": "theme",
+    "id": "xanadu"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

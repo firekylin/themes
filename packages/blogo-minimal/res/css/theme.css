@@ -30,7 +30,6 @@ form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
 :root{color-scheme:light dark;--bg:#fffbeb;--ink:#252529;--muted:#55545e;--link:#225081;--rule:#d5cbae;--width:39rem;--font:ui-monospace,SFMono-Regular,Menlo,monospace}
 @media(prefers-color-scheme:dark){:root{--bg:#18181b;--ink:#ededf0;--muted:#c5c6cb;--link:#afcfff;--rule:#63646e}}
 .blogo-minimal .masthead{justify-content:center;border:0;padding:.7rem 0}
-.blogo-minimal .site-title{display:none}
 .blogo-intro{text-align:center;margin-bottom:2.1rem}
 .blogo-intro h1{font-size:clamp(1.7rem,6vw,2.4rem)}
 .blogo-intro p{font-size:.93rem;max-width:45ch;margin-inline:auto}
