@@ -1,0 +1,34 @@
+{
+  "name": "hexo-adoubi",
+  "title": "Adoubi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A low-ink Pug-era diary with a quiet centered reading column and a narrow titles-only index.",
+  "license": "MIT",
+  "author": "shinux; Firekylin contributors",
+  "homepage": "https://github.com/shinux/hexo-theme-adoubi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-adoubi"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-adoubi"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

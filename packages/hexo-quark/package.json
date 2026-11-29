@@ -1,0 +1,34 @@
+{
+  "name": "hexo-quark",
+  "title": "Quark for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pink and berry highlights in a centered portrait journal with compact tags.",
+  "license": "GPL-3.0-only",
+  "author": "Pcrab; Firekylin contributors",
+  "homepage": "https://github.com/Pcrab/hexo-theme-quark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-quark"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-quark"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

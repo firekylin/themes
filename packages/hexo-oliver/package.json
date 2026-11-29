@@ -1,0 +1,34 @@
+{
+  "name": "hexo-oliver",
+  "title": "Oliver",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered avatar identity, bold underlined monospace navigation, and comfortable preview columns.",
+  "license": "GPL-3.0-only",
+  "author": "EvanLuo42; Firekylin contributors",
+  "homepage": "https://github.com/EvanLuo42/oliver",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-oliver"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-oliver"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

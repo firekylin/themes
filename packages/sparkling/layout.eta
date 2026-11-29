@@ -1,0 +1,22 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['/tags','标签'], ['/search.html','搜索']]) {
+  if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<header class="sparkling-header"><a class="site-title" href="/"><%= site.title() %></a>
+  <nav aria-label="主导航"><ul>
+    <% for (const [url, label] of nav) { if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''))) { %>
+      <li><a href="<%= url %>"><%= label %></a></li><% }} %>
+  </ul></nav>
+</header>
+<div class="sparkling-frame"><main id="main" class="sparkling-main"><%~ block('content') %></main><aside class="sparkling-rail" aria-label="阅读导航"><section><h2>快速搜索</h2><form action="/search.html" method="get"><label for="sparkling-search">搜索关键词</label><input id="sparkling-search" name="keyword" type="search" required><button type="submit">搜索</button></form></section><section><h2>继续阅读</h2><ul><li><a href="/archives">文章归档</a></li><li><a href="/categories">按分类查看</a></li><li><a href="/tags">按标签查看</a></li></ul></section></aside></div>
+<footer class="sparkling-footer"><span><%= site.description() %></span><a href="https://github.com/ColorlibHQ/Sparkling">Sparkling · 上游主题</a></footer>
+</body></html>

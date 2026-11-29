@@ -1,0 +1,39 @@
+{
+  "name": "hugo-shika",
+  "title": "Shika",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bilingual-ready editorial cards, RTL layout option and native long-form writing.",
+  "license": "MIT",
+  "author": "Shika Theme Contributors; Firekylin contributors",
+  "homepage": "https://github.com/blackaly/shika_hugo_theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-shika"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-shika"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "direction",
+      "label": "文本方向（填 rtl 启用从右向左）"
+    }
+  ]
+}
