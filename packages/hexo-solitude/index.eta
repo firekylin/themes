@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const categories=await firekylin.widget('Widget_Metas_Category_List'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<section class="fk-solitude-welcome"><h1><%= archive.archiveTitle || site.title() %></h1><p><%= site.description() %></p></section>
+<nav class="fk-solitude-taxonomy" aria-label="首页分类"><a href="/">全部文章</a><% for(let count=0; count<6 && categories.next(); count++){ %><a href="<%= categories.permalink %>"><%= categories.row.name %></a><% } %></nav>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>

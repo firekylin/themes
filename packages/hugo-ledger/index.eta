@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="ldg-hero"><p class="ldg-label">编辑台</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <section class="ldg-flow"><%~ include('./inc/list',{archive}) %></section><% const count=archive.pagination?.count; if(Number.isInteger(count)&&count>0){ %><div class="ldg-denominator"><span>共 <%= count %> 篇</span><a href="/archives">全部归档</a></div><% } %>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

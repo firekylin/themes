@@ -1,0 +1,17 @@
+{
+  "name": "bemainty",
+  "title": "Bemainty",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Malagasy-authored monochrome blog with framed labels and bold black-and-white editorials.",
+  "license": "GPL-2.0-or-later",
+  "author": "ThonyMg; Firekylin contributors",
+  "homepage": "https://github.com/thonymg/bemainty",
+  "firekylin": {
+    "type": "theme",
+    "id": "bemainty"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

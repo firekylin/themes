@@ -1,0 +1,34 @@
+{
+  "name": "hugo-nous",
+  "title": "Nous",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Typography-first publication index with native subject families and visible date metadata.",
+  "license": "MIT",
+  "author": "J. de Rossi Molina; Firekylin contributors",
+  "homepage": "https://github.com/derossimolina/nous-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-nous"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-nous"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

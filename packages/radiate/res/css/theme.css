@@ -1,0 +1,36 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.radiate-header,.radiate-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.radiate-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.radiate-header nav a{text-decoration:none}
+.radiate-header nav a:hover{text-decoration:underline}
+.radiate-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.radiate-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.radiate-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.radiate-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.radiate-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.radiate-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.radiate-tile a:hover h2{text-decoration:underline}
+.radiate-article,.radiate-comments{width:min(730px,100%);margin:2rem auto}
+.radiate-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.radiate-heading p{font-size:.88rem;color:var(--quiet)}
+.radiate-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.radiate-comments:empty{display:none}
+.pagination,.radiate-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.radiate-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.radiate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.radiate-header,.radiate-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.radiate-grid{grid-template-columns:1fr}}
+:root{--paper:#f0eff0;--ink:#25202b;--quiet:#514958;--accent:#632b88;--line:#d9d4de;--wide:min(1200px,calc(100% - 1.6rem));font:1rem/1.58 system-ui,sans-serif}
+.radiate-header{align-items:center;background:#fff;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax);padding:.95rem 0;border-bottom:3px solid #744491}.site-title{text-transform:none;letter-spacing:0;font-size:1.5rem}.radiate-header li:first-child a{display:inline-block;background:#68388b;color:#fff;padding:.35rem .55rem}.radiate-editorial{display:grid;margin:.2rem 0 1.2rem;grid-template-columns:1fr;grid-template-areas:'landscape' 'legend';background:#fff}.radiate-editorial header{grid-area:legend;text-align:center;padding:.9rem}.radiate-editorial h1{margin:0;font-size:1.3rem}.radiate-editorial p{margin:.2rem 0;color:var(--quiet)}.radiate-panorama{grid-area:landscape;display:block}.radiate-panorama img{display:block;width:100%;aspect-ratio:4.25;object-fit:cover;filter:grayscale(1)}.radiate-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}.radiate-tile{background:white;border-bottom:3px solid #7b4a98;padding:.65rem}.radiate-tile img{aspect-ratio:1.48}.radiate-tile .entry-card{padding:.2rem .3rem .75rem;text-align:center}.radiate-tile h2{font-size:clamp(1.06rem,2.4vw,1.57rem);padding:0}.entry-card time{display:block;font-size:.74rem;color:var(--quiet);margin-bottom:.25rem}.radiate-tile:not(.has-cover) a{background:#f1eaf5;padding:.5rem;align-items:center}
+@media(max-width:690px){.radiate-header{align-items:flex-start}.radiate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.radiate-panorama img{aspect-ratio:2}}
+@media(max-width:335px){.radiate-grid{grid-template-columns:1fr}}

@@ -1,0 +1,17 @@
+{
+  "name": "write-more-things",
+  "title": "Write More Things",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Longform reading and a dated running chronology with light and dark palettes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Jeremy Felt; Firekylin contributors",
+  "homepage": "https://github.com/jeremyfelt/writemore",
+  "firekylin": {
+    "type": "theme",
+    "id": "write-more-things"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

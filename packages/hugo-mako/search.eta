@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'});  const topicList=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= '搜索 · '+site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <h1>搜索</h1>
+<form class="search" action="/search.html" method="get" role="search">
+  <label for="keyword">关键词</label>
+  <input id="keyword" name="keyword" value="<%= archive.keyword %>" required>
+  <button type="submit">搜索</button>
+</form>
+  
+  <div class="mko-layout"><section class="mko-window" aria-label="文章窗口"><h2 class="mko-caption">文章窗口</h2><section class="mko-flow"><%~ include('./inc/list',{archive}) %></section></section><nav class="mko-window mko-topics" aria-label="目录窗口"><h2 class="mko-caption">目录窗口</h2><ul><% while(topicList.next()){ %><li><a href="<%= topicList.permalink %>"><%= topicList.row.name %> (<%= topicList.row.count %>)</a></li><% } %></ul></nav></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

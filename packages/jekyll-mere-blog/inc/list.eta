@@ -1,0 +1,14 @@
+<% const archive=firekylin.archive; const mosaic=firekylin.mosaic===true; let index=0; %>
+<% if(archive.have()){ %><ul class="entries content-list <%= mosaic?'mere-mosaic':'' %>">
+<% while(archive.next()){ const position=index++; const slot=position<2?' half':position===2?' wide':position<6?' third':' extra';
+ const row=archive.row; const locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const cover=mosaic&&!locked&&row.options?.featuredImage; const valid=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+<li class="title-list mere-card<%= mosaic?slot:'' %>">
+<h2><a class="content-link" href="<%= archive.permalink %>">
+<% if(valid){ %><img class="mere-image" alt="" src="<%= cover %>" loading="lazy"><% } %>
+<span class="mere-card-title"><%= archive.title() %></span></a></h2>
+<div class="mere-card-content">
+<time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+<% const summary=archive.excerpt(145);if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+</div></li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

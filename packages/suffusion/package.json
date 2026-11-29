@@ -1,0 +1,17 @@
+{
+  "name": "suffusion",
+  "title": "Suffusion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An airy gray editorial journal with a mosaic of native thumbnails and a right reader rail.",
+  "license": "GPL-3.0-or-later",
+  "author": "Sayontan Sinha; Firekylin contributors",
+  "homepage": "https://github.com/sayontan/suffusion",
+  "firekylin": {
+    "type": "theme",
+    "id": "suffusion"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

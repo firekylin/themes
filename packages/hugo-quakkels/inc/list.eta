@@ -1,0 +1,3 @@
+<% const archive=firekylin.archive; let count=0; let date; while(archive.next()){count++; const label=archive.date('YYYY-MM-DD'); if(label!==date){date=label; %><h2 class="qkl-log-day"><time datetime="<%= date %>"><%= date %></time></h2><% } %>
+<article class="qkl-item"><h3><a href="<%= archive.permalink %>"><%= archive.title() %></a></h3><p class="entry-summary"><%= archive.excerpt(190) %></p></article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>

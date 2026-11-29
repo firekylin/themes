@@ -1,0 +1,34 @@
+{
+  "name": "hexo-freemind",
+  "title": "FreeMind",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Cerulean navigation bar and classic web journal with a calendar-like sidebar.",
+  "license": "MIT",
+  "author": "wzpan; Firekylin contributors",
+  "homepage": "https://github.com/wzpan/hexo-theme-freemind",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-freemind"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-freemind"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

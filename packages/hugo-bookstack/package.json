@@ -1,0 +1,34 @@
+{
+  "name": "hugo-bookstack",
+  "title": "Bookstack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Book-style technical archive cards plus actual native topic hierarchy.",
+  "license": "MIT",
+  "author": "xnzone; Firekylin contributors",
+  "homepage": "https://github.com/xnzone/hugo-theme-bookstack",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-bookstack"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-bookstack"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

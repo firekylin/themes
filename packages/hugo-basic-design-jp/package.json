@@ -1,0 +1,34 @@
+{
+  "name": "hugo-basic-design-jp",
+  "title": "Basic Design JP",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Japanese writing-led two-pane website with narrow article metadata and native index.",
+  "license": "MIT",
+  "author": "nasust; Firekylin contributors",
+  "homepage": "https://github.com/nasust/basic-design-personal-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-basic-design-jp"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-basic-design-jp"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "astro-gloss-essays",
+  "title": "Gloss Essays",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paper-like essay typography, quietly ruled index and a responsive margin for publication notes.",
+  "license": "MIT",
+  "author": "ondelva; Firekylin contributors",
+  "homepage": "https://github.com/ondelva/astro-theme-gloss",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-gloss-essays"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-gloss-essays"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

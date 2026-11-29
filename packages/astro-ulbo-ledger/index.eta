@@ -1,0 +1,20 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="ulbo-intro">
+<h1><%= site.title() %></h1>
+<% const intro = config.welcomeText || site.description(); if (intro) { %><p><%= intro %></p><% } %>
+<a class="ulbo-archive" href="/archives">查看归档 ↓</a></section>
+<section class="ulbo-stats" aria-labelledby="ulbo-stats-title"><h2 id="ulbo-stats-title"><span>01</span> 发布概况</h2>
+<% const pager=archive.pagination; const total=Number(pager?.count ?? archive.stack?.length ?? 0);
+ const latest=archive.stack?.[0]?.create_time;
+ const time=latest && (typeof latest==='number' || /^\d+$/.test(latest)) ? new Date(Number(latest)<1e12?Number(latest)*1000:Number(latest)) : null;
+ const date=String(latest||'').match(/^\d{4}-\d{2}-\d{2}/)?.[0] || (time && !isNaN(time) ? time.toISOString().slice(0,10) : '暂无'); %>
+<dl><div><dt>文章总数</dt><dd><%= total %></dd></div><div><dt>当前页文章数</dt><dd><%= archive.stack?.length || 0 %></dd></div>
+<div><dt>当前页首篇日期</dt><dd><%= date %></dd></div></dl>
+</section><h2 class="ulbo-recent"><span>02</span> 最近更新</h2>
+<% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>

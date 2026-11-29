@@ -1,0 +1,34 @@
+{
+  "name": "hexo-xongyi",
+  "title": "Xongyi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Business-blue site introduction and published news, using only the site’s real navigation and posts.",
+  "license": "MIT",
+  "author": "xfm0797; Firekylin contributors",
+  "homepage": "https://github.com/xfm0797/hexo-theme-xongyi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-xongyi"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-xongyi"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

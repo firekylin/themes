@@ -1,0 +1,34 @@
+{
+  "name": "hugo-salt",
+  "title": "Salt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Japanese editorial reading style with geometrically separated profile and index.",
+  "license": "MIT",
+  "author": "okdyy75; Firekylin contributors",
+  "homepage": "https://github.com/okdyy75/hugo-theme-salt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-salt"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-salt"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

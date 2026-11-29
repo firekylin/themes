@@ -1,0 +1,17 @@
+{
+  "name": "leeway",
+  "title": "Leeway",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Red utility bands and a newsroom archive with a prominent story.",
+  "license": "GPL-2.0-only",
+  "author": "ThemeZee; Firekylin contributors",
+  "homepage": "https://github.com/themezee/leeway",
+  "firekylin": {
+    "type": "theme",
+    "id": "leeway"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

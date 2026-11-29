@@ -1,0 +1,7 @@
+<%
+layout('./layout');
+const archive = await firekylin.widget('Widget_Archive', { type: 'attachment' });
+const found = archive.next();
+%>
+<% block('title', () => { %><%= found ? archive.title() : '暂无内容' %><% }) %>
+<% block('content', () => { %><%~ include('./inc/detail', { archive, found, kind: 'attachment' }) %><% }) %>

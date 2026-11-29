@@ -1,0 +1,34 @@
+{
+  "name": "hexo-jander",
+  "title": "Jander",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A search-led blog with a trio of index tiles and a journal feed.",
+  "license": "MIT",
+  "author": "janderland; Firekylin contributors",
+  "homepage": "https://github.com/janderland/Hexo-Theme-Jander",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-jander"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-jander"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

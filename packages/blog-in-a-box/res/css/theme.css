@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.blog-in-a-box-header,.blog-in-a-box-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.blog-in-a-box-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.blog-in-a-box-header nav a{text-decoration:none}
+.blog-in-a-box-header nav a:hover{text-decoration:underline}
+.blog-in-a-box-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.blog-in-a-box-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.blog-in-a-box-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.blog-in-a-box-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.blog-in-a-box-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.blog-in-a-box-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.blog-in-a-box-tile a:hover h2{text-decoration:underline}
+.blog-in-a-box-article,.blog-in-a-box-comments{width:min(730px,100%);margin:2rem auto}
+.blog-in-a-box-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.blog-in-a-box-heading p{font-size:.88rem;color:var(--quiet)}
+.blog-in-a-box-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.blog-in-a-box-comments:empty{display:none}
+.pagination,.blog-in-a-box-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.blog-in-a-box-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.blog-in-a-box-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.blog-in-a-box-header,.blog-in-a-box-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.blog-in-a-box-grid{grid-template-columns:1fr}}
+:root{--paper:#fff;--ink:#161b1d;--quiet:#525c61;--accent:#095777;--line:#dce6e8;--wide:min(760px,calc(100% - 2rem));font:1.03rem/1.56 system-ui,sans-serif}
+.blog-in-a-box-header{display:block;margin-bottom:.8rem;padding:2.5rem 0 .7rem}.site-title{text-transform:none;letter-spacing:-.04em;font-size:2.45rem;font-weight:850;line-height:1}.blog-in-a-box-header ul{margin-top:.75rem;color:#2b5570}.blog-in-a-box-grid{display:block}.blog-in-a-box-tile{margin-bottom:1.65rem;border-top:1px solid var(--line);padding-top:.5rem}.blog-in-a-box-tile .diary-date a,.blog-in-a-box-tile:not(.has-cover) .diary-date a{display:flex;flex-direction:row;justify-content:flex-start;align-items:baseline;padding:.28rem 0;background:none;min-height:0;text-align:left;height:auto}.diary-date time{font-family:ui-monospace,monospace;font-size:.83rem;color:var(--quiet);white-space:nowrap}.diary-date time::before{content:'№ ';color:#147baa}.diary-date h2{padding:0;font-size:1.14rem;font-weight:790}.blog-in-a-box-grid .diary-plate,.blog-in-a-box-tile:not(.has-cover) .diary-plate{display:grid;place-items:center;background:#27acd0;min-height:13rem;height:auto;padding:0;border:5px solid #28b3da;border-radius:2px;overflow:hidden}.blog-in-a-box-tile img{aspect-ratio:1.8;width:100%;object-fit:cover}.camera-mark{width:3rem;height:2rem;position:relative;border:.26em solid #153944;border-radius:.3em;display:block}.camera-mark::before{content:"";display:block;width:1.1rem;aspect-ratio:1;margin:.1rem auto;border:.2em solid #153944;border-radius:50%}.diary-note{color:#364248;font-size:.9rem}.blog-in-a-box-heading h1{letter-spacing:-.05em;font-size:clamp(2rem,5vw,3.3rem)}
+@media(max-width:520px){.blog-in-a-box-header{padding-top:1.2rem}.blog-in-a-box-tile .diary-date a,.blog-in-a-box-tile:not(.has-cover) .diary-date a{flex-direction:column;gap:.1rem}}

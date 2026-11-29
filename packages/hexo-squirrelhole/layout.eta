@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body id="top" class="fk-squirrelhole <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-squirrel-shell"><header class="fk-mast"><p class="fk-kicker"><%= site.description() %></p><a class="fk-logo" href="/"><%= site.title() %></a><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></header><section class="fk-squirrel-start" aria-label="阅读索引"><p class="fk-squirrel-note"># 阅读区</p><span aria-hidden="true" class="fk-squirrel-mark">❯</span> <a href="#main">正文</a> <a href="/archives">归档</a></section><main id="main"><%~ block('content') %></main><div class="fk-squirrel-end"><p class="fk-squirrel-note"># 阅读区结束</p><span aria-hidden="true" class="fk-squirrel-mark">❯</span> <a href="#top">返回顶部</a> <a href="/">首页</a></div><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/EduarteXD/hexo-theme-squirrelhole">Squirrelhole for Hexo</a></span></footer></div>
+</body></html>

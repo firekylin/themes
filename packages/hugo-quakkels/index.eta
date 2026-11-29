@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const categories=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="qkl-hero"><p class="qkl-label">日期日志</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="qkl-layout"><section class="qkl-flow"><%~ include('./inc/list',{archive}) %></section><nav class="qkl-subjects" aria-label="日志主题"><h2>日志主题</h2><ul><% while(categories.next()){ %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a></li><% } %></ul></nav></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

@@ -1,0 +1,34 @@
+{
+  "name": "hugo-iwriter",
+  "title": "iWriter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Author-forward native editorial archive with a text-only banner.",
+  "license": "MIT",
+  "author": "Statichunt; Firekylin contributors",
+  "homepage": "https://github.com/statichunt/iwriter-hugo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-iwriter"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-iwriter"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

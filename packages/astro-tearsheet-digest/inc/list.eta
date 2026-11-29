@@ -1,0 +1,6 @@
+<% const archive = firekylin.archive; let entryIndex=0; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+<% while (archive.next()) { const pager=archive.pagination; const remaining=Number(pager?.count) - (Number(pager?.currentPage||1)-1)*Number(pager?.pageSize||0) - entryIndex; %>
+<li class="title-list<%= entryIndex++ === 0 ? ' first-entry' : '' %>"><span class="tearsheet-number" aria-hidden="true"><%= remaining > 0 ? String(remaining).padStart(2, '0') : '•' %></span><div><h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2><% if (entryIndex===1) { %><% const summary=archive.excerpt(130); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %><% } %></div><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

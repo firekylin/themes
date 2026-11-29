@@ -1,0 +1,34 @@
+{
+  "name": "hugo-june",
+  "title": "June",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal introduction, dated notes and readable native taxonomy navigation.",
+  "license": "MIT",
+  "author": "Clavin June; Firekylin contributors",
+  "homepage": "https://github.com/clavinjune/hugo-june-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-june"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-june"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "hugo-flavor",
+  "title": "Flavor for Technical Blogs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paper-light and navy-dark technical writing with native indexed topics and a reading outline.",
+  "license": "MIT",
+  "author": "baozongwi; Firekylin contributors",
+  "homepage": "https://github.com/baozongwi/flavor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-flavor"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-flavor"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+<% const archive=firekylin.archive; const n=archive.pagination||{}; const start=Math.max(1,(n.count||1)-((n.currentPage||1)-1)*(n.pageSize||0)); if(archive.next()){ %>
+<ol class="pgr-log" reversed start="<%= start %>">
+<% do{ %><li class="pgr-item"><article><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><p class="entry-summary"><%= archive.excerpt(190) %></p></article></li><% }while(archive.next()) %>
+</ol><% }else{ %><p>暂无文章。</p><% } %>

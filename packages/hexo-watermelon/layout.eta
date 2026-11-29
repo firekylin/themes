@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-watermelon <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-melon-paper"><header class="fk-melon-mast"><div class="fk-melon-mark"><span class="fk-monogram" aria-hidden="true"><%= site.title().slice(0,1) %></span></div><div><a class="fk-logo" href="/"><%= site.title() %></a><p class="fk-kicker"><%= site.description() %></p><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></div></header><div class="fk-melon-layout"><div class="fk-melon-label"><span>文章</span><a href="/rss.xml">RSS</a></div><main id="main"><%~ block('content') %></main></div><div class="fk-melon-layout"><span class="fk-melon-label">索引</span><nav class="fk-melon-index" aria-label="阅读索引"><a href="/archives">文章归档</a> <a href="/categories">专题分类</a> <a href="/tags">标签目录</a></nav></div><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/shaunabanana/hexo-theme-watermelon">Watermelon for Hexo</a></span></footer></div>
+</body></html>

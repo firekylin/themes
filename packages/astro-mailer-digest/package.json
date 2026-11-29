@@ -1,0 +1,34 @@
+{
+  "name": "astro-mailer-digest",
+  "title": "Mailer Digest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blue led publication with a full-width story, two recent cards and a compact past-issue ledger.",
+  "license": "MIT",
+  "author": "Andrei Alba; Firekylin contributors",
+  "homepage": "https://github.com/xocothemes/mailer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-mailer-digest"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-mailer-digest"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

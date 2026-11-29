@@ -1,0 +1,22 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['/tags','标签'], ['/search.html','搜索']]) {
+  if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<div class="bulan-stage"><header class="bulan-header"><a class="site-title" href="/"><%= site.title() %></a><p class="site-dek"><%= site.description() %></p>
+  <nav aria-label="主导航"><ul>
+    <% for (const [url, label] of nav) { if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''))) { %>
+      <li><a href="<%= url %>"><%= label %></a></li><% }} %>
+  </ul></nav>
+</header>
+<%~ block('photoHeader') %><div class="bulan-frame"><main id="main" class="bulan-main"><%~ block('content') %></main><aside class="bulan-side" aria-label="文章导览"><section><h2>站点目录</h2><ul><li><a href="/archives">文章归档</a></li><li><a href="/categories">文章分类</a></li><li><a href="/tags">所有标签</a></li></ul></section><section><h2>搜索文章</h2><form action="/search.html"><label for="bulan-keyword">关键词</label><div><input id="bulan-keyword" type="search" name="keyword" required><button>搜索</button></div></form></section></aside></div>
+</div><footer class="bulan-footer"><span><%= site.description() %></span><a href="https://github.com/themejunkie/bulan">Bulan · 上游主题</a></footer>
+</body></html>

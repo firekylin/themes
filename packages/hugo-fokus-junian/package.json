@@ -1,0 +1,50 @@
+{
+  "name": "hugo-fokus-junian",
+  "title": "Fokus by Junian",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Readable title cover, large summary lines and a configurable native side index.",
+  "license": "MIT",
+  "author": "Junian Triajianto; Firekylin contributors",
+  "homepage": "https://github.com/junian/hugo-fokus",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-fokus-junian"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-fokus-junian"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "select",
+      "name": "sectionSidebar",
+      "label": "显示栏目索引栏",
+      "default": "show",
+      "options": [
+        {
+          "value": "show",
+          "label": "显示"
+        },
+        {
+          "value": "hide",
+          "label": "隐藏"
+        }
+      ]
+    }
+  ]
+}

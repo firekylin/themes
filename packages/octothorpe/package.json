@@ -1,0 +1,17 @@
+{
+  "name": "octothorpe",
+  "title": "Octothorpe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet print-like heading and a centered native title/date reading ledger.",
+  "license": "GPL-2.0-or-later",
+  "author": "Lsquo; Firekylin contributors",
+  "homepage": "https://github.com/lsquo/octothorpe",
+  "firekylin": {
+    "type": "theme",
+    "id": "octothorpe"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

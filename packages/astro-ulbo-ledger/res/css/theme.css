@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,system-ui,sans-serif);line-height:1.6}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.125em}
+:focus-visible{outline:2px solid var(--link);outline-offset:.22em}
+.skip-link{position:absolute;left:1rem;top:-6rem;background:var(--bg);padding:.55rem}
+.skip-link:focus{top: .55rem;z-index:1}
+.masthead,main,footer{width:min(calc(100% - 2.5rem),var(--width,52rem));margin-inline:auto}
+.masthead{display:flex;align-items:baseline;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.masthead nav,.pagination,footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.site-title{font-weight:750;text-decoration:none;color:var(--ink)}
+main{padding-block:2.1rem 3rem;min-height:65vh;overflow-wrap:anywhere}
+main h1{margin:.2em 0;line-height:1.12;font-size:clamp(2rem,6vw,3.4rem);font-family:var(--display,var(--font,system-ui,sans-serif))}
+.entries{list-style:none;padding:0;margin:0}
+.content-meta,time,.entry-summary,.post-author{color:var(--muted)}
+.entry-summary,.post-author{margin:.3rem 0 0}
+.content-link{font-size:1.1rem;font-weight:650}
+.pagination{margin-top:2rem;align-items:center;justify-content:space-between}
+footer{padding-block:1.4rem 2rem;justify-content:space-between;border-top:1px solid var(--rule);color:var(--muted)}
+input,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:.35rem;padding:.4rem .55rem;max-width:100%}
+form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.post-content{margin-block:1.6rem;min-width:0}
+.post-content pre,.post-content .table-scroll{overflow:auto;max-width:100%}
+.post-content :is(img,video,iframe,audio){max-width:100%}
+.post-content :is(img,video){height:auto}
+.post-content blockquote{border-inline-start:.2rem solid var(--rule);margin-inline:0;padding-inline:1rem;color:var(--muted)}
+.post-tags{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0}
+.attachment-media :is(img,video,audio){max-width:100%}
+.attachment-media :is(img,video){height:auto}
+
+
+:root{color-scheme:light dark;--bg:#f4f5fb;--ink:#222940;--link:#2d408f;--rule:#d7dbea;--muted:#52617a;--paper:#fff;--width:65rem}
+body{background:linear-gradient(#172344 0 14rem,var(--bg) 33rem)}
+.masthead,.masthead a{color:#fff}.masthead{border-color:#626b91}.masthead nav a{font-weight:700;text-decoration:none}
+body:has(.ulbo-intro) main{padding-top:0}body:not(:has(.ulbo-intro)){background:var(--bg)}body:not(:has(.ulbo-intro)) .masthead a{color:var(--ink)}
+.ulbo-intro{position:relative;isolation:isolate;overflow:hidden;display:grid;min-height:26rem;align-content:center;justify-items:start;margin-bottom:2rem;padding:3rem 5%;color:#fff;border-radius:0 0 1.25rem 1.25rem;background:linear-gradient(120deg,#182240,#272b5d 60%,#705a8b)}
+.ulbo-intro::after{content:'';position:absolute;inset:25% -10% -35% 34%;z-index:-1;transform:rotate(-19deg);border-radius:40%;background:linear-gradient(135deg,transparent,#c79fc422 20%,#b6a3fc66 45%,#3d4f91 57%,transparent 75%);box-shadow:0 0 6rem #cdaac557}
+.ulbo-intro h1{font-size:clamp(2.6rem,8vw,5.25rem);max-width:13ch;letter-spacing:-.05em}.ulbo-intro p{font-size:1.12rem;max-width:38rem}.ulbo-archive{color:#fff;background:#293a6c;border:1px solid #8a98c8;padding:.45rem .9rem;border-radius:1rem;font-weight:700;text-decoration:none}
+.ulbo-stats{padding:1.4rem;border:1px solid var(--rule);background:var(--paper);border-radius:1rem}.ulbo-stats h2,.ulbo-recent{font-size:1.5rem;margin:.15rem 0 .85rem}.ulbo-recent{margin-top:1.7rem}
+.ulbo-stats h2 span,.ulbo-recent span{font:700 .85rem ui-monospace,monospace;color:var(--muted);margin-right:.5rem}
+.ulbo-stats dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border:1px solid var(--rule);text-align:center}.ulbo-stats dl div{padding:.75rem .2rem}.ulbo-stats dl div+div{border-left:1px solid var(--rule)}
+.ulbo-stats dt{color:var(--muted);font-size:.88rem}.ulbo-stats dd{margin:0;font-size:clamp(.96rem,3vw,1.45rem);font-weight:760}
+.entries li{padding:.7rem 0;border-bottom:1px solid var(--rule)}
+@media(prefers-color-scheme:dark){:root{--bg:#141829;--ink:#f1f3ff;--link:#bfceff;--rule:#3c4769;--muted:#adb6d3;--paper:#202741}}
+@media(max-width:40rem){.ulbo-intro{min-height:19rem}.ulbo-stats{padding:.85rem}}
+

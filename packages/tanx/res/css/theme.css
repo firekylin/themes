@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.tanx-header,.tanx-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.tanx-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.tanx-header nav a{text-decoration:none}
+.tanx-header nav a:hover{text-decoration:underline}
+.tanx-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.tanx-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.tanx-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.tanx-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.tanx-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.tanx-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.tanx-tile a:hover h2{text-decoration:underline}
+.tanx-article,.tanx-comments{width:min(730px,100%);margin:2rem auto}
+.tanx-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.tanx-heading p{font-size:.88rem;color:var(--quiet)}
+.tanx-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.tanx-comments:empty{display:none}
+.pagination,.tanx-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.tanx-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.tanx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tanx-header,.tanx-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.tanx-grid{grid-template-columns:1fr}}
+:root{--paper:#f6f7f8;--ink:#242832;--quiet:#5b6570;--accent:#923e30;--line:#dddfdf;--wide:min(1160px,calc(100% - 1.8rem));font:1.05rem/1.63 system-ui,sans-serif}
+.tanx-header{align-items:center;padding:1.15rem 0;margin:0 auto .94rem;border-bottom:1px solid #d6dadc}.site-title{font-size:1.53rem;text-transform:none;letter-spacing:-.04em;font-weight:870}.site-title::before{content:"";display:inline-block;width:.35em;height:.35em;background:#b94e3d;margin-right:.25em}.tanx-intro{padding:clamp(1.15rem,7vw,6rem) .95rem;text-align:center;border:1px solid #d9dde0;background:#ebedf2;margin:0 0 1.2rem}.tanx-intro p{color:#663c35;font-size:.81rem;letter-spacing:.12em;text-transform:uppercase;font-weight:760;margin:0 0 .4rem}.tanx-intro h1{font-size:clamp(2.05rem,6.15vw,5.3rem);max-width:18ch;line-height:1.025;letter-spacing:-.072em;font-weight:850;margin:.025em auto .43em}.tanx-intro a{color:white;background:#913f33;padding:.38rem .72rem;text-decoration:none}.tanx-grid{display:block;max-width:800px;margin:auto}.tanx-tile{background:white;border:1px solid #dddfe2;margin:0 0 .78rem}.tanx-tile a,.tanx-tile:not(.has-cover) a{display:flex;flex-direction:row;gap:.68rem;align-items:flex-start;padding:.62rem;background:none;text-align:left;min-height:0}.tanx-tile img{width:30%;flex:0 0 30%;aspect-ratio:1.4}.tanx-tile h2{font-size:clamp(1.22rem,2.8vw,1.8rem);padding:0}.entry-card time{font-size:.74rem;color:#794237}.entry-dek{margin:.36rem 0;color:var(--quiet)}.tanx-heading h1{font-weight:815;letter-spacing:-.05em}
+@media(max-width:680px){.tanx-header{align-items:flex-start}}

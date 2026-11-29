@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'});  const tags=null; %>
+<% block('title',()=>{ %><%= '搜索 · '+site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <h1>搜索</h1>
+<form class="search" action="/search.html" method="get" role="search">
+  <label for="keyword">关键词</label>
+  <input id="keyword" name="keyword" value="<%= archive.keyword %>" required>
+  <button type="submit">搜索</button>
+</form>
+  
+  <div class="bvg-layout<% if(tags){ %> has-tags<% } %>"><% const indexItems=Array.isArray(archive.stack)?archive.stack:[]; %><nav class="bvg-index" aria-label="本页文章"><h2>本页文章</h2><ul><% indexItems.forEach((row,i)=>{ %><li><a href="#bvg-entry-<%= i+1 %>"><%= row.title %></a></li><% }) %></ul></nav><section class="bvg-flow"><%~ include('./inc/list',{archive}) %></section><% if(tags){ %><nav class="bvg-tagbox" aria-label="主题标签"><h2>主题标签</h2><ul><% while(tags.next()){ %><li><a href="<%= tags.permalink %>">#<%= tags.row.name %></a></li><% } %></ul></nav><% } %></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

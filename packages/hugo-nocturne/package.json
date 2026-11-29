@@ -1,0 +1,34 @@
+{
+  "name": "hugo-nocturne",
+  "title": "Nocturne",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vietnamese-friendly portfolio-style introduction above two native content regions.",
+  "license": "Apache-2.0",
+  "author": "Tien Nguyen; Firekylin contributors",
+  "homepage": "https://github.com/tiennm99/nocturne",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-nocturne"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-nocturne"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

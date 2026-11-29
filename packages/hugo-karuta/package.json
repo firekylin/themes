@@ -1,0 +1,34 @@
+{
+  "name": "hugo-karuta",
+  "title": "Karuta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Japanese-friendly framed cards with real native search and optional site-local covers.",
+  "license": "MIT",
+  "author": "yamadatt; Firekylin contributors",
+  "homepage": "https://github.com/yamadatt/hugo-theme-karuta",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-karuta"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-karuta"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "astro-halftone-magazine",
+  "title": "Halftone Magazine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark photographic cover with a red mast and bold, readable cover lines.",
+  "license": "MIT",
+  "author": "ondelva; Firekylin contributors",
+  "homepage": "https://github.com/ondelva/astro-theme-halftone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-halftone-magazine"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-halftone-magazine"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
