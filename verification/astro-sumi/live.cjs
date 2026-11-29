@@ -77,7 +77,7 @@ m.build_theme(d, r, m.theme_files(d))
   }
   for (const [i, [title,slug]] of rows.entries()) {
     add(title, slug, {date:'2026-10-' + (28-i) + ' 12:00:00',
-      content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
+      content:'<p>There are days when the best part of writing is noticing what is already here.</p><p class="sumi-test-p">Follow the ink closely.</p><blockquote class="sumi-test-quote"><p>Paper and ink together.</p></blockquote><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
   }
   add('About the notebook','about',{type:1});
   add('Hidden Fixture','private',{public:0});
@@ -143,6 +143,14 @@ m.build_theme(d, r, m.theme_files(d))
     assert.equal(await page.locator('.title-list').count(),2);
     await page.goto(origin+'/post/hello.html');
     assert.equal(await page.locator('.toc-container a').count(),2);
+    const prose = await page.evaluate(() => ({
+      paragraphMargin: parseFloat(getComputedStyle(document.querySelector('.sumi-test-p')).marginTop),
+      headingRule: parseFloat(getComputedStyle(document.querySelector('.post-content h2')).borderTopWidth),
+      quoteRule: parseFloat(getComputedStyle(document.querySelector('.sumi-test-quote')).borderLeftWidth),
+      quoteStyle: getComputedStyle(document.querySelector('.sumi-test-quote')).fontStyle,
+    }));
+    assert(prose.paragraphMargin > 0 && prose.headingRule > 0 && prose.quoteRule > 0);
+    assert.equal(prose.quoteStyle,'italic');
     assert.equal(await page.locator('.toc-container a').first().getAttribute('href'),'#notes');
     await page.screenshot({path:path.join(__dirname,'post-'+width+'.png')});
     await page.goto(origin+'/attachment/fixture.html');

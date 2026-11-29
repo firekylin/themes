@@ -1,0 +1,17 @@
+<% const site=await firekylin.widget('Widget_Options'); const config=site.themeConfig; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/academic.css') %>"><link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body>
+<a href="#main" class="skip-link">跳转到正文</a>
+<header class="research-site"><a href="/"><%= site.title() %></a>
+<nav aria-label="主导航">
+  <% const seen = new Set(['/']); for (const item of [...site.navigation,{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) { if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+    <a href="<%= item.url %>"><%= item.label %></a>
+  <% } %>
+</nav></header>
+<main id="main" class="container"><%~ block('content') %></main>
+<footer class="footer container"><%= config.footerText || site.title() %> · <a href="/rss.xml">RSS</a> · <a href="https://github.com/aterenin/academic-paper">Academic Paper</a></footer>
+</body></html>

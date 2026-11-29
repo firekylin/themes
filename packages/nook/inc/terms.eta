@@ -1,0 +1,10 @@
+<% const row = firekylin.archive.row;
+const segment = value => {
+  const slug = String(value || "");
+  try { return encodeURIComponent(decodeURIComponent(slug)); }
+  catch { return encodeURIComponent(slug); }
+}; %>
+<footer class="nook-terms">
+  <% for (const cat of row?.cate || []) { %><a href="/cate/<%= segment(cat.pathname) %>"><%= cat.name %></a><% } %>
+  <% for (const tag of row?.tag || []) { %><a href="/tag/<%= segment(tag.pathname) %>">#<%= tag.name %></a><% } %>
+</footer>

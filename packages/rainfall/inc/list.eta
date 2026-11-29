@@ -1,0 +1,19 @@
+<% const { archive } = firekylin; %>
+<section class="rain-list" aria-label="文章">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+  %>
+    <article class="rain-entry">
+      <% if (!locked) { %><%~ include('./terms',{archive}) %><% } %>
+      <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+      <time><%= archive.date('YYYY-MM-DD') %></time>
+      <% if (cover) { %><a class="entry-cover" href="<%= archive.permalink %>" tabindex="-1" aria-hidden="true"><img src="<%= src %>" alt=""></a><% } %>
+      <% if (!locked && archive.row?.summary) { %><p><%= archive.row.summary.replace(/<[^>]*>/g, '').trim() %></p><% } %>
+      <a class="continue" href="<%= archive.permalink %>">继续阅读 →</a>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>

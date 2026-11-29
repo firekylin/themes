@@ -1,0 +1,18 @@
+{
+  "name":"rainfall",
+  "title":"Rainfall",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A Swiss-inspired orange photo magazine with large issue lettering and sharply ruled editorial columns.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/rainfall/",
+  "firekylin":{"type":"theme","id":"rainfall"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"issueTitle","label":"首页刊物标题"},
+    {"type":"text","name":"issueNumber","label":"首页刊号"},
+    {"type":"text","name":"issueCover","label":"首页封面 URL"},
+    {"type":"text","name":"issueUrl","label":"首页刊物链接"}
+  ]
+}

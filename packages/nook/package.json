@@ -1,0 +1,18 @@
+{
+  "name":"nook",
+  "title":"Nook",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A home-and-craft blog with a ribbon masthead, recipe/editorial display and a personal right sidebar.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/nook/",
+  "firekylin":{"type":"theme","id":"nook"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"banner","label":"顶部横条文字","help":"可选，默认使用站点描述。"},
+    {"type":"text","name":"authorName","label":"作者称呼"},
+    {"type":"textarea","name":"authorBio","label":"作者介绍"},
+    {"type":"text","name":"authorImage","label":"作者头像 URL"}
+  ]
+}

@@ -9,7 +9,7 @@
     <h1><%= archive.title() %></h1>
   </header>
   <nav class="toc-container" aria-label="本文目录" hidden><h2>本文目录</h2><ul></ul></nav>
-  <div class="post-content">
+  <div class="post-content prose">
     <% if (kind === 'attachment') { %><%~ include('./media', {archive}) %><% } %>
     <%~ archive.content() %>
   </div>

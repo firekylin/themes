@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const cfg=site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<header class="header research-intro">
+<h1><%= archive.archiveTitle || site.title() %></h1>
+<% if (archive.archiveTitle) { %><p><%= archive.archiveDescription || '' %></p><% } else { %>
+  <% if (cfg.researchByline) { %><h2 class="author-line"><%= cfg.researchByline %></h2><% } %>
+  <p><%= cfg.welcomeText || site.description() %></p>
+  <p><a class="btn" href="#publications">查阅文章</a> <a class="btn" href="/archives">研究归档</a></p>
+<% } %>
+</header>
+<section id="publications" aria-label="研究文章"><%~ include('./inc/list',{archive}) %></section>
+<% }) %>

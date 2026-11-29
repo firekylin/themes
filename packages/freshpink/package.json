@@ -1,0 +1,39 @@
+{
+  "name": "freshpink",
+  "title": "FreshPink",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A clean Korean blog aesthetic with warm pink accents, slash navigation and light/dark typography.",
+  "license": "MIT",
+  "author": "Dongwoo Kim (elecbrandy); Firekylin contributors",
+  "homepage": "https://github.com/elecbrandy/freshpink",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/freshpink"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "freshpink"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    }
+  ]
+}

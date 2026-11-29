@@ -1,0 +1,17 @@
+<% const { archive } = firekylin; let scene = 0; %>
+<section class="script-list" aria-label="文章">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+  %>
+    <article class="script-scene">
+      <div class="scene-number"><%= String(++scene).padStart(2,'0') %></div>
+      <div class="scene-body">
+        <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+        <% if (!locked && archive.row?.summary) { %><p><%= archive.row.summary.replace(/<[^>]*>/g, '').trim() %></p><% } %>
+        <time><%= archive.date('YYYY-MM-DD') %></time>
+      </div>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无场次。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>

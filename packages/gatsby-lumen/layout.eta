@@ -1,0 +1,33 @@
+<% const site=await firekylin.widget('Widget_Options'); const config=site.themeConfig; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<script>
+  let preference;
+  try { preference = localStorage.getItem('lumen-theme'); } catch {}
+  document.documentElement.dataset.theme = ['light','dark'].includes(preference) ? preference : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.classList.toggle('dark',document.documentElement.dataset.theme === 'dark');
+</script>
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/lumen.css') %>"><link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+<script defer src="<%= site.themeUrl('res/js/site.js') %>"></script><script defer src="<%= site.themeUrl('res/js/toc.js') %>"></script>
+</head><body>
+<a class="skip-link" href="#main">跳转到正文</a>
+<div class="lumen-layout">
+<aside class="sidebar">
+  <div class="sidebar-author">
+    <a href="/">
+      <% if (/^(?:\/(?!\/)|https?:\/\/)/i.test(config.profilePicture || '')) { %><img class="photo" src="<%= config.profilePicture %>" alt=""><% } else { %><span class="photo initial" aria-hidden="true"><%= [...(config.authorName || site.title())][0] || 'L' %></span><% } %>
+      <span class="author-name"><%= config.authorName || site.title() %></span>
+    </a><button id="theme-toggle" type="button" aria-label="切换亮暗配色" hidden>◐</button>
+    <p class="description"><%= config.welcomeText || site.description() %></p>
+  </div>
+  <nav aria-label="主导航"><ul>
+    <% const seen = new Set(['/']); for (const item of [...site.navigation,{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) { if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+      <li><a href="<%= item.url %>"><%= item.label %></a></li>
+    <% } %>
+  </ul></nav>
+  <p class="sidebar-credit"><%= config.footerText || site.title() %> · <a href="/rss.xml">RSS</a> · <a href="https://github.com/alxshelepenok/lumen/tree/e112818e95f28d74846565df380381b8ea534baf">Lumen</a></p>
+</aside>
+<main id="main"><%~ block('content') %></main>
+</div></body></html>

@@ -1,0 +1,22 @@
+<%
+const { site, archive } = firekylin;
+const cfg = site.themeConfig || {};
+const valid = url => /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+let first;
+while (archive.next()) {
+  if (!first && !archive.row?.password_protected && !archive.row?.options?.postPasswordHash && archive.title() !== '此内容被密码保护') {
+    first = {title:archive.title(), url:archive.permalink, cover:archive.row?.options?.featuredImage};
+  }
+}
+const link = valid(cfg.issueUrl) ? cfg.issueUrl : first?.url || '/archives';
+const cover = valid(cfg.issueCover) ? cfg.issueCover : first?.cover;
+%>
+<section class="rain-issue">
+ <div class="issue-inner">
+  <h1><%= cfg.issueTitle || first?.title || site.title() %></h1>
+  <div class="issue-layout<%= valid(cover) ? ' has-cover' : '' %>">
+    <div class="issue-meta"><strong><%= cfg.issueNumber || '001' %></strong><a href="<%= link %>">阅读本期</a></div>
+    <% if (valid(cover)) { %><a class="issue-cover" href="<%= link %>" aria-hidden="true" tabindex="-1"><img src="<%= cover %>" alt=""></a><% } %>
+  </div>
+ </div>
+</section>
