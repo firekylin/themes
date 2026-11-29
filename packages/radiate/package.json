@@ -1,0 +1,17 @@
+{
+  "name": "radiate",
+  "title": "Radiate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Purple-accented journal with a monochrome landscape and compact story panels.",
+  "license": "GPL-2.0-or-later",
+  "author": "ThemeGrill; Firekylin contributors",
+  "homepage": "https://github.com/themegrill/radiate",
+  "firekylin": {
+    "type": "theme",
+    "id": "radiate"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

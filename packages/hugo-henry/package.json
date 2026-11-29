@@ -1,0 +1,34 @@
+{
+  "name": "hugo-henry",
+  "title": "Henry Hugo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open reading notes with a manuscript article pane and section index.",
+  "license": "MIT",
+  "author": "Kaushik Gopal; Firekylin contributors",
+  "homepage": "https://github.com/kaushikgopal/henry-hugo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-henry"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-henry"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

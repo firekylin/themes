@@ -1,0 +1,34 @@
+{
+  "name": "hugo-monograph-grid",
+  "title": "Monograph Grid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Grid-breakout publication with wide tables and code around a narrow prose track.",
+  "license": "MIT",
+  "author": "wjkoh; Firekylin contributors",
+  "homepage": "https://github.com/wjkoh/hugo-theme-monograph",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-monograph-grid"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-monograph-grid"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

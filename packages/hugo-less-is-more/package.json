@@ -1,0 +1,34 @@
+{
+  "name": "hugo-less-is-more",
+  "title": "Less Is More",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lean writing board with centered native article title/date and editorial description.",
+  "license": "Apache-2.0",
+  "author": "m03315; Firekylin contributors",
+  "homepage": "https://github.com/m03315/lessIsMore",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-less-is-more"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-less-is-more"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "hexo-octo",
+  "title": "Octo for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The classic charcoal journal masthead and light two-column Octopress-style article archive.",
+  "license": "GPL-3.0-only",
+  "author": "jbreckmckye; Firekylin contributors",
+  "homepage": "https://github.com/jbreckmckye/hexo-theme-octo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-octo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-octo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
