@@ -1,0 +1,16 @@
+<% const { archive } = firekylin; %>
+<section class="poem-list" aria-label="文章">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const stanza = !locked ? String(archive.row?.summary || '')
+      .replace(/<br\s*\/?>/gi, '\n').replace(/<\/p\s*>/gi, '\n\n').replace(/<[^>]*>/g,'').trim() : '';
+  %>
+    <article class="poema-stanza">
+      <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+      <% if (stanza) { %><p class="stanza-excerpt"><%= stanza %></p><% } %>
+      <time><%= archive.date('YYYY-MM-DD') %></time>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无诗篇。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>
