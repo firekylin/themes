@@ -1,0 +1,11 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const topics=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('hero', () => { const first = archive.stack[0]; if(first && !archive.archiveTitle && (!firekylin.ctx || (firekylin.ctx.path === "/" && Number(firekylin.ctx.query?.page || 1) <= 1))){ const media = first.options?.featuredImage; const unlocked = !first.password_protected && !first.options?.postPasswordHash && first.title !== "此内容被密码保护"; const showMedia = unlocked && typeof media === "string" && /^(?:https?:\/\/|\/(?![\/\\]))/i.test(media); %>
+<section class="fk-earth-band" aria-label="最新文章"><article class="fk-earth-feature"><div class="fk-earth-art" aria-hidden="true"><% if(showMedia){ %><img src="<%= media %>" alt=""><% } %></div><div class="fk-earth-summary"><p class="fk-earth-eyebrow">最新文章</p><h1><a href="<%= archive.permalinkFor(first) %>"><%= first.title || "未命名" %></a></h1><% if(unlocked && first.summary){ %><p><%= String(first.summary).replace(/<[^>]*>/g,"").slice(0,180) %></p><% } %></div></article></section>
+<% } }) %>
+<% block('content', () => { %>
+<% if(!archive.archiveTitle){ %><nav class="fk-earth-filters" aria-label="文章分类"><a href="/">全部</a><% for(const item of topics.stack.slice(0,7)){ %><a href="/cate/<%= encodeURIComponent(item.pathname) %>"><%= item.name %></a><% } %><a href="/categories">分类目录</a></nav><% } %>
+<% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>

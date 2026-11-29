@@ -1,0 +1,34 @@
+{
+  "name": "halo-earth",
+  "title": "Earth (Halo port)",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A full-width feature band, split editorial lead, article grid and native taxonomy rail.",
+  "license": "GPL-3.0-only",
+  "author": "halo-dev; Firekylin contributors",
+  "homepage": "https://github.com/halo-dev/theme-earth",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/halo-earth"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "halo-earth"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
