@@ -1,0 +1,17 @@
+{
+  "name": "arras",
+  "title": "Arras",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An iron editorial masthead, paired feature frame and dense archive.",
+  "license": "GPL-2.0-only",
+  "author": "Melvin Lee; Firekylin contributors",
+  "homepage": "https://github.com/zyml/arras-theme",
+  "firekylin": {
+    "type": "theme",
+    "id": "arras"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
