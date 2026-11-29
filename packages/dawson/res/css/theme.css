@@ -1,0 +1,31 @@
+:root{--paper:#f6f5f0;--ink:#171715;--quiet:#555650;--shade:#eae8e2;background:var(--paper);color:var(--ink);font:1.12rem/1.55 Helvetica,Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.12em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.dawson-shell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.55rem;padding:.55rem;min-height:83vh}
+.dawson-sidebar{padding:.2rem .35rem;position:sticky;top:.65rem;align-self:start;font-size:clamp(1.02rem,2.2vw,1.65rem);line-height:1.14}
+.site-title{text-decoration:none}
+.dawson-sidebar p{color:var(--quiet);margin:.15rem 0 1.5rem}
+.dawson-sidebar ul{padding:0;margin:0;list-style:none}
+.dawson-sidebar nav a{color:var(--quiet);text-decoration:none}
+.dawson-sidebar nav a:hover{text-decoration:underline}
+.dawson-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+.dawson-tile a{display:grid;position:relative;place-items:center;min-height:11rem;height:100%;background:var(--shade);text-align:center;text-decoration:none}
+.dawson-tile h2{font-size:clamp(1rem,2.5vw,1.65rem);font-weight:normal;padding:.5rem;line-height:1.18}
+.dawson-tile img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.dawson-tile.has-cover h2{position:absolute;inset:auto .5rem .5rem;margin:0;padding:.45rem;color:white;background:#111}
+@media(hover:hover) and (pointer:fine){.dawson-tile.has-cover h2{opacity:0}.dawson-tile a:hover h2,.dawson-tile a:focus-visible h2{opacity:1}}
+.dawson-article,.dawson-comments{width:min(620px,calc(100% - 2rem));margin:1rem auto}
+.dawson-heading h1{font-size:clamp(2rem,5vw,4.75rem);line-height:1.05;margin:0}
+.dawson-heading p{color:var(--quiet);font-size:.9rem}
+.dawson-cover{display:block;width:100%;margin:2rem 0}
+.prose pre{overflow:auto;padding:1rem;background:var(--shade)}
+.prose table{display:block;overflow:auto}
+.dawson-comments:empty{display:none}
+.pagination{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;margin:1.6rem 0}
+.dawson-footer{padding:1rem;text-align:right;color:var(--quiet)}
+@media(max-width:700px){.dawson-shell{grid-template-columns:1fr}.dawson-sidebar{position:relative;top:auto;margin-bottom:.85rem}.dawson-sidebar ul{display:flex;flex-wrap:wrap;gap:.5rem 1rem}.dawson-tile a{min-height:7rem}}
