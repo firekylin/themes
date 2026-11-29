@@ -1,0 +1,34 @@
+{
+  "name": "r-distill-webblog",
+  "title": "Distill Weblog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A scholarly publication with a deep teal masthead, structured story metadata and a broad title grid.",
+  "license": "Apache-2.0",
+  "author": "Google LLC and RStudio, Inc.; Firekylin contributors",
+  "homepage": "https://github.com/rstudio/distill",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/r-distill-webblog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "r-distill-webblog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
