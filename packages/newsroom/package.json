@@ -1,0 +1,39 @@
+{
+  "name": "newsroom",
+  "title": "Newsroom",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A news-magazine layout with a full-width lead, an editorial card grid and optional native covers.",
+  "license": "MIT",
+  "author": "weru; Firekylin contributors",
+  "homepage": "https://github.com/onweru/newsroom",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/newsroom"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "newsroom"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    }
+  ]
+}
