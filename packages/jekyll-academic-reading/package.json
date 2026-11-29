@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-academic-reading",
+  "title": "Academic Reading",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A reading-focused Academic theme with deep typographic hierarchy and narrow journal entries.",
+  "license": "MIT",
+  "author": "batlab; Firekylin contributors",
+  "homepage": "https://github.com/kmotoko/jekyll-theme-academic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-academic-reading"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-academic-reading"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
