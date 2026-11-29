@@ -1,0 +1,36 @@
+{
+  "name": "astro-chiri",
+  "title": "Chiri",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chiri’s narrow monochrome reading layout, subdued serif prose, and dotted date lists.",
+  "license": "MIT",
+  "author": "3ASH; Firekylin contributors",
+  "homepage": "https://github.com/the3ash/astro-chiri",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-chiri"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-chiri"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}
