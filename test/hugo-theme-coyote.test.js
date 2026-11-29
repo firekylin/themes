@@ -23,3 +23,24 @@ test('Coyote keeps its editorial layout and native search/comment behavior', asy
   assert.match(await render(theme,'post',{protected:true}),/protectPassword/);
   assert.doesNotMatch(await render(theme,'post',{comments:false}),/id="comments"/);
 });
+
+test('featured cards use media from readable rows only', async () => {
+  const path = require('node:path');
+  const {Eta} = require('eta');
+  const {context} = require('./port-fixture.js');
+  const eta = new Eta({views:path.join(__dirname,'..','packages',theme),varName:'firekylin'});
+  for (const [page, kind] of [['index','index'],['search','search'],['index','cate'],['index','tag']]) {
+    const data = context(theme, page, {kind});
+    const archive = await data.widget('Widget_Archive');
+    archive.stack = archive.stack.slice(0, 4);
+    archive.stack[0].options.featuredImage = '/media/available.svg';
+    archive.stack[1].password_protected = true;
+    archive.stack[1].options.featuredImage = '/media/locked-by-state.svg';
+    archive.stack[2].options = {postPasswordHash:'test-only-metadata',featuredImage:'/media/locked-by-option.svg'};
+    archive.stack[3].title = '此内容被密码保护';
+    archive.stack[3].options.featuredImage = '/media/locked-by-redaction.svg';
+    const html = await eta.renderAsync(page,data);
+    assert.match(html, /src="\/media\/available\.svg"/, kind);
+    assert.doesNotMatch(html, /\/media\/locked-by-/, kind);
+  }
+});

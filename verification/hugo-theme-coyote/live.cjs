@@ -62,6 +62,9 @@ m.build_theme(t,r,m.theme_files(t))`]);
   for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i);
   db.prepare("UPDATE fk_post SET options=? WHERE pathname='note-10'").run(JSON.stringify({featuredImage:'/themes/' + name + '/res/fixture.svg'}));
   row(0, 'PRIVATE_FIXTURE', 'private-fixture', 0);
+  row(0, 'Note: Protected fixture', 'locked-fixture', 1, {
+    postPasswordHash:'test-only-metadata', featuredImage:'/media/locked-cover-fixture.svg'
+  });
   row(1, 'About this notebook', 'about');
   row(2, 'A photo', 'photo', 1, {attachment: {url: '/themes/' + name + '/res/fixture.svg', mime: 'image/svg+xml', name: 'Fixture'}});
   db.exec(`INSERT INTO fk_cate(name,pathname) VALUES ('Notes','notes');
@@ -84,6 +87,10 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
     const html = await response.text();
     assert.match(html, /<main[^>]*\bid="main"/, route);
     assert.doesNotMatch(html, /PRIVATE_FIXTURE|undefined/, route);
+    if (['/', '/cate/notes', '/tag/life', '/search.html?keyword=Note'].includes(route)) {
+      assert.doesNotMatch(html, /locked-cover-fixture/, route);
+    }
+
     if (route.startsWith('/attachment/')) assert.match(html, /download>Fixture<\/a>/);
   }
   db.prepare("UPDATE fk_post SET allow_comment=1 WHERE pathname='letters'").run();
