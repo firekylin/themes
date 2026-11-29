@@ -1,0 +1,24 @@
+<% const site = await firekylin.widget('Widget_Options'); const config = site.themeConfig; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>">
+<title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body class="vitepress-justin-journal">
+<a class="skip-link" href="#main">跳转到正文</a>
+<header class="masthead">
+<a class="site-title" href="/"><%= site.title() %></a>
+<nav aria-label="主导航">
+<% const seen = new Set(['/']); for (const item of [...site.navigation,{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) {
+ if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+<a href="<%= item.url %>"><%= item.label %></a>
+<% } %>
+</nav>
+</header>
+<div class="justin-grid"><aside class="justin-docs"><h2>阅读导航</h2><ul><li><a href="/archives">文章时间线</a></li><li><a href="/tags">话题标签</a></li><li><a href="/categories">阅读栏目</a></li></ul>
+<% const grouped = await firekylin.widget('Widget_Metas_Category_List'); %>
+<% if (grouped.stack.length) { %><h2>栏目</h2><ul><% for (const row of grouped.stack.slice(0,10)) { %><li><a href="/cate/<%= row.pathname %>"><%= row.name %></a></li><% } %></ul><% } %>
+</aside><main id="main"><%~ block('content') %></main></div>
+<footer><span><%= config.footerText || site.title() %></span><a href="/rss.xml">RSS</a></footer>
+</body></html>

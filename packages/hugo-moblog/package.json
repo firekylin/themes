@@ -1,0 +1,34 @@
+{
+  "name": "hugo-moblog",
+  "title": "Moblog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Short mobile photography notes with safe local thumbnails and real post links.",
+  "license": "MIT",
+  "author": "Adrien Bustany; Firekylin contributors",
+  "homepage": "https://github.com/abustany/moblog-blog-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-moblog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-moblog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

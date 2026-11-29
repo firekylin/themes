@@ -1,0 +1,34 @@
+{
+  "name": "astro-recto-journal",
+  "title": "Recto Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Calm sans-serif editorial for a featured story, useful reading metadata and native topic navigation.",
+  "license": "MIT",
+  "author": "themes.dev; Firekylin contributors",
+  "homepage": "https://github.com/themesdev/recto-astro",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-recto-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-recto-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

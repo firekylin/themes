@@ -1,0 +1,34 @@
+{
+  "name": "hugo-minblg",
+  "title": "Minblg",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Markdown-first list with blockquoted native excerpts and optional public local covers.",
+  "license": "MIT",
+  "author": "ggrdgz; Firekylin contributors",
+  "homepage": "https://github.com/ggrdgz/minblg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-minblg"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-minblg"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

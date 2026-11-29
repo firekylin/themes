@@ -1,0 +1,25 @@
+{
+  "name": "thewhite",
+  "title": "TheWhite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A sparse right-to-left blog index with turquoise title links and quiet dates.",
+  "license": "GPL-2.0-or-later",
+  "author": "Yahya SayadArbabi; Firekylin contributors",
+  "homepage": "https://github.com/TheYahya/thewhite",
+  "firekylin": {
+    "type": "theme",
+    "id": "thewhite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "name": "rtlLocale",
+      "type": "text",
+      "label": "页面语言代码",
+      "description": "fa (默认)、ar、he、ur、zh-CN、en。排版方向保持 RTL。"
+    }
+  ]
+}

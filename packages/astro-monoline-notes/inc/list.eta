@@ -1,0 +1,6 @@
+<% const archive = firekylin.archive; let entryIndex=0, year=''; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+<% while (archive.next()) { const grouping=archive.date('YYYY'); if (year !== grouping) { year=grouping; %><li class="note-year"><%= year %></li><% } %>
+<li class="title-list<%= entryIndex++ === 0 ? ' first-entry' : '' %>"><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><span class="mono-marker" aria-hidden="true">-</span><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.jiestyle-two-header,.jiestyle-two-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.jiestyle-two-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.jiestyle-two-header nav a{text-decoration:none}
+.jiestyle-two-header nav a:hover{text-decoration:underline}
+.jiestyle-two-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.jiestyle-two-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.jiestyle-two-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.jiestyle-two-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.jiestyle-two-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.jiestyle-two-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.jiestyle-two-tile a:hover h2{text-decoration:underline}
+.jiestyle-two-article,.jiestyle-two-comments{width:min(730px,100%);margin:2rem auto}
+.jiestyle-two-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.jiestyle-two-heading p{font-size:.88rem;color:var(--quiet)}
+.jiestyle-two-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.jiestyle-two-comments:empty{display:none}
+.pagination,.jiestyle-two-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.jiestyle-two-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.jiestyle-two-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.jiestyle-two-header,.jiestyle-two-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.jiestyle-two-grid{grid-template-columns:1fr}}
+:root{--paper:#f4f7f9;--ink:#263236;--quiet:#52636c;--accent:#155477;--line:#d7e0e3;--wide:min(1270px,calc(100% - 1.5rem));font:1.04rem/1.65 system-ui,sans-serif}
+.jiestyle-two-frame{width:var(--wide);display:grid;grid-template-columns:minmax(150px,20fr) minmax(0,80fr);gap:1rem;align-items:start;margin:auto}.jiestyle-two-header{width:100%;background:#236b98;color:white;flex-direction:column;justify-content:flex-start;align-items:center;padding:1.65rem .55rem;gap:1rem;min-height:min(85vh,680px);position:sticky;top:.65rem}.site-title{font-size:1.4rem;text-transform:none;letter-spacing:.095em}.jiestyle-two-header ul{display:flex;flex-direction:column;align-items:center;gap:.5rem;font-size:.86rem}.jiestyle-two-header li a{display:block;padding:.12rem .35rem}.jiestyle-two-main{width:100%;min-width:0;background:#fff;margin:.65rem 0 1.75rem;padding:clamp(.8rem,2.3vw,1.5rem)}.jiestyle-two-grid{display:block}.jiestyle-two-tile{padding:.75rem 0;border-bottom:1px dotted #92acba}.jiestyle-two-tile a,.jiestyle-two-tile:not(.has-cover) a{display:block;background:none;padding:.3rem 0;min-height:0;text-align:left}.jiestyle-two-tile h2{font-weight:730;font-size:clamp(1.2rem,2.5vw,1.78rem);padding:0;color:#263b45;letter-spacing:.02em}.entry-card time{display:inline-block;background:#e7f2f9;color:#255676;padding:.05rem .25rem;margin:.1rem 0 .35rem;font-size:.72rem}.entry-dek{margin:.36rem 0;color:#475b64;font-size:.91rem}.jiestyle-two-heading h1{font-size:clamp(1.9rem,4.5vw,3.2rem)}
+@media(max-width:680px){.jiestyle-two-frame{grid-template-columns:1fr;gap:.3rem}.jiestyle-two-header{min-height:auto;position:static;padding:.72rem;align-items:flex-start;gap:.4rem}.jiestyle-two-header ul{flex-direction:row;justify-content:flex-start;gap:.15rem .4rem}.jiestyle-two-main{margin:.3rem 0 1rem}}

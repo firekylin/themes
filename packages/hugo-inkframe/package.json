@@ -1,0 +1,34 @@
+{
+  "name": "hugo-inkframe",
+  "title": "Inkframe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bold framed personal tech writing cards and genuine native topic links.",
+  "license": "MIT",
+  "author": "Inkframe Notes contributors; Firekylin contributors",
+  "homepage": "https://github.com/zer0ttl/hugo-inkframe-notes",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-inkframe"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-inkframe"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

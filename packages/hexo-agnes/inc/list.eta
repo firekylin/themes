@@ -1,0 +1,5 @@
+<% const archive = firekylin.archive; if(archive.have()){ %>
+<ul class="fk-post-list"><% while(archive.next()){ %>
+<li class="fk-agnes-entry"><article><h2><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a></h2><p><%= archive.excerpt(240) %></p></article></li>
+<% } %></ul>
+<% } else { %><p class="fk-empty">暂无文章。</p><% } %>

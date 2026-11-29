@@ -1,0 +1,17 @@
+{
+  "name": "mystique",
+  "title": "Mystique",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark indigo masthead with a tabbed archive rail and classic editorial rows.",
+  "license": "GPL-3.0-only",
+  "author": "digitalnature; Firekylin contributors",
+  "homepage": "https://github.com/logicmd/mystique",
+  "firekylin": {
+    "type": "theme",
+    "id": "mystique"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

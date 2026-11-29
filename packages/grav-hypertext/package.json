@@ -1,0 +1,34 @@
+{
+  "name": "grav-hypertext",
+  "title": "Hypertext",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tiny HTML-first reading template with simple typography and real publishing navigation.",
+  "license": "MIT",
+  "author": "Alejo Grigera Sutro; Firekylin contributors",
+  "homepage": "https://github.com/artofthesmart/hypertext",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/grav-hypertext"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "grav-hypertext"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

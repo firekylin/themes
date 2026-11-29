@@ -1,0 +1,12 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="frosti-intro">
+<h1><%= site.title() %></h1>
+<% const intro = config.welcomeText || site.description(); if (intro) { %><p><%= intro %></p><% } %>
+<nav class="frosti-tiles" aria-label="浏览工具"><a href="/archives"><strong>归档</strong><span>按时间找文章</span></a><a href="/categories"><strong>分类</strong><span>按类别浏览</span></a><a href="/tags"><strong>标签</strong><span>按话题浏览</span></a><a href="/search.html"><strong>搜索</strong><span>按关键词查找</span></a></nav></section>
+<% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>

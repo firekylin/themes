@@ -1,0 +1,34 @@
+{
+  "name": "hugo-garbage-collector-photo",
+  "title": "Garbage Collector Photo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Album-like native story cards and contained media displays, separate photographers’ cover layout.",
+  "license": "MIT",
+  "author": "Seb (Wivik); Firekylin contributors",
+  "homepage": "https://github.com/Wivik/garbage-collector-photo-blog-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-garbage-collector-photo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-garbage-collector-photo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

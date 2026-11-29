@@ -1,0 +1,34 @@
+{
+  "name": "hugo-micro-mythos",
+  "title": "Mythos Micro",
+  "version": "0.1.0",
+  "private": true,
+  "description": "High-contrast readable text posts and an uncluttered long-form view.",
+  "license": "MIT",
+  "author": "Matt Langford; Firekylin contributors",
+  "homepage": "https://github.com/MattSLangford/Mythos-Theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-micro-mythos"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-micro-mythos"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

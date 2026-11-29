@@ -1,0 +1,34 @@
+{
+  "name": "b2evolution-jared-journal",
+  "title": "Jared Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A blue atmospheric mast and visual two-column story journal.",
+  "license": "GPL-2.0-only",
+  "author": "b2evolution contributors; Firekylin contributors",
+  "homepage": "https://github.com/b2evolution/b2evolution/tree/a7920fa31b433793ff59c14f70e6f01f613f595f/skins/jared_skin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/b2evolution-jared-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "b2evolution-jared-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

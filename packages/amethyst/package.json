@@ -1,0 +1,17 @@
+{
+  "name": "amethyst",
+  "title": "Amethyst",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Japanese independent editorial layout with above-image metadata and an orderly right sidebar.",
+  "license": "GPL-2.0-or-later",
+  "author": "featherplain; Firekylin contributors",
+  "homepage": "https://github.com/featherplain/amethyst",
+  "firekylin": {
+    "type": "theme",
+    "id": "amethyst"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

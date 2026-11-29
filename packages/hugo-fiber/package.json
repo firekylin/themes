@@ -1,0 +1,34 @@
+{
+  "name": "hugo-fiber",
+  "title": "Fiber",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sparse developer journal and native reading tools without remote utilities.",
+  "license": "MIT",
+  "author": "Abdus; Firekylin contributors",
+  "homepage": "https://github.com/abdus/hugo-theme-fiber",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-fiber"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-fiber"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

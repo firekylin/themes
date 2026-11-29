@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,system-ui,sans-serif);line-height:1.6}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.125em}
+:focus-visible{outline:2px solid var(--link);outline-offset:.22em}
+.skip-link{position:absolute;left:1rem;top:-6rem;background:var(--bg);padding:.55rem}
+.skip-link:focus{top: .55rem;z-index:1}
+.masthead,main,footer{width:min(calc(100% - 2.5rem),var(--width,52rem));margin-inline:auto}
+.masthead{display:flex;align-items:baseline;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.masthead nav,.pagination,footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.site-title{font-weight:750;text-decoration:none;color:var(--ink)}
+main{padding-block:2.1rem 3rem;min-height:65vh;overflow-wrap:anywhere}
+main h1{margin:.2em 0;line-height:1.12;font-size:clamp(2rem,6vw,3.4rem);font-family:var(--display,var(--font,system-ui,sans-serif))}
+.entries{list-style:none;padding:0;margin:0}
+.content-meta,time,.entry-summary,.post-author{color:var(--muted)}
+.entry-summary,.post-author{margin:.3rem 0 0}
+.content-link{font-size:1.1rem;font-weight:650}
+.pagination{margin-top:2rem;align-items:center;justify-content:space-between}
+footer{padding-block:1.4rem 2rem;justify-content:space-between;border-top:1px solid var(--rule);color:var(--muted)}
+input,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:.35rem;padding:.4rem .55rem;max-width:100%}
+form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.post-content{margin-block:1.6rem;min-width:0}
+.post-content pre,.post-content .table-scroll{overflow:auto;max-width:100%}
+.post-content :is(img,video,iframe,audio){max-width:100%}
+.post-content :is(img,video){height:auto}
+.post-content blockquote{border-inline-start:.2rem solid var(--rule);margin-inline:0;padding-inline:1rem;color:var(--muted)}
+.post-tags{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0}
+.attachment-media :is(img,video,audio){max-width:100%}
+.attachment-media :is(img,video){height:auto}
+:root{--bg:#fff;--ink:#18191f;--link:#264fd4;--muted:#505560;--rule:#d1d6e5;--width:65rem}
+body{border-top:.4rem solid #284bd1}
+.masthead{border-bottom:1px solid var(--rule);padding:1.15rem 0;align-items:center}
+.site-title{font-size:1.23rem;font-weight:850}
+.masthead nav{font-size:.84rem}
+.mailer-intro{padding:1.1rem 0 1.3rem}
+.mailer-intro h1{font-size:clamp(2.3rem,7vw,4.3rem);font-weight:800;letter-spacing:-.065em}
+.mailer-intro p{color:var(--muted)}
+.mailer-archive{display:inline-block;background:#e9eeff;border-radius:1rem;padding:.3rem .62rem;font-size:.86rem}
+.entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.4rem}
+.title-list{border-bottom:1px solid var(--rule);padding-bottom:.85rem;min-width:0}
+.title-list.first-entry,.title-list.mailer-ledger{grid-column:1/-1}
+.mailer-card-link{display:block;height:100%;text-decoration:none;color:var(--ink)}
+.mailer-card-link:hover .content-link{text-decoration:underline;color:var(--link)}
+.first-entry .mailer-card-link{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:center}
+.mailer-cover{display:block;width:100%;height:auto;aspect-ratio:2.1/1;object-fit:cover;border-radius:.5rem}
+.first-entry .mailer-cover{aspect-ratio:4/3}
+.mailer-art{background:linear-gradient(128deg,#edeef1,#9bb5e3 55%,#3f4e9d)}
+.mailer-body{padding:.45rem 0}
+.mailer-body h2{font-size:1.3rem;line-height:1.12;margin:.28rem 0}
+.first-entry h2{font-size:clamp(1.45rem,4vw,2.75rem);letter-spacing:-.036em}
+.mailer-body time{font-size:.77rem}
+.mailer-number{display:inline-block;background:#2b4ed0;border-radius:.85rem;padding:.15rem .39rem;color:#fff;font:650 .76rem ui-monospace,monospace}
+.mailer-ledger .mailer-body{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.45rem;align-items:center;padding:.22rem 0}
+.mailer-ledger .mailer-body h2{font-size:1.02rem}
+@media(max-width:595px){.entries,.first-entry .mailer-card-link{display:block}.title-list{margin-bottom:.9rem}}

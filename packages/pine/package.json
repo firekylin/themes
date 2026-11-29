@@ -1,0 +1,17 @@
+{
+  "name": "pine",
+  "title": "Pine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A muted landscape and wide, light cedar-toned reading surface.",
+  "license": "GPL-2.0-or-later",
+  "author": "Slicejack; Firekylin contributors",
+  "homepage": "https://github.com/themejack/pine",
+  "firekylin": {
+    "type": "theme",
+    "id": "pine"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

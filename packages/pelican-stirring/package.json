@@ -1,0 +1,34 @@
+{
+  "name": "pelican-stirring",
+  "title": "Stirring",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Atmospheric art journal with a narrow accent rail, a large lead story and a two-column visual index.",
+  "license": "GPL-3.0-only",
+  "author": "Hans Liu and contributors; Firekylin contributors",
+  "homepage": "https://github.com/hansliu/pelican-stirring",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pelican-stirring"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pelican-stirring"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

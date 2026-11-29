@@ -1,0 +1,16 @@
+<% const archive = firekylin.archive; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+  <% while (archive.next()) { %>
+    <li class="title-list">
+      <a class="sono-card-link" href="<%= archive.permalink %>">
+      <% const row = archive.row; const locked = row.password_protected || row.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+         const cover = !locked && row.options?.featuredImage;
+         if (typeof cover === 'string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover)) { %>
+        <span class="sono-image"><img src="<%= cover %>" alt="" loading="lazy"></span>
+      <% } else { %><span class="sono-image sono-placeholder" aria-hidden="true"></span><% } %>
+      <span class="sono-card-text"><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><br><span class="content-link"><%= archive.title() %></span></span></a>
+      <% const summary = archive.excerpt(110); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %>
+    </li>
+  <% } %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

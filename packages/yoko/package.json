@@ -1,0 +1,17 @@
+{
+  "name": "yoko",
+  "title": "Yoko",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A crisp cyan and white blog with two light rails and a wide photographic header.",
+  "license": "GPL-3.0-only",
+  "author": "Elmastudio; Firekylin contributors",
+  "homepage": "https://github.com/elmastudio/yoko",
+  "firekylin": {
+    "type": "theme",
+    "id": "yoko"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

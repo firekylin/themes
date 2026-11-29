@@ -1,0 +1,9 @@
+<% const archive = firekylin.archive; let grouping='', entryIndex=0, rowOffset=0; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+<% while (archive.next()) { const row=archive.row; const locked = row.password_protected || row.options?.postPasswordHash || archive.title()==='此内容被密码保护'; const cover=!locked&&row.options?.featuredImage;
+     const hasCover=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+<% const month=archive.date('YYYY-MM'); if (grouping !== month) { grouping=month; rowOffset=0; %><li class="timeline-month"><span><%= month %></span></li><% } %>
+<li class="title-list<%= entryIndex++ === 0 ? ' first-entry' : '' %><%= rowOffset++ % 2 ? ' timeline-right' : '' %>"><a class="s9y-timeline-card-link" href="<%= archive.permalink %>">
+  <% if (hasCover) { %><img class="s9y-timeline-cover" src="<%= cover %>" alt="" loading="lazy"><% } else { %><span class="s9y-timeline-cover s9y-timeline-art" aria-hidden="true"></span><% } %><div class="s9y-timeline-card-body"><h2 class="content-link"><%= archive.title() %></h2><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><% const summary=archive.excerpt(145); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %></div></a></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

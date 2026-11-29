@@ -1,0 +1,17 @@
+{
+  "name": "bearded",
+  "title": "Bearded",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A playful teal design with a strong reading banner and charcoal directory links.",
+  "license": "GPL-2.0-only",
+  "author": "Hermanto Lim; Firekylin contributors",
+  "homepage": "https://github.com/bonfirelab/bearded",
+  "firekylin": {
+    "type": "theme",
+    "id": "bearded"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

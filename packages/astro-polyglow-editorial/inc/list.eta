@@ -1,0 +1,15 @@
+<% const archive=firekylin.archive; const features=firekylin.features===true; let i=0; %>
+<% if(archive.have()){ %><ul class="entries content-list <%= features?'polyglow-grid':'' %>">
+<% while(archive.next()) { const index=i++; const feature=features&&index<3;
+ const row=archive.row; const locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const cover=feature&&!locked&&row.options?.featuredImage; const valid=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+<li class="title-list <%= feature?'polyglow-feature-'+index:'polyglow-row' %>">
+<% if(feature){ %><a class="polyglow-card content-link" href="<%= archive.permalink %>">
+ <% if(valid){ %><img class="polyglow-image" alt="" src="<%= cover %>"<% if(index===0) { %> fetchpriority="high"<% } else { %> loading="lazy"<% } %>><% } %>
+ <span class="polyglow-cover-copy"><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+ <span class="polyglow-headline"><%= archive.title() %></span></span></a>
+<% } else { %><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+<h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<% const excerpt=archive.excerpt(132); if(excerpt){ %><p class="entry-summary"><%= excerpt %></p><% } %><% } %>
+</li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

@@ -1,0 +1,34 @@
+{
+  "name": "hugo-optom-code",
+  "title": "Optom Code",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compact author introduction and a year-grouped list with inline publication dates.",
+  "license": "MIT",
+  "author": "Shivan Sivakumaran; Firekylin contributors",
+  "homepage": "https://github.com/shivan-s/hugo-optom-code",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-optom-code"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-optom-code"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

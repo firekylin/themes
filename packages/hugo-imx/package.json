@@ -1,0 +1,34 @@
+{
+  "name": "hugo-imx",
+  "title": "IMX",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chinese writing layout with readable outlines, clear content labels and a native date list.",
+  "license": "MIT",
+  "author": "IMX; Firekylin contributors",
+  "homepage": "https://github.com/c-x-x/hugo-theme-imx",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-imx"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-imx"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

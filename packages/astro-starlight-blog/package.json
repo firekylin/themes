@@ -1,0 +1,34 @@
+{
+  "name": "astro-starlight-blog",
+  "title": "Starlight Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lean documentation-style blog feed with accessible native topic filtering.",
+  "license": "MIT",
+  "author": "HiDeoo; Firekylin contributors",
+  "homepage": "https://github.com/HiDeoo/starlight-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-starlight-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-starlight-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "vitepress-justin-journal",
+  "title": "Justin Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CJK-friendly reading and article archive with a compact docs-style navigator.",
+  "license": "MIT",
+  "author": "Justin3go; Firekylin contributors",
+  "homepage": "https://github.com/Justin3go/justin3go.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/vitepress-justin-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "vitepress-justin-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

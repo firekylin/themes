@@ -1,0 +1,34 @@
+{
+  "name": "publii-simple",
+  "title": "Publii Simple",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A large centered clean headline and quiet image-optional publishing feed.",
+  "license": "GPL-3.0-only",
+  "author": "TidyCustoms / GetPublii contributors; Firekylin contributors",
+  "homepage": "https://github.com/GetPublii/Publii/tree/47b79cf045d650063cec74d48ef956e55cbe61cc/app/default-files/default-themes/simple",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/publii-simple"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "publii-simple"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

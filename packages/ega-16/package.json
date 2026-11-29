@@ -1,0 +1,17 @@
+{
+  "name": "ega-16",
+  "title": "EGA 16",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A colorful pixel-era journal with a framed story window and visible 16-color palette.",
+  "license": "GPL-2.0-or-later",
+  "author": "Jared Cobb; Firekylin contributors",
+  "homepage": "https://github.com/jaredcobb/ega16",
+  "firekylin": {
+    "type": "theme",
+    "id": "ega-16"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
