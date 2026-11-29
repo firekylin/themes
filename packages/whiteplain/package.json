@@ -1,0 +1,34 @@
+{
+  "name": "whiteplain",
+  "title": "Whiteplain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blue links, ruled navigation and a functional 900px editorial column.",
+  "license": "MIT",
+  "author": "Taiki IKEGAME; Firekylin contributors",
+  "homepage": "https://github.com/taikii/whiteplain",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/whiteplain"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "whiteplain"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
