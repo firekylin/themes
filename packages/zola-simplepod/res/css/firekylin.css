@@ -1,0 +1,21 @@
+/* Local layout tokens replacing the unused full Pico CSS distribution. */
+:root { color-scheme:light; --bg:#fcfdff; --fg:#222d39; --link:#176886; --pico-muted-color:#526271; --pico-muted-border-color:#d8e0e6; --pico-card-background-color:#f0f5f9; --pico-border-radius:.4rem; }
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark;--bg:#151f2a;--fg:#e8f1f9;--link:#88d0ed;--pico-muted-color:#bac8d4;--pico-muted-border-color:#3b4d59;--pico-card-background-color:#1d2a35; } }
+body { margin:0; font:1rem/1.65 system-ui,sans-serif; color:var(--fg); background:var(--bg); overflow-wrap:anywhere; }
+a { color:var(--link); }
+.container { max-width:50rem; margin-inline:auto; padding-inline:1rem; }
+.pod-header { display:flex; flex-wrap:wrap; align-items:center; max-width:67rem; justify-content:space-between; margin:auto; padding:.85rem 1rem; gap:.7rem; border-bottom:1px solid var(--pico-muted-border-color); }
+.site-name { font-weight:700; }
+.pod-header nav,.search-form,.pagination { display:flex; align-items:center; flex-wrap:wrap; gap:.85rem; }
+.hero-section .hero-mark { display:grid; place-items:center; margin:auto; width:7rem; height:7rem; border-radius:1.15rem; background:var(--pico-card-background-color); color:var(--link); font-size:3rem; }
+.hero-section h1 { margin-bottom:.2rem; }
+.hero-section .podcast-description { margin:0; color:var(--pico-muted-color); }
+.episodes-list h2,.episode-full h1 { margin-block:.4rem; }
+.episode-full .download-links,.episode-preview .audio-preview { margin-top:.3rem; }
+.episode-preview audio,.episode-full audio { margin:.5rem 0 0; }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+footer.container { text-align:center; padding-block:2rem 1rem; }
+.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
