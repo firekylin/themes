@@ -1,0 +1,4 @@
+<% const archive=firekylin.archive; let prev=''; while(archive.next()){const year=archive.date('YYYY'); if(prev!==year) { if(prev){ %></div></section><% } prev=year; %>
+<section class="rt-year"><h2><%= year %></h2><div class="rt-entries"><% } %>
+<article class="rt-item"><div class="rt-headline"><h3><a href="<%= archive.permalink %>"><%= archive.title() %></a></h3><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('MM-DD') %></time></div><p><%= archive.excerpt(150) %></p></article>
+<% } if(prev){ %></div></section><% }else{ %><p>暂无文章。</p><% } %>
