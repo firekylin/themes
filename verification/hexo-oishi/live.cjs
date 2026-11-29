@@ -79,7 +79,7 @@ async function verify() {
     const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
     for (const [i, title] of titles.entries()) {
       const day = '2026-11-' + (20 - i) + ' 10:00:00';
-      insert.run(0, title, 'note-' + (i + 1), '<p>记录日常里的思考。Writing down the things worth noticing.</p>', '', prose, day, day, '{}');
+      insert.run(0, title, 'note-' + (i + 1), i === 0 ? '<p>Tom &amp; Jerry &#x1F3F8; &amp;amp; &lt;strong&gt;literal&lt;/strong&gt; &#39;&#65;</p>' : '<p>记录日常里的思考。Writing down the things worth noticing.</p>', '', prose, day, day, '{}');
     }
     const day = '2026-11-24 10:00:00';
     insert.run(1, '关于', 'about', '', '', '<p>A quiet online notebook.</p>', day, day, '{}');
@@ -109,6 +109,11 @@ async function verify() {
         assert.equal(response.status(), 200, route);
         assert(await page.locator('#main').isVisible(), route);
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), route + ' overflows viewport');
+        if (['/','/cate/notes','/tag/life','/search.html?keyword=quiet'].includes(route)) {
+          const excerpt = page.locator('.fk-oishi-entry article p').first();
+          assert.equal(await excerpt.textContent(), "Tom & Jerry 🏸 &amp; <strong>literal</strong> 'A", route);
+          assert.equal(await excerpt.locator('strong').count(), 0, route);
+        }
         checks.push({ route, width, status: response.status() });
       }
       await page.goto(origin);

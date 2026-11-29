@@ -20,3 +20,16 @@ test('Oishi delegates comments and preserves server-side search pagination', asy
   assert.match(await render('hexo-oishi', 'post', {protected:true}), /protectPassword/);
   assert.match(await render('hexo-oishi', 'search', {request:'/search.html?keyword=light%26shade'}), /keyword=light%26shade&amp;page=2/);
 });
+
+test('Oishi decodes a text excerpt once before escaping and truncating', async () => {
+  const {Eta} = require('eta');
+  const {context} = require('./port-fixture');
+  const path = require('node:path');
+  const fixture = context('hexo-oishi', 'index');
+  const row = (await fixture.widget('Widget_Archive')).stack[0];
+  row.summary = '<p>Tom &amp; Jerry &#x1F3F8; &amp;amp; &lt;strong&gt;literal&lt;/strong&gt; &#39;&#65; &amp;unknown;</p>';
+  const eta = new Eta({views:path.join(__dirname,'..','packages','hexo-oishi'),varName:'firekylin'});
+  const html = await eta.renderAsync('index', fixture);
+  assert.match(html, /Tom &amp; Jerry 🏸 &amp;amp; &lt;strong&gt;literal&lt;\/strong&gt; (?:&#39;|&#039;|&#x27;|')A &amp;unknown;/);
+  assert.doesNotMatch(html, /<strong>literal<\/strong>/);
+});

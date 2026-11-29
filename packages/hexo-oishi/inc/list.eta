@@ -1,5 +1,20 @@
-<% const archive = firekylin.archive; if(archive.have()){ %>
+<%
+const archive = firekylin.archive;
+const named = { amp: '&', apos: "'", gt: '>', lt: '<', nbsp: '\u00a0', quot: '"' };
+function excerptText(value, length = 240) {
+  const decoded = String(value || '').replace(/&(#x[\da-f]+|#\d+|[a-z][a-z\d]+);/gi, (entity, name) => {
+    if (name[0] !== '#') return Object.hasOwn(named, name) ? named[name] : entity;
+    const hex = name[1].toLowerCase() === 'x';
+    const scalar = Number.parseInt(name.slice(hex ? 2 : 1), hex ? 16 : 10);
+    if (!scalar || scalar > 0x10ffff || (scalar >= 0xd800 && scalar <= 0xdfff)) return '\ufffd';
+    return String.fromCodePoint(scalar);
+  });
+  const characters = Array.from(decoded);
+  return characters.length > length ? characters.slice(0, length).join('') + '...' : decoded;
+}
+if(archive.have()){
+%>
 <ul class="fk-post-list"><% while(archive.next()){ %>
-<li class="fk-oishi-entry"><article><div class="fk-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% for(const cate of archive.row.cate || []) { %><a href="/cate/<%= cate.pathname %>"><%= cate.name %></a> <% } %></div><h2><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a></h2><p><%= archive.excerpt(240) %></p></article></li>
+<li class="fk-oishi-entry"><article><div class="fk-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% for(const cate of archive.row.cate || []) { %><a href="/cate/<%= cate.pathname %>"><%= cate.name %></a> <% } %></div><h2><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a></h2><p><%= excerptText(archive.excerpt(Infinity)) %></p></article></li>
 <% } %></ul>
 <% } else { %><p class="fk-empty">暂无文章。</p><% } %>
