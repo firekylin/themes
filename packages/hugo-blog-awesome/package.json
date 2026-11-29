@@ -1,0 +1,44 @@
+{
+  "name": "hugo-blog-awesome",
+  "title": "Hugo Blog Awesome",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A narrow reading column, centered author bio, compact title/date rows and persistent theme choice.",
+  "license": "MIT",
+  "author": "Sidharth R.; Firekylin contributors",
+  "homepage": "https://github.com/hugo-sid/hugo-blog-awesome",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-blog-awesome"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-blog-awesome"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    },
+    {
+      "type": "text",
+      "name": "avatar",
+      "label": "头像 URL"
+    }
+  ]
+}
