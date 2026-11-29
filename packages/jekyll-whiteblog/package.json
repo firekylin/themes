@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-whiteblog",
+  "title": "Whiteblog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wide white reading column with spacious summary blocks, underlined titles and numbered pagination.",
+  "license": "MIT",
+  "author": "vmsilvamolina; Firekylin contributors",
+  "homepage": "https://github.com/vmsilvamolina/whiteblog-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-whiteblog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-whiteblog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
