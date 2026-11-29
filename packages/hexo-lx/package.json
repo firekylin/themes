@@ -1,0 +1,34 @@
+{
+  "name": "hexo-lx",
+  "title": "Lx for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pastel panorama, centered portrait-like profile and image-led paper cards.",
+  "license": "MIT",
+  "author": "blleng; Firekylin contributors",
+  "homepage": "https://github.com/blleng/hexo-theme-lx",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-lx"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-lx"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
