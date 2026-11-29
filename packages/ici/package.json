@@ -1,0 +1,17 @@
+{
+  "name": "ici",
+  "title": "Ici",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact narrow editorial index with thumbnail-first stories.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/ici/",
+  "firekylin": {
+    "type": "theme",
+    "id": "ici"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
