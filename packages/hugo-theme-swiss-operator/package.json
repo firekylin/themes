@@ -1,0 +1,34 @@
+{
+  "name": "hugo-theme-swiss-operator",
+  "title": "Swiss Operator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ruler marks, compact red labels, fixed side-by-side engineering index and scannable prose.",
+  "license": "MIT",
+  "author": "Carlos A. Planchón; Firekylin contributors",
+  "homepage": "https://github.com/carlosplanchon/hugo-theme-swiss-operator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-theme-swiss-operator"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-theme-swiss-operator"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
