@@ -1,0 +1,34 @@
+{
+  "name": "hugo-brutalist-minimalist",
+  "title": "Brutalist-Minimalist",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Text-first brutalist notes with understated article links and print-conscious styles.",
+  "license": "MIT",
+  "author": "M E Leypold; Firekylin contributors",
+  "homepage": "https://gitlab.com/m-e-leypold/brutalist-minimalist-gohugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-brutalist-minimalist"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-brutalist-minimalist"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

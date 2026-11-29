@@ -1,0 +1,34 @@
+{
+  "name": "hexo-aria",
+  "title": "Aria for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Graphite calligraphic masthead, tinted topic chips and a pale portrait rail.",
+  "license": "Apache-2.0",
+  "author": "alynxzhou; Firekylin contributors",
+  "homepage": "https://github.com/alynxzhou/hexo-theme-aria",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-aria"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-aria"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let featured;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!featured&&!locked&&valid(img))featured={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="alleyoop-stadium">
+ <% if(featured){ %><img src="<%= featured.img %>" alt=""><% } %>
+ <div><h1><%= site.themeConfig?.intro || site.description() || site.title() %></h1>
+ <% if(featured){ %><a href="<%= featured.href %>"><%= featured.title %></a><% }else{ %><a href="/archives">浏览归档</a><% } %></div>
+</section>
