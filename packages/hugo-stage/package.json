@@ -1,0 +1,34 @@
+{
+  "name": "hugo-stage",
+  "title": "Stage by Tiziano Basile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Red-and-black collage identity and staggered journal-paper cards around a clean serif reading column.",
+  "license": "MIT",
+  "author": "Tiziano Basile; Firekylin contributors",
+  "homepage": "https://github.com/basteez/hugo-theme-stage",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-stage"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-stage"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
