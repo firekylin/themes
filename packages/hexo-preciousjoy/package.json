@@ -1,0 +1,34 @@
+{
+  "name": "hexo-preciousjoy",
+  "title": "PreciousJoy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lavender scenic canvas and light sidebar windows for a notebook archive.",
+  "license": "MIT",
+  "author": "fireworks99; Firekylin contributors",
+  "homepage": "https://github.com/fireworks99/hexo-theme-PreciousJoy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-preciousjoy"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-preciousjoy"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

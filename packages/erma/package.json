@@ -1,0 +1,17 @@
+{
+  "name": "erma",
+  "title": "Erma",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A gallery and blog with a staggered photographic workboard.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/erma/",
+  "firekylin": {
+    "type": "theme",
+    "id": "erma"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
