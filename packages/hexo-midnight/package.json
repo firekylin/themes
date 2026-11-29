@@ -1,0 +1,34 @@
+{
+  "name": "hexo-midnight",
+  "title": "Midnight Editorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deep blue editorial opening, abstract orbital typography and a paper-like writing index.",
+  "license": "MIT",
+  "author": "midnight-ht; Firekylin contributors",
+  "homepage": "https://github.com/midnight-ht/hexo-theme-midnight",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-midnight"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-midnight"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
