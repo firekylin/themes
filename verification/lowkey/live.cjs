@@ -57,7 +57,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
   const date = '2026-11-12 10:00:00';
   const row = (type, title, slug, isPublic = 1, options = {}) => seed.run(type, title, slug,
     '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
-    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><p>A place to put things that I want to remember.</p><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
+    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
   row(0, 'Note: Letters from the mountains', 'letters');
   for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i);
   row(0, 'PRIVATE_FIXTURE', 'private-fixture', 0);
@@ -122,6 +122,20 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
       }
     }
   }
+  const detailPaths = paths.filter(route => /^\/(post|page|attachment)\//.test(route));
+  async function checkProseLinks(color) {
+    for (const route of detailPaths) {
+      await page.goto(origin + route);
+      const link = page.locator('.post-body [data-fixture-link]');
+      assert(await link.isVisible(), route);
+      const styles = await link.evaluate(el => {
+        const cs = getComputedStyle(el);
+        return [cs.color, cs.textDecorationLine];
+      });
+      assert.deepEqual(styles, [color, 'underline'], route);
+    }
+  }
+  await checkProseLinks('rgb(4, 120, 87)');
   await page.goto(origin + '/');
   const toggle = page.locator('[data-palette-toggle]');
   const bodyBg = () => page.locator('body').evaluate(el => getComputedStyle(el).backgroundColor);
@@ -131,6 +145,7 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
   await toggle.getAttribute('aria-pressed').then(value => assert.equal(value, 'true'));
   await page.goto(origin + '/archives');
   assert.equal(await page.locator('[data-palette-toggle]').getAttribute('aria-pressed'), 'true');
+  await checkProseLinks('rgb(110, 231, 183)');
   assert.deepEqual(faults, []);
   fs.copyFileSync(path.join(__dirname, 'home-1440.png'), path.join(root, 'packages', name, 'screenshot.png'));
   console.log('Installed ZIP:', paths.length * 2, 'browser routes with no overflow, console or network failures.');
