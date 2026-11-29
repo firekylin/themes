@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; const fishCats = (await firekylin.widget('Widget_Metas_Category_List')).stack; const fishTags = (await firekylin.widget('Widget_Metas_Tag_Cloud')).stack; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-goldfish <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-gfish-top"><header class="fk-mast"><p class="fk-kicker"><%= site.description() %></p><a class="fk-logo" href="/"><%= site.title() %></a><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></header></div><div class="fk-gfish-wrap"><main id="main"><%~ block('content') %></main><aside class="fk-gfish-rail"><section class="fk-gfish-profile"><span class="fk-monogram" aria-hidden="true"><%= site.title().slice(0,1) %></span><h2><%= cfg.authorName || site.title() %></h2><p><%= site.description() %></p></section><section class="fk-gfish-cats"><h2>分类</h2><% for(const item of fishCats.slice(0,8)){ %><a href="/cate/<%= encodeURIComponent(item.pathname) %>"><%= item.name %></a><% } %><a href="/categories">全部分类</a></section><section class="fk-gfish-tags"><h2>标签</h2><% for(const item of fishTags.slice(0,16)){ %><a href="/tag/<%= encodeURIComponent(item.pathname) %>"><%= item.name %></a><% } %><a href="/tags">全部标签</a></section><section><h2>阅读</h2><a href="/archives">归档</a><a href="/rss.xml">RSS</a></section></aside></div><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/a2htray/hexo-theme-goldfish">Goldfish for Hexo</a></span></footer>
+</body></html>
