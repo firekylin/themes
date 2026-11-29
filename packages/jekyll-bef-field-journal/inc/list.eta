@@ -1,0 +1,22 @@
+<% const {archive,chapters}=firekylin; %>
+<% if (archive.have()) { %><ul class="content-list entries <%= chapters?'bef-chapters':'' %>">
+<% while (archive.next()) {
+ const row=archive.row, locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const cover=chapters&&!locked&&row.options?.featuredImage;
+ const coverOk=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+  <li class="title-list bef-chapter">
+  <% if(chapters){ %><a class="bef-tile" href="<%= archive.permalink %>">
+    <% if(coverOk){ %><img alt="" src="<%= cover %>" loading="lazy"><% } %>
+    <div class="bef-tile-caption">
+      <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+      <h2 class="content-link"><%= archive.title() %></h2>
+    </div>
+  </a><% } else { %><div class="bef-list-row">
+    <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+    <h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    <% const summary=archive.excerpt(140); if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+  </div><% } %>
+  </li>
+<% } %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
