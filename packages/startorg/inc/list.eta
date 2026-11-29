@@ -1,0 +1,17 @@
+<% const { archive } = firekylin; %>
+<section id="startorg-news" class="startorg-grid" aria-label="作品">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const src = String(archive.row?.options?.featuredImage || '');
+    const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+  %>
+    <article class="startorg-tile<%= cover ? ' has-cover' : '' %>">
+      <a href="<%= archive.permalink %>">
+        <% if (cover) { %><img src="<%= src %>" alt=""><% } %>
+        <h2><%= archive.title() %></h2>
+      </a>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无作品。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>

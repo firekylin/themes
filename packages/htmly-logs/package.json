@@ -1,0 +1,34 @@
+{
+  "name": "htmly-logs",
+  "title": "Logs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A classic Logs weblog with a separate utility band, boxed articles and a native taxonomy sidebar.",
+  "license": "GPL-2.0-or-later",
+  "author": "Danang Probo Sayekti; Firekylin contributors",
+  "homepage": "https://github.com/danpros/htmly/tree/c8b7ed9af39a266b256759becf26dba6a59e11e6/themes/logs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/htmly-logs"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "htmly-logs"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

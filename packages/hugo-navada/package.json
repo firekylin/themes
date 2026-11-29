@@ -1,0 +1,34 @@
+{
+  "name": "hugo-navada",
+  "title": "Navada",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Color block headlines, lavender brand stamp and bright yellow navigation buttons.",
+  "license": "MIT",
+  "author": "Chaitanya Chaturvedi; Firekylin contributors",
+  "homepage": "https://github.com/chaitanya4vedi/navada",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-navada"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-navada"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

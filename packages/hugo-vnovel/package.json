@@ -1,0 +1,34 @@
+{
+  "name": "hugo-vnovel",
+  "title": "Vnovel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serial novel reading shell with chapter row focus and a soft green coverless feed.",
+  "license": "MIT",
+  "author": "wamo; Firekylin contributors",
+  "homepage": "https://github.com/opera7133/vnovel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-vnovel"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-vnovel"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

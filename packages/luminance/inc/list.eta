@@ -1,0 +1,14 @@
+<% const {archive}=firekylin; %>
+<section class="luminance-grid" aria-label="文章">
+ <% while(archive.next()){
+  const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+  const source=String(archive.row?.options?.featuredImage||'');
+  const cover=!locked&&/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(source);
+ %>
+ <article class="luminance-sheet"><h2><a href="<%= archive.permalink %>"><%= archive.title() %>
+  <% if(cover){ %><img src="<%= source %>" alt=""><% } %>
+ </a></h2><div><span aria-hidden="true">✦</span><time><%= archive.date('YYYY-MM-DD') %></time></div></article>
+ <% } %>
+ <% if(!archive.have()){ %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>

@@ -1,0 +1,34 @@
+{
+  "name": "hexo-samljen",
+  "title": "Samljen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Coral editorial masthead with a distinct two-column brief article grid.",
+  "license": "MIT",
+  "author": "chunqiuyiyu; Firekylin contributors",
+  "homepage": "https://github.com/chunqiuyiyu/hexo-theme-samljen",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-samljen"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-samljen"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
