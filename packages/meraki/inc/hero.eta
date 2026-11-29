@@ -1,0 +1,21 @@
+<%
+const {site,archive}=firekylin;
+const cfg=site.themeConfig || {};
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+let newest;
+while(archive.next()){
+  const locked=archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title()==='此内容被密码保护';
+  if(!newest && !locked){newest={title:archive.title(),href:archive.permalink,image:archive.row?.options?.featuredImage};}
+}
+const image=valid(cfg.coverImage)?cfg.coverImage:newest?.image;
+const title=cfg.coverTitle || newest?.title || site.title();
+const href=valid(cfg.coverLink)?cfg.coverLink:newest?.href || '/archives';
+%>
+<section class="meraki-cover<%= valid(image) ? ' has-image' : '' %>">
+ <% if(valid(image)){ %><img src="<%= image %>" alt=""><% } %>
+ <div><h1><%= title %></h1><a href="<%= href %>">查看故事</a></div>
+</section>
+<section class="meraki-intro">
+ <h2><%= cfg.bylineTitle || '关于本站' %></h2>
+ <% if(cfg.byline || site.description()){ %><p><%= cfg.byline || site.description() %></p><% } %>
+</section>

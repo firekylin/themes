@@ -1,0 +1,14 @@
+{
+  "name":"meraki","title":"Meraki","version":"0.1.0","private":true,
+  "description":"A travel journal with a minimal white header, centered photographic cover and a soft lilac introduction.",
+  "license":"GPL-2.0-or-later","author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/meraki/",
+  "firekylin":{"type":"theme","id":"meraki"},"engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"coverTitle","label":"首页封面标题"},
+    {"type":"text","name":"coverImage","label":"首页封面 URL"},
+    {"type":"text","name":"coverLink","label":"首页封面链接"},
+    {"type":"text","name":"bylineTitle","label":"自我介绍标题"},
+    {"type":"textarea","name":"byline","label":"自我介绍"}
+  ]
+}
