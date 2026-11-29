@@ -1,0 +1,17 @@
+{
+  "name": "adventurer",
+  "title": "Adventurer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cream and inky black oversized editorial links for travel journals.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/adventurer/",
+  "firekylin": {
+    "type": "theme",
+    "id": "adventurer"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

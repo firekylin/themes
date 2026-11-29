@@ -1,0 +1,34 @@
+{
+  "name": "hugo-changelog-theme",
+  "title": "Changelog Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Two-column release journal with continuous date rail and native article links.",
+  "license": "MIT",
+  "author": "Yauhen Shulitski; Firekylin contributors",
+  "homepage": "https://github.com/jsnjack/hugo-changelog-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-changelog-theme"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-changelog-theme"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

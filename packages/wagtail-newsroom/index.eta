@@ -1,0 +1,12 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="newsroom-intro">
+<h1><%= site.title() %></h1><div class="newsroom-context">
+<% const intro = config.welcomeText || site.description(); if (intro) { %><p><%= intro %></p><% } %>
+<nav aria-label="阅读方向"><a href="/archives">时间归档</a><a href="/categories">版面</a><a href="/tags">话题</a></nav></div></section>
+<% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>

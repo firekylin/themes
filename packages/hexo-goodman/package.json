@@ -1,0 +1,34 @@
+{
+  "name": "hexo-goodman",
+  "title": "Goodman",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A persistent cream sidebar and green writing masthead framing a centered reader.",
+  "license": "MIT",
+  "author": "byoungd; Firekylin contributors",
+  "homepage": "https://github.com/byoungd/goodman",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-goodman"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-goodman"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<% const { archive } = firekylin; %>
+<section class="adventurer-grid" aria-label="文章列表">
+  <% while (archive.next()) {
+  %>
+    <article class="adventurer-tile">
+      <a href="<%= archive.permalink %>">
+        <h2><%= archive.title() %></h2>
+      </a>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>

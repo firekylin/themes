@@ -1,0 +1,34 @@
+{
+  "name": "astro-fourfold",
+  "title": "Fourfold",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A publication with indexed writing, columns and text-led editorial links.",
+  "license": "MIT",
+  "author": "Liyuk; Firekylin contributors",
+  "homepage": "https://github.com/Liyuk/astro-fourfold",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-fourfold"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-fourfold"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

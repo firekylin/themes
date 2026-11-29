@@ -1,0 +1,12 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const cfg = site.themeConfig || {}; %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+<% const sections = [['个人简介',cfg.profileAbout],['经历',cfg.profileExperience],['项目',cfg.profileProjects]]; %>
+<% if (sections.some(([,text]) => typeof text === 'string' && text.trim())) { %>
+<div class="fk-crisp-profile-data" aria-label="个人资料"><% for (const [name,text] of sections) { if (typeof text !== 'string' || !text.trim()) continue; %>
+<section><h2><%= name %></h2><p><%= text %></p></section><% } %></div><% } %>
+<h1 class="fk-crisp-writing">博客文章</h1>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>
