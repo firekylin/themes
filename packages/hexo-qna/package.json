@@ -1,0 +1,34 @@
+{
+  "name": "hexo-qna",
+  "title": "QnA for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Search-first knowledge base with coral, teal and real category-grouped topics.",
+  "license": "MIT",
+  "author": "cheng-kang; Firekylin contributors",
+  "homepage": "https://github.com/cheng-kang/hexo-theme-qna",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-qna"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-qna"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
