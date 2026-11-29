@@ -1,0 +1,17 @@
+{
+  "name": "sunderland",
+  "title": "Sunderland",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An amber full-frame scene and quiet personal blog.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/sunderland/",
+  "firekylin": {
+    "type": "theme",
+    "id": "sunderland"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
