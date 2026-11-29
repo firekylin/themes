@@ -1,0 +1,34 @@
+{
+  "name": "ghost-asgar",
+  "title": "Asgar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An independently styled Ghost writer’s magazine, with headline/byline on the left and teasers on the right.",
+  "license": "MIT",
+  "author": "Stefan Cosma; Firekylin contributors",
+  "homepage": "https://github.com/stefanbc/Asgar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/ghost-asgar"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "ghost-asgar"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
