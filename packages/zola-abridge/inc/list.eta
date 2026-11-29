@@ -1,0 +1,14 @@
+<% const archive = firekylin.archive; %>
+<div class="posts">
+<% if (archive.have()) { while (archive.next()) { %>
+  <article class="summary-post">
+    <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+    <div class="sum"><p>
+    <% if (archive.row.summary) { %><%= archive.row.summary.replace(/<[^>]*>/g,'') %><% } %>
+    <a href="<%= archive.permalink %>" aria-label="阅读全文：<%= archive.title() %>">… 阅读全文</a>
+    </p></div>
+  </article>
+<% } } else { %><p>暂无文章。</p><% } %>
+</div>
+<%~ include('./pagination', {archive}) %>
