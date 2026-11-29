@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'}); %>
+<% block('title',()=>{ %><%= '検索 · '+site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <h1>検索</h1>
+<form class="search" action="/search.html" method="get" role="search">
+  <label for="keyword">キーワード</label>
+  <input id="keyword" name="keyword" value="<%= archive.keyword %>" required>
+  <button type="submit">検索</button>
+</form>
+  
+  <div class="list"><%~ include('./inc/list',{archive}) %></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
