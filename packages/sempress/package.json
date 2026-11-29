@@ -1,0 +1,17 @@
+{
+  "name": "sempress",
+  "title": "SemPress",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fine typography, soft gray paper and raised letterpress-style entries rooted in semantic HTML.",
+  "license": "GPL-3.0-only",
+  "author": "Matthias Pfefferle; Firekylin contributors",
+  "homepage": "https://github.com/pfefferle/SemPress",
+  "firekylin": {
+    "type": "theme",
+    "id": "sempress"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
