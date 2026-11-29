@@ -1,0 +1,42 @@
+{
+  "name": "astro-erudite",
+  "title": "Erudite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Erudite’s dictionary-style introduction, editorial list, responsive sidebar and neutral palette.",
+  "license": "MIT",
+  "author": "enscribe; Firekylin contributors",
+  "homepage": "https://github.com/jktrn/astro-erudite",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-erudite"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-erudite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "entryDefinition",
+      "label": "首页释义",
+      "help": "可选，作为词典式首页的编号释义。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}
