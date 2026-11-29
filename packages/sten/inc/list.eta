@@ -1,0 +1,11 @@
+<% const { archive }=firekylin; %>
+<section class="sten-ledger" aria-label="文章">
+  <% while (archive.next()) { %>
+    <article class="sten-row">
+      <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('DD.MM') %></time>
+      <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无记录。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>
