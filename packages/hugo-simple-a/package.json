@@ -1,0 +1,34 @@
+{
+  "name": "hugo-simple-a",
+  "title": "Simple-A",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered quiet journal with dated title-only archive entries and understated print separators.",
+  "license": "MIT",
+  "author": "Alexander Ivanov; Firekylin contributors",
+  "homepage": "https://github.com/AlexFinn/simple-a",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-simple-a"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-simple-a"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
