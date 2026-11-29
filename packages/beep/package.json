@@ -1,0 +1,17 @@
+{
+  "name": "beep",
+  "title": "Beep",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A green-on-black compact desktop terminal log for posts.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/beep/",
+  "firekylin": {
+    "type": "theme",
+    "id": "beep"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
