@@ -1,0 +1,29 @@
+{
+  "name": "alter",
+  "title": "Alter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A salmon editorial profile with bold article titles and a configured portrait.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/alter/",
+  "firekylin": {
+    "type": "theme",
+    "id": "alter"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "自我介绍"
+    },
+    {
+      "type": "text",
+      "name": "portrait",
+      "label": "肖像 URL"
+    }
+  ]
+}
