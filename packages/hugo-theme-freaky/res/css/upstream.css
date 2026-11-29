@@ -1,0 +1,13 @@
+:root {
+  --bg: #1a1c20;
+  --surface: #23262b;
+  --border: #32363d;
+  --fg: #e8eaed;
+  --muted: #9aa0a8;
+  --accent: #d9554e;
+  --accent-soft: rgba(217, 85, 78, .14);
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --sans: "Space Grotesk", system-ui, sans-serif;
+  --max: 820px;
+  --header-h: 56px;
+}
