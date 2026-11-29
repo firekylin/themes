@@ -1,0 +1,25 @@
+.site-header,.site-footer { padding:.9rem clamp(1rem,4vw,3rem); }
+.site-header nav,.internal-links,.pagination,.search-form { display:flex; flex-wrap:wrap; align-items:center; gap:.7rem 1rem; }
+.site-header nav { justify-content:space-between; }
+.site-header .site-title { font-family:var(--font-mono); font-weight:650; }
+.site-header button { border:1px solid var(--color-rule); padding:.15rem .4rem; }
+.ink { position:relative; isolation:isolate; display:flex; flex-direction:column; overflow:hidden; background:var(--ink-canvas-bg); }
+.ink--hero { min-height:min(70svh,35rem); }
+.ink__fallback { position:absolute; inset:0; z-index:0; background:radial-gradient(58% 46% at 46% 42%,color-mix(in oklab,var(--ink-pigment) 34%,transparent),transparent 72%),radial-gradient(34% 30% at 66% 62%,color-mix(in oklab,var(--ink-accent) 16%,transparent),transparent 70%); }
+.ink__sim { position:absolute; inset:0; z-index:1; display:block; }
+.ink__content { position:relative; z-index:2; display:flex; flex:1; flex-direction:column; pointer-events:none; }
+.ink__content a { pointer-events:auto; }
+.hero { margin:auto; text-align:center; padding:2.7rem 1rem; }
+.hero__eyebrow,.hero__cta { font:600 .88rem var(--font-mono); color:var(--color-accent); letter-spacing:.09em; }
+.hero__title { font:600 clamp(2.2rem,8vw,5rem)/1.02 var(--font-mono); text-transform:uppercase; margin:1.2rem 0; overflow-wrap:anywhere; }
+.hero__lede { margin:0 0 1.5rem; color:var(--color-fg-muted); }
+.hero__cta { display:inline-block; border:1px solid currentColor; padding:.48rem .75rem; }
+.sumi-latest,main > :not(.ink):not(.sumi-latest) { max-width:45rem; width:min(calc(100% - 2rem),45rem); margin:1.6rem auto; }
+.content-list { list-style:none; padding:0; }
+.title-list { display:flex; flex-wrap:wrap; gap:.6rem; border-bottom:1px solid var(--color-rule); padding:.75rem 0; }
+.title-list time { color:var(--color-fg-muted); }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+.toc-container[hidden] { display:none; }
+.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
