@@ -1,0 +1,11 @@
+{
+  "name":"pierian","title":"Pierian","version":"0.1.0","private":true,
+  "description":"An understated coral reading page: vertical navigation, even editorial typography, and a separate profile column.",
+  "license":"GPL-2.0-or-later","author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/pierian/",
+  "firekylin":{"type":"theme","id":"pierian"},"engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"textarea","name":"profileText","label":"右栏简介"},
+    {"type":"text","name":"profileImage","label":"右栏照片 URL","help":"可选。使用 HTTPS 或站点内路径。"}
+  ]
+}

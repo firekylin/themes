@@ -1,0 +1,17 @@
+<%
+layout('./layout');
+const archive = await firekylin.widget('Widget_Archive', { type: 'post' });
+const found = archive.next();
+const recent = await firekylin.widget('Widget_Contents_Post_Recent',{pageSize:6});
+%>
+<% block('title', () => { %><%= found ? archive.title() : '暂无内容' %><% }) %>
+<% block('content', () => { %>
+  <div class="sten-detail">
+    <div><%~ include('./inc/detail',{archive,found,kind:'post'}) %></div>
+    <% if (recent.have()) { %><aside><h2>更多文章</h2><ul>
+      <% while (recent.next()) { %>
+        <li class="sten-row"><time datetime="<%= recent.date('YYYY-MM-DD') %>"><%= recent.date('DD.MM') %></time><a href="<%= recent.permalink %>"><%= recent.title() %></a></li>
+      <% } %>
+    </ul></aside><% } %>
+  </div>
+<% }) %>

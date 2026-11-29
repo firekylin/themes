@@ -1,0 +1,29 @@
+@font-face{font-family:CrimsonPro;src:url(../fonts/crimson-pro_normal_400.ttf) format("truetype");font-display:swap}
+:root{--paper:#ffb3b3;--ink:#111;--line:#ad7374;background:var(--paper);color:var(--ink);font:1.12rem/1.46 CrimsonPro,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.13em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.pierian-shell{width:min(1480px,calc(100% - 2.2rem));margin:1.3rem auto;display:grid;grid-template-columns:minmax(7rem,.55fr) minmax(0,2.55fr) minmax(0,1fr);gap:clamp(1.25rem,4vw,4rem);min-height:78vh}
+.pierian-left,.pierian-profile{align-self:start;position:sticky;top:1rem}
+.site-title{display:block;margin:0 0 .8rem;text-decoration:none}
+.pierian-left ul{padding:0;margin:0;list-style:none}
+.pierian-left nav a{text-decoration:none}
+.pierian-left nav a:hover{text-decoration:underline}
+.pierian-entry h2,.article-heading,.pierian-main > h1{margin:.3rem 0 .6rem;font:inherit}
+.pierian-entry h2 a{text-decoration-thickness:1px}
+.pierian-entry{margin:0 0 2.4rem}
+.pierian-entry time,.entry-meta{font-size:.9rem}
+.standfirst{white-space:pre-line;margin:.5rem 0}
+.pierian-story,.pierian-list{width:min(100%,72ch)}
+.pierian-profile p{white-space:pre-line;margin:0 0 1rem}
+.pierian-profile img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;margin-bottom:.75rem}
+.prose pre{overflow:auto;padding:1rem;border:1px solid var(--line)}
+.prose table{display:block;overflow:auto}
+.pierian-comments:empty{display:none}
+.pagination,.pierian-footer{display:flex;align-items:start;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pierian-footer{border-top:1px solid var(--line);width:min(1480px,calc(100% - 2.2rem));margin:1rem auto;padding:1.1rem 0;font-size:.9rem}
+@media(max-width:760px){.pierian-shell{grid-template-columns:1fr;gap:1.6rem}.pierian-left,.pierian-profile{position:relative;top:auto}.pierian-left ul{display:flex;gap:.4rem .85rem;flex-wrap:wrap}.pierian-profile img{width:min(300px,100%)}}

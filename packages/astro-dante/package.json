@@ -1,0 +1,34 @@
+{
+  "name": "astro-dante",
+  "title": "Dante",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A light-paper editorial journal with a large serif introduction, writing previews and fine rules.",
+  "license": "GPL-3.0-only",
+  "author": "Just Good UI; Firekylin contributors",
+  "homepage": "https://github.com/JustGoodUI/dante-astro-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-dante"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-dante"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

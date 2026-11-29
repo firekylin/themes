@@ -1,0 +1,34 @@
+{
+  "name": "hexo-gradient",
+  "title": "Gradient",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark gradient mosaic with a featured lead tile, luminous color variation and native post images.",
+  "license": "Unlicense",
+  "author": "DeepSpaceHarbor; Firekylin contributors",
+  "homepage": "https://github.com/DeepSpaceHarbor/Gradient",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-gradient"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-gradient"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+:root{--paper:#c7c7c7;--ink:#101010;--quiet:#454545;--line:#777;--wide:min(1130px,calc(100% - 2rem));background:var(--paper);color:var(--ink);font:1.12rem/1.5 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.13em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:#eee;z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.sten-header,.sten-footer{width:var(--wide);margin:auto;display:flex;align-items:start;justify-content:space-between;gap:1rem;padding:1.4rem 0}
+.site-title{font-weight:700;text-decoration:none}
+.sten-header ul{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;list-style:none;padding:0;margin:0;font-size:.92rem}
+.sten-header nav a{text-decoration:none}
+.sten-header nav a:hover{text-decoration:underline}
+.sten-main{width:var(--wide);min-height:75vh;margin:clamp(3.5rem,8vw,7rem) auto 2.25rem}
+.sten-row{display:grid;grid-template-columns:minmax(4.5em,16%) minmax(0,1fr);gap:.7rem;border-bottom:1px solid var(--line);padding:.65rem 0;align-items:baseline}
+.sten-row h2{font:inherit;margin:0}
+.sten-row a{text-decoration:none}
+.sten-row a:hover{text-decoration:underline}
+.sten-row time{font-variant-numeric:tabular-nums;color:var(--quiet)}
+.sten-detail{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(1.5rem,7vw,6rem)}
+.sten-detail aside h2{font-size:1.28rem}
+.sten-detail aside ul{list-style:none;padding:0}
+.sten-story{max-width:620px}
+.sten-heading h1{font-size:clamp(2.25rem,5vw,4.75rem);line-height:1.09;margin:0 0 1rem}
+.sten-cover{display:block;margin:1.3rem 0}
+.prose pre{overflow:auto;padding:1.1rem;background:#dadada}
+.prose table{display:block;overflow:auto}
+.sten-comments:empty{display:none}
+.pagination,.sten-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.pagination{margin:1.4rem 0}
+.sten-footer{border-top:1px solid var(--line);color:var(--quiet);font-size:.92rem}
+@media(max-width:700px){.sten-detail{grid-template-columns:1fr}.sten-header,.sten-footer{flex-direction:column;gap:.65rem}}

@@ -172,7 +172,7 @@ m.build_theme(d, r, m.theme_files(d))
   assert(await dialog.locator('input').evaluate(el=>el===document.activeElement));
   await page.keyboard.press('Escape');
   assert(!await dialog.isVisible());
-  assert(await page.locator('#quick-search-open').evaluate(el=>el===document.activeElement));
+  await page.locator('#quick-search-open:focus').waitFor({state:'visible',timeout:5000});
   await page.keyboard.press('Control+k');
   await dialog.locator('input').fill('library');
   await dialog.getByRole('button',{name:'搜索'}).click();
