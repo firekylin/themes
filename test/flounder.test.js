@@ -47,3 +47,8 @@ test('Guard metadata and retain pagination', async()=>{
   assert.doesNotMatch(page,/private-image|private fixture marker/);
 });
 
+
+test('Flounder sets a readable code foreground against its light prose block', () => {
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/flounder/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.flounder-main \.prose pre\s*\{\s*color:\s*#162b33\s*\}/);
+});
