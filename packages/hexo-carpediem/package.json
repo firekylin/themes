@@ -1,0 +1,34 @@
+{
+  "name": "hexo-carpediem",
+  "title": "Carpediem",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modular outline cards, concentrated homepage controls and an adaptive green palette.",
+  "license": "MIT",
+  "author": "mulder21c; Firekylin contributors",
+  "homepage": "https://github.com/mulder21c/hexo-theme-carpediem",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-carpediem"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-carpediem"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
