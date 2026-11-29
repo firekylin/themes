@@ -1,0 +1,34 @@
+{
+  "name": "hugo-liftoff",
+  "title": "Liftoff",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deep navy technical writing with vivid cyan accent and code-first surfaces.",
+  "license": "MIT",
+  "author": "Kevin Horst; Firekylin contributors",
+  "homepage": "https://codeberg.org/head1328/hugo-liftoff",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-liftoff"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-liftoff"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
