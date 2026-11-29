@@ -1,0 +1,34 @@
+{
+  "name": "hugo-paper-reader",
+  "title": "Paper Reader",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Calm text-centered long-form paper reading and a simple chronological directory.",
+  "license": "MIT",
+  "author": "Paper Reader contributors; Firekylin contributors",
+  "homepage": "https://github.com/codertesla/hugo-paper-reader",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-paper-reader"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-paper-reader"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

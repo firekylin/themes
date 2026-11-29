@@ -1,0 +1,34 @@
+{
+  "name": "astro-odyssey-writing",
+  "title": "Odyssey Writing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compact technical writing index with date-led rows and native topic links.",
+  "license": "MIT",
+  "author": "OdysseyX LLC; Firekylin contributors",
+  "homepage": "https://github.com/fengyiqicoder/astro-ai-starter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-odyssey-writing"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-odyssey-writing"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

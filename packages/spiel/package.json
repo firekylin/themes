@@ -1,0 +1,17 @@
+{
+  "name": "spiel",
+  "title": "Spiel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dense black-masthead magazine and asymmetrical media grid.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/spiel/",
+  "firekylin": {
+    "type": "theme",
+    "id": "spiel"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

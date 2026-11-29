@@ -1,0 +1,34 @@
+{
+  "name": "blogger-minimalistic",
+  "title": "Minimalistic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quiet personal writing, compact dates and native no-script search.",
+  "license": "MIT",
+  "author": "Andrew Scaife; Firekylin contributors",
+  "homepage": "https://github.com/andrewscaife/blogger-template-minimalistic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/blogger-minimalistic"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "blogger-minimalistic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

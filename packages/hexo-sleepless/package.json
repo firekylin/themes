@@ -1,0 +1,34 @@
+{
+  "name": "hexo-sleepless",
+  "title": "Sleepless",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A trim green editorial log with ruled summaries and generous reading rhythm.",
+  "license": "MIT",
+  "author": "haoqunjiang; Firekylin contributors",
+  "homepage": "https://github.com/haoqunjiang/hexo-theme-sleepless",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-sleepless"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-sleepless"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

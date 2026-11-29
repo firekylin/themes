@@ -1,0 +1,34 @@
+{
+  "name": "hugo-geppaku",
+  "title": "Geppaku",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bluish-white classic blogging panels and side navigation.",
+  "license": "MIT",
+  "author": "Masashi Tsuru; Firekylin contributors",
+  "homepage": "https://github.com/koooge/hugo-theme-geppaku",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-geppaku"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-geppaku"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "hexo-sheet",
+  "title": "Sheet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet paper-like pair of editorial columns with long leading and fine title rules.",
+  "license": "MIT",
+  "author": "Jiasm; Firekylin contributors",
+  "homepage": "https://github.com/Jiasm/hexo-theme-sheet",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-sheet"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-sheet"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
