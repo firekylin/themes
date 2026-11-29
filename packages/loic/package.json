@@ -1,0 +1,17 @@
+{
+  "name": "loic",
+  "title": "Loïc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An olive and amber editorial journal with deep serif text.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/loic/",
+  "firekylin": {
+    "type": "theme",
+    "id": "loic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
