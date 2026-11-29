@@ -1,0 +1,34 @@
+<% const site = await firekylin.widget('Widget_Options'); const config = site.themeConfig; %>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+  <% for (const css of ['normalize', 'open-color', 'monophase', 'firekylin']) { %><link rel="stylesheet" href="<%= site.themeUrl('res/css/' + css + '.css') %>"><% } %>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <div class="container">
+    <header class="masthead">
+      <div class="masthead-title"><a href="/"><%= site.title() %></a> <small class="tagline"><%= config.tagline || site.description() %></small></div>
+      <nav class="nav" aria-label="主导航">
+        <ul class="nav-list">
+          <% const seen = new Set(); for (const item of [...site.navigation, {url:'/archives', label:'归档'}, {url:'/tags', label:'标签'}, {url:'/search.html', label:'搜索'}]) {
+            if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+            <li><a href="<%= item.url %>"><%= item.label %></a></li>
+          <% } %>
+        </ul>
+      </nav>
+    </header>
+    <main id="main"><%~ block('content') %></main>
+    <footer class="footer">
+      <div class="footer-column"><p><small><%= config.footerText || site.title() %></small></p><p><small>Powered by Firekylin &amp; <a href="https://github.com/zivhub/monophase">Monophase</a></small></p></div>
+      <div class="footer-column"><a href="/rss.xml">RSS</a> · <a href="#main">返回顶部</a></div>
+    </footer>
+  </div>
+</body>
+</html>
