@@ -1,0 +1,2 @@
+<% const {site}=firekylin; %>
+<section class="eventual-poster"><a href="#eventual-entries">查看文章 ↓</a><h1><%= site.themeConfig?.intro || site.title() %></h1><p><%= site.description() %></p></section>

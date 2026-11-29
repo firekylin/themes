@@ -1,0 +1,15 @@
+<%
+const {site,archive,categories}=firekylin;
+const panel=[];
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(panel.length<3&&!locked&&valid(img))panel.push({img,title:archive.title(),href:archive.permalink});
+}
+%>
+<section class="koinonia-mosaic">
+ <header><h1><%= site.title() %></h1><p><%= site.description() %></p><a href="#koinonia-posts">查看近期文章</a></header>
+ <% for(const [i,item] of panel.entries()){ %><article class="mosaic-<%= i+1 %>"><a href="<%= item.href %>"><img src="<%= item.img %>" alt=""><h2><%= item.title %></h2></a></article><% } %>
+ <% if(categories?.have()){ %><nav aria-label="分类导航"><h2>主题</h2><ul><% while(categories.next()){ %><li><a href="<%= categories.permalink %>"><%= categories.title() %></a></li><% } %></ul></nav><% } %>
+</section>

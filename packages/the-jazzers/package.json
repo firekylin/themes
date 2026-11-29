@@ -1,0 +1,17 @@
+{
+  "name": "the-jazzers",
+  "title": "The Jazzers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An ink-black journal with album-inspired artwork and stacked neon typography.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/the-jazzers/",
+  "firekylin": {
+    "type": "theme",
+    "id": "the-jazzers"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

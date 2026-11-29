@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+<defs><pattern id="checker" width="130" height="130" patternUnits="userSpaceOnUse"><rect width="130" height="130" fill="#bb934d"/><path d="M0 0h65v65H0zM65 65h65v65H65z" fill="#8a5e60"/></pattern><linearGradient id="scene" x2="1" y2="1"><stop stop-color="#64544b"/><stop offset="1" stop-color="#4b3d78"/></linearGradient></defs>
+<rect width="1200" height="760" fill="url(#scene)"/>
+<path d="m-50 660 525-126 456 28 339 138v120H0Z" fill="url(#checker)"/>
+<circle cx="819" cy="243" r="179" fill="#cf793b"/>
+<path d="M173 165c80-35 192 2 205 95 8 55-99 67-125 147s22 99 105 140H84c146-42 185-84 158-126-38-62-136-96-69-256z" fill="#3d6a5e"/>
+<ellipse cx="190" cy="170" rx="75" ry="53" fill="#ecbd64"/>
+<ellipse cx="201" cy="177" rx="22" ry="17" fill="#252b3e"/>
+<path d="M824 554c17-116 106-142 236-148-53-91-160-116-251-57s-104 167-97 252z" fill="#695392"/>
+<path d="M939 165c13-50 54-72 110-73-26 31-39 63-28 98-31-15-52-11-79 18-13-18-14-30-3-43zM523 110c22-56 47-72 99-80-21 29-22 43-13 62-35-2-62 17-80 44z" fill="#e5c8a3"/>
+<path d="M449 498c86-215 161-220 190-80 10 62 41 56 86 18-28 109-112 145-167 60-52-84-53-42-95 9z" fill="#c47d74"/>
+</svg>

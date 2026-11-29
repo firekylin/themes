@@ -1,0 +1,34 @@
+{
+  "name": "nikola-slidemenu",
+  "title": "Slidemenu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blue masthead and sliding navigation with a clean centered article stream.",
+  "license": "BSD-3-Clause",
+  "author": "Chris Warrick; Firekylin contributors",
+  "homepage": "https://github.com/getnikola/nikola-themes/tree/69b751fdd22f54be701447c04168ced567030c5b/v8/slidemenu",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/nikola-slidemenu"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "nikola-slidemenu"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
