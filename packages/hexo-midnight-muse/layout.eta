@@ -1,0 +1,9 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-midnight-muse <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-muse-shell"><header class="fk-muse-mast"><nav aria-label="主导航"><a href="/">日志</a><a href="/archives">归档</a><a class="fk-muse-mark" href="/" aria-label="首页"><%= site.title().slice(0,1) %></a><a href="/tags">标签</a><a href="/search.html">搜索</a><% for (const item of site.navigation || []) { if(!["/","/archives","/tags","/search.html"].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %></nav><a class="fk-logo" href="/"><%= site.title() %></a><p class="fk-kicker"><%= site.description() %></p></header><main id="main"><%~ block('content') %></main><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/herlifeinpixels/hexo-theme-midnight-muse">Midnight Muse</a></span></footer></div>
+</body></html>
