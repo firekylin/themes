@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.zillah-header,.zillah-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.zillah-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.zillah-header nav a{text-decoration:none}
+.zillah-header nav a:hover{text-decoration:underline}
+.zillah-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.zillah-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.zillah-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.zillah-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.zillah-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.zillah-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.zillah-tile a:hover h2{text-decoration:underline}
+.zillah-article,.zillah-comments{width:min(730px,100%);margin:2rem auto}
+.zillah-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.zillah-heading p{font-size:.88rem;color:var(--quiet)}
+.zillah-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.zillah-comments:empty{display:none}
+.pagination,.zillah-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.zillah-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.zillah-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zillah-header,.zillah-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.zillah-grid{grid-template-columns:1fr}}
+:root{--paper:#f3f3f1;--ink:#272b28;--quiet:#525c55;--accent:#226452;--line:#dbe0db;--wide:min(1290px,calc(100% - 1.5rem));font:1rem/1.6 Georgia,serif}
+.zillah-header{display:block;text-align:center;border-top:8px solid #202724;margin-bottom:1.25rem;padding:1.65rem 0 .85rem}.site-title{font:860 clamp(1.5rem,4.5vw,2.8rem)/1.03 system-ui,sans-serif;letter-spacing:.22em;color:#255d52}.zillah-header ul{justify-content:center;margin-top:.95rem;font:600 .78rem system-ui,sans-serif;color:#303b35}.zillah-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem;margin:0 0 1.45rem}.zillah-features a{min-height:clamp(12rem,30vw,24rem);position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;text-decoration:none}.zillah-features a:only-child{grid-column:1/-1}.zillah-features img{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover}.zillah-features span{display:block;background:white;color:#27312b;padding:.9rem 1.05rem;max-width:85%;text-align:center;font-size:clamp(1.15rem,2.4vw,1.7rem)}.zillah-features a:hover span{text-decoration:underline}.zillah-grid{display:block;max-width:730px;margin:auto}.zillah-tile{background:#fff;text-align:center;margin:0 0 1.1rem;padding:1rem}.zillah-tile img{aspect-ratio:1.85}.zillah-tile time{font:500 .78rem system-ui,sans-serif;color:var(--quiet)}.zillah-tile h2{font-size:clamp(1.3rem,2.8vw,2rem);font-weight:600;padding:.35rem 0 0}
+@media(max-width:590px){.zillah-features{grid-template-columns:1fr}}

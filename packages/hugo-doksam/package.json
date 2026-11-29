@@ -1,0 +1,34 @@
+{
+  "name": "hugo-doksam",
+  "title": "Doksam",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Korean-friendly featured and simple indexed columns with native guarded media.",
+  "license": "MIT",
+  "author": "LeeYudok; Firekylin contributors",
+  "homepage": "https://github.com/LeeYudok/hugo-theme-doksam",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-doksam"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-doksam"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
