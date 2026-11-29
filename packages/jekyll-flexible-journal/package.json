@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-flexible-journal",
+  "title": "Flexible Jekyll",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A personal identity rail alongside a warm flat card stream.",
+  "license": "GPL-3.0-only",
+  "author": "Artem Sheludko; Firekylin contributors",
+  "homepage": "https://github.com/artemsheludko/flexible-jekyll",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-flexible-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-flexible-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

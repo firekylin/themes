@@ -1,0 +1,34 @@
+{
+  "name": "astro-terrazzo",
+  "title": "Terrazzo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Colored portfolio-and-journal bento grid.",
+  "license": "MIT",
+  "author": "Vatsal Trivedi; Firekylin contributors",
+  "homepage": "https://github.com/trivedi-vatsal/astro-terrazzo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-terrazzo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-terrazzo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

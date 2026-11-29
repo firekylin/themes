@@ -1,0 +1,8 @@
+<% const {archive}=firekylin; %>
+<section class="perenne-grid" aria-label="按发布日期查阅文章">
+ <% while(archive.next()){ const date=archive.date('YYYY-MM-DD'); %>
+  <article class="perenne-slot"><a href="<%= archive.permalink %>" aria-label="<%= date %>：<%= archive.title() %>" title="<%= archive.title() %>"><time datetime="<%= date %>"><%= date %></time></a></article>
+ <% } %>
+ <% if(!archive.have()){ %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>

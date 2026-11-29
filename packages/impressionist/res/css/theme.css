@@ -1,0 +1,39 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.impressionist-header,.impressionist-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.impressionist-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.impressionist-header nav a{text-decoration:none}
+.impressionist-header nav a:hover{text-decoration:underline}
+.impressionist-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.impressionist-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.impressionist-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.impressionist-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.impressionist-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.impressionist-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.impressionist-tile a:hover h2{text-decoration:underline}
+.impressionist-article,.impressionist-comments{width:min(730px,100%);margin:2rem auto}
+.impressionist-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.impressionist-heading p{font-size:.88rem;color:var(--quiet)}
+.impressionist-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.impressionist-comments:empty{display:none}
+.pagination,.impressionist-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.impressionist-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.impressionist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impressionist-header,.impressionist-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.impressionist-grid{grid-template-columns:1fr}}
+:root{--paper:#f9e9d5;--ink:#392921;--quiet:#53423c;--line:#8d7a6b;--wide:min(1340px,calc(100% - 2.2rem));font:1.045rem/1.45 Georgia,serif}
+.impressionist-header{padding:.78rem 0}.site-title{font-family:Georgia,serif;letter-spacing:0;text-transform:none;font-size:1.05rem}.impressionist-main{width:100%}
+.impressionist-canvas{min-height:min(79vh,54rem);display:grid;justify-items:center;align-content:center;text-align:center;padding:1.2rem;background:#efd0b0 url('../wash.svg') center / cover no-repeat;gap:.55rem}
+.impressionist-canvas h1{font:italic 560 clamp(2.5rem,9vw,8rem)/.94 Georgia,serif;letter-spacing:-.073em;margin:0}.impressionist-canvas p{max-width:53ch;margin:.45rem auto}.impressionist-canvas a{background:#f9e8cbcc;border:1px solid #ae8a7c;color:#30231d;padding:.38rem .7rem}
+.impressionist-grid,.impressionist-main>.pagination,.impressionist-main>h1,.impressionist-main>form,.impressionist-main>ul{width:var(--wide);margin:2.3rem auto}.impressionist-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.impressionist-tile img{aspect-ratio:4/3}.impressionist-tile:not(.has-cover) a,.prose pre{background:#f4dccc}
+.impressionist-article,.impressionist-comments{width:min(730px,calc(100% - 2rem))}
+@media(max-width:630px){.impressionist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

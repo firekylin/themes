@@ -1,0 +1,34 @@
+{
+  "name": "hugo-theme-popular",
+  "title": "Popular",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Community bulletin with large announcements and warm human-scale editorial cards.",
+  "license": "MIT",
+  "author": "Mariatta; Firekylin contributors",
+  "homepage": "https://github.com/mariatta/hugo-theme-popular",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-theme-popular"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-theme-popular"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

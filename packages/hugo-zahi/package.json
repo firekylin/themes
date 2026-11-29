@@ -1,0 +1,34 @@
+{
+  "name": "hugo-zahi",
+  "title": "Zahi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Native Arabic RTL garden with routing, topic index, and a local serif-first reading experience.",
+  "license": "MIT",
+  "author": "Mohamed Elhefni; Firekylin contributors",
+  "homepage": "https://github.com/mohamedelhefni/zahi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-zahi"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-zahi"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

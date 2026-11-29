@@ -1,0 +1,40 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.surrealist-header,.surrealist-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.surrealist-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.surrealist-header nav a{text-decoration:none}
+.surrealist-header nav a:hover{text-decoration:underline}
+.surrealist-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.surrealist-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.surrealist-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.surrealist-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.surrealist-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.surrealist-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.surrealist-tile a:hover h2{text-decoration:underline}
+.surrealist-article,.surrealist-comments{width:min(730px,100%);margin:2rem auto}
+.surrealist-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.surrealist-heading p{font-size:.88rem;color:var(--quiet)}
+.surrealist-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.surrealist-comments:empty{display:none}
+.pagination,.surrealist-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.surrealist-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.surrealist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.surrealist-header,.surrealist-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.surrealist-grid{grid-template-columns:1fr}}
+:root{--paper:#fbf7f0;--ink:#262128;--quiet:#4e444d;--line:#a0929d;--wide:min(1360px,calc(100% - 2.35rem));font:1.05rem/1.39 Georgia,serif}
+.surrealist-header{padding:.85rem 0}.site-title{font-family:Georgia,serif;font-size:1.06rem;letter-spacing:.025em;text-transform:none}.surrealist-main{width:100%}
+.surrealist-dream{position:relative;isolation:isolate;display:grid;justify-items:center;align-content:center;text-align:center;min-height:min(82vh,57rem);padding:1.2rem;color:#fff5cf;background:#5b4750 url('../dream.svg') center/cover no-repeat}
+.surrealist-dream::after{content:"";position:absolute;inset:0;background:#291e3f66;z-index:-1}.surrealist-dream h1{font-size:clamp(2.75rem,11.2vw,12rem);line-height:.85;font-weight:570;letter-spacing:-.068em;text-transform:uppercase;text-shadow:.07em .06em #392950;margin:0}
+.surrealist-dream p{max-width:49ch;font-size:clamp(1rem,2.5vw,1.35rem)}.surrealist-dream a{border:1px solid currentColor;padding:.4rem .72rem;background:#3a2b47ef;color:#fff6d6}
+.surrealist-grid,.surrealist-main>.pagination,.surrealist-main>h1,.surrealist-main>form,.surrealist-main>ul{width:var(--wide);margin:2.3rem auto}.surrealist-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.surrealist-tile img{aspect-ratio:4/3}.surrealist-tile:not(.has-cover) a,.prose pre{background:#ecdfdc}
+.surrealist-article,.surrealist-comments{width:min(730px,calc(100% - 2rem))}
+@media(max-width:640px){.surrealist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,0 +1,40 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.alleyoop-header,.alleyoop-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.alleyoop-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.alleyoop-header nav a{text-decoration:none}
+.alleyoop-header nav a:hover{text-decoration:underline}
+.alleyoop-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.alleyoop-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.alleyoop-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.alleyoop-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.alleyoop-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.alleyoop-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.alleyoop-tile a:hover h2{text-decoration:underline}
+.alleyoop-article,.alleyoop-comments{width:min(730px,100%);margin:2rem auto}
+.alleyoop-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.alleyoop-heading p{font-size:.88rem;color:var(--quiet)}
+.alleyoop-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.alleyoop-comments:empty{display:none}
+.pagination,.alleyoop-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.alleyoop-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.alleyoop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.alleyoop-header,.alleyoop-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.alleyoop-grid{grid-template-columns:1fr}}
+:root{--paper:#f8f7f5;--ink:#151515;--quiet:#424242;--line:#7e7e7e;--wide:min(1360px,calc(100% - 2.25rem))}
+.alleyoop-header{padding:.8rem 0;background:#131313;color:white;box-shadow:0 0 0 100vmax #131313;clip-path:inset(0 -100vmax)}.site-title{font-size:1rem;font-style:italic;letter-spacing:-.045em;font-weight:880}
+.alleyoop-stadium{position:relative;isolation:isolate;min-height:min(67vh,46rem);display:grid;align-items:center;margin:1rem 0 2.7rem;background:#454645;color:white}
+.alleyoop-stadium img,.alleyoop-stadium::after{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:-2}.alleyoop-stadium img{filter:grayscale(1) contrast(1.22)}.alleyoop-stadium::after{z-index:-1;content:"";background:linear-gradient(90deg,#101010ee,#12121291 55%,#10101030)}
+.alleyoop-stadium div{padding:clamp(1rem,5vw,4rem);max-width:54rem}.alleyoop-stadium h1{font-size:clamp(2.35rem,8vw,8rem);line-height:.86;letter-spacing:-.079em;margin:0 0 .45em;text-transform:uppercase;font-weight:950}
+.alleyoop-grid{grid-template-columns:1fr;gap:.5rem}.alleyoop-tile{border-top:2px solid var(--line);padding:.6rem 0}.alleyoop-tile a{display:grid;grid-template-columns:minmax(0,2fr) minmax(5rem,1.05fr);align-items:center}
+.alleyoop-tile img{grid-column:2;grid-row:1;aspect-ratio:16/9;filter:grayscale(1)}.alleyoop-tile a>div{grid-column:1;grid-row:1}.alleyoop-tile h2{font-size:clamp(1.2rem,4vw,4rem);font-weight:900;line-height:.89;letter-spacing:-.054em;padding:0;text-transform:uppercase}
+.alleyoop-tile time{font-size:.79rem;color:var(--quiet)}.alleyoop-tile:not(.has-cover) a,.prose pre{background:#e7e5e1;text-align:left}

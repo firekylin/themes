@@ -1,0 +1,15 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let latest;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!latest&&!locked&&valid(img))latest={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="kansei-silhouette">
+ <figure><% if(latest){ %><img src="<%= latest.img %>" alt=""><% }else{ %><span aria-hidden="true"></span><% } %></figure>
+ <div><h1><%= site.title() %></h1><p><%= site.description() %></p>
+ <% if(latest){ %><a href="<%= latest.href %>"><%= latest.title %></a><% }else{ %><a href="/archives">浏览归档</a><% } %></div>
+</section>

@@ -1,0 +1,17 @@
+{
+  "name": "impressionist",
+  "title": "Impressionist",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A soft abstract watercolor-inspired masthead and a true editorial blog.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/impressionist/",
+  "firekylin": {
+    "type": "theme",
+    "id": "impressionist"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
