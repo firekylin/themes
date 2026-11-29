@@ -1,0 +1,15 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const config=site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (!archive.archiveTitle && (archive.pagination?.currentPage || 1) === 1) { const byline = config.authorName || site.title(); %>
+<h1 class="main-heading"><%= site.title() %></h1>
+<div class="bio">
+  <% if (/^(?:\/(?!\/)|https?:\/\/)/i.test(config.profilePicture || '')) { %><img class="bio-avatar" src="<%= config.profilePicture %>" alt=""><% } else { %>
+    <span class="bio-avatar initial" aria-hidden="true"><%= [...byline][0] || 'G' %></span>
+  <% } %>
+  <p><strong><%= byline %></strong><br><%= config.welcomeText || site.description() %></p>
+</div>
+<% } else if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list',{archive}) %>
+<% }) %>

@@ -1,0 +1,48 @@
+{
+  "name": "gatsby-starter-blog",
+  "title": "Gatsby Starter Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gatsby’s official blog starter: oversized masthead, inline author bio, serif articles and roomy excerpts.",
+  "license": "0BSD",
+  "author": "Netlify, Inc.; Firekylin contributors",
+  "homepage": "https://github.com/gatsbyjs/gatsby-starter-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/gatsby-starter-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "gatsby-starter-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "profilePicture",
+      "label": "作者头像地址",
+      "help": "站内绝对路径或 HTTP(S) 地址。"
+    },
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名",
+      "help": "留空使用网站标题。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}
