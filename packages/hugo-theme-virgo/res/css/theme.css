@@ -1,0 +1,29 @@
+:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+.skip { position: absolute; top: -99rem; }
+.skip:focus { top: .5rem; z-index: 9; }
+.prose { min-width: 0; }
+.prose :is(img,picture,video,audio,iframe,svg), .attachment-media { max-width: 100%; }
+.prose :is(img,video,svg) { height: auto; }
+.prose :is(pre,table) { display: block; max-width: 100%; overflow: auto; }
+.prose :is(p,a), h1,h2,h3,h4, .native-nav li { overflow-wrap: anywhere; }
+.pagination,.entry-tags { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pagination { margin-block: 2rem; }
+.entry-tags { padding: 0; list-style: none; }
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-end: 2rem; }
+.search input { max-width: 100%; }
+body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;margin:0;list-style:none;} .native-nav a{color:inherit;}.palette-toggle{padding:.28rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;cursor:pointer;}.author-image{border-radius:50%;object-fit:cover;}.site-foot{margin:3rem auto 0;padding-block:1rem 2rem;border-top:1px solid var(--fk-rule,#ddd);}
+:root{--vg-page:#f4f7f4;--vg-card:#fff;--vg-ink:#233332;--vg-quiet:#486364;--vg-link:#225756;--fk-rule:#d9e7e3;}
+:root[data-theme="dark"]{--vg-page:#1a2425;--vg-card:#253436;--vg-ink:#eaf4f1;--vg-quiet:#bbd1d1;--vg-link:#a2dfd6;--fk-rule:#4b6265;}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){--vg-page:#1a2425;--vg-card:#253436;--vg-ink:#eaf4f1;--vg-quiet:#bbd1d1;--vg-link:#a2dfd6;--fk-rule:#4b6265;}}
+body{font:16px/1.68 system-ui,-apple-system,sans-serif;color:var(--vg-ink);background:var(--vg-page);}
+a{color:var(--vg-link);}.vg-shell{width:min(calc(100% - 2rem),780px);margin-inline:auto;}
+.vg-header{border-bottom:1px solid var(--fk-rule);}.vg-nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:space-between;padding-block:.85rem;}.vg-brand{color:inherit;font-weight:750;text-decoration:none;}
+.vg-nav nav{font-size:.86rem;}.vg-notebook{margin-block:1.35rem;padding:1rem 1.25rem;background:var(--vg-card);border:1px solid var(--fk-rule);border-radius:1rem;}
+.vg-notebook h1{font:700 clamp(1.5rem,5vw,2.2rem) KaiTi,STKaiti,Georgia,serif;margin:.25rem 0;}.vg-notebook p{margin:.5rem 0;}.vg-links{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:.85rem;}
+.vg-links a,.vg-tags a{padding:.12rem .65rem;border:1px solid var(--fk-rule);border-radius:100px;text-decoration:none;}.vg-links a:hover,.vg-tags a:hover{text-decoration:underline;}
+.vg-entries{padding:.25rem 1rem;border-left:2px solid var(--fk-rule);}.vg-entries>h2{font-size:1.22rem;}
+.vg-entry{padding:.55rem 0;border-bottom:1px dotted var(--fk-rule);}.vg-entry h3{font-size:1.18rem;margin:.2rem 0;}.vg-entry time{font-size:.81rem;color:var(--vg-quiet);}.vg-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-block:.35rem;}
+.vg-detail .post-body a{text-decoration:underline;}.vg-detail pre{background:var(--vg-card);padding:1rem;border:1px solid var(--fk-rule);}
+@media(max-width:550px){.vg-nav nav{order:3;width:100%;}}
+.vg-cloud { margin-block: 1.25rem; }
+.vg-cloud h2 { font-size: 1.15rem; }

@@ -1,0 +1,5 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){count++; %>
+<article class="vg-entry"><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><h3><a href="<%= archive.permalink %>"><%= archive.title() %></a></h3><div class="vg-tags">
+<% for(const t of archive.row?.tag||[]){ %><a href="/tag/<%= encodeURIComponent(t.pathname) %>">#<%= t.name %></a><% } %>
+</div></article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>
