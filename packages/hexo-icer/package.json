@@ -1,0 +1,34 @@
+{
+  "name": "hexo-icer",
+  "title": "Icer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A wide frosty masthead, blue accents and a white panel for the reading index.",
+  "license": "MIT",
+  "author": "GGICE; Firekylin contributors",
+  "homepage": "https://github.com/GGICE/hexo-icer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-icer"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-icer"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
