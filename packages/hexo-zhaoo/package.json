@@ -1,0 +1,34 @@
+{
+  "name": "hexo-zhaoo",
+  "title": "Zhaoo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A turquoise seascape with layered waves and a clean native journal below.",
+  "license": "MIT",
+  "author": "zhaoo; Firekylin contributors",
+  "homepage": "https://github.com/zhaoo/hexo-theme-zhaoo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-zhaoo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-zhaoo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
