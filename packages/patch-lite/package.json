@@ -1,0 +1,17 @@
+{
+  "name": "patch-lite",
+  "title": "Patch Lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An asymmetric, masthead-integrated grid of images and dense text fragments.",
+  "license": "GPL-2.0-or-later",
+  "author": "Pixelgrade; Firekylin contributors",
+  "homepage": "https://github.com/pixelgrade/patch-lite",
+  "firekylin": {
+    "type": "theme",
+    "id": "patch-lite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
