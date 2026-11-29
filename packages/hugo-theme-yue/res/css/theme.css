@@ -1,0 +1,23 @@
+:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+.skip { position: absolute; top: -99rem; }
+.skip:focus { top: .5rem; z-index: 9; }
+.prose { min-width: 0; }
+.prose :is(img,picture,video,audio,iframe,svg), .attachment-media { max-width: 100%; }
+.prose :is(img,video,svg) { height: auto; }
+.prose :is(pre,table) { display: block; max-width: 100%; overflow: auto; }
+.prose :is(p,a), h1,h2,h3,h4, .native-nav li { overflow-wrap: anywhere; }
+.pagination,.entry-tags { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pagination { margin-block: 2rem; }
+.entry-tags { padding: 0; list-style: none; }
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-end: 2rem; }
+.search input { max-width: 100%; }
+body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;margin:0;list-style:none;} .native-nav a{color:inherit;}.palette-toggle{padding:.28rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;cursor:pointer;}.author-image{border-radius:50%;object-fit:cover;}.site-foot{margin:3rem auto 0;padding-block:1rem 2rem;border-top:1px solid var(--fk-rule,#ddd);}
+:root{--fk-rule:var(--background-color1);color-scheme:light dark;}
+body.body{width:min(calc(100% - 2rem),740px);padding:0;margin-inline:auto;color:var(--foreground-color);background:var(--background-color);font:17px/1.75 system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif;}
+a{color:var(--accent-color);}.yue-top{border-bottom:1px solid var(--fk-rule);padding:.65rem 0;}
+.yue-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;}
+.yue-name{font-weight:800;text-decoration:none;color:inherit;}.yue-row nav{font-size:.85rem;}
+.yue-main{width:100%;max-width:none;}.yue-profile{margin-block:1.6rem 1.2rem;}.yue-profile h1{margin:.2rem 0;font-size:clamp(1.6rem,5vw,2.45rem);}
+.yue-post{border-bottom:1px solid var(--fk-rule);padding:.65rem 0;}.yue-post h2{font-size:1.28rem;margin:.2rem 0;}.yue-post time{font:.83rem ui-monospace,monospace;}.yue-post p{margin:.4rem 0;}
+.yue-detail .post-body a{text-decoration:underline;}.yue-detail pre{background:var(--background-color1);padding:1rem;}
+@media(max-width:570px){.yue-row nav{width:100%;}}
