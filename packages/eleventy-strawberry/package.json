@@ -1,0 +1,34 @@
+{
+  "name": "eleventy-strawberry",
+  "title": "Strawberry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A wide feature-led blog with colorful cover panels and a large chronological story list.",
+  "license": "MIT",
+  "author": "Adam DJ Brett; Firekylin contributors",
+  "homepage": "https://github.com/adamdjbrett/11ty-strawberry",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventy-strawberry"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventy-strawberry"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
