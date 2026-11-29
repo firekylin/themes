@@ -1,0 +1,34 @@
+{
+  "name": "eleventy-freshjuice",
+  "title": "FreshJuice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm modern editorial cards, clean typography and a compact numbered pager.",
+  "license": "MIT",
+  "author": "FreshJuice; Firekylin contributors",
+  "homepage": "https://github.com/freshjuice-dev/freshjuice-11ty-starter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventy-freshjuice"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventy-freshjuice"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
