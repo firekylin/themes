@@ -1,0 +1,42 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const cfg = site.themeConfig || {};
+const navigation = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of [['/archives', '归档'], ['/categories', '分类'], ['/tags', '标签'], ['/search.html', '搜索']]) {
+  if (!navigation.has(url) && !(url === '/archives' && navigation.has('/archive'))) navigation.set(url, label);
+}
+const acceptsUrl = url => /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''));
+const logo = cfg.logoUrl;
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head>
+<body>
+  <a class="skip" href="#main">跳转到正文</a>
+  <div class="book-shell">
+    <% if (acceptsUrl(logo)) { %><a class="book-logo" href="/"><img src="<%= logo %>" alt="<%= site.title() %>" width="60" height="60"></a><% } %>
+    <div class="book-columns">
+      <header class="book-header">
+        <p class="site-title"><a href="/"><%= site.title() %></a></p>
+        <nav aria-label="主导航"><ul>
+          <% for (const [url, label] of navigation) { if (acceptsUrl(url)) { %>
+            <li><a href="<%= url %>"><%= label %></a></li>
+          <% }} %>
+        </ul></nav>
+      </header>
+      <main id="main" class="book-reading"><%~ block('content') %></main>
+    </div>
+    <footer class="book-footer">
+      <span><%= cfg.authorName || site.title() %></span>
+      <span><%= cfg.footerText || site.description() %></span>
+      <a href="https://wordpress.com/theme/bibliophile/">Bibliophile by Automattic</a>
+    </footer>
+  </div>
+</body>
+</html>

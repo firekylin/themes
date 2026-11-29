@@ -6,6 +6,7 @@ settings:
 
 importers:
 
+  packages/hugo-blog-awesome: {}
   packages/zzo: {}
 
   .:
@@ -87,9 +88,11 @@ importers:
 
   packages/ronu-hugo-theme: {}
 
-  packages/astro-ataraxia: {}
+  packages/jekyll-monophase: {}
 
   packages/zola-andromeda: {}
+
+  packages/zola-anemone: {}
 
   packages/bare-hugo-theme: {}
 
@@ -110,6 +113,8 @@ importers:
   packages/simple-style: {}
 
   packages/hugo-terrassa-theme: {}
+
+  packages/dark-academia: {}
 
   packages/darksimplicity: {}
 
@@ -272,6 +277,8 @@ importers:
   packages/jane: {}
 
   packages/diaspora: {}
+
+  packages/bibliophile: {}
 
   packages/bilberry: {}
 
@@ -635,6 +642,8 @@ importers:
 
   packages/koji: {}
 
+  packages/hexo-a4: {}
+
   packages/archer: {}
 
   packages/hugo-theme-yinyang: {}
@@ -696,6 +705,7 @@ importers:
   packages/hyde: {}
 
   packages/whiteglass: {}
+  packages/whiteplain: {}
 
   packages/hugo-theme-mixedpaper: {}
 
@@ -710,6 +720,8 @@ importers:
   packages/bulletin: {}
 
   packages/archie: {}
+
+  packages/hexo-particlex: {}
 
   packages/pixyll: {}
 
@@ -728,6 +740,8 @@ importers:
   packages/onepress: {}
 
   packages/astropaper: {}
+
+  packages/astro-ataraxia: {}
 
   packages/meme: {}
 
@@ -748,6 +762,8 @@ importers:
   packages/fuwari: {}
 
   packages/minimal-mistakes: {}
+
+  packages/hexo-snippet: {}
 
   packages/roxo-hugo: {}
 
@@ -785,6 +801,8 @@ importers:
 
   packages/text: {}
 
+  packages/hexo-aircloud: {}
+
   packages/light: {}
 
   packages/aafu: {}
@@ -792,6 +810,8 @@ importers:
   packages/minimal: {}
 
   packages/canard: {}
+
+  packages/hexo-oranges: {}
 
   packages/minima: {}
 

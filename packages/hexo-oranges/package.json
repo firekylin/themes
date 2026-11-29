@@ -1,0 +1,34 @@
+{
+  "name": "hexo-oranges",
+  "title": "Oranges",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal monospaced date rails, centered identity and a clean reading column.",
+  "license": "MIT",
+  "author": "zchengsite; Firekylin contributors",
+  "homepage": "https://github.com/zchengsite/hexo-theme-oranges",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-oranges"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-oranges"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

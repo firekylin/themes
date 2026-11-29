@@ -1,0 +1,21 @@
+@font-face {
+  font-family: Albura;
+  src: url('../fonts/albura_normal_400.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Albura;
+  src: url('../fonts/albura_italic_400.otf') format('opentype');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Albura;
+  src: url('../fonts/albura-semibold_normal_545.otf') format('opentype');
+  font-style: normal;
+  font-weight: 545;
+  font-display: swap;
+}

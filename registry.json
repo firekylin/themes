@@ -521,6 +521,20 @@
     },
     {
       "type": "theme",
+      "name": "bibliophile",
+      "id": "bibliophile",
+      "version": "0.1.0",
+      "title": "Bibliophile",
+      "description": "Book-like two-column blog with vertical navigation, warm paper and large italic article headings.",
+      "download": "https://github.com/firekylin/themes/releases/download/bibliophile-v0.1.0/bibliophile-0.1.0.zip",
+      "integrity": "sha512-IJUgTDB9h24doj38nV48JE7E7Sbh1soH4JVfUYdNwL5kXG3mMHjidlDoYv+EKxIsEzAwbz/0IHqPumfewLBU/A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/bibliophile/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "bilberry",
       "id": "bilberry",
       "version": "0.1.0",
@@ -1705,6 +1719,48 @@
     },
     {
       "type": "theme",
+      "name": "hexo-a4",
+      "id": "hexo-a4",
+      "version": "0.1.0",
+      "title": "A4",
+      "description": "Paper-sheet reading layout, split-width mastheads, blue notes and a dated index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-a4-v0.1.0/hexo-a4-0.1.0.zip",
+      "integrity": "sha512-KsidOSqPs56PeQ4EVvt9MO7QEzleXCOIIPj2dV6gJPuhdGItGRJcMpHgdF7R1BL2ZrP0WYbgLADaNbFgWKr/xQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-a4/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-aircloud",
+      "id": "hexo-aircloud",
+      "version": "0.1.0",
+      "title": "AirCloud",
+      "description": "Minimal fixed profile navigation, cyan accents and cover-free date-first articles.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-aircloud-v0.1.0/hexo-aircloud-0.1.0.zip",
+      "integrity": "sha512-eBUR840RcraPAw4kX5cPgSKfgRY74Nng/xDG3VDX6AaEvf7BGKPBSO6qO/O1ts4jjXodkQ18vA6AZ23fa8FZXQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-aircloud/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-snippet",
+      "id": "hexo-snippet",
+      "version": "0.1.0",
+      "title": "Snippet",
+      "description": "Amber editorial cards, a two-column sidebar with a search widget, and a dated index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-snippet-v0.1.0/hexo-snippet-0.1.0.zip",
+      "integrity": "sha512-LMfzL9YAB5HXeJhLxGfMFL267QJhE1X7KDy7tzJOl7KP4/MnMdGCNdrPkf99OfCYLEpGkXbwOlkZczuIPxuYow==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-snippet/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hextra",
       "id": "hextra",
       "version": "0.1.0",
@@ -2737,6 +2793,20 @@
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jasmine/screenshot.png",
       "engines": {
         "firekylin": ">=2.16.0"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "jekyll-monophase",
+      "id": "jekyll-monophase",
+      "version": "0.1.0",
+      "title": "Monophase",
+      "description": "Monophase’s understated bordered article cards, compact masthead, and light/dark palette.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-monophase-v0.1.0/jekyll-monophase-0.1.0.zip",
+      "integrity": "sha512-3sQK1Pjzk1FX5WDFobb39C8e77g4HNzKai5+auU58odMQ8x8eYHI3+c03rLyopqDLux3QJAmjYYcH+/s/uVT5g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-monophase/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
       }
     },
     {
@@ -4966,6 +5036,20 @@
     },
     {
       "type": "theme",
+      "name": "whiteplain",
+      "id": "whiteplain",
+      "version": "0.1.0",
+      "title": "Whiteplain",
+      "description": "Blue links, ruled navigation and a functional 900px editorial column.",
+      "download": "https://github.com/firekylin/themes/releases/download/whiteplain-v0.1.0/whiteplain-0.1.0.zip",
+      "integrity": "sha512-YIfOqlOT1Y+JaUHmBbjF7IceCUZyOLgA0LSPZQsmL5olhsHoT48OW+7kk1a9p8XaFi4i68u1QK9cDoRh+vG4hQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/whiteplain/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "wilson",
       "id": "wilson",
       "version": "0.1.0",
@@ -5058,6 +5142,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/zola-andromeda-v0.1.0/zola-andromeda-0.1.0.zip",
       "integrity": "sha512-HjBoNhvLXhLDGklkRCAtcheWmWqVuJNj+Hr0G04z25o1SXzcK6sDOXBgwTFPFgfCeWp5rpJm3J2Qo3eHT6Z8ig==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-andromeda/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "zola-anemone",
+      "id": "zola-anemone",
+      "version": "0.1.0",
+      "title": "Anemone",
+      "description": "Anemone’s muted light and dark palettes, monospace reading column, and compact dated link lists.",
+      "download": "https://github.com/firekylin/themes/releases/download/zola-anemone-v0.1.0/zola-anemone-0.1.0.zip",
+      "integrity": "sha512-jU+qy0+QPMMGQx40QhsPT3YCxehZEUDSmio7QOiAJ4KO87CuQMaqsJOEBvkrrNbTIa64HHT160Fe/UeRa3SI3Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-anemone/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }

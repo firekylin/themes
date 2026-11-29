@@ -1,0 +1,17 @@
+{
+  "name": "bibliophile",
+  "title": "Bibliophile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Book-like two-column blog with vertical navigation, warm paper and large italic article headings.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/bibliophile/",
+  "firekylin": { "type": "theme", "id": "bibliophile" },
+  "engines": { "firekylin": ">=2.17.1" },
+  "configElements": [
+    {"type":"text","name":"logoUrl","label":"站点标记 URL","help":"可选。使用 HTTPS 或站点内路径。"},
+    {"type":"text","name":"authorName","label":"页脚作者"},
+    {"type":"text","name":"footerText","label":"页脚说明"}
+  ]
+}

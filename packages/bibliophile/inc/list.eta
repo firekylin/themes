@@ -1,0 +1,17 @@
+<% const archive = firekylin.archive; %>
+<section aria-label="文章">
+  <% while (archive.next()) { %>
+    <article class="book-entry">
+      <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+      <p class="entry-meta">
+        <% const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+           const categories = locked ? [] : archive.row?.cate || []; %>
+        <% if (categories.length) { %>
+          分类：<% for (const cat of categories) { %><a href="/cate/<%= encodeURIComponent(cat.pathname) %>"><%= cat.name %></a><% } %>
+        <% } else if (!locked && archive.author('display_name')) { %>By <%= archive.author('display_name') %><% } else { %><%= archive.date('YYYY-MM-DD') %><% } %>
+      </p>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination', { archive }) %>
