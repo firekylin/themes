@@ -1,0 +1,20 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const home = archive.pageUrl(1).split('?')[0] === '/' && !['category','tag','author','search'].some(kind => archive.is(kind))
+  && (!archive.pagination || archive.pagination.currentPage === 1);
+const manifesto = site.themeConfig?.manifesto || site.description() || site.title();
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if (home) { %>
+    <header class="manifesto">
+      <svg width="100" height="64" viewBox="0 0 100 64" aria-hidden="true"><path d="M4 33Q48-12 96 33Q55 72 4 33Z" fill="#f6f5f0"/><circle cx="47" cy="32" r="18" fill="#484445"/><circle cx="47" cy="32" r="10" fill="#171414"/><circle cx="52" cy="25" r="4" fill="#f6f5f0"/><path d="M4 33q48-22 92 0M8 36q42 14 83 0" fill="none" stroke="#9f9996" stroke-width="2"/></svg>
+      <h1><%= manifesto %></h1>
+      <nav aria-label="探索"><a href="#dada-articles">最新文章</a><a href="/archives">浏览归档</a></nav>
+    </header>
+  <% } %>
+  <%~ include('./inc/list', { archive, home }) %>
+<% }) %>

@@ -1,0 +1,15 @@
+{
+  "name":"dadaist",
+  "title":"Dadaist",
+  "version":"0.1.0",
+  "private":true,
+  "description":"An avant-garde editorial blog with a black and vermilion manifesto and halftone feature panels.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/dadaist/",
+  "firekylin":{"type":"theme","id":"dadaist"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"textarea","name":"manifesto","label":"首页宣言","help":"可选。默认取站点描述。"}
+  ]
+}
