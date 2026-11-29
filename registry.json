@@ -437,6 +437,20 @@
     },
     {
       "type": "theme",
+      "name": "arras",
+      "id": "arras",
+      "version": "0.1.0",
+      "title": "Arras",
+      "description": "An iron editorial masthead, paired feature frame and dense archive.",
+      "download": "https://github.com/firekylin/themes/releases/download/arras-v0.1.0/arras-0.1.0.zip",
+      "integrity": "sha512-WpeO0a6zr8tmb5ffY0rYi3U1/cEH/nv99dElWCYmQvFhZuNjM5JxVXAnq0CBVHXGhju1oII3YoSWWDSwP6YrOA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/arras/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "artly",
       "id": "artly",
       "version": "0.1.0",
@@ -605,6 +619,20 @@
     },
     {
       "type": "theme",
+      "name": "astro-folio-editorial",
+      "id": "astro-folio-editorial",
+      "version": "0.1.0",
+      "title": "Folio Editorial",
+      "description": "One-slate portfolio journal with a strong masthead and a native taxonomy rail.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-folio-editorial-v0.1.0/astro-folio-editorial-0.1.0.zip",
+      "integrity": "sha512-KpB28YJPfxSKtE8rSQC8h7AZLgjk/X/BaymPEgxWbsXX92OvrzYMBlhGkIDHhGOq5XLHNjzmIiVJVeKWhzF4Fg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-folio-editorial/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "astro-fourfold",
       "id": "astro-fourfold",
       "version": "0.1.0",
@@ -633,6 +661,20 @@
     },
     {
       "type": "theme",
+      "name": "astro-inkfolio-editorial",
+      "id": "astro-inkfolio-editorial",
+      "version": "0.1.0",
+      "title": "Inkfolio Editorial",
+      "description": "Ink-on-paper reading edition with a warm accent and a dated editorial post index.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-inkfolio-editorial-v0.1.0/astro-inkfolio-editorial-0.1.0.zip",
+      "integrity": "sha512-rJ73XsaAeq9y7zM9wjmSUynhCZpq1UhHz5Afyzyc9flEO63oyp31a2Y9NKzyxWqs2X4jO9wEOIDpjFMqw/KchA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-inkfolio-editorial/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "astro-moeyua-typography",
       "id": "astro-moeyua-typography",
       "version": "0.1.0",
@@ -655,6 +697,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/astro-monograph-v0.1.0/astro-monograph-0.1.0.zip",
       "integrity": "sha512-Z7QrOnkpENRrLBWgT9SHlujj8OY0+08G0cRrq0JYhYKWGcotSVSBoQbmfvMX3Pts9tZM+vkVOr5OFSjpRYuXdg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-monograph/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "astro-monoline-notes",
+      "id": "astro-monoline-notes",
+      "version": "0.1.0",
+      "title": "Monoline Notes",
+      "description": "A markdown-shaped notebook with signature gutter marks and date-led links.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-monoline-notes-v0.1.0/astro-monoline-notes-0.1.0.zip",
+      "integrity": "sha512-RrM4mLC93l3j9V9l0sPFIhKe5t2eeNU0lcWTqzV1WD4Pg4hVREbZ9YrLqisEZFxkh50ydQ6MAfaUjWYjra7NQw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-monoline-notes/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -711,6 +767,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/astro-pure-v0.1.0/astro-pure-0.1.0.zip",
       "integrity": "sha512-1SVQUm+MFWxjYkCafGH/NvtkwWgXDK1Gu9S8s2v1eOthGP29JpmxRwrdafJaIBDvhfP9Xy0PVGCFnWxT+7XFpg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-pure/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "astro-recto-journal",
+      "id": "astro-recto-journal",
+      "version": "0.1.0",
+      "title": "Recto Journal",
+      "description": "Calm sans-serif editorial for a featured story, useful reading metadata and native topic navigation.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-recto-journal-v0.1.0/astro-recto-journal-0.1.0.zip",
+      "integrity": "sha512-onuTqoSR2xUGi4iD7Oz1wz/EigW9YBaWcMvZvZFhQR1h2OLClyfdqKqkIE8bgFxNi4wblTLqxI9Mi83OAD7Yrg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-recto-journal/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -1005,6 +1075,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/bearblog-v0.1.1/bearblog-0.1.1.zip",
       "integrity": "sha512-RcQdPwPF0j71PVLVJQbuSroZrcx0a76JYuILGjKstvElkLke0l6PsMc+YACwMMfJnOcCYxfeyFgoK5ZoPnep0A==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/bearblog/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "bearded",
+      "id": "bearded",
+      "version": "0.1.0",
+      "title": "Bearded",
+      "description": "A playful teal design with a strong reading banner and charcoal directory links.",
+      "download": "https://github.com/firekylin/themes/releases/download/bearded-v0.1.0/bearded-0.1.0.zip",
+      "integrity": "sha512-tnfB8bj+5+7hrl8SYz7GvNc0EfN8VmnuF7VMsBDpOLX7otgvAFi3eH43YmXkpt/GaVtaO6C/R1o9YrRknKx/zA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/bearded/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -2649,6 +2733,20 @@
     },
     {
       "type": "theme",
+      "name": "eleventy-wisp-journal",
+      "id": "eleventy-wisp-journal",
+      "version": "0.1.0",
+      "title": "Wisp Journal",
+      "description": "An uncluttered sans-serif journal with simple titles and native search shortcuts.",
+      "download": "https://github.com/firekylin/themes/releases/download/eleventy-wisp-journal-v0.1.0/eleventy-wisp-journal-0.1.0.zip",
+      "integrity": "sha512-NgMfltnR6W1kRiQxtPmQYraVPdhU7xYZviPfScWRrLgJOOyh0NBJ2ELLfSZ+Q0tX6jboMCLdB6t+mbb3PCvd9A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/eleventy-wisp-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "entry",
       "id": "entry",
       "version": "0.1.0",
@@ -3651,6 +3749,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-agnes",
+      "id": "hexo-agnes",
+      "version": "0.1.0",
+      "title": "Agnes",
+      "description": "A small mint-accented wordmark, inline menu and vertically stacked summaries.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-agnes-v0.1.0/hexo-agnes-0.1.0.zip",
+      "integrity": "sha512-w1TLpn6Ih/POm+MzdEPPGslMWR/MWH3CA/utWZ6tD/bkIXbk9aRO9dX//10TDXe0iJjPLUucEuEjDRx11rqDhg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-agnes/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-aircloud",
       "id": "hexo-aircloud",
       "version": "0.1.0",
@@ -4351,6 +4463,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-freemind",
+      "id": "hexo-freemind",
+      "version": "0.1.0",
+      "title": "FreeMind",
+      "description": "A Cerulean navigation bar and classic web journal with a calendar-like sidebar.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-freemind-v0.1.0/hexo-freemind-0.1.0.zip",
+      "integrity": "sha512-kTjeOW/B3oyUc0HB0Du0aWJh74UrKkTXVsVI3zKUOMEW21oSGHOgk+N/9stXzMzOFzL9YIyHuvimC+gzkhEguA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-freemind/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-geek",
       "id": "hexo-geek",
       "version": "0.1.0",
@@ -4687,6 +4813,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-lab",
+      "id": "hexo-lab",
+      "version": "0.1.0",
+      "title": "Lab for Hexo",
+      "description": "A research journal with a two-region introductory stage and a structured announcements index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-lab-v0.1.0/hexo-lab-0.1.0.zip",
+      "integrity": "sha512-6SfUFuTVfu41aDn9fKflN2VbqFiNhHkf69etbhfKT+X4KiJ3xDKL8E0urOjDldtvbKqgBehVLz6AFSEMpfBi5g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-lab/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-last",
       "id": "hexo-last",
       "version": "0.1.0",
@@ -4855,6 +4995,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-melancholia",
+      "id": "hexo-melancholia",
+      "version": "0.1.0",
+      "title": "Melancholia",
+      "description": "Reading journal with an illustrated-like book jacket and a clear chapter index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-melancholia-v0.1.0/hexo-melancholia-0.1.0.zip",
+      "integrity": "sha512-O0pu0j2SWD0rgvpVFMU9IxeUvIOrJQU5DI1TwKGrAgXam2Ifzr87KBi/y7ufqQWIk0eLdUEcLudKgH3b+T0xJQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-melancholia/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-mellow",
       "id": "hexo-mellow",
       "version": "0.1.0",
@@ -4995,6 +5149,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-modern-duang",
+      "id": "hexo-modern-duang",
+      "version": "0.1.0",
+      "title": "Modern Duang",
+      "description": "Padded pastel clay panels, original soft dimensional shapes and a card-driven reading index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-modern-duang-v0.1.0/hexo-modern-duang-0.1.0.zip",
+      "integrity": "sha512-4R3bIAP5ZO+Wishw9kt3jHSc3iswXlhojLMxkJian02u2RPejloiDdQpAtxNLLlcq8oqwROi/ZJHOj17mFA6mw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-modern-duang/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-monie",
       "id": "hexo-monie",
       "version": "0.1.0",
@@ -5037,6 +5205,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-mutoo",
+      "id": "hexo-mutoo",
+      "version": "0.1.0",
+      "title": "Mutoo",
+      "description": "An editorial archive grouped by year, ruled by vivid quiet dot markers.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-mutoo-v0.1.0/hexo-mutoo-0.1.0.zip",
+      "integrity": "sha512-7KDAZth7789olhJ+LddNt8Z9WbZ81HqVFmkSo2zGLzG9/ByOHoQvuunpgFJwpcqzBZv2C1hTBfWrYQBWJvxb3g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-mutoo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-nlvi",
       "id": "hexo-nlvi",
       "version": "0.1.0",
@@ -5059,6 +5241,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-noise-v0.1.0/hexo-noise-0.1.0.zip",
       "integrity": "sha512-2/UOUpBIJJXxmZ2W9hsi1O8s7hHPY4FxLz7czJ1yBBGgBcPbiXpYvgdGZmHEhMVKfC5gSis1tZ73ujXzxy/epg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-noise/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-nojs",
+      "id": "hexo-nojs",
+      "version": "0.1.0",
+      "title": "NoJS for Hexo",
+      "description": "A coral-accented, keyboard-friendly reading journal with no theme JavaScript.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-nojs-v0.1.0/hexo-nojs-0.1.0.zip",
+      "integrity": "sha512-UHW3JqTyeZKshkYx/1J4FkH7D2Hab/gBL3mkw4u0jBq6lWtKF0aLEc8ZK/vt3mytvmgkGZMtsHe/Xag+fOeGVw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-nojs/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -5681,6 +5877,34 @@
     },
     {
       "type": "theme",
+      "name": "hexo-sheet",
+      "id": "hexo-sheet",
+      "version": "0.1.0",
+      "title": "Sheet",
+      "description": "A quiet paper-like pair of editorial columns with long leading and fine title rules.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-sheet-v0.1.0/hexo-sheet-0.1.0.zip",
+      "integrity": "sha512-lH9Tjb/UukbINeEHhiwcRyOuBtx8kNhEo7mnlb/h/Nz9INmczhH9y1hTUZiorUb6SvvXgGnlN5SabOi5gDCVwQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-sheet/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-shion",
+      "id": "hexo-shion",
+      "version": "0.1.0",
+      "title": "Shion",
+      "description": "Alternative image and story columns under a lilac masthead and profile card.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-shion-v0.1.0/hexo-shion-0.1.0.zip",
+      "integrity": "sha512-WLlRF3o+M1emaU/birmT5Pj4BDGyxHDjRFcd8UDHhKuHQZpyeSeJd/AC2DRoxDVlYHxossfSziTIuY121OKEBQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-shion/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-shiro",
       "id": "hexo-shiro",
       "version": "0.1.0",
@@ -5857,6 +6081,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-starry-v0.1.0/hexo-starry-0.1.0.zip",
       "integrity": "sha512-h7Q29X66ziSXrLJdgfONdnX/30V0JjmPHxGU4FCbyFEQSPhXlvUIfoiD6Rg4XnZbZslPr7pYNR+IemD0QpOEXg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-starry/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-straight",
+      "id": "hexo-straight",
+      "version": "0.1.0",
+      "title": "Straight",
+      "description": "A direct, compact reading index with opposing date and heading columns.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-straight-v0.1.0/hexo-straight-0.1.0.zip",
+      "integrity": "sha512-pNrKENyKnWJNvGNYYyAj4Ek9XdzEUlJP7TVVzwDUC1oEpMwBJD9nWo0YYwAZWdtUwIXfA3tFLvRX11DPoUZN0g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-straight/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -6207,6 +6445,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-xva-v0.1.0/hexo-xva-0.1.0.zip",
       "integrity": "sha512-f9wPxNL/tgASdMdSAsCml4DBDSpA/nQV1wwY2A/FgVmkih04+fWjjbxZs3m9HujsQCqIo/NAhyJmV9vd1t0h9A==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-xva/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-xxcoding",
+      "id": "hexo-xxcoding",
+      "version": "0.1.0",
+      "title": "XXCoding",
+      "description": "A magenta-accented coding journal with manually selectable landscape panels and a profile rail.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-xxcoding-v0.1.0/hexo-xxcoding-0.1.0.zip",
+      "integrity": "sha512-MnVVtD8b0jHvaPT4HdQ+qTTBuBG1F/GYYQUvaprLmttxtsRPE11Fpsnh2qYLk36SeIfaM0tJ3d5urt/REkGELg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-xxcoding/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -6703,6 +6955,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-candy",
+      "id": "hugo-candy",
+      "version": "0.1.0",
+      "title": "Candy",
+      "description": "Essays-first publication with comfortable line lengths and a native topic shelf.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-candy-v0.1.0/hugo-candy-0.1.0.zip",
+      "integrity": "sha512-YLGai+WN6m7DUWCF4tesSLg/sUQUSWBNbyJR3IE2sgzvE1xfhqXSzUAq4SUEC/bhV0cXa+4H7QIQtLQB/nmCAg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-candy/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-cards",
       "id": "hugo-cards",
       "version": "0.1.0",
@@ -6955,6 +7221,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-duality",
+      "id": "hugo-duality",
+      "version": "0.1.0",
+      "title": "Duality",
+      "description": "Two native, user-selectable and configurable reading voices over the unchanged article index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-duality-v0.1.0/hugo-duality-0.1.0.zip",
+      "integrity": "sha512-JDZ/mG+ISkpgSMaulSwHZFm/Wzo2hF5sSbomi33fX1haXr/+DUdPksT10BUCK2YXyc5aSYbbk7Jp3ZUMqxoLwg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-duality/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-dusk",
       "id": "hugo-dusk",
       "version": "0.1.1",
@@ -7011,6 +7291,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-enovel",
+      "id": "hugo-enovel",
+      "version": "0.1.0",
+      "title": "e-Novel",
+      "description": "Book and chapter shaped native reading and browsing with guarded optional cover.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-enovel-v0.1.0/hugo-enovel-0.1.0.zip",
+      "integrity": "sha512-slq/IPyxBybH1pxKLC05sEZH43NaF0I9UjX5BIE4s9QxpHPWikcoWmQdKnQPa+Abb7MiNjrmOAKPiWOjoaJ5Gg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-enovel/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-explore",
       "id": "hugo-explore",
       "version": "0.1.1",
@@ -7047,6 +7341,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-fernweh-v0.1.0/hugo-fernweh-0.1.0.zip",
       "integrity": "sha512-9Wob+kJ4HkF5n3o5kUSVOgyC9mPUgHesGV60r61o+ioZn3/f80XXp82125kFiRtkn3/UZWtVKoCMu00QjZsZcw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-fernweh/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-fiber",
+      "id": "hugo-fiber",
+      "version": "0.1.0",
+      "title": "Fiber",
+      "description": "Sparse developer journal and native reading tools without remote utilities.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-fiber-v0.1.0/hugo-fiber-0.1.0.zip",
+      "integrity": "sha512-9uuWg7pAtHrFQq3MRr7vkRYwq0FJVq+RvJHak08GrXrGStH+DSYt6vTCV2e7SP5GP1G2QVKdeJ77lB+j1pcn1A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-fiber/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -7173,6 +7481,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-geeky-v0.1.0/hugo-geeky-0.1.0.zip",
       "integrity": "sha512-LaDGEgRw2+0ruwklAdmkaoRpxwXI825Rbn+vjUD0Vk05kTTuYJu6dEvrM/G4LLnE/bpY4pzo4vDNtKOLWczi8g==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-geeky/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-geppaku",
+      "id": "hugo-geppaku",
+      "version": "0.1.0",
+      "title": "Geppaku",
+      "description": "Bluish-white classic blogging panels and side navigation.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-geppaku-v0.1.0/hugo-geppaku-0.1.0.zip",
+      "integrity": "sha512-nxhZyBNsyh81LY1d/A/2bfS2fXpu8M9en57LT9yGy+C2yugG4T3MTX7eimiclkqLh8OU9zTFMg+MsFajx8SLgw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-geppaku/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -7361,6 +7683,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-june",
+      "id": "hugo-june",
+      "version": "0.1.0",
+      "title": "June",
+      "description": "Personal introduction, dated notes and readable native taxonomy navigation.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-june-v0.1.0/hugo-june-0.1.0.zip",
+      "integrity": "sha512-c+EwgEb3I8XDzjCtwrjpCi3TsvajeeR5cq9QOGDRcx4ueQ8NX7MA+KjjPvap6mJ64g5sQAcU7j+eO/JHkyFIhw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-june/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-kana",
       "id": "hugo-kana",
       "version": "0.1.1",
@@ -7431,6 +7767,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-kyrie",
+      "id": "hugo-kyrie",
+      "version": "0.1.0",
+      "title": "Kyrie",
+      "description": "Modular publishing pages and native section cards for projects and writing.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-kyrie-v0.1.0/hugo-kyrie-0.1.0.zip",
+      "integrity": "sha512-rwiGjQdhaYSt6q/sDmX2VRsqI6Xa3V9NqwIdR/GFHSJd5x2OHm+P8kMdkuSSiqQB9Fz1oHb6tfSEFqe2zMaaZw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-kyrie/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-lamp",
       "id": "hugo-lamp",
       "version": "0.1.0",
@@ -7439,6 +7789,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-lamp-v0.1.0/hugo-lamp-0.1.0.zip",
       "integrity": "sha512-nG3618p6300s2E7EktzarMi4OfdcafZOFLzDAvMo9hc7sOYDd2ZZwUoJCS4cpup7KbBzV4dQsWWoyQ+hj9MJ2A==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-lamp/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-less-is-more",
+      "id": "hugo-less-is-more",
+      "version": "0.1.0",
+      "title": "Less Is More",
+      "description": "Lean writing board with centered native article title/date and editorial description.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-less-is-more-v0.1.0/hugo-less-is-more-0.1.0.zip",
+      "integrity": "sha512-NfwjgE/+qH3fTF5f4c09JPleFWofbP3d/mhh85w6QZcJ+dZtFrqWm9bM2q5YdGUpz6s6m3p3gkkcs0pNNeAFYw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-less-is-more/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -7635,6 +7999,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-monday-v0.1.0/hugo-monday-0.1.0.zip",
       "integrity": "sha512-Synz8RfyK2+YNK4pvLFtDs7IA1PVOv6eHNbS9HnHSToUi2Wm5egJo9SiinZxlUKDsB3f4iisNDJlVb4PWqT1EA==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-monday/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-monograph-grid",
+      "id": "hugo-monograph-grid",
+      "version": "0.1.0",
+      "title": "Monograph Grid",
+      "description": "Grid-breakout publication with wide tables and code around a narrow prose track.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-monograph-grid-v0.1.0/hugo-monograph-grid-0.1.0.zip",
+      "integrity": "sha512-rxL2mjjDSUwm1VlWZxVPrSpJFFRffvyrKtNLXEz7b5DE7YIhDuP4x8btzVD6yxg5qAqglijsYy8twAK00uaXew==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-monograph-grid/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -8005,6 +8383,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-praxis",
+      "id": "hugo-praxis",
+      "version": "0.1.0",
+      "title": "Praxis",
+      "description": "Print-led technical magazine with large serif cover typography and article drop caps.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-praxis-v0.1.0/hugo-praxis-0.1.0.zip",
+      "integrity": "sha512-nmfJTVzpmQ//gH8K1vBbkgNIgZyfa1rP2J2HHSjjBUA0P9r/TuWP4IsefTsRvtlLefYobBh996FjGPgwA61dHg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-praxis/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-primer",
       "id": "hugo-primer",
       "version": "0.1.0",
@@ -8153,6 +8545,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-rocinante-v0.1.0/hugo-rocinante-0.1.0.zip",
       "integrity": "sha512-0Xjic5EcuZ9dRfnMvbnu556kDzsPgt7FU+hsJufeidkR2AKjkmVV81TsDspGI7StJh6dYRLNUHugZKPRpMGGfQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-rocinante/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-rokkaku",
+      "id": "hugo-rokkaku",
+      "version": "0.1.0",
+      "title": "Rokkaku",
+      "description": "Compact taxonomy-first archive with a clean Japanese editorial surface.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-rokkaku-v0.1.0/hugo-rokkaku-0.1.0.zip",
+      "integrity": "sha512-h+oM2xk1JC3K+VDV7d8Ob+yFOAEm0iDzq4EUOb7NuNmWTnj8iFw5GyZ9UTXGaXRWJvpU7n8YMJxIUX7q9PAhjQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-rokkaku/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -9209,6 +9615,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-timeless",
+      "id": "hugo-timeless",
+      "version": "0.1.0",
+      "title": "Timeless",
+      "description": "Year-grouped personal journal using the native paginated chronology.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-timeless-v0.1.0/hugo-timeless-0.1.0.zip",
+      "integrity": "sha512-p37p79tsi3vCioXEo6sJqkKxpNnfiP5THSGLJl0su3BtyLSusXoaOO5isL4xM6Xz1n3CNjTAyc1yeOMIDCozpQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-timeless/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-tirra",
       "id": "hugo-tirra",
       "version": "0.1.0",
@@ -9391,6 +9811,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-xpage",
+      "id": "hugo-xpage",
+      "version": "0.1.0",
+      "title": "Xpage",
+      "description": "High-contrast square editorial layout with clear index, native cards and yellow accents.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-xpage-v0.1.0/hugo-xpage-0.1.0.zip",
+      "integrity": "sha512-Pcqe2IEe0yDNBYfxf3nD+jWUD+K7Z9B7qIVhYb/GNzxtGVM3T1i7OVB/yqp9SOrNtqu1xc2KqrXELGCqhTCX0Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-xpage/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-zahi",
       "id": "hugo-zahi",
       "version": "0.1.0",
@@ -9567,6 +10001,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/ici-v0.1.0/ici-0.1.0.zip",
       "integrity": "sha512-1MfLhBRlc3ILpZCahhxM8jJSPUgS3nnUgllLHIOlxCcr7uxoTeg8q9WWYnkgdPGHnGI2LTM6jKqIetHDNG2Q+w==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/ici/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "identity",
+      "id": "identity",
+      "version": "0.1.0",
+      "title": "Identity",
+      "description": "A dark personal profile journal with a panoramic lead and an ordinary reading sidebar.",
+      "download": "https://github.com/firekylin/themes/releases/download/identity-v0.1.0/identity-0.1.0.zip",
+      "integrity": "sha512-VwHBITgwmTis0K6mrGFTCr5f41TiYLi9JV6Q9OP0VuYQbowPSdB6e+nuuGASlzHydVfJSvkWfyhXNNLFUtUR6g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/identity/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -9959,6 +10407,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/jekyll-yat-v0.1.0/jekyll-yat-0.1.0.zip",
       "integrity": "sha512-vlGpCiip4co1J5WmNa+PvV3EoQEiXXCa7jLeXdQlzQofX4s1D2Kv0Uj0QkOlhr2XQpJOEl09wmthqHCLfy7+/Q==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-yat/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "jiestyle-two",
+      "id": "jiestyle-two",
+      "version": "0.1.0",
+      "title": "JieStyle Two",
+      "description": "A Chinese reading journal with a blue fixed navigation rail and compact dotted rows.",
+      "download": "https://github.com/firekylin/themes/releases/download/jiestyle-two-v0.1.0/jiestyle-two-0.1.0.zip",
+      "integrity": "sha512-o+ng8VmK+AK/d0cjRp1r0i20fVgus2ouwluufCWlfuFmGNw5chbUkq+O1j8tOpABcj0rIm4NxlebjWokS2K2hw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jiestyle-two/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -11398,6 +11860,20 @@
     },
     {
       "type": "theme",
+      "name": "noah-lite",
+      "id": "noah-lite",
+      "version": "0.1.0",
+      "title": "Noah Lite",
+      "description": "A restrained portrait-led editorial gallery with staggered cover framing.",
+      "download": "https://github.com/firekylin/themes/releases/download/noah-lite-v0.1.0/noah-lite-0.1.0.zip",
+      "integrity": "sha512-mI6XeAevfmQsEgYH0oNnmuuhCdNdoWkg+IavsB9Nf9xQWXpgQUJP00MXbRJKaf0BylJMrBADPyc1lK5pzJXPEA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/noah-lite/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "nocturnalzone-hugo-theme",
       "id": "nocturnalzone-hugo-theme",
       "version": "0.1.1",
@@ -11532,6 +12008,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/nuxt-ui-journal-v0.1.0/nuxt-ui-journal-0.1.0.zip",
       "integrity": "sha512-nZmACiS7qXVFH2naM+y5USzq31PYI87+4V/acVH1/EPAwdYFqqMoQ6it0o7SoQ8ktwvRF14hEWfGaDnyUtqZWA==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/nuxt-ui-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "ollie",
+      "id": "ollie",
+      "version": "0.1.0",
+      "title": "Ollie",
+      "description": "A lavender editorial introduction and softly bordered publishing cards.",
+      "download": "https://github.com/firekylin/themes/releases/download/ollie-v0.1.0/ollie-0.1.0.zip",
+      "integrity": "sha512-FCuYxtuCdceRvCMC1KHjHg4TkCZ4LldGyskZhtOnNbUrIf77ZwbQbQi9f34/K1PcVarj/QBpeQKichHbV3h0Rw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/ollie/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -13478,6 +13968,20 @@
     },
     {
       "type": "theme",
+      "name": "teahouse",
+      "id": "teahouse",
+      "version": "0.1.0",
+      "title": "Teahouse",
+      "description": "A dark-red personal journal with compact date tags and readable stories.",
+      "download": "https://github.com/firekylin/themes/releases/download/teahouse-v0.1.0/teahouse-0.1.0.zip",
+      "integrity": "sha512-+ORIlKAOUnaisqgUkVjAebJlLnQzOX5lIyUD0mdx7QsGrSQaldmk56Rnyen1fc7TljFRHOseujFnvadSxggdjQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/teahouse/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "tella",
       "id": "tella",
       "version": "0.1.1",
@@ -14052,6 +14556,20 @@
     },
     {
       "type": "theme",
+      "name": "vitepress-justin-journal",
+      "id": "vitepress-justin-journal",
+      "version": "0.1.0",
+      "title": "Justin Journal",
+      "description": "CJK-friendly reading and article archive with a compact docs-style navigator.",
+      "download": "https://github.com/firekylin/themes/releases/download/vitepress-justin-journal-v0.1.0/vitepress-justin-journal-0.1.0.zip",
+      "integrity": "sha512-qfHOeOjx2gEtsKHvHAb9DBLwpH1Rk3Dp5Sv7aDLuB6saC4zgngpN5JJEJ9ma9u0WCwrrpfIPZxxGSLnYvrIgHQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/vitepress-justin-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "vitepress-sfx-blog",
       "id": "vitepress-sfx-blog",
       "version": "0.1.0",
@@ -14214,6 +14732,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/wave-v0.1.1/wave-0.1.1.zip",
       "integrity": "sha512-fRZ54OUScQ60sgV7T58P4wOkj8TZW+jjT4dN8VodnzEgpW1a2G5SZsjBpT8a1X6YiWezn/IstmSqwxChWkZ7BQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/wave/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "webman-modern",
+      "id": "webman-modern",
+      "version": "0.1.0",
+      "title": "Modern by WebMan",
+      "description": "A dark, teal-lined creative journal with a wide feature and bold photo excerpts.",
+      "download": "https://github.com/firekylin/themes/releases/download/webman-modern-v0.1.0/webman-modern-0.1.0.zip",
+      "integrity": "sha512-H9qq2S5yHLEH9Y/3F3joeU0osclAKecVVlj274SHHR1c0TsB6Ow6gF9/8vwYliYmrCpY2JDJJGgAtv/4bH/82A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/webman-modern/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
