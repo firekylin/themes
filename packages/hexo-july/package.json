@@ -1,0 +1,34 @@
+{
+  "name": "hexo-july",
+  "title": "July",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet recent-post index with serif titles and a dusty blue reading rhythm.",
+  "license": "MIT",
+  "author": "0xxb; Firekylin contributors",
+  "homepage": "https://github.com/0xxb/hexo-theme-july",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-july"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-july"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
