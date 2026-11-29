@@ -1,0 +1,34 @@
+{
+  "name": "nocturnalzone-hugo-theme",
+  "title": "NocturnalZone",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Separately styled quiet journal with small day labels, rounded dark cards, and an adaptive light palette.",
+  "license": "MIT",
+  "author": "NocturnalZone; Firekylin contributors",
+  "homepage": "https://github.com/noxyzone/nocturnalzone-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/nocturnalzone-hugo-theme"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "nocturnalzone-hugo-theme"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
