@@ -1,0 +1,34 @@
+{
+  "name": "hugo-travis-notes",
+  "title": "Travis Notes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal title banner above a divided navigation and reading column.",
+  "license": "MIT",
+  "author": "Travis Nuttall; Firekylin contributors",
+  "homepage": "https://github.com/Traviskn/hugo_theme_travis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-travis-notes"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-travis-notes"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
