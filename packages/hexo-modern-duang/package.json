@@ -1,0 +1,34 @@
+{
+  "name": "hexo-modern-duang",
+  "title": "Modern Duang",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Padded pastel clay panels, original soft dimensional shapes and a card-driven reading index.",
+  "license": "MIT",
+  "author": "PlayWithAndyJin; Firekylin contributors",
+  "homepage": "https://github.com/PlayWithAndyJin/hexo-theme-modernduang",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-modern-duang"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-modern-duang"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
