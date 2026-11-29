@@ -1,0 +1,34 @@
+{
+  "name": "lume-sono-gallery",
+  "title": "Soño Gallery",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An expressive photo journal gallery with native tagged browsing and direct article links.",
+  "license": "MIT",
+  "author": "koikurasu; Firekylin contributors",
+  "homepage": "https://github.com/koikurasu/sono",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/lume-sono-gallery"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "lume-sono-gallery"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

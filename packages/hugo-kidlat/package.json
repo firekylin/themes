@@ -1,0 +1,34 @@
+{
+  "name": "hugo-kidlat",
+  "title": "Kidlat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Low-bandwidth readable native text index with a quiet command-style masthead.",
+  "license": "Apache-2.0",
+  "author": "Leon Kidlat; Firekylin contributors",
+  "homepage": "https://github.com/kidlat2024/kidlat",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-kidlat"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-kidlat"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

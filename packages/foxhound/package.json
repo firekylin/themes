@@ -1,0 +1,17 @@
+{
+  "name": "foxhound",
+  "title": "Foxhound",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A warm, red-titled writer journal with quiet dates beside each story.",
+  "license": "GPL-2.0-or-later",
+  "author": "Kelly Dwan and Mel Choyce; Firekylin contributors",
+  "homepage": "https://github.com/ryelle/Foxhound",
+  "firekylin": {
+    "type": "theme",
+    "id": "foxhound"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "lume-simple-blog",
+  "title": "Lume Simple Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Light paper-like date-led publication with normal archives and unobtrusive controls.",
+  "license": "MIT",
+  "author": "Óscar Otero; Firekylin contributors",
+  "homepage": "https://github.com/lumeland/theme-simple-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/lume-simple-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "lume-simple-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

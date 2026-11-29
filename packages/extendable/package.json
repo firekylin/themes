@@ -1,0 +1,17 @@
+{
+  "name": "extendable",
+  "title": "Extendable",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cinematic photo-led introduction above a clean one-column story feed.",
+  "license": "GPL-2.0-or-later",
+  "author": "Extendify; Firekylin contributors",
+  "homepage": "https://github.com/extendify/extendable",
+  "firekylin": {
+    "type": "theme",
+    "id": "extendable"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
