@@ -1,0 +1,12 @@
+{
+  "name":"livro",
+  "title":"Livro",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A dark, book-like theme for long-form writing, with an unadorned Newsreader reading column.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/livro/",
+  "firekylin":{"type":"theme","id":"livro"},
+  "engines":{"firekylin":">=2.17.1"}
+}
