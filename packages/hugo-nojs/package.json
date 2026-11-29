@@ -1,0 +1,34 @@
+{
+  "name": "hugo-nojs",
+  "title": "NoJS",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Plain tinted semantic reader and native post navigation with JavaScript disabled.",
+  "license": "MIT",
+  "author": "Andy Sukowski-Bang; Firekylin contributors",
+  "homepage": "https://gitlab.com/andy.sb/nojs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-nojs"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-nojs"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
