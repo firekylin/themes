@@ -1,0 +1,34 @@
+{
+  "name": "pelican-plumage",
+  "title": "Plumage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A framed editorial journal with two complementary navigation side panels.",
+  "license": "GPL-2.0-or-later",
+  "author": "Kevin Deldycke and contributors; Firekylin contributors",
+  "homepage": "https://github.com/kdeldycke/plumage",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pelican-plumage"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pelican-plumage"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

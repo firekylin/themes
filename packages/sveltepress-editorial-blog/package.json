@@ -1,0 +1,34 @@
+{
+  "name": "sveltepress-editorial-blog",
+  "title": "SveltePress Editorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Editorial reading with serif headlines, asymmetric story panels and clear article metadata.",
+  "license": "MIT",
+  "author": "SveltePress contributors; Firekylin contributors",
+  "homepage": "https://github.com/SveltePress/sveltepress/tree/1daea61b6eefead4b75398fcc1fdbce6beafbd07/packages/theme-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/sveltepress-editorial-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "sveltepress-editorial-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
