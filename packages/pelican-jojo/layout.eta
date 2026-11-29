@@ -1,0 +1,21 @@
+<% const site = await firekylin.widget('Widget_Options'); const config = site.themeConfig; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>">
+<title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body id="top" class="pelican-jojo">
+<a class="skip-link" href="#main">跳转到正文</a>
+<header class="masthead">
+<a class="site-title" href="/"><%= site.title() %></a>
+<nav aria-label="主导航">
+<% const seen = new Set(['/']); for (const item of [...site.navigation,{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) {
+ if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+<a href="<%= item.url %>"><%= item.label %></a>
+<% } %>
+</nav>
+</header>
+<div class="jojo-shell"><aside class="jojo-left"><nav aria-label="快速工具"><a href="/search.html">搜索</a><a href="#top">顶部</a><a href="#bottom">页尾</a><a href="/archives">归档</a></nav></aside><main id="main"><%~ block('content') %></main><aside class="jojo-right"><section><h2>关于本站</h2><p><%= site.description() %></p><a href="/archives">浏览近期文章</a></section><section><h2>文章索引</h2><nav aria-label="浏览文章"><a href="/categories">文章分类</a><a href="/tags">标签</a></nav></section></aside></div>
+<footer id="bottom"><span><%= config.footerText || site.title() %></span><a href="/rss.xml">RSS</a></footer>
+</body></html>
