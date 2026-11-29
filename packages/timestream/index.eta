@@ -1,0 +1,23 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const home = archive.pageUrl(1).split('?')[0] === '/'
+  && !['category','tag','author','search'].some(kind => archive.is(kind))
+  && (!archive.pagination || archive.pagination.currentPage === 1);
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (home) {
+    const c=site.themeConfig || {};
+    const intro=c.timelineIntro || site.description();
+  %>
+    <header class="timeline-intro">
+      <svg width="108" height="88" viewBox="0 0 108 88" role="presentation" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M54 83q-6-20-9-43 1-15 7-34 7 5 14 24 11-7 30-7-4 19-26 31 18 4 30 18-23 4-43-15-4 6-3 26"/><path d="M53 58Q35 54 17 17q22 1 33 21M49 60Q27 62 7 43q19-9 32 1M54 83q10-12 25-12M53 83q-17-2-28-13"/><path d="M47 41 24 27m42 10 21-7m-23 26 22 13m-53-17-17-4"/></svg>
+      <h1><%= c.timelineTitle || site.title() %></h1>
+      <% if (intro) { %><p><%= intro %></p><% } %>
+    </header>
+  <% } %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <%~ include('./inc/list', { archive }) %>
+<% }) %>

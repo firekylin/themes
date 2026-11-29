@@ -1,0 +1,11 @@
+{
+  "name":"timestream","title":"Timestream","version":"0.1.0","private":true,
+  "description":"A chronological project journal with large introductory typography and an earthy timeline.",
+  "license":"GPL-2.0-or-later","author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/timestream/",
+  "firekylin":{"type":"theme","id":"timestream"},"engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"timelineTitle","label":"首页年表标题"},
+    {"type":"textarea","name":"timelineIntro","label":"首页年表简介"}
+  ]
+}
