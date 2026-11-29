@@ -1,0 +1,34 @@
+{
+  "name": "zola-persona",
+  "title": "Persona by Heng-Sheng Chang",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A filterable editorial gallery that preserves card widths and centers one- or two-entry topic results.",
+  "license": "MIT",
+  "author": "Heng-Sheng Chang; Firekylin contributors",
+  "homepage": "https://github.com/hanson-hschang/Persona-Zola-Theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-persona"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-persona"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
