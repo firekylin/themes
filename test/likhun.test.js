@@ -54,3 +54,8 @@ test('likhun limits actual featured native entries to the first home route', asy
     assert.doesNotMatch(await render('likhun','index',{request,currentPage:request.includes('page=') ? 2 : 1}), /class="likhun-trending"/);
   }
 });
+
+test('Likhun article metadata uses its adaptive muted text color', () => {
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/likhun/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.likhun-heading p\{[^}]*color:var\(--dim\)/);
+});
