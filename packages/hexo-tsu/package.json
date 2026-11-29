@@ -1,0 +1,34 @@
+{
+  "name": "hexo-tsu",
+  "title": "Tsu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Light technical journal with dark-blue story markers and an unobtrusive right profile.",
+  "license": "MIT",
+  "author": "zjx137; Firekylin contributors",
+  "homepage": "https://github.com/zjx137/hexo-theme-Tsu",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-tsu"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-tsu"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
