@@ -1,0 +1,17 @@
+{
+  "name":"aldente",
+  "title":"Al Dente",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A recipe journal with a featured category trio, warm paper navigation and an appetite-forward grid.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/aldente/",
+  "firekylin":{"type":"theme","id":"aldente"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"textarea","name":"categories","label":"特色分类","help":"最多三行，每行：分类名 | /cate/slug | 封面 URL。未填则展示最近三篇菜谱。"},
+    {"type":"text","name":"subscribeTitle","label":"订阅横条标题"},
+    {"type":"text","name":"subscribeText","label":"订阅横条描述"}
+  ]
+}

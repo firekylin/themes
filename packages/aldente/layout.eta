@@ -1,0 +1,23 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['/tags','标签'], ['/search.html','搜索']]) {
+  if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body><a class="skip" href="#main">跳转到正文</a>
+<header class="aldente-header">
+  <a class="site-title" href="/"><%= site.title() %></a>
+  <% if (site.description()) { %><p class="tagline"><%= site.description() %></p><% } %>
+  <nav aria-label="主导航"><ul>
+    <% for (const [url, label] of nav) { if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''))) { %><li><a href="<%= url %>"><%= label %></a></li><% }} %>
+  </ul></nav>
+  <form class="recipe-search" action="/search.html" method="get" role="search"><label for="recipe-keyword">搜索菜谱</label><input id="recipe-keyword" name="keyword" type="search"><button>搜索</button></form>
+</header>
+<main id="main" class="aldente-main"><%~ block('content') %></main>
+<footer class="aldente-footer"><a href="/"><%= site.title() %></a><a href="https://wordpress.com/theme/aldente/">Al Dente by Automattic</a></footer>
+</body></html>
