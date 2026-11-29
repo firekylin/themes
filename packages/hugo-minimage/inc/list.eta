@@ -1,0 +1,13 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){
+ const title=archive.title(); const options=archive.row?.options||{};
+ const locked=archive.row?.password_protected||options.passwordProtected||options.postPasswordHash||title==='此内容被密码保护';
+ const src=locked?'':String(options.featuredImage||'');
+ const hasCover=/^(https?:\/\/|\/(?!\/))/i.test(src); count++;
+%>
+<article class="mi-story<%= hasCover?' mi-cover':'' %>">
+  <a href="<%= archive.permalink %>">
+    <% if(hasCover){ %><img src="<%= src %>" alt="" loading="lazy"><% } %>
+    <div class="mi-caption"><h2><%= title %></h2><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY.MM.DD') %></time></div>
+  </a>
+</article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>
