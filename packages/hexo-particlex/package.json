@@ -1,0 +1,34 @@
+{
+  "name": "hexo-particlex",
+  "title": "ParticleX",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Translucent navigation, rounded cards, pastel accents and a profile column.",
+  "license": "MIT",
+  "author": "theme-particlex; Firekylin contributors",
+  "homepage": "https://github.com/theme-particlex/hexo-theme-particlex",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-particlex"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-particlex"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
