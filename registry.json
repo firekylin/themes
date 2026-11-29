@@ -297,6 +297,20 @@
     },
     {
       "type": "theme",
+      "name": "arbutus",
+      "id": "arbutus",
+      "version": "0.1.0",
+      "title": "Arbutus",
+      "description": "A delicate author mark and clean wide photo journal.",
+      "download": "https://github.com/firekylin/themes/releases/download/arbutus-v0.1.0/arbutus-0.1.0.zip",
+      "integrity": "sha512-pJ2RyxBnk1lrTV3y1fublkOyXPWAhVJbeIYqKjk2Wobh95+jiyDjZkYj0vcloygmcQh0VEu7wl0oH3GYWYVbrw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/arbutus/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "archer",
       "id": "archer",
       "version": "0.1.0",
@@ -493,6 +507,20 @@
     },
     {
       "type": "theme",
+      "name": "astro-hsublog",
+      "id": "astro-hsublog",
+      "version": "0.1.0",
+      "title": "HsuBlog",
+      "description": "Soft framed reading cards with compact native category, tag and RSS sidebar.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-hsublog-v0.1.0/astro-hsublog-0.1.0.zip",
+      "integrity": "sha512-fbBWejYbA6QO25/K77n9/u+EfvnunFZXGDUmXH+pxDDA/SdEqVb87bUMl8B7lFrtDptmmjWSEU/ase1vGIOw7Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-hsublog/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "astro-moeyua-typography",
       "id": "astro-moeyua-typography",
       "version": "0.1.0",
@@ -563,6 +591,20 @@
     },
     {
       "type": "theme",
+      "name": "astro-structural",
+      "id": "astro-structural",
+      "version": "0.1.0",
+      "title": "Structural",
+      "description": "Twelve-column visible engineering grid and an asymmetric mosaic of recent writing.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-structural-v0.1.0/astro-structural-0.1.0.zip",
+      "integrity": "sha512-5rC+UchcZDZqzJsFlED+GgHiLebsi16DXU/UjB0k0/SWm/3YAlO4YN5EwnXNzys/6bcbNMlBRddhN08N1CXrsw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-structural/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "astro-sumi",
       "id": "astro-sumi",
       "version": "0.1.0",
@@ -571,6 +613,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/astro-sumi-v0.1.0/astro-sumi-0.1.0.zip",
       "integrity": "sha512-IOr14QgUHXgLWDg2zz7h57YAmd+8FJk7dYuqkehBDRXyLVL9/GYRokpq2Fo1OR24ZI6flDMX7N0F5g8rx57n5Q==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-sumi/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "astro-yi",
+      "id": "astro-yi",
+      "version": "0.1.0",
+      "title": "Yi",
+      "description": "Fast developer journal with a small monochrome column, dates and search utility rail.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-yi-v0.1.0/astro-yi-0.1.0.zip",
+      "integrity": "sha512-pVBVy0cLHb7oIaAkOjwkzi+8lBWGg9LVxqWMeR+HQefrKmZMGKxJj9wQAWhoqFUEEPO7UcBtR5n9MYYVMRUETw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-yi/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -3539,6 +3595,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-doc",
+      "id": "hexo-doc",
+      "version": "0.1.0",
+      "title": "Doc for Hexo",
+      "description": "Documentation-focused browsing, a muted topic rail and plain, readable technical sheets.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-doc-v0.1.0/hexo-doc-0.1.0.zip",
+      "integrity": "sha512-/AScPB+PLBNrl93k6DlmFn0HKkqSS7UQ+Ro49uOVZ0Je00MUIy40MTu11kE5pnlCeBXQ8Ug679rsHxwCFe4c/A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-doc/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-element",
       "id": "hexo-element",
       "version": "0.1.0",
@@ -3945,6 +4015,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-mdsuper",
+      "id": "hexo-mdsuper",
+      "version": "0.1.0",
+      "title": "MDSuper for Hexo",
+      "description": "Rounded dark application drawer, teal Material You header and native photography cards.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-mdsuper-v0.1.0/hexo-mdsuper-0.1.0.zip",
+      "integrity": "sha512-r07AKri/bhewIX8ZRbBF9BfTG/jmQBbIHEt1XYxHiyrxajEWpP2rUgwMiAhAoEv9TRTjStI9znIsW/1elRi/rg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-mdsuper/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-mellow",
       "id": "hexo-mellow",
       "version": "0.1.0",
@@ -4009,6 +4093,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-milo-v0.1.0/hexo-milo-0.1.0.zip",
       "integrity": "sha512-igH4vXaVrwPRQuMgMWDjQDcmIWqMrzKcmPD1lM8uP0XtI6cvOLpl7bbBM/DyLzW2HwMImxcHxQcX7H52tYPbVA==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-milo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-minimalism",
+      "id": "hexo-minimalism",
+      "version": "0.1.0",
+      "title": "Minimalism for Hexo",
+      "description": "Compact rounded article index and muted native light/dark reading palette.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-minimalism-v0.1.0/hexo-minimalism-0.1.0.zip",
+      "integrity": "sha512-4c5E9iR0iazzpu0Izfv0aaNdIARis4Z9rpsV4Gn0Cll/zlMYcHCOaKFh3mm8GZe89Y3Qo68a+fs2xg1zKVB+cw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-minimalism/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -4211,6 +4309,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-one-paper",
+      "id": "hexo-one-paper",
+      "version": "0.1.0",
+      "title": "One Paper",
+      "description": "A soft white reading sheet on charcoal with writerly typography and generous margins.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-one-paper-v0.1.0/hexo-one-paper-0.1.0.zip",
+      "integrity": "sha512-51jY5KxHjkEOmxzW0Ek3rn782jmkG9aNIdd9ZmoMYjq/MpoWnj15u436mjKPTWOhrCGcGlwn2sCxUdO+vE4pLQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-one-paper/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-orange-way",
       "id": "hexo-orange-way",
       "version": "0.1.0",
@@ -4247,6 +4359,34 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-overdose-v0.1.0/hexo-overdose-0.1.0.zip",
       "integrity": "sha512-fR8994WbnbBDFXN1AGaK8FHhYMRanZdD8Lsr1n1ATmWOUqBNVWZTRGgMYR4kI6jtSZnQ5IZA9oUgKdZhpTKagw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-overdose/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-pandollo",
+      "id": "hexo-pandollo",
+      "version": "0.1.0",
+      "title": "Pandollo",
+      "description": "Dark slate editor palette with warm identity, teal navigation and cyan story titles.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-pandollo-v0.1.0/hexo-pandollo-0.1.0.zip",
+      "integrity": "sha512-NBqjNwA7gZpYz5IUXQR7PmnLjdX02j/pMaA6N6x5HGfMgKkYopTkDbAFsdYxM2X4Lt5jmyKazCnWGOK0PZXPHQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-pandollo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-paperwhite",
+      "id": "hexo-paperwhite",
+      "version": "0.1.0",
+      "title": "Paperwhite for Hexo",
+      "description": "High-contrast serif reading with a centered site title and long breathing space.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-paperwhite-v0.1.0/hexo-paperwhite-0.1.0.zip",
+      "integrity": "sha512-0xQ/G1x3KcQCBTnGXAHf9Qi3yhbdK3UzpuptOKhuIfu0+UhHiTinvU1rDWO68xbQ3wpGqp72c/ywXn31GgM2tA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-paperwhite/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -7123,6 +7263,20 @@
     },
     {
       "type": "theme",
+      "name": "indice",
+      "id": "indice",
+      "version": "0.1.0",
+      "title": "Indice",
+      "description": "A plain blue-text reference journal with tactical local navigation.",
+      "download": "https://github.com/firekylin/themes/releases/download/indice-v0.1.0/indice-0.1.0.zip",
+      "integrity": "sha512-TJ+U286DrvUgUMgMsuDHpHPsb/DuKzQHVYgNTahl6M2WPjRS7m3SHpBBjxSYfFIDjzF8j7gFI6cZPVIVGgvrag==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/indice/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "@firekylin/theme-indigo",
       "id": "indigo",
       "version": "0.1.0",
@@ -8455,6 +8609,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/moviescript-v0.1.0/moviescript-0.1.0.zip",
       "integrity": "sha512-TU8u3tMq24WkG6Kc6AOsuDGcF4iRA8BuUts24zZj9QasGhgkuWatf8o+u4dvWVYk5dMKCsTGjp4VtQYKRR7i2g==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/moviescript/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "mpho",
+      "id": "mpho",
+      "version": "0.1.0",
+      "title": "Mpho",
+      "description": "A dark narrow stream of smaller native essays and notes.",
+      "download": "https://github.com/firekylin/themes/releases/download/mpho-v0.1.0/mpho-0.1.0.zip",
+      "integrity": "sha512-boyW8EJ6uR0GJC26s05fAD2OwO4OkIHdvYSsB6Qs3aDj51P8vsqfWrgWASNIe25TxFlfglIlTdT+HSJF0Sgmnw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/mpho/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -10350,6 +10518,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/sunderland-v0.1.0/sunderland-0.1.0.zip",
       "integrity": "sha512-cCmk2MC4+sPVlVqe23Oou/rLQVYyvmg8JeOqW53aNL0Aul8MTAFPJg6uCciPF6VoPUYI2x+6KD8GnEvwZecVnw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/sunderland/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "surrealist",
+      "id": "surrealist",
+      "version": "0.1.0",
+      "title": "Surrealist",
+      "description": "A vivid original geometric dream-art poster and native reading archive.",
+      "download": "https://github.com/firekylin/themes/releases/download/surrealist-v0.1.0/surrealist-0.1.0.zip",
+      "integrity": "sha512-qidlkcOG+cf6mlJNAmqmH68gk5PvMatJsTDyx8TkbSHB0hTCq/7mt5qpl/UKvs6DzaDxT/sOIB+7YgxVPg0xIw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/surrealist/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
