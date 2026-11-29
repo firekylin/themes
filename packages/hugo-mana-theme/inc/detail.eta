@@ -1,0 +1,21 @@
+<% const archive=firekylin.archive; %>
+<article class="mna-detail">
+  <header class="detail-header">
+    <h1 class="mna-title"><%= archive.title() %></h1>
+    <% if(firekylin.kind!=='page'){ %><div class="post-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% const author=archive.author(); if(author){ %> · <%= author %><% } %></div><% } %>
+  </header>
+    <div class="post-body prose">
+    <% if(firekylin.kind==='attachment'){ const m=archive.row?.options?.attachment||{}; const url=String(m.url||''); const mime=String(m.mime||''); if(/^(https?:\/\/|\/(?!\/))/i.test(url)){ %>
+      <section class="attachment-media">
+      <% if(mime.startsWith('image/')){ %><img src="<%= url %>" alt="<%= archive.title() %>">
+      <% }else if(mime.startsWith('audio/')){ %><audio src="<%= url %>" controls preload="metadata"></audio>
+      <% }else if(mime.startsWith('video/')){ %><video src="<%= url %>" controls preload="metadata"></video><% } %>
+        <p><a href="<%= url %>" download><%= m.name||archive.title() %></a></p>
+      </section>
+    <% } } %><%~ archive.content() %>
+  </div>
+  <ul class="entry-tags">
+<% for(const c of archive.row?.cate||[]){ %><li><a href="/cate/<%= encodeURIComponent(c.pathname) %>"><%= c.name %></a></li><% } %>
+<% for(const t of archive.row?.tag||[]){ %><li><a href="/tag/<%= encodeURIComponent(t.pathname) %>">#<%= t.name %></a></li><% } %>
+</ul>
+</article>
