@@ -1943,6 +1943,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-3-hexo",
+      "id": "hexo-3-hexo",
+      "version": "0.1.0",
+      "title": "3-hexo",
+      "description": "Three-board notebook with category explorer, post index and reading pane.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-3-hexo-v0.1.0/hexo-3-hexo-0.1.0.zip",
+      "integrity": "sha512-awanOBKfl/v46JOhfrdOfDcfqF3Lt43DlXj3v3BtRARIouLABsBpgzlEXa6wyZKLCM2b8ThdzSNuwnD+j34pvA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-3-hexo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-a4",
       "id": "hexo-a4",
       "version": "0.1.0",
@@ -2069,6 +2083,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-icer",
+      "id": "hexo-icer",
+      "version": "0.1.0",
+      "title": "Icer",
+      "description": "A wide frosty masthead, blue accents and a white panel for the reading index.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-icer-v0.1.0/hexo-icer-0.1.0.zip",
+      "integrity": "sha512-xo7Ndx8s+6fzX94hbcot9KA2NFd4J3sF4tBfkDAckyNJUC6A0Hqw8DE9zUaUWn1oUGaKLFtFniEGPqo1uER/Jg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-icer/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-inside",
       "id": "hexo-inside",
       "version": "0.1.0",
@@ -2077,6 +2105,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-inside-v0.1.0/hexo-inside-0.1.0.zip",
       "integrity": "sha512-GX5Az03umpYDOx1L0mmYTbuGhzycvqlS5p14P4Qh5cM32ZCyulmapm0eWd1+uN7GJLgwjF5KRbhrxCAzsVYTBQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-inside/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-insnow",
+      "id": "hexo-insnow",
+      "version": "0.1.0",
+      "title": "Insnow",
+      "description": "Minimal blue-accent journal with an open title block, recent entries and a muted night surface.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-insnow-v0.1.0/hexo-insnow-0.1.0.zip",
+      "integrity": "sha512-qEZ9Mu4tbDtDuAhkhTf8AOvmgmspzEUghBhKaNKKyRNu5X1cLIpm+qAGc6Y4KZl/Kkv6M19NBwg91SNTQMjhHw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-insnow/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -2181,6 +2223,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-quiet-reader",
+      "id": "hexo-quiet-reader",
+      "version": "0.1.0",
+      "title": "Quiet Reader",
+      "description": "A bookish reading list with cream paper, quiet serif typography and a no-script dark palette.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-quiet-reader-v0.1.0/hexo-quiet-reader-0.1.0.zip",
+      "integrity": "sha512-S/mltsaL1w7DAk+7anoBnfnAhllhNYipc2jO3n3wW8pyzbLa6nLlhnoJ2MAQt8w/JmExTRORtUpXLil55aq67A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-quiet-reader/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-shiro",
       "id": "hexo-shiro",
       "version": "0.1.0",
@@ -2231,6 +2287,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-typography-v0.1.0/hexo-typography-0.1.0.zip",
       "integrity": "sha512-iTTBHx3DCyHXgpN//YBuH9Du3YgHUUIYPwFPzUhfdQaz8IQOGqb2m7jIF2NmYgyi1HOJPqpfyNbpp2J/nLLm6w==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-typography/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-vanilla",
+      "id": "hexo-vanilla",
+      "version": "0.1.0",
+      "title": "Vanilla for Hexo",
+      "description": "A plain serif journal with outline buttons, ruled entries and deliberately restrained typography.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-vanilla-v0.1.0/hexo-vanilla-0.1.0.zip",
+      "integrity": "sha512-aWj8xI5oeiXZtkCweSW30u5A5I97696y0xyz6IvXUT/dEUquGZzvfRUsDKio9eaBjpMyNo+dyGdVfgnTaKUs4g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-vanilla/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -2671,6 +2741,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-nuo",
+      "id": "hugo-nuo",
+      "version": "0.1.0",
+      "title": "Nuo",
+      "description": "A light split-pane editorial blog with a fixed author sidebar and bright link colors.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-nuo-v0.1.0/hugo-nuo-0.1.0.zip",
+      "integrity": "sha512-RfVmr5cZHlbYgCPB3Baj1eO+sekAgrvav/nLnt6c5/Tx4Xmp6p3eZzHa2KH500eZ37cOoMdU4kNZZAgo8SNjJw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-nuo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-pacman-theme",
       "id": "hugo-pacman-theme",
       "version": "0.1.0",
@@ -3077,6 +3161,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-theme-tailwind",
+      "id": "hugo-theme-tailwind",
+      "version": "0.1.0",
+      "title": "Hugo Tailwind",
+      "description": "A split reading feed with spacious shadowed article cards, a utility column and a light/dark toggle.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-theme-tailwind-v0.1.0/hugo-theme-tailwind-0.1.0.zip",
+      "integrity": "sha512-+ALPJPiY7iKt7mhY5H+GMlzkMA+iWVDbL60iQd+Hgg7Vnefoa1S1M7b+FOWpp/QshqenopgUc0sYkPjGjV2STA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-theme-tailwind/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-theme-tokiwa",
       "id": "hugo-theme-tokiwa",
       "version": "0.1.0",
@@ -3155,6 +3253,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-tikva-v0.1.0/hugo-tikva-0.1.0.zip",
       "integrity": "sha512-M+614UBuRXQTAJ67j5fJX65AbOI4HjcWiT5VvM3sbvjLLhPWgPoG6ngXY1jCKl19zspXFQB594gDkbZk3A7zGw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-tikva/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-tufte",
+      "id": "hugo-tufte",
+      "version": "0.1.0",
+      "title": "Hugo Tufte",
+      "description": "A warm typographic journal with a generous reading margin and native-footnote sidenotes.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-tufte-v0.1.0/hugo-tufte-0.1.0.zip",
+      "integrity": "sha512-CYSrgUu002hxABcV2YAQ7lktB7K6AXCuRiSXYXxjcd3aQzAi4gl1MyXCHRqalp2wUlT45KHxonUgx+diu5MF5w==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-tufte/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -6108,6 +6220,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/zola-ergo-v0.1.1/zola-ergo-0.1.1.zip",
       "integrity": "sha512-amClkEuPvLF1wNBn3W1QzlQgJfsMQIyNYhTskxjaxzRrxbB1pxFaLVwDZsTZTjhHfmkj2zViYwn1NpwqMevmPg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-ergo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "zola-halve",
+      "id": "zola-halve",
+      "version": "0.1.0",
+      "title": "Halve",
+      "description": "Retro Halve’s split composition, green terminal accents and monochrome article archive.",
+      "download": "https://github.com/firekylin/themes/releases/download/zola-halve-v0.1.0/zola-halve-0.1.0.zip",
+      "integrity": "sha512-JyLyCKZWPjCES0SdrDl+AhkVAUWXdbpc88xPU1lYKlUkv7h7/eu6sCpMKN30AI9BHsL+dS/6q9jjVwxb0uwmnQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-halve/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
