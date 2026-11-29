@@ -39,3 +39,4 @@ img,video,audio{max-width:100%;height:auto}
 .booknest-tile h2{font-size:clamp(1.25rem,3vw,2.3rem);font-weight:660;letter-spacing:-.02em;padding:0;line-height:.99}.booknest-tile img{aspect-ratio:3/4}.booknest-tile time{font-size:.75rem}.booknest-tile:not(.has-cover) a{background:#fafafa;text-align:left}
 .prose pre{background:#fff4b9}
 @media(max-width:620px){:root{--wide:calc(100% - 2rem)}.booknest-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.booknest-article .booknest-heading p{color:inherit}
