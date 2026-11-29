@@ -1,0 +1,34 @@
+{
+  "name": "hexo-hydrogen",
+  "title": "Hydrogen for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An unembellished journal with a slim blue profile rail and lined article index.",
+  "license": "BSD-3-Clause",
+  "author": "CoderFrish; Firekylin contributors",
+  "homepage": "https://github.com/CoderFrish/hexo-theme-hydrogen",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-hydrogen"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-hydrogen"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
