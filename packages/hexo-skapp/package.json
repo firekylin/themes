@@ -1,0 +1,34 @@
+{
+  "name": "hexo-skapp",
+  "title": "Skapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cyan flat-design journal with a cinematic lead and photo-led editorial cards.",
+  "license": "MIT",
+  "author": "Mrminfive; Firekylin contributors",
+  "homepage": "https://github.com/Mrminfive/hexo-theme-skapp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-skapp"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-skapp"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
