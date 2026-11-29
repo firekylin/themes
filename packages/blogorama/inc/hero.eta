@@ -1,0 +1,11 @@
+<%
+const {site}=firekylin;
+const cfg=site.themeConfig||{};
+const portrait=String(cfg.portrait||'');
+const valid=/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(portrait);
+%>
+<section class="blogorama-stage">
+ <div class="blogorama-info"><p><%= site.description() %></p><nav aria-label="探索"><a href="/archives">归档</a><a href="/categories">分类</a><a href="/rss.xml">订阅 RSS</a></nav></div>
+ <figure class="blogorama-portrait" aria-hidden="true"><% if(valid){ %><img src="<%= portrait %>" alt=""><% }else{ %><span></span><% } %></figure>
+ <div class="blogorama-name"><h1><%= site.title() %></h1><p><%= cfg.intro || site.description() %></p><a href="#blogorama-recent">阅读文章 ↓</a></div>
+</section>
