@@ -1,0 +1,42 @@
+{
+  "name": "jekyll-yat",
+  "title": "YAT",
+  "version": "0.1.0",
+  "private": true,
+  "description": "YAT’s panoramic welcome banner, orange-accented article summaries and dark mode.",
+  "license": "MIT",
+  "author": "Jeffrey Tse; Firekylin contributors",
+  "homepage": "https://github.com/jeffreytse/jekyll-theme-yat",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-yat"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-yat"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "bannerUrl",
+      "label": "横幅图片地址",
+      "help": "支持站内绝对路径及 HTTP(S) 图片链接。留空使用主题渐变。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}
