@@ -1,0 +1,24 @@
+{
+  "name": "poesis",
+  "title": "Poesis",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An art-lined split reader for poetry and short fiction.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/poesis/",
+  "firekylin": {
+    "type": "theme",
+    "id": "poesis"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "coverImage",
+      "label": "首页封面 URL"
+    }
+  ]
+}
