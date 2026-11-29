@@ -1,0 +1,31 @@
+:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+.skip { position: absolute; top: -99rem; }
+.skip:focus { top: .5rem; z-index: 9; }
+.prose { min-width: 0; }
+.prose :is(img,picture,video,audio,iframe,svg), .attachment-media { max-width: 100%; }
+.prose :is(img,video,svg) { height: auto; }
+.prose :is(pre,table) { display: block; max-width: 100%; overflow: auto; }
+.prose :is(p,a), h1,h2,h3,h4, .native-nav li { overflow-wrap: anywhere; }
+.pagination,.entry-tags { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pagination { margin-block: 2rem; }
+.entry-tags { padding: 0; list-style: none; }
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-end: 2rem; }
+.search input { max-width: 100%; }
+body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;margin:0;list-style:none;} .native-nav a{color:inherit;}.palette-toggle{padding:.28rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;cursor:pointer;}.author-image{border-radius:50%;object-fit:cover;}.site-foot{margin:3rem auto 0;padding-block:1rem 2rem;border-top:1px solid var(--fk-rule,#ddd);}
+:root{--fk-rule:#ddd9c3;--t-paper:#fffff8;--t-ink:#181818;--t-link:#263a47;font-size:16px;}
+body{width:auto;max-width:none;padding:0;margin:0;background:var(--t-paper);color:var(--t-ink);font:1.05rem/1.65 "Palatino Linotype",Palatino,Georgia,serif;}
+a{color:var(--t-link);}
+.tufte-shell{width:min(calc(100% - 2.5rem),1050px);margin-inline:auto;}
+.tufte-top{border-bottom:1px solid var(--fk-rule);}.tufte-row{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding-block:.85rem;}
+.tufte-brand{font-weight:680;color:var(--t-ink);text-decoration:none;}.tufte-row nav{font: .86rem system-ui,sans-serif;}
+.tufte-main{padding-block:1.75rem;}.tufte-intro h1{font-size:2.5rem;margin:.3rem 0;}
+.tufte-feed{width:min(100%,63ch);}.tufte-entry{padding:.65rem 0;border-bottom:1px solid var(--fk-rule);}
+.tufte-entry h2{margin:.2rem 0;font-size:1.42rem;}.tufte-entry time,.tufte-date{font-size:.84rem;}.tufte-entry .entry-summary{margin:.2rem 0;width:auto;}
+.tufte-detail{padding:0;}.tufte-detail .post-body{width: min(68ch, 66%);font-size:1.125rem;}
+.tufte-detail .post-body>*{width:auto;max-width:100%;}.tufte-detail .post-body :is(h2,h3){font-size:1.45rem;}
+.tufte-detail .post-body a{text-decoration:underline;text-underline-offset:.15em;background:none;}
+.tufte-detail pre{background:#f2f1e7;padding:.9rem;}
+.tufte-live-note{display:block;float:right;clear:right;margin-right:-46%;width:39%;font: .86rem/1.35 "Palatino Linotype",Palatino,Georgia,serif;border-left:1px solid var(--fk-rule);padding-left:.55rem;}
+@media(max-width:760px){.tufte-detail .post-body{width:100%;}.tufte-live-note{display:none;}.tufte-row nav{width:100%;}.tufte-intro h1{font-size:2rem;}}
+
+.tufte-top .native-nav { width: auto; padding-inline: 0; font-size: inherit; }
