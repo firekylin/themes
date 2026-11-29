@@ -1,0 +1,34 @@
+{
+  "name": "hugo-nebot-sinclair",
+  "title": "Sinclair by Jordi Nebot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Retro editorial intro followed by a directly linked writing-card grid.",
+  "license": "MIT",
+  "author": "Jordi Nebot; Firekylin contributors",
+  "homepage": "https://github.com/jordinebot/hugo-sinclair",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-nebot-sinclair"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-nebot-sinclair"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

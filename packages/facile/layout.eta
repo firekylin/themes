@@ -1,0 +1,23 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const tags = await firekylin.widget('Widget_Metas_Tag_Cloud');
+const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['/tags','标签'], ['/search.html','搜索']]) {
+  if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<header class="facile-header"><a class="site-title" href="/"><%= site.title() %></a><p class="site-dek"><%= site.description() %></p>
+  <nav aria-label="主导航"><ul>
+    <% for (const [url, label] of nav) { if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''))) { %>
+      <li><a href="<%= url %>"><%= label %></a></li><% }} %>
+  </ul></nav>
+</header>
+<div class="facile-frame"><main id="main" class="facile-main"><%~ block('content') %></main><aside class="facile-side" aria-label="浏览文章"><section><h2>搜索</h2><form action="/search.html"><label for="facile-keyword">关键词</label><div><input id="facile-keyword" type="search" name="keyword" required><button>搜索</button></div></form></section><section><h2>阅读索引</h2><ul><li><a href="/categories">文章分类</a></li><li><a href="/archives">文章归档</a></li><li><a href="/rss.xml">RSS 订阅</a></li></ul></section><section><h2>标签</h2><ul class="facile-tags"><% for(const tag of (tags?.stack||[]).slice(0,12)){ %><li><a href="/tag/<%= tag.pathname %>"><%= tag.name %></a></li><% } %></ul><a href="/tags">所有标签</a></section></aside></div>
+<footer class="facile-footer"><span><%= site.description() %></span><a href="https://github.com/changbin1997/facile-wordpress">Facile · 上游主题</a></footer>
+</body></html>

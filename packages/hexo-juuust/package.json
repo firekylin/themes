@@ -1,0 +1,34 @@
+{
+  "name": "hexo-juuust",
+  "title": "Juuust for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A designer journal with graphic collection tiles above outlined recent-writing entries.",
+  "license": "MIT",
+  "author": "hallee9000; Firekylin contributors",
+  "homepage": "https://github.com/hallee9000/hexo-theme-juuust",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-juuust"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-juuust"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

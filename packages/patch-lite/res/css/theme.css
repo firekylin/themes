@@ -1,0 +1,36 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.patch-lite-header,.patch-lite-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.patch-lite-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.patch-lite-header nav a{text-decoration:none}
+.patch-lite-header nav a:hover{text-decoration:underline}
+.patch-lite-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.patch-lite-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.patch-lite-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.patch-lite-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.patch-lite-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.patch-lite-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.patch-lite-tile a:hover h2{text-decoration:underline}
+.patch-lite-article,.patch-lite-comments{width:min(730px,100%);margin:2rem auto}
+.patch-lite-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.patch-lite-heading p{font-size:.88rem;color:var(--quiet)}
+.patch-lite-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.patch-lite-comments:empty{display:none}
+.pagination,.patch-lite-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.patch-lite-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.patch-lite-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.patch-lite-header,.patch-lite-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.patch-lite-grid{grid-template-columns:1fr}}
+:root{--paper:#fff;--ink:#1f2221;--quiet:#53605b;--accent:#636329;--line:#d4d9d4;--wide:min(1320px,calc(100% - 1.55rem));font:1rem/1.52 system-ui,sans-serif}
+.patch-lite-shell{display:grid;grid-template-columns:minmax(125px,21fr) minmax(0,79fr);gap:1rem;width:var(--wide);align-items:start;margin:1rem auto}.patch-lite-header{width:100%;flex-direction:column;align-items:flex-start;background:#f7f7f1;padding:clamp(.75rem,3vw,2.25rem) .65rem;border-top:5px solid #636329;gap:.85rem}.site-title{font-size:clamp(1rem,3vw,2.12rem);font-weight:900;text-transform:uppercase;letter-spacing:.17em}.patch-lite-header ul{flex-direction:column;gap:.5rem;color:#55562c}.patch-lite-main{width:100%;min-width:0}.patch-lite-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem .74rem}.patch-lite-tile{border-bottom:2px solid #bcc3bc;padding:0 0 .85rem}.patch-lite-tile:nth-child(3n+2){translate:0 .8rem}.patch-lite-tile:nth-child(even) img{aspect-ratio:1.65}.patch-lite-tile:nth-child(odd) img{aspect-ratio:1.18}.patch-lite-tile h2{font:850 clamp(1rem,2.21vw,1.65rem)/1.17 system-ui,sans-serif;letter-spacing:-.025em;padding:0}.entry-card time{color:#636329;font-size:.72rem}.entry-dek{color:#4c5953;font-size:.88rem;margin:.32rem 0}
+@media(max-width:735px){.patch-lite-shell{grid-template-columns:1fr;gap:.65rem}.patch-lite-header{padding:.65rem}.patch-lite-header ul{flex-direction:row}.patch-lite-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.patch-lite-tile:nth-child(3n+2){translate:none}}
+@media(max-width:355px){.patch-lite-grid{grid-template-columns:1fr}}

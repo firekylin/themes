@@ -1,0 +1,21 @@
+<%
+  const { archive, site } = firekylin;
+  const articles = [];
+  while (archive.next()) {
+    const row = archive.row || {};
+    const locked = row.password_protected || row.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    if (!locked && articles.length < 3) {
+      const src = String(row.options?.featuredImage || '');
+      const cover = /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src);
+      articles.push({title: archive.title(), href: archive.permalink, cover: cover ? src : null});
+    }
+  }
+%>
+<section class="likhun-trending" aria-label="最新动态">
+  <header><h1><%= site.description() || site.title() %></h1><a href="/archives">浏览文章归档</a></header>
+  <% if (articles.length) { %><div class="lead-grid"><% for (const entry of articles) { %>
+    <a href="<%= entry.href %>" class="<%= entry.cover ? 'with-cover' : 'text-only' %>">
+      <% if (entry.cover) { %><img src="<%= entry.cover %>" alt=""><% } %><h2><%= entry.title %></h2>
+    </a>
+  <% } %></div><% } %>
+</section>

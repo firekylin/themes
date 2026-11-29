@@ -1,0 +1,34 @@
+{
+  "name": "hugo-mintek",
+  "title": "Mintek by Sid Lacy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Manual, keyboard-friendly opening article carousel with no runtime dependencies.",
+  "license": "MIT",
+  "author": "Sid Lacy; Firekylin contributors",
+  "homepage": "https://github.com/swlacy/hugo-mintek-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-mintek"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-mintek"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

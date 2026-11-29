@@ -1,0 +1,17 @@
+{
+  "name": "likhun",
+  "title": "Likhun",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A subtle green reading blog with current-story mini rows and system dark palette.",
+  "license": "GPL-2.0-or-later",
+  "author": "Jilani Ahmed; Firekylin contributors",
+  "homepage": "https://github.com/jilani53/likhun",
+  "firekylin": {
+    "type": "theme",
+    "id": "likhun"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

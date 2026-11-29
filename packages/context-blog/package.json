@@ -1,0 +1,17 @@
+{
+  "name": "context-blog",
+  "title": "Context Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark navigational strip with an edge-to-edge photo lead and versatile post archive.",
+  "license": "GPL-3.0-only",
+  "author": "postmagthemes.com; Firekylin contributors",
+  "homepage": "https://github.com/postmagthemes/Context-Blog",
+  "firekylin": {
+    "type": "theme",
+    "id": "context-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

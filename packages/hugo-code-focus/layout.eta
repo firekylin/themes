@@ -1,0 +1,19 @@
+<% const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; %>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/upstream.css') %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  
+</head>
+<body >
+  <a class="skip" href="#main">跳到正文</a>
+<div class="cdf-shell"><aside class="cdf-top"><div class="cdf-row"><div><a class="cdf-brand cdf-identity" href="/"><%= site.title() %></a><p class="cdf-role"><%= site.description() %></p></div><nav aria-label="主导航"><ul class="native-nav"><% const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for(const item of site.navigation||[]){ if(/^(https?:\/\/|\/(?!\/))/i.test(String(item.url||'')))links.set(item.url,item.label); }
+for(const [url,label] of links){ %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav><nav class="cdf-sections" aria-label="栏目导航"><h2>栏目导航</h2><ul><% const categories=await firekylin.widget('Widget_Metas_Category_List'); while(categories.next()){ %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a></li><% } %></ul></nav></div></aside><main id="main" class="cdf-main"><%~ block('content') %></main></div><footer class="cdf-foot site-foot"><p><%= cfg.footerText||site.description() %></p><small><%= cfg.authorName||site.title() %> · <a href="https://github.com/pasiosterman/code-focus">Code Focus</a></small></footer>
+</body>
+</html>

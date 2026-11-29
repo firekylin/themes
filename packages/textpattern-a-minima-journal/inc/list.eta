@@ -1,0 +1,14 @@
+<% const archive=firekylin.archive; const tiles=firekylin.tiles===true; %>
+<% if(archive.have()){ %><ul class="entries content-list<%= tiles?' aminima-tiles':'' %>">
+ <% while(archive.next()){const row=archive.row;
+ const locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const cover=tiles&&!locked&&row.options?.featuredImage;
+ const valid=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+ <li class="title-list paper-tile<%= valid?' image-tile':' text-tile' %>">
+ <a class="content-link" href="<%= archive.permalink %>">
+ <% if(valid){ %><img class="aminima-cover" src="<%= cover %>" alt="" loading="lazy"><% } %>
+ <span class="aminima-title"><%= archive.title() %></span></a>
+ <div class="aminima-copy"><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+ <% const summary=archive.excerpt(160);if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+ </div></li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+ <%~ include('./pagination',{archive}) %>

@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,system-ui,sans-serif);line-height:1.6}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.125em}
+:focus-visible{outline:2px solid var(--link);outline-offset:.22em}
+.skip-link{position:absolute;left:1rem;top:-6rem;background:var(--bg);padding:.55rem}
+.skip-link:focus{top: .55rem;z-index:1}
+.masthead,main,footer{width:min(calc(100% - 2.5rem),var(--width,52rem));margin-inline:auto}
+.masthead{display:flex;align-items:baseline;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.masthead nav,.pagination,footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.site-title{font-weight:750;text-decoration:none;color:var(--ink)}
+main{padding-block:2.1rem 3rem;min-height:65vh;overflow-wrap:anywhere}
+main h1{margin:.2em 0;line-height:1.12;font-size:clamp(2rem,6vw,3.4rem);font-family:var(--display,var(--font,system-ui,sans-serif))}
+.entries{list-style:none;padding:0;margin:0}
+.content-meta,time,.entry-summary,.post-author{color:var(--muted)}
+.entry-summary,.post-author{margin:.3rem 0 0}
+.content-link{font-size:1.1rem;font-weight:650}
+.pagination{margin-top:2rem;align-items:center;justify-content:space-between}
+footer{padding-block:1.4rem 2rem;justify-content:space-between;border-top:1px solid var(--rule);color:var(--muted)}
+input,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:.35rem;padding:.4rem .55rem;max-width:100%}
+form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.post-content{margin-block:1.6rem;min-width:0}
+.post-content pre,.post-content .table-scroll{overflow:auto;max-width:100%}
+.post-content :is(img,video,iframe,audio){max-width:100%}
+.post-content :is(img,video){height:auto}
+.post-content blockquote{border-inline-start:.2rem solid var(--rule);margin-inline:0;padding-inline:1rem;color:var(--muted)}
+.post-tags{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0}
+.attachment-media :is(img,video,audio){max-width:100%}
+.attachment-media :is(img,video){height:auto}
+
+
+:root{color-scheme:light dark;--bg:#f9faf5;--ink:#20312b;--link:#1d6249;--muted:#4f655d;--rule:#cdd8d2;--width:72rem}
+.polyglow-intro{margin:.6rem 0 1.65rem;border-top:1px solid var(--rule);padding:1rem 0 .3rem}.polyglow-intro p{color:var(--muted);margin:.35rem 0}
+.masthead{border-bottom:0}.masthead nav a{font-weight:720;text-decoration:none}
+.polyglow-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:12rem 12rem;gap:.8rem}
+.polyglow-feature-0{grid-row:span 2}.polyglow-row{grid-column:1/-1;border-bottom:1px solid var(--rule);padding:.75rem 0}
+.polyglow-row h2{margin:.12rem 0}.polyglow-row time{font-size:.85rem}
+.polyglow-card{display:flex;position:relative;align-items:flex-end;min-height:100%;isolation:isolate;overflow:hidden;border-radius:1.2rem;color:#fff;text-decoration:none;background:linear-gradient(30deg,#143f36,#2c7b67 100%);text-align:center}
+.polyglow-feature-1 .polyglow-card{background:linear-gradient(25deg,#293b5d,#737a9c)}
+.polyglow-feature-2 .polyglow-card{background:linear-gradient(25deg,#66422d,#a57853)}
+.polyglow-card::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#102820eb,transparent 77%);z-index:-1}
+.polyglow-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.polyglow-cover-copy{display:block;width:100%;padding:.8rem 1rem;color:#fff}.polyglow-cover-copy time{color:inherit;font-size:.8rem}
+.polyglow-headline{display:block;font:750 clamp(1.25rem,3vw,2.4rem)/1.15 system-ui,sans-serif}.polyglow-feature-0 .polyglow-headline{font-size:clamp(1.8rem,5vw,3.9rem)}
+@media(prefers-color-scheme:dark){:root{--bg:#111a17;--ink:#e7f4ee;--link:#a8e6cc;--muted:#b5c7bf;--rule:#3c5549}}
+@media(max-width:43rem){.polyglow-grid{grid-template-columns:1fr;grid-template-rows:auto}.polyglow-feature-0{grid-row:auto}.polyglow-card{min-height:12rem}.polyglow-feature-0 .polyglow-card{min-height:15rem}}
+

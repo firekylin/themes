@@ -1,0 +1,17 @@
+{
+  "name": "aplos",
+  "title": "Aplos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark editorial frame with bright red reading modules and a comfortable white story panel.",
+  "license": "GPL-2.0-or-later",
+  "author": "Andy Noelker; Firekylin contributors",
+  "homepage": "https://github.com/andynoelker/aplos",
+  "firekylin": {
+    "type": "theme",
+    "id": "aplos"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

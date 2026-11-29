@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const topicList=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="mko-hero"><p class="mko-section">写作工作区</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="mko-layout"><section class="mko-window" aria-label="文章窗口"><h2 class="mko-caption">文章窗口</h2><section class="mko-flow"><%~ include('./inc/list',{archive}) %></section></section><nav class="mko-window mko-topics" aria-label="目录窗口"><h2 class="mko-caption">目录窗口</h2><ul><% while(topicList.next()){ %><li><a href="<%= topicList.permalink %>"><%= topicList.row.name %> (<%= topicList.row.count %>)</a></li><% } %></ul></nav></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

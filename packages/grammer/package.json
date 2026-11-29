@@ -1,0 +1,17 @@
+{
+  "name": "grammer",
+  "title": "Grammer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A charcoal photo journal with author heading and three compact, square photo columns.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://github.com/Automattic/themes",
+  "firekylin": {
+    "type": "theme",
+    "id": "grammer"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

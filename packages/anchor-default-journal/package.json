@@ -1,0 +1,34 @@
+{
+  "name": "anchor-default-journal",
+  "title": "Anchor Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Original Anchor default with a white lead story and graduated slate index bands.",
+  "license": "GPL-3.0-only",
+  "author": "Anchor CMS contributors; Firekylin contributors",
+  "homepage": "https://github.com/anchorcms/anchor-cms/tree/ce13d4f3f31ea2706be38e71fc472d342ac780e1/themes/default",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/anchor-default-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "anchor-default-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

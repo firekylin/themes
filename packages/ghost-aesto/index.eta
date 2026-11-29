@@ -1,0 +1,9 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const topics=archive.archiveTitle?null:await firekylin.widget("Widget_Metas_Tag_Cloud",{limit:8}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  
+  <div class="feed"><%~ include("./inc/list",{archive,lead:!archive.archiveTitle}) %></div>
+  <% if(topics?.next()){ %><nav class="topics" aria-label="主题"><h2>主题</h2><ul><% let topicCount=0; do{ %><li><a href="<%= topics.permalink %>">#<%= topics.row.name %></a></li><% }while(++topicCount<8 && topics.next()); %></ul></nav><% } %>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

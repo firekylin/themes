@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const topicList=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="cor-hero"><p class="cor-label">阅读与栏目</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="cor-split"><section aria-label="最新文章"><section class="cor-flow"><%~ include('./inc/list',{archive}) %></section></section><section class="cor-topics" aria-label="网站栏目"><h2>网站栏目</h2><ul><% while(topicList.next()){ %><li><a href="<%= topicList.permalink %>"><%= topicList.row.name %> (<%= topicList.row.count %>)</a></li><% } %></ul></section></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

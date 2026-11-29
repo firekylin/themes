@@ -1,0 +1,50 @@
+{
+  "name": "hugo-yugo",
+  "title": "Yugo by Anthony Das",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Text-first native page with a linked section directory and optional sticky navigation.",
+  "license": "MIT",
+  "author": "Anthony Das; Firekylin contributors",
+  "homepage": "https://github.com/byanthny/yugo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-yugo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-yugo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "select",
+      "name": "stickyNav",
+      "label": "桌面导航吸顶",
+      "default": "on",
+      "options": [
+        {
+          "value": "on",
+          "label": "吸顶"
+        },
+        {
+          "value": "off",
+          "label": "不吸顶"
+        }
+      ]
+    }
+  ]
+}

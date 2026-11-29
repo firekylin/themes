@@ -1,0 +1,34 @@
+{
+  "name": "hugo-ledger",
+  "title": "Ledger by Sam Noble",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One editorial feature, followed by a date-index ledger and truthful article total.",
+  "license": "MIT",
+  "author": "Sam Noble; Firekylin contributors",
+  "homepage": "https://github.com/i-love-to-code/ledger-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-ledger"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-ledger"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

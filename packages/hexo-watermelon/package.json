@@ -1,0 +1,34 @@
+{
+  "name": "hexo-watermelon",
+  "title": "Watermelon for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cream academic notebook with terracotta links, monospace type and a two-column section index.",
+  "license": "MIT",
+  "author": "shaunabanana; Firekylin contributors",
+  "homepage": "https://github.com/shaunabanana/hexo-theme-watermelon",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-watermelon"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-watermelon"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

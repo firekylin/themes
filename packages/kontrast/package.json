@@ -1,0 +1,17 @@
+{
+  "name": "kontrast",
+  "title": "Kontrast",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark left modules, compact editorial lead and secondary story grid for a publishing-focused magazine.",
+  "license": "GPL-3.0-only",
+  "author": "Alexander Agnarson; Firekylin contributors",
+  "homepage": "https://github.com/AlxMedia/kontrast",
+  "firekylin": {
+    "type": "theme",
+    "id": "kontrast"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

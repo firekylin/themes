@@ -1,0 +1,34 @@
+{
+  "name": "next-binary-being",
+  "title": "Binary & Being",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cream vintage broadsheet anchored by a central lead, brief side stories and a native index.",
+  "license": "MIT",
+  "author": "Shayan GeeDook; Firekylin contributors",
+  "homepage": "https://github.com/GeeDook/Binary-Being",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/next-binary-being"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "next-binary-being"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

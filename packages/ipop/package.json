@@ -1,0 +1,17 @@
+{
+  "name": "ipop",
+  "title": "iPop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A violet accent and split photo introduction followed by offset cards.",
+  "license": "GPL-2.0-or-later",
+  "author": "神秘布偶猫; Firekylin contributors",
+  "homepage": "https://github.com/kannafay/iPop",
+  "firekylin": {
+    "type": "theme",
+    "id": "ipop"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
