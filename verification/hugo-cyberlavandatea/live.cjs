@@ -140,7 +140,9 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
       if (route.startsWith('/post/')) {
         const copy=page.getByRole('button',{name:'复制代码'});
         assert(await copy.isVisible()); await copy.click();
-        assert(await page.getByRole('button',{name:'已复制'}).isVisible());
+        const result = page.getByRole('button', {name: /^(已复制|复制失败)$/});
+        await result.waitFor({state:'visible'});
+        assert.equal(await result.textContent(), '已复制', 'clipboard write must succeed');
         assert.match(await page.evaluate(()=>navigator.clipboard.readText()),/keep writing/);
         assert(await page.locator('.post-body pre').isVisible());
         assert(await page.locator('.post-body li').isVisible());
