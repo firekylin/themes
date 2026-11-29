@@ -1,0 +1,34 @@
+{
+  "name": "hugo-air",
+  "title": "Hugo Air",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Low-friction panelled site, alternating reading sections and a distinct azure typography.",
+  "license": "MIT",
+  "author": "fducat18; Firekylin contributors",
+  "homepage": "https://github.com/fducat18/hugo-air",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-air"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-air"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
