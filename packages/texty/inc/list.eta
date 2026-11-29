@@ -1,0 +1,21 @@
+<% const { archive } = firekylin; %>
+<section class="texty-list" aria-label="文章">
+  <% while (archive.next()) {
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
+    const summary = !locked ? String(archive.row?.summary || '').replace(/<[^>]*>/g,'').trim() : '';
+    const segment = value => {
+      const slug = String(value || '');
+      try { return encodeURIComponent(decodeURIComponent(slug)); } catch { return encodeURIComponent(slug); }
+    };
+  %>
+    <article class="texty-entry">
+      <h2<% if (summary) { %> class="visually-hidden"<% } %>><% if (summary) { %><%= archive.title() %><% } else { %><a href="<%= archive.permalink %>"><%= archive.title() %></a><% } %></h2>
+      <% if (summary) { %><p class="lead"><%= summary %> <a href="<%= archive.permalink %>" aria-label="阅读全文：<%= archive.title() %>">阅读全文</a></p><% } %>
+      <p class="texty-meta"><time><%= archive.date('YYYY-MM-DD') %></time>
+        <% for (const cat of locked ? [] : archive.row?.cate || []) { %> · <a href="/cate/<%= segment(cat.pathname) %>"><%= cat.name %></a><% } %>
+      </p>
+    </article>
+  <% } %>
+  <% if (!archive.have()) { %><p>暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>

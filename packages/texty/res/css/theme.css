@@ -1,0 +1,29 @@
+@font-face{font-family:Figtree;src:url(../fonts/figtree_normal_400.ttf) format("truetype");font-display:swap}
+:root{font:1.07rem/1.5 Figtree,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{--paper:#fafafa;--ink:#111;--quiet:#535353;--line:#ccc;--measure:min(960px,100%);margin:0;overflow-wrap:anywhere;background:var(--paper);color:var(--ink)}
+body.texty-inverse{--paper:#111;--ink:#fafafa;--quiet:#dedede;--line:#444;color-scheme:dark}
+a{color:inherit;text-underline-offset:.13em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:3;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.texty-header,.texty-footer{display:flex;justify-content:space-between;gap:1.5rem;padding:1.1rem max(1rem,4vw);background:var(--paper)}
+.texty-header{position:sticky;top:0;z-index:1}
+.site-title{display:block;max-width:15ch;font-size:clamp(1rem,1.6vw,1.3rem);text-decoration:none;line-height:1.2}
+.texty-header ul{list-style:none;padding:0;margin:0;text-align:right;font-size:.95rem}
+.texty-header nav a{text-decoration:none}
+.texty-header nav a:hover{text-decoration:underline}
+.texty-main{min-height:75vh;padding:clamp(3.5rem,12vw,10rem) max(1rem,4vw) 4rem}
+.texty-list,.texty-story,.texty-comments,.pagination,.texty-main > :where(h1,p,ul,form){width:var(--measure)}
+.texty-entry{margin-bottom:clamp(4.5rem,12vw,12rem)}
+.texty-entry h2,.texty-entry .lead{font-size:clamp(1.9rem,4.5vw,4.1rem);line-height:1.09;letter-spacing:-.035em;font-weight:400;margin:0 0 .5em;max-width:42ch}
+.texty-meta,.entry-meta{color:var(--quiet);font-size:clamp(.95rem,2.1vw,1.7rem)}
+.visually-hidden{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.article-heading{font-size:clamp(2rem,5vw,4.6rem);font-weight:400;line-height:1.12;margin:0 0 1rem}
+.prose pre{overflow:auto;padding:1rem;border:1px solid var(--line)}
+.prose table{display:block;overflow:auto}
+.texty-comments:empty{display:none}
+.pagination,.texty-footer{display:flex;flex-wrap:wrap;gap:1rem}
+.texty-footer{border-top:1px solid var(--line);font-size:.92rem}
+@media(max-width:620px){.texty-header{gap:.75rem}.texty-header ul{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:.25rem .6rem}.texty-main{padding-top:3rem}}
