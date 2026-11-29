@@ -1,0 +1,17 @@
+{
+  "name": "grille",
+  "title": "Grille",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An airy white four-column editorial gallery with strong titles and an offset introduction.",
+  "license": "GPL-2.0-or-later",
+  "author": "ThemeBeans; Firekylin contributors",
+  "homepage": "https://github.com/themebeans/grille",
+  "firekylin": {
+    "type": "theme",
+    "id": "grille"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
