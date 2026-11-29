@@ -1,0 +1,39 @@
+{
+  "name": "hexo-chromate",
+  "title": "Chromate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A centered cover-card journal with a configurable announcement and dark mode.",
+  "license": "MIT",
+  "author": "guiqiqi; Firekylin contributors",
+  "homepage": "https://github.com/guiqiqi/chromate",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-chromate"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-chromate"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    },
+    {
+      "type": "text",
+      "name": "announcement",
+      "label": "首页公告"
+    }
+  ]
+}
