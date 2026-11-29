@@ -1,0 +1,34 @@
+{
+  "name": "hexo-mengd",
+  "title": "MengD",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lightweight journal with date-and-tag column, slim status row and a focused reading panel.",
+  "license": "MIT",
+  "author": "lete114; Firekylin contributors",
+  "homepage": "https://github.com/lete114/Hexo-Theme-MengD",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-mengd"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-mengd"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
