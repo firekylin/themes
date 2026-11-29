@@ -1,0 +1,34 @@
+{
+  "name": "blogger-shutter",
+  "title": "Shutter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark fixed-side photographic journal with protected native covers and substantial art opening.",
+  "license": "GPL-3.0-only",
+  "author": "Colorlib; Firekylin contributors",
+  "homepage": "https://github.com/puikinsh/Shutter-Blogger-Template",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/blogger-shutter"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "blogger-shutter"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

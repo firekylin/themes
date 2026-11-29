@@ -1,0 +1,34 @@
+{
+  "name": "hugo-seotax",
+  "title": "SeoTax",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Native tag discovery with a clear taxonomy band and centered reading.",
+  "license": "MIT",
+  "author": "Minyeob Kim; Firekylin contributors",
+  "homepage": "https://github.com/minyeamer/hugo-seotax",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-seotax"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-seotax"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "leven",
+  "title": "Leven",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A clean industrial editorial masthead and true photo-band archive.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/leven/",
+  "firekylin": {
+    "type": "theme",
+    "id": "leven"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "首页编辑标题"
+    }
+  ]
+}

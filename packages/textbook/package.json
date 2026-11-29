@@ -1,0 +1,17 @@
+{
+  "name": "textbook",
+  "title": "TextBook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cream and charcoal sectioned notes for learning and reading.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/textbook/",
+  "firekylin": {
+    "type": "theme",
+    "id": "textbook"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

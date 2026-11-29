@@ -1,0 +1,34 @@
+{
+  "name": "hugo-scribe",
+  "title": "Scribe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Correspondence-like paper and real light, sepia and dark reading preferences.",
+  "license": "MIT",
+  "author": "Wasi; Firekylin contributors",
+  "homepage": "https://github.com/wasi0013/hugo-scribe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-scribe"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-scribe"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

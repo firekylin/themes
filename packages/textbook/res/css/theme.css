@@ -1,0 +1,42 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.textbook-header,.textbook-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.textbook-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.textbook-header nav a{text-decoration:none}
+.textbook-header nav a:hover{text-decoration:underline}
+.textbook-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.textbook-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.textbook-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.textbook-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.textbook-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.textbook-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.textbook-tile a:hover h2{text-decoration:underline}
+.textbook-article,.textbook-comments{width:min(730px,100%);margin:2rem auto}
+.textbook-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.textbook-heading p{font-size:.88rem;color:var(--quiet)}
+.textbook-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.textbook-comments:empty{display:none}
+.pagination,.textbook-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.textbook-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.textbook-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.textbook-header,.textbook-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.textbook-grid{grid-template-columns:1fr}}
+:root{--paper:#f7f1e5;--ink:#1a2624;--quiet:#475650;--line:#8b927f;--wide:min(1360px,calc(100% - 2.4rem));font:1.02rem/1.45 Georgia,serif}
+.textbook-header{padding:.88rem 0}.site-title{font-family:Georgia,serif;font-weight:790;letter-spacing:.01em;text-transform:none}
+.textbook-learn{position:relative;isolation:isolate;display:grid;place-items:start center;background:#dcd2bb;min-height:clamp(20rem,54vh,38rem);padding:1rem}
+.textbook-learn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.56);z-index:-1}
+.textbook-learn>div{max-width:65rem;width:min(100%,65rem);padding:1rem 1.2rem;background:#fff8f0e9}.textbook-learn h1{font-weight:560;font-size:clamp(1.8rem,5.5vw,4.7rem);margin:0;line-height:.99}
+.textbook-learn p{margin:.55rem 0}.textbook-learn ul{display:flex;flex-wrap:wrap;gap:.42rem 1.05rem;list-style:none;margin:.65rem 0 0;padding:0}
+.textbook-lecture{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;background:#15201b;color:#fff9e8;padding:1.5rem 1rem;margin:0 0 2.5rem}
+.textbook-lecture article{border-top:1px solid #c79678;padding:.64rem 0}.textbook-lecture h2{font-weight:580;font-size:clamp(1.08rem,3vw,2.35rem);margin:.32rem 0 0;line-height:1.05}.textbook-lecture time{color:#f5bd9d;font-size:.83rem}
+.textbook-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.textbook-tile img{aspect-ratio:4/3}.textbook-tile:not(.has-cover) a,.prose pre{background:#e8e6d7}
+@media(max-width:640px){:root{--wide:calc(100% - 2rem)}.textbook-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.textbook-lecture{grid-template-columns:1fr}}

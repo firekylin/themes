@@ -1,0 +1,34 @@
+{
+  "name": "eleventy-ghost-journal",
+  "title": "Ghost 11ty Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark mast, blue topic accents and individually boxed reading panels with date/byline footers.",
+  "license": "MIT",
+  "author": "Ghost Foundation; Firekylin contributors",
+  "homepage": "https://github.com/TryGhost/eleventy-starter-ghost",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventy-ghost-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventy-ghost-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "hugo-techfeed",
+  "title": "TechFeed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "News-feed color bar with clear lead labels and alternate summary blocks.",
+  "license": "MIT",
+  "author": "Gethugothemes and Themefisher; Firekylin contributors",
+  "homepage": "https://github.com/gethugothemes/techfeed-hugo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-techfeed"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-techfeed"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

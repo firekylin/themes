@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.bjork-header,.bjork-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.bjork-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.bjork-header nav a{text-decoration:none}
+.bjork-header nav a:hover{text-decoration:underline}
+.bjork-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.bjork-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.bjork-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.bjork-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.bjork-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.bjork-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.bjork-tile a:hover h2{text-decoration:underline}
+.bjork-article,.bjork-comments{width:min(730px,100%);margin:2rem auto}
+.bjork-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.bjork-heading p{font-size:.88rem;color:var(--quiet)}
+.bjork-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.bjork-comments:empty{display:none}
+.pagination,.bjork-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.bjork-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.bjork-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bjork-header,.bjork-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.bjork-grid{grid-template-columns:1fr}}
+:root{--paper:#f7f8f6;--ink:#171b1d;--quiet:#50585f;--accent:#4239b4;--line:#d5dcdb;--wide:min(1250px,calc(100% - 2rem));font:1.02rem/1.59 ui-sans-serif,system-ui,sans-serif}
+.bjork-layout{width:var(--wide);margin:auto;display:grid;grid-template-columns:minmax(145px,23fr) minmax(0,77fr);gap:1rem;align-items:start}.bjork-header{width:100%;flex-direction:column;gap:clamp(1rem,8vh,5rem);padding:2.2rem 1rem;position:sticky;top:1rem;z-index:2}.site-title{letter-spacing:-.02em;font-size:1.3rem;text-transform:none}.bjork-header ul{flex-direction:column;border-left:1px solid #d6d8df;padding-left:.6rem;color:#303247}.bjork-main{width:100%;margin:0 0 3rem;border-left:1px solid var(--line);padding-left:1rem;min-width:0}.bjork-intro{min-height:min(70vh,35rem);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(1rem,8vw,6.3rem);background:#efefee;clip-path:polygon(0 0,100% 0,100% calc(100% - 1.3rem),0 100%);margin-bottom:1.3rem}.intro-label{font-size:.85rem;font-weight:730;margin:0 0 .4rem;color:#3b397d}.bjork-intro h1{max-width:18ch;font-size:clamp(2.1rem,5.25vw,5.1rem);line-height:1.02;letter-spacing:-.058em;margin:0 0 .6em}.bjork-intro>a{background:#4338ca;color:white;border-radius:99px;padding:.35rem .85rem;text-decoration:none}.bjork-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.bjork-tile{border-bottom:1px solid var(--line);padding-bottom:.7rem}.bjork-tile img{aspect-ratio:1.7}.bjork-tile h2{font-size:1.2rem;padding:0;font-weight:780}.bjork-tile time{display:block;color:var(--quiet);font-size:.75rem}.bjork-tile:not(.has-cover) a{background:#eeefef;text-align:left}
+@media(max-width:700px){.bjork-layout{grid-template-columns:1fr}.bjork-header{position:static;gap:.4rem;padding:1rem 0}.bjork-header ul{flex-direction:row;border-left:none;padding-left:0}.bjork-main{padding:0;border-left:none}.bjork-intro{min-height:18rem}}

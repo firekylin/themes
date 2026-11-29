@@ -1,0 +1,17 @@
+{
+  "name": "creatio",
+  "title": "Creatio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A crisp three-column editorial grid with native titles, photographs and text.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/creatio/",
+  "firekylin": {
+    "type": "theme",
+    "id": "creatio"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

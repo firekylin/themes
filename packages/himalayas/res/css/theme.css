@@ -1,0 +1,36 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.himalayas-header,.himalayas-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.himalayas-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.himalayas-header nav a{text-decoration:none}
+.himalayas-header nav a:hover{text-decoration:underline}
+.himalayas-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.himalayas-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.himalayas-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.himalayas-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.himalayas-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.himalayas-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.himalayas-tile a:hover h2{text-decoration:underline}
+.himalayas-article,.himalayas-comments{width:min(730px,100%);margin:2rem auto}
+.himalayas-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.himalayas-heading p{font-size:.88rem;color:var(--quiet)}
+.himalayas-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.himalayas-comments:empty{display:none}
+.pagination,.himalayas-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.himalayas-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.himalayas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.himalayas-header,.himalayas-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.himalayas-grid{grid-template-columns:1fr}}
+:root{--paper:#fff;--ink:#202724;--quiet:#4c5b52;--accent:#116a61;--line:#d6dfdb;--wide:min(1300px,calc(100% - 1.4rem));font:1rem/1.61 system-ui,sans-serif}
+.himalayas-header{background:#1f2d2d;color:#fff;box-shadow:0 0 0 100vmax #1f2d2d;clip-path:inset(0 -100vmax);padding:1rem 0;align-items:center}.site-title{font-size:1.26rem;letter-spacing:.07em}.himalayas-editorial{isolation:isolate;position:relative;display:grid;place-items:center;min-height:clamp(18rem,52vw,39rem);margin:0 0 2rem;background:#2f4341;color:white}.himalayas-editorial header{position:relative;text-align:center;padding:1.25rem;pointer-events:none}.himalayas-editorial h1{display:inline-block;padding:.5rem .75rem;border:2px solid white;margin:0;text-transform:uppercase;font-size:clamp(1.65rem,5vw,4rem);line-height:1.13;font-weight:850;letter-spacing:.035em}.himalayas-editorial p{margin:.75rem auto 0;max-width:39ch;font-weight:650}.himalayas-panorama{position:absolute;z-index:-1;inset:0}.himalayas-panorama img{width:100%;height:100%;object-fit:cover}.himalayas-panorama::after{content:"";position:absolute;inset:0;background:rgba(15,24,21,.52)}.himalayas-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}.himalayas-tile{border-top:2px solid #447e74;padding:.55rem}.himalayas-tile img{aspect-ratio:1.5}.himalayas-tile .entry-card{padding:.55rem}.entry-card time{font-size:.75rem;color:var(--quiet)}.himalayas-tile h2{padding:0;font-size:clamp(1.07rem,2.3vw,1.65rem)}
+@media(max-width:720px){.himalayas-header{align-items:flex-start}.himalayas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){.himalayas-grid{grid-template-columns:1fr}}

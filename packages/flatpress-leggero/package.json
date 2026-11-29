@@ -1,0 +1,34 @@
+{
+  "name": "flatpress-leggero",
+  "title": "Leggero V2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Classic FlatPress blog framing with a welcoming mast, readable content and native publication sidebars.",
+  "license": "GPL-2.0-only",
+  "author": "FlatPress team; Firekylin contributors",
+  "homepage": "https://github.com/flatpressblog/flatpress/tree/ee0eec5e0b4b14309b7510fc930b5a98a4fdafc9/fp-interface/themes/leggero",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/flatpress-leggero"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "flatpress-leggero"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

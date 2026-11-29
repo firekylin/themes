@@ -1,0 +1,3 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const metas = await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<% block('title', () => { %>标签 | <%= site.title() %><% }) %>
+<% block('content', () => { %><%~ include('./inc/metas', {metas, label:'标签', kind:'tag'}) %><% }) %>
