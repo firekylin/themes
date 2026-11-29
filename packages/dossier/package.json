@@ -1,0 +1,12 @@
+{
+  "name":"dossier","title":"Dossier","version":"0.1.0","private":true,
+  "description":"A charcoal dossier with uppercase personal branding, offset profile copy and two matching editorial columns.",
+  "license":"GPL-2.0-or-later","author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/dossier/",
+  "firekylin":{"type":"theme","id":"dossier"},"engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"professionalTitle","label":"首页身份 / 专长"},
+    {"type":"textarea","name":"profileText","label":"首页简介"},
+    {"type":"text","name":"profileImage","label":"个人头像 URL"}
+  ]
+}
