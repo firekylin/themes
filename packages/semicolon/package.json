@@ -1,0 +1,17 @@
+{
+  "name": "semicolon",
+  "title": "Semicolon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A white magazine columns layout with a blue native reading sidebar.",
+  "license": "GPL-3.0-or-later",
+  "author": "Konstantin Kovshenin; Firekylin contributors",
+  "homepage": "https://github.com/kovshenin/semicolon",
+  "firekylin": {
+    "type": "theme",
+    "id": "semicolon"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
