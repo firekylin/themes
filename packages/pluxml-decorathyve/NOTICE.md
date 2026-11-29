@@ -1,0 +1,5 @@
+# Attribution and license scope
+
+- Original design: **Decorative**, v1.0 (2007-11-01), by **Free CSS Templates** (original attribution URL: http://www.freecsstemplates.org), distributed under [Creative Commons Attribution 2.5](https://creativecommons.org/licenses/by/2.5/). The attribution and version are in the header of the archived CSS and template; the complete terms from that archive are in LICENSE.
+- The archived PluXml adaptation is [Decorathyve](https://github.com/pluxml/PluXml-Themes/tree/24ae2127c1d0d87d0a60cbe2f65df1208c25b173/theme-decorathyve), archive object 21df1d1f1173f11f3c647c2fd9c973616f638d16. Only the original expressly attributed design is adapted here. The old PHP integration, images, logos and demo content are not reused.
+- Changes: original design translated into independent editable Eta and CSS for Firekylin, with responsive column order, new CSS-only textures, updated contrast and native site links. The design adaptation is CC BY 2.5. Separately authored shared search/pagination/error scaffolding from Firekylin Light is MIT as identified in LICENSE-Light.txt. The package contains both components.
