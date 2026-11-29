@@ -1,0 +1,24 @@
+{
+  "name": "heiwa",
+  "title": "Heiwa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A white serif studio introduction and native two-column work journal.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/heiwa/",
+  "firekylin": {
+    "type": "theme",
+    "id": "heiwa"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "工作室简介"
+    }
+  ]
+}

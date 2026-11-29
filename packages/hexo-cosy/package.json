@@ -1,0 +1,34 @@
+{
+  "name": "hexo-cosy",
+  "title": "Cosy for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark desktop-like workspace with a soft aurora, native panels and compact note cards.",
+  "license": "Apache-2.0",
+  "author": "17px; Firekylin contributors",
+  "homepage": "https://github.com/17px/hexo-theme-cosy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-cosy"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-cosy"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

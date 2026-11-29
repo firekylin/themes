@@ -1,0 +1,34 @@
+{
+  "name": "hexo-believe",
+  "title": "Believe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "White photo-led journal with centered titles, coral rules and subtle framed identity.",
+  "license": "MIT",
+  "author": "th720309; Firekylin contributors",
+  "homepage": "https://github.com/th720309/hexo-theme-believe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-believe"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-believe"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

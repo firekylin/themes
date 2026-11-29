@@ -1,0 +1,10 @@
+<%
+const {site}=firekylin;
+const cfg=site.themeConfig||{};
+const img=String(cfg.avatar||'');
+const avatar=/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(img);
+%>
+<section class="mpho-profile">
+ <% if(avatar){ %><img src="<%= img %>" alt=""><% }else{ %><span aria-hidden="true">●</span><% } %>
+ <h1><%= site.title() %></h1><p><%= cfg.intro || site.description() %></p><a href="/rss.xml">RSS</a>
+</section>

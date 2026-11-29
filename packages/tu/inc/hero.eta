@@ -1,0 +1,11 @@
+<%
+const {site}=firekylin;
+const cfg=site.themeConfig||{};
+const img=String(cfg.portrait||'');
+const portrait=/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(img);
+%>
+<section class="tu-profile">
+ <figure aria-hidden="true"><% if(portrait){ %><img src="<%= img %>" alt=""><% }else{ %><span></span><% } %></figure>
+ <div><h1><%= cfg.headline || site.title() %></h1><p><%= cfg.bio || site.description() %></p>
+ <a href="#tu-notes">查看日志</a></div>
+</section>
