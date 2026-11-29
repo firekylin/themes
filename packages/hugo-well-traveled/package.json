@@ -1,0 +1,34 @@
+{
+  "name": "hugo-well-traveled",
+  "title": "Well Traveled",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Three opening article views and a native editorial section index, without location data.",
+  "license": "MIT",
+  "author": "Michał Paluchowski; Firekylin contributors",
+  "homepage": "https://github.com/mpaluchowski/hugo-well-traveled",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-well-traveled"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-well-traveled"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
