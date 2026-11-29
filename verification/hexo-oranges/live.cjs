@@ -76,7 +76,7 @@ async function verify() {
       '一封写给春天的信',
       'Five minutes before sunset',
     ];
-    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
+    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre><img class="fixture-responsive" src="/themes/' + slug + '/res/preview-fixture.svg" width="1200" height="800" alt="Aspect ratio fixture">';
     for (const [i, title] of titles.entries()) {
       const day = '2026-11-' + (20 - i) + ' 10:00:00';
       insert.run(0, title, 'note-' + (i + 1), '<p>记录日常里的思考。Writing down the things worth noticing.</p>', '', prose, day, day, '{}');
@@ -120,6 +120,11 @@ async function verify() {
       await page.waitForURL('**/?page=2');
       await page.goto(origin + '/post/note-1.html');
       assert.equal(await page.locator('.fk-prose h2').textContent(), '阅读与记录');
+      const img = page.locator('.fixture-responsive');
+      await img.evaluate(image => image.decode());
+      const dimensions = await img.boundingBox();
+      assert(dimensions.width < 1200 && Math.abs(dimensions.width / dimensions.height - 1.5) < 0.02,
+        'responsive image constrains its explicit dimensions without distortion');
       await page.screenshot({ path: path.join(__dirname, 'post-' + width + '.png') });
       await page.goto(origin + '/attachment/image-file.html');
       assert.equal(await page.locator('.fk-media a[download]').count(), 1);
