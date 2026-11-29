@@ -52,3 +52,13 @@ test('Poema preserves line breaks across plain-text stanza excerpts', async () =
   }).renderAsync('index',ctx);
   assert.match(html,/class="stanza-excerpt">First\nSecond\n\nLast<\/p>/);
 });
+
+test('Poema decodes excerpt entities once, then escapes visible text', async () => {
+  const ctx = context('poema','index');
+  (await ctx.widget('Widget_Archive')).stack[0].summary = '<p>Est&atilde;o &amp; n&atilde;o<br />&lt;poema&gt; &#x1F3F8;</p><p>&amp;lt; fim</p>';
+  const html = await new Eta({
+    views:path.join(__dirname,'../packages/poema'),varName:'firekylin'
+  }).renderAsync('index',ctx);
+  assert.match(html,/class="stanza-excerpt">Estão &amp; não\n&lt;poema&gt; 🏸\n\n&amp;lt; fim<\/p>/);
+  assert.doesNotMatch(html,/Est&amp;atilde;o|<poema>/);
+});
