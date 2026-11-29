@@ -1,0 +1,34 @@
+{
+  "name": "hexo-alpha-dust",
+  "title": "Alpha Dust",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Night-sky console with cyan edges, a static starfield and electric text accents.",
+  "license": "MIT",
+  "author": "klugjo; Firekylin contributors",
+  "homepage": "https://github.com/klugjo/hexo-theme-alpha-dust",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-alpha-dust"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-alpha-dust"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
