@@ -1,7 +1,7 @@
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;line-height:1.65;overflow-wrap:anywhere}
 h1,h2,h3{line-height:1.3}
-body{background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:var(--theme);text-underline-offset:.18em}
 .fk-meta,.fk-kicker,.fk-footer{color:var(--muted)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}

@@ -115,6 +115,20 @@
       "status": 200
     }
   ],
+  "darkReading": [
+    {
+      "width": 1440,
+      "listingContrast": 13.96922197208054,
+      "articleContrast": 13.96922197208054,
+      "headingContrast": 13.96922197208054
+    },
+    {
+      "width": 390,
+      "listingContrast": 13.96922197208054,
+      "articleContrast": 13.96922197208054,
+      "headingContrast": 13.96922197208054
+    }
+  ],
   "limits": [
     "Local SQLite with network requests blocked.",
     "Remote comment login/submission and live upstream pixel parity not tested."

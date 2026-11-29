@@ -28,6 +28,30 @@ async function openPort() {
   return port;
 }
 
+async function contrastAt(locator, expectedInk, expectedSurface) {
+  const { ink, surface } = await locator.evaluate(node => {
+    const ink = getComputedStyle(node).color;
+    for (let parent = node; parent; parent = parent.parentElement) {
+      const surface = getComputedStyle(parent).backgroundColor;
+      if (surface !== 'rgba(0, 0, 0, 0)' && surface !== 'transparent') return { ink, surface };
+    }
+    throw Error('Theme has no opaque reading surface');
+  });
+  assert.equal(ink, expectedInk);
+  assert.equal(surface, expectedSurface);
+  function luminance(rgb) {
+    const [r,g,b] = rgb.match(/\d+/g).map(value => {
+      const v = Number(value) / 255;
+      return v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4;
+    });
+    return .2126*r + .7152*g + .0722*b;
+  }
+  const pair = [luminance(ink), luminance(surface)].sort((a,b) => b-a);
+  const contrast = (pair[0]+.05) / (pair[1]+.05);
+  assert(contrast >= 4.5, 'Insufficient reading contrast: ' + contrast);
+  return contrast;
+}
+
 async function verify() {
   const port = await openPort();
   const origin = 'http://127.0.0.1:' + port;
@@ -101,6 +125,7 @@ async function verify() {
     await context.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
     const page = await context.newPage();
     const checks = [];
+    const darkReading = [];
     const routes = ['/', '/?page=2', '/post/note-1.html', '/page/about.html', '/attachment/image-file.html', '/archives', '/categories', '/tags', '/cate/notes', '/tag/life', '/search.html?keyword=quiet'];
     for (const width of [1440, 390]) {
       await page.setViewportSize({ width, height: 880 });
@@ -117,16 +142,24 @@ async function verify() {
       const rail = page.locator('.fk-tide-rail');
       assert.equal(await rail.evaluate(el => getComputedStyle(el).position), width > 700 ? 'sticky' : 'static');
       assert.equal(await rail.getByRole('link', {name: '首页'}).getAttribute('href'), '/');
+      await page.emulateMedia({ colorScheme: 'dark' });
+      darkReading.push({ width, listingContrast: await contrastAt(page.locator('.fk-tide-entry article > p').first(), 'rgb(227, 227, 227)', 'rgb(23, 23, 23)') });
+      await page.emulateMedia({ colorScheme: 'light' });
       await page.screenshot({ path: path.join(__dirname, 'home-' + width + '.png') });
       await page.locator('.pagination a[rel="next"]').click();
       await page.waitForURL('**/?page=2');
       await page.goto(origin + '/post/note-1.html');
       assert.equal(await page.locator('.fk-prose h2').textContent(), '阅读与记录');
+      await page.emulateMedia({ colorScheme: 'dark' });
+      const check = darkReading.at(-1);
+      check.articleContrast = await contrastAt(page.locator('.fk-prose > p').first(), 'rgb(227, 227, 227)', 'rgb(23, 23, 23)');
+      check.headingContrast = await contrastAt(page.locator('.fk-prose > h2').first(), 'rgb(227, 227, 227)', 'rgb(23, 23, 23)');
+      await page.emulateMedia({ colorScheme: 'light' });
       await page.screenshot({ path: path.join(__dirname, 'post-' + width + '.png') });
       await page.goto(origin + '/attachment/image-file.html');
       assert.equal(await page.locator('.fk-media a[download]').count(), 1);
     }
-    const report = { theme: pkg.title, core: cr('./package.json').version, coreRevision: execFileSync('git', ['-C', core, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(), browser: browser.version(), checks, limits: ['Local SQLite with network requests blocked.', 'Remote comment login/submission and live upstream pixel parity not tested.'] };
+    const report = { theme: pkg.title, core: cr('./package.json').version, coreRevision: execFileSync('git', ['-C', core, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(), browser: browser.version(), checks, darkReading, limits: ['Local SQLite with network requests blocked.', 'Remote comment login/submission and live upstream pixel parity not tested.'] };
     fs.writeFileSync(path.join(__dirname, 'report.json'), JSON.stringify(report, null, 2) + '\n');
     console.log(JSON.stringify(report));
   } finally {
