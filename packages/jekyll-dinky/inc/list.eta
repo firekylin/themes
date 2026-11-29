@@ -1,0 +1,12 @@
+<% const archive = firekylin.archive; %>
+<% if (archive.have()) { %>
+<ul class="content-list">
+  <% while (archive.next()) { %>
+    <li class="title-list">
+      <a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a>
+      <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+    </li>
+  <% } %>
+</ul>
+<% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>
