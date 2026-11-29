@@ -1,0 +1,34 @@
+{
+  "name": "hexo-sosimple",
+  "title": "SoSimple for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An indigo text-focused notebook with compact navigation and a substantial dark palette.",
+  "license": "MIT",
+  "author": "Lhcfl; Firekylin contributors",
+  "homepage": "https://github.com/Lhcfl/hexo-theme-sosimple",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-sosimple"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-sosimple"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
