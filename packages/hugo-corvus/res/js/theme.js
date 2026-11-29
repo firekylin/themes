@@ -24,18 +24,21 @@
   const outline = document.querySelector('.cor-outline');
   if (!outline || !outline.previousElementSibling) return;
   const list = outline.querySelector('ol');
-  const reservedIds = new Set(Array.from(document.querySelectorAll('[id]'), element => element.id));
+  const fragmentOwners = new Map();
+  for (const element of document.querySelectorAll('[id]')) {
+    if (!fragmentOwners.has(element.id)) fragmentOwners.set(element.id, element);
+  }
   const headings = outline.previousElementSibling.querySelectorAll('.post-body h2, .post-body h3, .post-body h4');
   let idCounter = 0;
   for (const heading of headings) {
     const title = heading.textContent.trim();
     if (!title) continue;
-    if (heading.id === '') {
+    if (heading.id === '' || fragmentOwners.get(heading.id) !== heading) {
       do {
         idCounter += 1;
         heading.id = `cor-heading-${idCounter}`;
-      } while (reservedIds.has(heading.id));
-      reservedIds.add(heading.id);
+      } while (fragmentOwners.has(heading.id));
+      fragmentOwners.set(heading.id, heading);
     }
 
     const entry = document.createElement('li');
