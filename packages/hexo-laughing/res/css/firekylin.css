@@ -27,7 +27,7 @@ main{min-width:0}
 @media(max-width:520px){.fk-date-row{grid-template-columns:minmax(0,1fr);gap:.1rem}.fk-theme-nav{gap:.4rem .8rem}}
 
 .fk-laughing{background:white;color:#34495e;font-family:system-ui,sans-serif}
-.fk-laughing .fk-laughing-hero{background:radial-gradient(ellipse at 35% 20%,#adcbd0 10%,transparent 60%),linear-gradient(145deg,#34495e,#597d89 55%,#29434a);padding:2.8rem 1rem 1.8rem;text-align:center;color:#fff}
+.fk-laughing .fk-laughing-hero{background:linear-gradient(#09242e99,#09242e99),radial-gradient(ellipse at 35% 20%,#adcbd0 10%,transparent 60%),linear-gradient(145deg,#34495e,#597d89 55%,#29434a);padding:2.8rem 1rem 1.8rem;text-align:center;color:#fff}
 .fk-laughing .fk-monogram{display:grid;place-items:center;width:76px;height:76px;border-radius:50%;background:#fff;color:#29434a;border:3px solid #b6d4ce;margin:0 auto .7rem;font-size:1.65rem}
 .fk-laughing .fk-kicker{font-size:.9rem;color:#f8fcfd}.fk-laughing .fk-logo{color:inherit;font-size:2rem}.fk-laughing .fk-theme-nav{justify-content:center;margin-top:1rem}.fk-laughing .fk-theme-nav a{color:#fff}
 .fk-laughing .fk-laughing-shell{width:min(780px,100% - 2rem);margin:2rem auto}
