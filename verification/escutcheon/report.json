@@ -1,0 +1,31 @@
+{
+  "theme": "escutcheon",
+  "origin": "disposable SQLite fixture",
+  "browser": "131.0.6778.0",
+  "width": [
+    1200,
+    390
+  ],
+  "routes": [
+    "/",
+    "/?page=2",
+    "/post/entry-0.html",
+    "/post/private.html",
+    "/page/about.html",
+    "/cate/reading",
+    "/tag/journal",
+    "/author/fixture-admin",
+    "/archives",
+    "/search.html?keyword=reading"
+  ],
+  "checks": [
+    "zip install",
+    "native HTML on every listed route",
+    "locked fixture absent",
+    "smoky text-first archive with independent date lane and tall cyan title",
+    "no horizontal overflow",
+    "JavaScript disabled",
+    "text-first list without image requests",
+    "scope where applicable"
+  ]
+}
