@@ -1,0 +1,7 @@
+<% const site = firekylin.site; %>
+<nav class="<%= firekylin.navClass %>" aria-label="主导航">
+<% const seen = new Set(['/']); for (const item of [...site.navigation,{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) {
+ if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+<a href="<%= item.url %>"><%= item.label %></a>
+<% } %>
+</nav>
