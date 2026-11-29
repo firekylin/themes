@@ -1,0 +1,34 @@
+{
+  "name": "hexo-goldfish",
+  "title": "Goldfish for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A blue site bar and a warm date-first reading stream beside a gray profile and taxonomy rail.",
+  "license": "MIT",
+  "author": "a2htray; Firekylin contributors",
+  "homepage": "https://github.com/a2htray/hexo-theme-goldfish",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-goldfish"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-goldfish"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
