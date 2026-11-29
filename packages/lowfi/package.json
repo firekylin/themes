@@ -1,0 +1,15 @@
+{
+  "name":"lowfi",
+  "title":"LowFi",
+  "version":"0.1.0",
+  "private":true,
+  "description":"An analogue notebook, paper-grain palette and narrow handmade-looking portrait journal.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/lowfi/",
+  "firekylin":{"type":"theme","id":"lowfi"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"mastheadImage","label":"页眉照片 URL","help":"可选。使用 HTTPS 或站点内路径。"}
+  ]
+}
