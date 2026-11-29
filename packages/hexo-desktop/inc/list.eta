@@ -1,0 +1,5 @@
+<% const archive = firekylin.archive; if(archive.have()){ %>
+<ul class="fk-post-list"><% while(archive.next()){ %>
+<li class="fk-desktop-cell"><article class="fk-desktop-note"><button class="fk-desktop-handle" type="button" aria-label="移动便笺（方向键；Home 复位）" hidden>✥</button><h2><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a></h2><div class="fk-meta"><time><%= archive.date('YYYY-MM-DD') %></time></div><p><%= archive.excerpt(240) %></p></article></li>
+<% } %></ul>
+<% } else { %><p class="fk-empty">暂无文章。</p><% } %>
