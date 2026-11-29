@@ -1,0 +1,17 @@
+{
+  "name": "pinto",
+  "title": "Pinto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered minimal introduction over a one-column photo-first reading journal.",
+  "license": "GPL-2.0-or-later",
+  "author": "ThemeBeans; Firekylin contributors",
+  "homepage": "https://github.com/themebeans/pinto",
+  "firekylin": {
+    "type": "theme",
+    "id": "pinto"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
