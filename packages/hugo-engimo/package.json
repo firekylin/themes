@@ -1,0 +1,34 @@
+{
+  "name": "hugo-engimo",
+  "title": "Engimo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal engineering folio with precise type hierarchy, small technical labels and a restrained vertical feed.",
+  "license": "MIT",
+  "author": "Munif Tanjim and Adam Charytoniuk; Firekylin contributors",
+  "homepage": "https://github.com/achary/engimo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-engimo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-engimo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

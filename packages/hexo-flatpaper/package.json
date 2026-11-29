@@ -1,0 +1,34 @@
+{
+  "name": "hexo-flatpaper",
+  "title": "FlatPaper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A warm writing desk with muted paper notes, taped cards, and a tidy category/profile rhythm.",
+  "license": "MIT",
+  "author": "Homulilly; Firekylin contributors",
+  "homepage": "https://github.com/Homulilly/hexo-theme-flatpaper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-flatpaper"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-flatpaper"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

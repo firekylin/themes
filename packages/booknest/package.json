@@ -1,0 +1,24 @@
+{
+  "name": "booknest",
+  "title": "Booknest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A yellow and black review desk with native book-style cover shelves.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/booknest/",
+  "firekylin": {
+    "type": "theme",
+    "id": "booknest"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "首页大标题"
+    }
+  ]
+}

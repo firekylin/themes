@@ -163,6 +163,10 @@
     "hash": "65b8635e3a2411cba15e2072b5767c50739c7c28a95480be4f140700a47803fa",
     "id": "axiom"
   },
+  "azur": {
+    "hash": "51baca59f4609d6a32c22759ebd0435f156b1c7a78e03cab4658662ad8ea1bb7",
+    "id": "azur"
+  },
   "bare-hugo-theme": {
     "hash": "96b7595366feef2ff2bf944d2ac3e3fd692d4c8c22fe7b51bc82e8c701d25b7d",
     "id": "bare-hugo-theme"
@@ -471,6 +475,10 @@
     "hash": "1af67da9e1045a15470dd63806bd34b5627727ca08e717c55b9d8b645e3e9739",
     "id": "eleventy-base-blog"
   },
+  "eleventy-brook": {
+    "hash": "e301c406cff84563282b34c68b498cd5622c5ff6aa1d877a6bb997321c4a1ad8",
+    "id": "eleventy-brook"
+  },
   "eleventy-duo": {
     "hash": "c97985b4cb8971d4c90eb33261aeb7a01dfcc68e49766b9144ea6d30c3e2aeb2",
     "id": "eleventy-duo"
@@ -478,6 +486,10 @@
   "eleventy-excellent": {
     "hash": "61988968d772d16627f3397881d96b33f07f74482d47b74cefbc9fd404ff8ea5",
     "id": "eleventy-excellent"
+  },
+  "eleventy-freshjuice": {
+    "hash": "97d8e6d045180e4f0bdc1473b082a123bde0ace5ee0bee23dbfb6ee62ecdbe2c",
+    "id": "eleventy-freshjuice"
   },
   "eleventy-hylia": {
     "hash": "eb01a636325718c077b1643adf5d34dea7c09de8f51fd3e2c58c896014f6e78c",
@@ -490,6 +502,10 @@
   "eleventy-rare": {
     "hash": "6ee2c0b06659255746117da46ea474423f5e77aa9bdcc6bf5fc9924272c59fd4",
     "id": "eleventy-rare"
+  },
+  "eleventy-strawberry": {
+    "hash": "fc8da32ecd5877fdb06d3c495e03a0b0e0aa9207c598c010ff6e879d79c3af50",
+    "id": "eleventy-strawberry"
   },
   "er": {
     "hash": "47ea2aba71f98e544ee065f1681453492c3fd23cfb1a936910720a5acc3c6671",
@@ -623,6 +639,10 @@
     "hash": "7a7ea3ed4e68f17899016bbe1a4e7254c8560381ffdb23538e2f5de0b7e8f0b8",
     "id": "grav-antimatter"
   },
+  "grav-quark": {
+    "hash": "d3f1373e9e104a42641e6a52054c93f1710c3c2bdb5f58143a2d0b6e9d0d7b28",
+    "id": "grav-quark"
+  },
   "green-park-2": {
     "hash": "3a11d7769f880c101dcde80a9b6b0f57bff750d2a31da8c0df7974213f372817",
     "id": "green-park-2"
@@ -674,6 +694,10 @@
   "hexo-a4": {
     "hash": "4e9f241e140033164b2e80a29d4f716bf686b039a37056fa5695c70de81455c0",
     "id": "hexo-a4"
+  },
+  "hexo-acetolog": {
+    "hash": "961b292ade1f46747efa32eaa54de1835822e4251df4794bc57d8913a842dce6",
+    "id": "hexo-acetolog"
   },
   "hexo-adagio": {
     "hash": "139c825cac38419101fc840069325662857d79ea08ea2aef274dee004cd1e6a2",
@@ -791,6 +815,10 @@
     "hash": "695f8e10fb01c38df57fd01cac3a5535574238f12b8187094b1b8fef32b29da6",
     "id": "hexo-elise"
   },
+  "hexo-empty-light": {
+    "hash": "13bdb0b0a564878bd8d23166783d8a9b91257ad4e04f12566e94cc8702a8c496",
+    "id": "hexo-empty-light"
+  },
   "hexo-fexo": {
     "hash": "9aab69335c8883400a328b5cf58381324c18aa6e3fdc6e73d11285a9f9f6586a",
     "id": "hexo-fexo"
@@ -871,6 +899,10 @@
     "hash": "6f014615316a7c94efe6890caf89ec49796a1712d0a987d98b2e42936d758ad1",
     "id": "hexo-morgan"
   },
+  "hexo-morii": {
+    "hash": "ee68130f4c9c2d9ad6e492ad4ec8b8a717012aba288523d3990e29b9ebc57384",
+    "id": "hexo-morii"
+  },
   "hexo-nlvi": {
     "hash": "434d29365c45011096c2ee60f8fe165bd0a19cb07d46abf4c7f6e75a692798ec",
     "id": "hexo-nlvi"
@@ -898,6 +930,10 @@
   "hexo-peomas": {
     "hash": "a9d8aa56a34ef6e93aec6709b1e43ab1fe4049a7974fcd66c85b08454b971499",
     "id": "hexo-peomas"
+  },
+  "hexo-phase": {
+    "hash": "afd34768970fc2d91ef78785554907d33506394aabb06471c88cbfa11c95559d",
+    "id": "hexo-phase"
   },
   "hexo-plata": {
     "hash": "4fa63b1cacde8650829db104c0539c5a3b3ce982e5d5c0a1ae62a1d9231c4364",
@@ -935,9 +971,21 @@
     "hash": "89112f6bc63b74a8a584f2455467f5e2c6184a537c39c0b4e2b94e0708c72aa3",
     "id": "hexo-raytaylorism"
   },
+  "hexo-sea": {
+    "hash": "44d19467bf423e6c4547285aad0995f527da25c2aa40f66f6c629862e74a5849",
+    "id": "hexo-sea"
+  },
   "hexo-shiro": {
     "hash": "752b251673a216f8a11cbf61ba5e1b07008d7c975c2807efd554ce81f5f43a68",
     "id": "hexo-shiro"
+  },
+  "hexo-simple-japanese": {
+    "hash": "6c0642d275cc0d0860b93589cfd69c305447a31b48e5cc3ba6ccf6974f8bd418",
+    "id": "hexo-simple-japanese"
+  },
+  "hexo-simple99": {
+    "hash": "49bd1f62ca9f332f0c85bbde6e35972b538b792309d5a3204e0da48851323a23",
+    "id": "hexo-simple99"
   },
   "hexo-skapp": {
     "hash": "6e797b0726d5ffa3d418c02d343987a292d67a97c24d3aee0a1b1585aab1c333",
@@ -946,6 +994,10 @@
   "hexo-smart-voice": {
     "hash": "11ac46525023b33060fa10b7c8c56eaec0e59cdac159c7685f9feae61ed93b35",
     "id": "hexo-smart-voice"
+  },
+  "hexo-smash": {
+    "hash": "23da982e60489d3da3feef307828c5f535a5a16a9f1dab41e2efba672aa8245f",
+    "id": "hexo-smash"
   },
   "hexo-snippet": {
     "hash": "c1abd0987e982ca461b02a8b787bd04b68bab5d99e403a6211527030adee4e10",
@@ -983,13 +1035,33 @@
     "hash": "2c6924136106c7e03900f33496a13119538af23f91739b2eb65c67b366788b1c",
     "id": "hexo-warmpaper"
   },
+  "hexo-white": {
+    "hash": "3e013757ad3a67ed64e60a238d49bcbc7bcc1023365eb7b51b3a03d66060d557",
+    "id": "hexo-white"
+  },
+  "hexo-wind": {
+    "hash": "367a682832c01f0ee9f1a913a083b431ea3a1bd195ef5432b82cdf1bd38c3654",
+    "id": "hexo-wind"
+  },
   "hexo-yet-the-books": {
     "hash": "8f82d96aaeb464cbf614569d9ec895a1d8fa3b08332b0cfe9b9c45bf724d0911",
     "id": "hexo-yet-the-books"
   },
+  "hexo-ylion": {
+    "hash": "d983b9d17c2d678f4b0bf4e0e05fd4a45d405b228197f69ecd0eebe8b8291ebb",
+    "id": "hexo-ylion"
+  },
   "hexo-zenmind": {
     "hash": "9df51301b181d53ea7af00035b2519113348e25a8c7d5e4a7293a0c002a0564d",
     "id": "hexo-zenmind"
+  },
+  "hexo-zhaoo": {
+    "hash": "b6feba067f4fe029fc49d94cb7108bf5e90131877a8bd7a79eda499a5eb11c2b",
+    "id": "hexo-zhaoo"
+  },
+  "hexo-ztopic": {
+    "hash": "8528b6e1929d0c5057f03152edebe0ffe577b4f3a69215da4205a7b7e6c471e7",
+    "id": "hexo-ztopic"
   },
   "hextra": {
     "hash": "ad39db643cbbd0d4fd5326225966f3b578d28542a9b1fd453c35c73164140109",
@@ -1031,6 +1103,10 @@
     "hash": "ace8e63b3188dc29b13c5fb50cb34c42a64b3d723afcb1bacb6c504d6c4d8e81",
     "id": "hugo-bootstrap"
   },
+  "hugo-calligraphy": {
+    "hash": "0a0fa3b95e778741e202087bc3f344ead1a00027a353fafc4c608862caac8948",
+    "id": "hugo-calligraphy"
+  },
   "hugo-cards": {
     "hash": "45c56f580f6b4915aca1c9e7c53c1819e44dd2a6e061b16ccf6b0c90260373cf",
     "id": "hugo-cards"
@@ -1066,6 +1142,14 @@
   "hugo-frais": {
     "hash": "7d517ce6705576d3e7fe017edc3d0d2190b6f3c8c60d18cffd056e1439247892",
     "id": "hugo-frais"
+  },
+  "hugo-fraktur-theme": {
+    "hash": "163889b538662342b46bc578e3ae89cdad8a0d6b1ff985d527bad3cebfd4664e",
+    "id": "hugo-fraktur-theme"
+  },
+  "hugo-fruhling": {
+    "hash": "2fee09954348d03b238b619cab63212930cb8a30ff712402eb9f3a8daa543cc0",
+    "id": "hugo-fruhling"
   },
   "hugo-geekblog": {
     "hash": "7bb68ce32b005f2ac5815d486341e0334681365ad30ffebbaefb3c99e03701fb",
@@ -1103,6 +1187,10 @@
     "hash": "d3fb2d3d2cf373e5910031b214d50ac36d350a60724a6e2d6498718a72eb3558",
     "id": "hugo-material-blog"
   },
+  "hugo-mikosch": {
+    "hash": "54fa322e2170598d40f32e5ebfe0a913f9f59c66ec0dde67f034e5ce638ffbe0",
+    "id": "hugo-mikosch"
+  },
   "hugo-minimage": {
     "hash": "7c7a4d50b88e45bce4740719fa9f93dea4451759ac7bff5f82e2464a847d4a72",
     "id": "hugo-minimage"
@@ -1110,6 +1198,10 @@
   "hugo-nederburg-theme": {
     "hash": "5de7ddbb0316b560eccedaaa773a5cb1615f9ba3df293e144f65ba929dfd119d",
     "id": "hugo-nederburg-theme"
+  },
+  "hugo-noesis": {
+    "hash": "78149bc663ab2d98659fb0239f279a7baeb18af11ac26d78f88668db77400f0f",
+    "id": "hugo-noesis"
   },
   "hugo-noir": {
     "hash": "540211e2d27710939d0e51bffda43fd4b0f977f2bb16d85b3cd48b27ee0aec26",
@@ -1122,6 +1214,10 @@
   "hugo-pacman-theme": {
     "hash": "dbc9b6056b12cc55d758fc37e76a736a73fc34391eed850268bee12c66117f55",
     "id": "hugo-pacman-theme"
+  },
+  "hugo-photophobia": {
+    "hash": "f7cfd54dc255fe049158f6fc4f5b32de3ee0c91a7108f4ec4e6384585d645111",
+    "id": "hugo-photophobia"
   },
   "hugo-piercer-theme": {
     "hash": "eefe140a77eca4366e56560d6ea1fb258db7a1bb30d4f3daa4e018a78da124b8",
@@ -1154,6 +1250,10 @@
   "hugo-simplecss": {
     "hash": "5a3e4fe4416ba481e2defcb5feff17a9f38a6f749267bcbdb85dbc831abe8e69",
     "id": "hugo-simplecss"
+  },
+  "hugo-sodium-theme": {
+    "hash": "120f29822c4e8714de54e0c500a9bd5522a5744cc3b69eb42fd521ec85ba0200",
+    "id": "hugo-sodium-theme"
   },
   "hugo-spectre-pixel-theme": {
     "hash": "8c10b40d4acf9ae36ee242cf7a5432f95ce6faafb97703f00a49dc11d1bd82c0",
@@ -1255,6 +1355,10 @@
     "hash": "1059e07534f5e64951eeb705ac06f120829956165eb18262e2ddc78bd2a6475a",
     "id": "hugo-theme-prav"
   },
+  "hugo-theme-quint": {
+    "hash": "e57c35842bb6746d1cfa5c63e65fb4826e34d234d4d907c4a18b4ac7e43d325a",
+    "id": "hugo-theme-quint"
+  },
   "hugo-theme-robotico": {
     "hash": "0e493e3373de336f524857404ef535dc8cbd6b3d4dbd0c3d57aadc36eda32aa2",
     "id": "hugo-theme-robotico"
@@ -1278,6 +1382,10 @@
   "hugo-theme-sky": {
     "hash": "22e31a7aa67aad2c3b19c93e9f8e8abc4a2fc12b5ad0a38fcdac805ea216afcc",
     "id": "hugo-theme-sky"
+  },
+  "hugo-theme-spectra": {
+    "hash": "01f7ae53f2caa4b504933c14d9dffcfc5edd340316f028da827804d2df98309e",
+    "id": "hugo-theme-spectra"
   },
   "hugo-theme-stacknote": {
     "hash": "81d16a1d63c4d002d8683428733f07506c784d20981fe12e6a8327b16ae43d3b",
@@ -1334,6 +1442,10 @@
   "hugo-tikva": {
     "hash": "cdaba7a717ad8be5ea782bcb6c80c51bee5274d4192146e922b4d168bafb5317",
     "id": "hugo-tikva"
+  },
+  "hugo-toigian": {
+    "hash": "7020928e7b290bba64854ee6553a5d7c1a7222ad28b92c70f634e46ccdffd3b1",
+    "id": "hugo-toigian"
   },
   "hugo-trainsh": {
     "hash": "8c0a2e1588288392ce9328237f872df49b4cf152592fd1dea222d93399329667",
@@ -1755,9 +1867,25 @@
     "hash": "0be49356348ef71b48759ccd86bbc20085c521755f3e7009aa91b732966f0377",
     "id": "niello"
   },
+  "nikola-bnw": {
+    "hash": "51af8b7ce059cc0cb51ed68f86078e26950805f9c5f859aaf92ce96ee0ef3334",
+    "id": "nikola-bnw"
+  },
+  "nikola-bootblog4": {
+    "hash": "f92cb335988a23f865d51fd04591dab512eb444f23e26a5f2fb7b9f4df950f63",
+    "id": "nikola-bootblog4"
+  },
+  "nikola-cadair": {
+    "hash": "198730019916eb407b5eb2382bde8cdd17bd5284e545bf1744b574402a59abe6",
+    "id": "nikola-cadair"
+  },
   "no-style-please": {
     "hash": "99fc535b52504e3974a883c740c7b8599bf1c5403d8d89d6026901372447530f",
     "id": "no-style-please"
+  },
+  "nocturnalzone-hugo-theme": {
+    "hash": "ee4bd9b85aca8d0a5d556948bc3612ca7c7af4509cc51632fdbf6b311425e375",
+    "id": "nocturnalzone-hugo-theme"
   },
   "nofancy": {
     "hash": "1d5d4e1b2d9c439797ff1d1e40ffbe3caaf70a8d98cff03e2651dfe6da435e9e",
@@ -1822,6 +1950,10 @@
   "overlaid": {
     "hash": "29f681504404defdca5b099048248fd8973c4c091a91e0f0c05f46e270a02364",
     "id": "overlaid"
+  },
+  "paimio": {
+    "hash": "257974f44f49be854f6e25df7374d898e6f267d1b3b121eb16d8279c76d5efc1",
+    "id": "paimio"
   },
   "papaya": {
     "hash": "6fe93ce77ec3e3e274af99bb8512028e25457ff129e540d0f3e1604d96935dbe",
@@ -1890,6 +2022,10 @@
   "pixyll": {
     "hash": "7a8872d48e3cc06f4c237e48fe40923d6c519ee82fe38b8c2170a7206f1063e1",
     "id": "pixyll"
+  },
+  "podbase": {
+    "hash": "5bda410caa1ae9b7b49b54d37c0f63153ec2f5138a2dee17ddf62ce9d9f91888",
+    "id": "podbase"
   },
   "poema": {
     "hash": "e362deaa6fabfcd4dc7b0c038923f8bcb8b066668831312232f7a3c4d26998bd",
@@ -1979,6 +2115,10 @@
     "hash": "5d84f4d96fd6d10a982d2c394895e172e575a2910ba4cf151c9d95d351e3709d",
     "id": "risotto"
   },
+  "ritratto": {
+    "hash": "d08982fd635b542d5be734956cce94dd1a1dc747256c883dd72fff3fa57b9233",
+    "id": "ritratto"
+  },
   "ronu-hugo-theme": {
     "hash": "d67fddd49f32abb105eb0c4889aef70a3c4e0621261de1eabff84d0fe877dc36",
     "id": "ronu-hugo-theme"
@@ -2022,6 +2162,10 @@
   "sakurairo": {
     "hash": "7dfa4a961a5906bc94780e34e477180aab45fa8f92e65c73673dd5b233b11ae9",
     "id": "sakurairo"
+  },
+  "scratchpad": {
+    "hash": "e70fa80fbc476f6f8a53dda5c1fe67fbea1608cd5ea4a28e5f93f26cb96c75a1",
+    "id": "scratchpad"
   },
   "shapez-theme": {
     "hash": "798aeb7e1f11bfce77ba9ac8e2683abc05263062b4a783a1c9891ad22ab447c0",
@@ -2118,6 +2262,10 @@
   "sten": {
     "hash": "3d41b57d6d74fcd940ad528fee3250848eda00f2ecaa05f0d506480513eb486f",
     "id": "sten"
+  },
+  "stitchery": {
+    "hash": "4f28477c2de298b09fac9c2afa3533e7be20315acb8b775df6550eb210d90085",
+    "id": "stitchery"
   },
   "storefront": {
     "hash": "46b992b4c0df151cca378a6a8e38616b2c306eba5408a9a403286152865b4ffd",
@@ -2227,6 +2375,10 @@
     "hash": "211d19c7f5b9c935a2c8032ae6c27c1b0b2aabf2601e3fe5a6bfc51cb28e1a36",
     "id": "tranquilpeak"
   },
+  "tronar": {
+    "hash": "7d1d95a3f4011f3abae225e930d1c52686316504a254f7c95984227a9ba12961",
+    "id": "tronar"
+  },
   "twentyeleven": {
     "hash": "cc1832fab8678a69f27540f78be28ea2ac6e0f77f3c832477ed1fbca40c8009c",
     "id": "twentyeleven"
@@ -2298,6 +2450,10 @@
   "vitrum": {
     "hash": "355ec1243f2a94e551c9c9a9e30319f89d1bc64e4049a2c40521f0be7414b90a",
     "id": "vitrum"
+  },
+  "vivre": {
+    "hash": "b105742232192f7fce41ac1bfb4fb000c9050ec17a33215bbb159cb064364a3e",
+    "id": "vivre"
   },
   "void": {
     "hash": "a4d82552c483cd9531230c236f806bbbbca721b2679bb69274a8bb1c40c9e1b1",
@@ -2514,6 +2670,10 @@
   "zola-zolarwind": {
     "hash": "a6023c03e064221c2409e2c7a37cda7c4d95fb0ec299716268ad52e2981b3029",
     "id": "zola-zolarwind"
+  },
+  "zoologist": {
+    "hash": "f28909004863a03156d56385001a7e272d627549f1c3e0aec3bed14bc4888acb",
+    "id": "zoologist"
   },
   "zzo": {
     "hash": "5f083fe0a6993cb1b30213582e47a283076484f77edb7c5d181bdeb42e39efff",

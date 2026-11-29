@@ -1,0 +1,34 @@
+{
+  "name": "hugo-toigian",
+  "title": "Tối Giản",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vietnamese minimalist reading theme with a small author masthead and date rows.",
+  "license": "Apache-2.0",
+  "author": "Viet Nguyen; Firekylin contributors",
+  "homepage": "https://github.com/ntk148v/hugo-toigian",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-toigian"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-toigian"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "blogorama",
+  "title": "Blogorama",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A coral split-panel journal with optional center portrait.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/blogorama/",
+  "firekylin": {
+    "type": "theme",
+    "id": "blogorama"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "自我介绍"
+    },
+    {
+      "type": "text",
+      "name": "portrait",
+      "label": "作者肖像 URL"
+    }
+  ]
+}

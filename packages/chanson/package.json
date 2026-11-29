@@ -1,0 +1,17 @@
+{
+  "name": "chanson",
+  "title": "Chanson",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A spare literary journal with uncoupled masthead and flowing prose.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/chanson/",
+  "firekylin": {
+    "type": "theme",
+    "id": "chanson"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

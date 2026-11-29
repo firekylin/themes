@@ -1,0 +1,42 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.blogorama-header,.blogorama-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.blogorama-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.blogorama-header nav a{text-decoration:none}
+.blogorama-header nav a:hover{text-decoration:underline}
+.blogorama-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.blogorama-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.blogorama-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.blogorama-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.blogorama-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.blogorama-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.blogorama-tile a:hover h2{text-decoration:underline}
+.blogorama-article,.blogorama-comments{width:min(730px,100%);margin:2rem auto}
+.blogorama-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.blogorama-heading p{font-size:.88rem;color:var(--quiet)}
+.blogorama-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.blogorama-comments:empty{display:none}
+.pagination,.blogorama-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.blogorama-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.blogorama-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.blogorama-header,.blogorama-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.blogorama-grid{grid-template-columns:1fr}}
+:root{--paper:#ff754c;--ink:#352c3a;--quiet:#493448;--line:#955647;--wide:min(1380px,calc(100% - 2rem))}
+.blogorama-main{width:100%}.blogorama-header{padding:.85rem 0}.site-title{font-size:1.02rem;letter-spacing:.03em}
+.blogorama-stage{display:grid;grid-template-columns:minmax(0,.68fr) minmax(0,1.25fr) minmax(0,1.08fr);width:100%;min-height:clamp(23rem,75vh,54rem);background:#ff754c;border-top:1rem solid #ffc549;border-bottom:1px solid var(--line)}
+.blogorama-info,.blogorama-name{padding:clamp(.85rem,4vw,3.6rem);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.blogorama-info{background:#ff835d}.blogorama-info p{max-width:28ch;font-size:.89rem}.blogorama-info nav{display:grid;gap:.25rem}
+.blogorama-name h1{font:500 clamp(2rem,5.5vw,5rem)/.95 Georgia,serif;margin:0;letter-spacing:-.052em}.blogorama-name p{max-width:36ch}
+.blogorama-portrait{margin:0;position:relative;overflow:hidden;min-height:18rem;background:linear-gradient(132deg,#3a2d43,#553d48 38%,#f9d89b 39%,#eead81 70%,#6a4747 71%)}
+.blogorama-portrait span{position:absolute;inset:13% 20% 12%;border-radius:50%;border:2px solid #ffedca90;transform:rotate(-10deg)}.blogorama-portrait img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.blogorama-grid,.blogorama-main>.pagination,.blogorama-main>h1,.blogorama-main>form,.blogorama-main>ul{width:var(--wide);margin:2.4rem auto}.blogorama-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.blogorama-tile img{aspect-ratio:4/3}
+.blogorama-tile:not(.has-cover) a,.prose pre{background:#ffeec8}.blogorama-article,.blogorama-comments{width:min(730px,calc(100% - 2rem))}
+@media(max-width:650px){.blogorama-stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.blogorama-info{grid-row:2;grid-column:1/-1;border-top:1px solid var(--line)}.blogorama-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.blogorama-portrait{min-height:16rem}}

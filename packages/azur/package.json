@@ -1,0 +1,17 @@
+{
+  "name": "azur",
+  "title": "Azur",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A seaside typography journal with a large cobalt editorial title stack.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/azur/",
+  "firekylin": {
+    "type": "theme",
+    "id": "azur"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

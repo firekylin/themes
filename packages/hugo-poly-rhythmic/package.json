@@ -1,0 +1,34 @@
+{
+  "name": "hugo-poly-rhythmic",
+  "title": "PolyRhythmic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Capsule keybed navigation and wide Material 3 writing cards.",
+  "license": "MIT",
+  "author": "Wonyoung Jang; Firekylin contributors",
+  "homepage": "https://github.com/wonyoung-jang/hugo-PolyRhythmic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-poly-rhythmic"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-poly-rhythmic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
