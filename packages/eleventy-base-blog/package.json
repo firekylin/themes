@@ -1,0 +1,30 @@
+{
+  "name": "eleventy-base-blog",
+  "title": "Eleventy Base Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The official Eleventy starter’s blue links, navy dark mode, and reverse-numbered post list.",
+  "license": "MIT",
+  "author": "Zach Leatherman; Firekylin contributors",
+  "homepage": "https://github.com/11ty/eleventy-base-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/eleventy-base-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "eleventy-base-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

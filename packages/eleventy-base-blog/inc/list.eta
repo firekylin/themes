@@ -1,0 +1,12 @@
+<% const archive=firekylin.archive;
+   const {count,currentPage,pageSize} = archive.pagination || {};
+   const start = Number.isSafeInteger(Number(count)) && Number.isSafeInteger(Number(pageSize))
+     ? Math.max(archive.stack.length,Number(count) - (Math.max(1,Number(currentPage) || 1)-1) * Number(pageSize))
+     : archive.stack.length;
+%>
+<% if (archive.have()) { %><ol reversed class="postlist" start="<%= start %>" style="--postlist-index:<%= start + 1 %>">
+  <% while (archive.next()) { %>
+    <li class="postlist-item title-list"><a class="postlist-link" href="<%= archive.permalink %>"><%= archive.title() %></a><time class="postlist-date" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time></li>
+  <% } %>
+</ol><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

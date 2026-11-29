@@ -1,0 +1,6 @@
+.nav { flex-wrap:wrap; }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; }
+.pagination,.search-form { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; }
+a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
