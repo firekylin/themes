@@ -1,0 +1,17 @@
+{
+  "name": "perenne",
+  "title": "Perenne",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A calendared matrix of accessible links to real blog entries.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/perenne/",
+  "firekylin": {
+    "type": "theme",
+    "id": "perenne"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

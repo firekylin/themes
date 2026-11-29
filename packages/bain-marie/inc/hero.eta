@@ -1,0 +1,6 @@
+<% const {site}=firekylin; %>
+<section class="bain-marie-lead">
+ <h1><%= site.themeConfig?.intro || site.description() || site.title() %></h1>
+ <p><%= site.title() %></p>
+ <form role="search" action="/search.html" method="get"><label for="bain-marie-search">找一份食谱</label><input type="search" id="bain-marie-search" name="keyword" required><button>搜索</button></form>
+</section>

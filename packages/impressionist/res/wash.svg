@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fcdfb7"/><stop offset="1" stop-color="#e3bb9e"/></linearGradient>
+ <filter id="washed"><feTurbulence type="fractalNoise" baseFrequency=".019 .044" numOctaves="3" seed="31" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="75" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation="11"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".71" numOctaves="3" seed="19"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="1200" height="720" fill="url(#paper)"/>
+<g filter="url(#washed)" opacity=".73">
+<path d="M-120 629c235-229 341-186 567-343s461-47 783-214l30 681z" fill="#90b7c3"/>
+<path d="M-50 587c176-91 332-86 445-151 158-92 368-30 586-146s303-52 303-52v179c-320 64-414 54-604 205S-50 770-50 770Z" fill="#82a5ad"/>
+<path d="M-30 338c112-85 159-63 293-226 109 43 180 133 401 73 101 128 392 128 561 74v86c-217 103-402 1-489 22-260 62-488-49-766 53Z" fill="#efd3bd"/>
+<path d="M-37 624c110-35 200-40 350-140 237 99 547 60 937-26v258H-37Z" fill="#d5c8ac"/>
+</g>
+<rect width="1200" height="720" filter="url(#grain)" opacity=".13" style="mix-blend-mode:multiply"/>
+</svg>

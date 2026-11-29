@@ -1,0 +1,42 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.colorstream-header,.colorstream-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.colorstream-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.colorstream-header nav a{text-decoration:none}
+.colorstream-header nav a:hover{text-decoration:underline}
+.colorstream-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.colorstream-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.colorstream-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.colorstream-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.colorstream-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.colorstream-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.colorstream-tile a:hover h2{text-decoration:underline}
+.colorstream-article,.colorstream-comments{width:min(730px,100%);margin:2rem auto}
+.colorstream-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.colorstream-heading p{font-size:.88rem;color:var(--quiet)}
+.colorstream-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.colorstream-comments:empty{display:none}
+.pagination,.colorstream-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.colorstream-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.colorstream-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.colorstream-header,.colorstream-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.colorstream-grid{grid-template-columns:1fr}}
+:root{color-scheme:dark;--paper:#191919;--ink:#f0f0ea;--quiet:#dfdfd5;--line:#686864;--wide:min(1330px,calc(100% - 2.5rem))}
+.colorstream-header{padding:.8rem 0;margin-bottom:2.5rem}.site-title{text-transform:none;letter-spacing:.045em;font-size:1rem}.colorstream-header ul{font-size:.79rem}
+.colorstream-grid{position:relative;display:block;padding-right:1.4rem}.colorstream-grid::after{content:"";width:3px;position:absolute;inset:0 0 0 auto;background:linear-gradient(#81df76,#ffda54,#fc8756,#d183ed)}
+.colorstream-wave{--wave:#89ec86;border-top:1px solid #4f5045}
+.colorstream-wave:nth-child(6n+2){--wave:#b3f18c}.colorstream-wave:nth-child(6n+3){--wave:#ffdf56}.colorstream-wave:nth-child(6n+4){--wave:#ffba69}.colorstream-wave:nth-child(6n+5){--wave:#ff938c}.colorstream-wave:nth-child(6n+6){--wave:#dda1f4}
+.colorstream-wave a{color:var(--wave);display:grid;grid-template-columns:minmax(5rem,.85fr) minmax(0,3fr) minmax(6.5rem,.75fr);align-items:center;min-height:4.1rem;text-decoration:none;gap:clamp(.48rem,2vw,1.05rem)}
+.colorstream-wave img,.colorstream-wave a>span{display:block;background:#32332b;aspect-ratio:17/10;object-fit:cover;width:100%;height:auto}
+.colorstream-wave h2{font-size:clamp(1rem,4vw,3.8rem);font-weight:480;letter-spacing:-.052em;line-height:.9;margin:.12em 0}.colorstream-wave time{font: .74rem ui-monospace,monospace}
+.colorstream-wave a:hover h2,.colorstream-wave a:focus-visible h2{text-decoration:underline}.prose pre{background:#252720}
+@media(max-width:630px){:root{--wide:calc(100% - 1.6rem)}.colorstream-wave a{grid-template-columns:minmax(4rem,1fr) minmax(0,2.65fr);min-height:3.6rem}.colorstream-wave img,.colorstream-wave a>span{grid-column:1;grid-row:1/3}.colorstream-wave time{grid-column:2;grid-row:2}.colorstream-grid{padding-right:.55rem}}

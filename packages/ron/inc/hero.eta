@@ -1,0 +1,14 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let pick;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!pick&&!locked&&valid(img))pick={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="ron-still">
+ <h1><%= site.themeConfig?.intro || site.title() %></h1><p><%= site.description() %></p>
+ <% if(pick){ %><a href="<%= pick.href %>" aria-label="<%= pick.title %>"><img src="<%= pick.img %>" alt=""></a><% }else{ %><div><a href="/archives">查看归档</a></div><% } %>
+</section>
