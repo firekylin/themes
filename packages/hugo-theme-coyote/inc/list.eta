@@ -1,0 +1,15 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){
+  count++;
+  const title=archive.title();
+  const options=archive.row?.options||{};
+  // A redacted list row can retain image metadata after its password hash is removed.
+  const locked=archive.row?.password_protected||options.passwordProtected||
+    options.postPasswordHash||title==='此内容被密码保护';
+  const image=locked?'':String(options.featuredImage||'');
+%>
+<article class="cy-card">
+  <% if(/^(https?:\/\/|\/(?!\/))/i.test(image)){ %><img class="article__image" src="<%= image %>" loading="lazy" alt=""><% } %>
+  <h2 class="article__title"><a href="<%= archive.permalink %>"><%= title %></a></h2>
+  <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY/MM/DD') %></time>
+</article>
+<% } if(!count){ %><p>暂无文章。</p><% } %>

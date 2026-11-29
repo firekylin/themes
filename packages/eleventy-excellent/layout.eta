@@ -1,0 +1,29 @@
+<% const site = await firekylin.widget('Widget_Options'); const config = site.themeConfig; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<script>
+  let initialTheme;
+  try { initialTheme = localStorage.getItem('excellent-theme'); } catch {}
+  document.documentElement.dataset.theme = ['light','dark'].includes(initialTheme) ? initialTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
+<% for (const css of ['cards','firekylin']) { %><link rel="stylesheet" href="<%= site.themeUrl('res/css/' + css + '.css') %>"><% } %>
+<script defer src="<%= site.themeUrl('res/js/site.js') %>"></script>
+<script defer src="<%= site.themeUrl('res/js/toc.js') %>"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到正文</a>
+<header class="site-header"><nav aria-label="主导航">
+  <div class="site-title"><a href="/"><%= site.title() %></a></div>
+  <div class="nav-container"><div class="internal-links">
+    <% const seen = new Set(['/']); for (const item of [...site.navigation, {url:'/archives', label:'归档'}, {url:'/tags', label:'标签'}, {url:'/search.html', label:'搜索'}]) { if (!/^(?:\/(?!\/)|https?:\/\/)/i.test(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+      <a href="<%= item.url %>"><%= item.label %></a>
+    <% } %>
+  </div></div>
+  <button id="theme-toggle" type="button" aria-label="切换亮暗配色" hidden>◐</button>
+</nav></header>
+<main id="main"><%~ block('content') %></main>
+<footer class="site-footer"><p><%= config.footerText || site.title() %> · <a href="/rss.xml">RSS</a> · <a href="https://github.com/madrilene/eleventy-excellent">Eleventy Excellent</a></p></footer>
+</body></html>

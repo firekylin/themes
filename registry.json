@@ -1680,6 +1680,20 @@
     },
     {
       "type": "theme",
+      "name": "freshpink",
+      "id": "freshpink",
+      "version": "0.1.0",
+      "title": "FreshPink",
+      "description": "A clean Korean blog aesthetic with warm pink accents, slash navigation and light/dark typography.",
+      "download": "https://github.com/firekylin/themes/releases/download/freshpink-v0.1.0/freshpink-0.1.0.zip",
+      "integrity": "sha512-egZzG1e5gZxdeXRo38Ue8j+BKs3GjpRPL4F1RxRkq7xG8Jvg7JJpQ3a9HMxSi8BRcv+egP8Gjf0sXSHR242NWQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/freshpink/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "frost",
       "id": "frost",
       "version": "0.1.0",
@@ -2119,6 +2133,90 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-alpha-dust-v0.1.0/hexo-alpha-dust-0.1.0.zip",
       "integrity": "sha512-8Z5jqlQb4DMspKYjM3I2CTvE8OvTAH2TKxFJUZzIBqulxDuXaX/m/7XcnvWqwt0OJYJfnSgQrM2okKQJntvypg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-alpha-dust/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-anodyne",
+      "id": "hexo-anodyne",
+      "version": "0.1.0",
+      "title": "Anodyne",
+      "description": "Bright cyan gradient header, white minimalist posts and clean atmospheric reading.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-anodyne-v0.1.0/hexo-anodyne-0.1.0.zip",
+      "integrity": "sha512-HlNFCbOThvCvT9WA573NTGjPC4JypNtEESLv+AXjSX6D9mfDjv02S8kwkPhmr0ife/F29c/DW/JCyQlhQ8K5Vw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-anodyne/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-aomori",
+      "id": "hexo-aomori",
+      "version": "0.1.0",
+      "title": "Aomori",
+      "description": "Compact editorial dashboard with post-type cards and a structured sidebar.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-aomori-v0.1.0/hexo-aomori-0.1.0.zip",
+      "integrity": "sha512-3O79yg2+wORdt6RkD63RoCtlfewsUvGzQIzCFt2eVR0wy3KHdQyxVrvUEoAk34FfarfVAvNUgZlmS/LR4zedKg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-aomori/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-ascent",
+      "id": "hexo-ascent",
+      "version": "0.1.0",
+      "title": "Ascent",
+      "description": "A long-form serif theme with an attentive narrow measure and soft slate underlines.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-ascent-v0.1.0/hexo-ascent-0.1.0.zip",
+      "integrity": "sha512-AKwRZM0bNSEaTJuZRQazu5CWPIMoXvyWiZ5HfWGY1q/SaQaRoAJ1jl0bYI5uYv2mCuMAHw/LdPwk66fsQQnBmQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-ascent/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-autumn",
+      "id": "hexo-autumn",
+      "version": "0.1.0",
+      "title": "Autumn",
+      "description": "Coral title lettering, dashed rules and a nostalgic editorial column.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-autumn-v0.1.0/hexo-autumn-0.1.0.zip",
+      "integrity": "sha512-gmyr4kfJsSLIz+44o0X3IDNuC5AV5jZBEkT8AywRLwG8TGsULIMneCgBv1+uJOs5vUUOVYit8rxnMox50D0tVg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-autumn/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-bamboo",
+      "id": "hexo-bamboo",
+      "version": "0.1.0",
+      "title": "Bamboo",
+      "description": "Nature-inspired wide masthead and feature cards with leafy green accents.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-bamboo-v0.1.0/hexo-bamboo-0.1.0.zip",
+      "integrity": "sha512-29CYzAcG3FYdnoONCMxU5GTXAkBzUnOJUCvS4XCkx7lF+k7MWxL/XwwHOffQFDYqip5Clovuni47HmLFSkh5Dw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-bamboo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-bluelake",
+      "id": "hexo-bluelake",
+      "version": "0.1.0",
+      "title": "BlueLake",
+      "description": "A deep blue panoramic banner, tidy widget column and blue-accented reading cards.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-bluelake-v0.1.0/hexo-bluelake-0.1.0.zip",
+      "integrity": "sha512-PwR/a2w3Lk41SqYV6gjRRcdYwKO1XRQnXzymQXMWHjoermGBQI34UZn+NDJTDjZ5ApF3VgEIh5E0eA2QFAffYw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-bluelake/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -5036,6 +5134,20 @@
     },
     {
       "type": "theme",
+      "name": "poema",
+      "id": "poema",
+      "version": "0.1.0",
+      "title": "Poema",
+      "description": "A white poetry journal with Crimson Text, deliberate stanza space, and a slender editorial measure.",
+      "download": "https://github.com/firekylin/themes/releases/download/poema-v0.1.0/poema-0.1.0.zip",
+      "integrity": "sha512-r5NJr3Q28NE85tUDdjkw4fxXrAwPKwRKzNJzneZ8mcksZpcqtLpF/w0HYFNhr3rcYYCub+BnZ3Xh1UDhFn9AUg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/poema/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "polymer",
       "id": "polymer",
       "version": "0.1.0",
@@ -6306,6 +6418,20 @@
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-abridge/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "zola-academic-paper",
+      "id": "zola-academic-paper",
+      "version": "0.1.0",
+      "title": "Academic Paper",
+      "description": "A scientific publishing theme with prominent paper headings, bylines and downloadable resource buttons.",
+      "download": "https://github.com/firekylin/themes/releases/download/zola-academic-paper-v0.1.0/zola-academic-paper-0.1.0.zip",
+      "integrity": "sha512-CiiakGUDRd4b5gLlOFiEPIzoivDOoC2r+r17qYZhpw76UqXY9NE8Yoqg6QXJHCvHyxdAf66gPTl2mLsGiucrjQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-academic-paper/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.19.3"
       }
     },
     {

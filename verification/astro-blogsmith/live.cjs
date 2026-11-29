@@ -77,7 +77,7 @@ m.build_theme(d, r, m.theme_files(d))
   }
   for (const [i, [title,slug]] of rows.entries()) {
     add(title, slug, {date:'2026-10-' + (28-i) + ' 12:00:00',
-      content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
+      content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p><video class="inline-test-video" controls width="720" height="405"></video><audio class="inline-test-audio" controls style="width:720px"></audio>'});
   }
   add('About the notebook','about',{type:1});
   add('Hidden Fixture','private',{public:0});
@@ -149,6 +149,21 @@ m.build_theme(d, r, m.theme_files(d))
     await page.goto(origin+'/post/hello.html');
     assert.equal(await page.locator('.post-header h1').innerText(),'笔记本里的小事');
     assert.equal(await page.locator('.post-header time').count(),1);
+    const media = await page.locator('.post-content').evaluate(el => {
+      const video = el.querySelector('.inline-test-video');
+      const audio = el.querySelector('.inline-test-audio');
+      // A real 16:9 media box exercises both horizontal containment and
+      // automatic height without depending on codecs in the browser build.
+      const beforeSize = video.getBoundingClientRect();
+      video.style.aspectRatio = '16 / 9';
+      const size = video.getBoundingClientRect();
+      return { beforeHeight:beforeSize.height, videoWidth:size.width, videoHeight:size.height,
+        audioWidth:audio.getBoundingClientRect().width, available:el.clientWidth };
+    });
+    assert(media.videoWidth > 0 && media.videoWidth <= media.available + 1);
+    assert(Math.abs(media.videoWidth / media.videoHeight - 16 / 9) < 0.02);
+    assert(media.audioWidth > 0 && media.audioWidth <= media.available + 1);
+    if (width === 390) assert(media.beforeHeight < 405, 'authored video height must not remain fixed');
     await page.screenshot({path:path.join(__dirname,'post-'+width+'.png')});
     await page.goto(origin+'/attachment/fixture.html');
     assert.equal(await page.locator('.attachment-media a[download]').innerText(),'Illustration');
