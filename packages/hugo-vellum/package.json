@@ -1,0 +1,34 @@
+{
+  "name": "hugo-vellum",
+  "title": "Vellum (Hugo)",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Engineering drawing sheets with a zone rail, ruled nomenclature and precise dark/light palettes.",
+  "license": "MIT",
+  "author": "Felix Itzenplitz; Firekylin contributors",
+  "homepage": "https://github.com/cebor/vellum",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-vellum"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-vellum"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
