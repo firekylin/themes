@@ -1,0 +1,17 @@
+{
+  "name": "oita",
+  "title": "Oita",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Framed serif reading pages with peach accents and a native expandable index at the right.",
+  "license": "GPL-2.0-or-later",
+  "author": "Elmastudio; Firekylin contributors",
+  "homepage": "https://github.com/elmastudio/oita",
+  "firekylin": {
+    "type": "theme",
+    "id": "oita"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
