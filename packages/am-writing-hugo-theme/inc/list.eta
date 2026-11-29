@@ -1,0 +1,12 @@
+<% const archive=firekylin.archive; let count=0; while(archive.next()){
+ const title=archive.title();const options=archive.row?.options||{};const first=count++===0;
+ const locked=archive.row?.password_protected||options.passwordProtected||options.postPasswordHash||title==='此内容被密码保护';
+ const cover=first&&!locked?String(options.featuredImage||''):'';
+%>
+<article class="am-entry<%= first?' am-entry--release':'' %>"><div>
+<h3><a href="<%= archive.permalink %>"><%= title %></a></h3>
+<time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+<p><%= archive.excerpt(220) %></p></div>
+<% if(/^(https?:\/\/|\/(?!\/))/i.test(cover)){ %><img src="<%= cover %>" alt="" loading="lazy"><% } %>
+</article>
+<% }if(!count){ %><p>暂无文章。</p><% } %>

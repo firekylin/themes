@@ -1,0 +1,12 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><section class="vb-identity">
+  <% if(/^(https?:\/\/|\/(?!\/))/i.test(String(cfg.avatar||''))){ %><img class="author-image" src="<%= cfg.avatar %>" alt="" width="88" height="88"><% } %>
+  <h1 class="vb-name"><%= cfg.authorName||site.title() %></h1>
+  <p class="vb-tagline"><%= cfg.intro||site.description() %></p>
+</section><% } %>
+  <div class="vb-banner"><a href="#vb-stream">阅读博客 ↓</a><a href="/archives">历史归档</a></div><section class="vb-stream" id="vb-stream"><%~ include('./inc/list',{archive}) %></section>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

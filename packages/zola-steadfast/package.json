@@ -1,0 +1,34 @@
+{
+  "name": "zola-steadfast",
+  "title": "Steadfast",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An approachable independent-business blog with a clean introductory panel and service-style article cards.",
+  "license": "MIT",
+  "author": "KokybiskaSvetaine.lt; Firekylin contributors",
+  "homepage": "https://github.com/ello-lithuania/steadfast-zola",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-steadfast"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-steadfast"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

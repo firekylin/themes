@@ -1,0 +1,34 @@
+{
+  "name": "hexo-noise",
+  "title": "Noise",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A restrained writing index, narrow steel rail and muted border-led navigation.",
+  "license": "MIT",
+  "author": "lotabout; Firekylin contributors",
+  "homepage": "https://github.com/lotabout/hexo-theme-noise",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-noise"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-noise"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
