@@ -57,7 +57,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
   const date = '2026-11-12 10:00:00';
   const row = (type, title, slug, isPublic = 1, options = {}) => seed.run(type, title, slug,
     '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
-    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
+    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A native quoted passage.</p></blockquote><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
   row(0, 'Note: Letters from the mountains', 'letters');
   for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i);
   row(0, 'PRIVATE_FIXTURE', 'private-fixture', 0);
@@ -114,6 +114,14 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
         if (width === 1440) assert(column >= 1000 && column <= 1200, 'desktop reading column: ' + column);
         else assert(column >= 300 && column <= width, 'usable and contained mobile reading column: ' + column);
         await page.screenshot({path: path.join(__dirname, 'home-' + width + '.png')});
+      }
+      if (/^\/(post|page|attachment)\//.test(route)) {
+        const title = page.locator('.detail-header h1');
+        const heading = page.locator('.post-body h2');
+        const quote = page.locator('.post-body blockquote');
+        assert.equal(await title.evaluate(el => getComputedStyle(el).fontSize), '32px', route);
+        assert.equal(await heading.evaluate(el => getComputedStyle(el).fontSize), '32px', route);
+        assert.equal(await quote.evaluate(el => getComputedStyle(el).borderLeftWidth), '5px', route);
       }
       if (route.startsWith('/post/')) {
         assert(await page.locator('.post-body pre').isVisible());

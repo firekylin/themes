@@ -1,10 +1,10 @@
 <% const archive=firekylin.archive; %>
-<article class="nuo-detail">
-  <header class="detail-header">
+<article class="nuo-detail post-detail">
+  <header class="detail-header post-header">
     <h1 class="post-title"><%= archive.title() %></h1>
     <% if(firekylin.kind!=='page'){ %><div class="post-meta"><time><%= archive.date('YYYY-MM-DD') %></time><% const author=archive.author(); if(author){ %> · <%= author %><% } %></div><% } %>
   </header>
-    <div class="post-body prose">
+    <div class="post-body prose post-content">
     <% if(firekylin.kind==='attachment'){ const m=archive.row?.options?.attachment||{}; const url=String(m.url||''); const mime=String(m.mime||''); if(/^(https?:\/\/|\/(?!\/))/i.test(url)){ %>
       <section class="attachment-media">
       <% if(mime.startsWith('image/')){ %><img src="<%= url %>" alt="<%= archive.title() %>">
