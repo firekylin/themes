@@ -1,0 +1,17 @@
+{
+  "name": "atahualpa",
+  "title": "Atahualpa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact three-column newspaper with a narrow landscape ribbon.",
+  "license": "GPL-2.0-only",
+  "author": "BytesForAll; Firekylin contributors",
+  "homepage": "https://github.com/RandyMcMillan/Atahualpa-WordPress-Theme",
+  "firekylin": {
+    "type": "theme",
+    "id": "atahualpa"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

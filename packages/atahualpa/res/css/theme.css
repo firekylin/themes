@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.atahualpa-header,.atahualpa-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.atahualpa-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.atahualpa-header nav a{text-decoration:none}
+.atahualpa-header nav a:hover{text-decoration:underline}
+.atahualpa-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.atahualpa-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.atahualpa-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.atahualpa-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.atahualpa-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.atahualpa-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.atahualpa-tile a:hover h2{text-decoration:underline}
+.atahualpa-article,.atahualpa-comments{width:min(730px,100%);margin:2rem auto}
+.atahualpa-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.atahualpa-heading p{font-size:.88rem;color:var(--quiet)}
+.atahualpa-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.atahualpa-comments:empty{display:none}
+.pagination,.atahualpa-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.atahualpa-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.atahualpa-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.atahualpa-header,.atahualpa-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.atahualpa-grid{grid-template-columns:1fr}}
+:root{--paper:#f3f4ec;--ink:#282c27;--quiet:#54594d;--accent:#46623f;--line:#d5dacd;--wide:min(1220px,calc(100% - 1.4rem));font:.98rem/1.59 system-ui,sans-serif}
+.atahualpa-header{display:block;background:#fff;border-bottom:2px solid #879a7e;padding:1.2rem .75rem .8rem;margin-bottom:.55rem}.site-title{text-transform:none;letter-spacing:.04em;font-size:1.52rem;font-weight:720;color:#354b33}.atahualpa-header ul{padding-top:.55rem;font-weight:650;color:#455e3f}.atahualpa-frame{width:var(--wide);display:grid;grid-template-columns:minmax(142px,18fr) minmax(0,64fr) minmax(140px,18fr);gap:.6rem;margin:auto}.atahualpa-main{width:100%;min-width:0;grid-row:1;grid-column:2;padding:.5rem;background:white}.atahualpa-info{grid-row:1;grid-column:1}.atahualpa-rail{grid-row:1;grid-column:3}.atahualpa-editorial{display:flex;flex-direction:column-reverse;border:1px solid var(--line);margin:0 0 .65rem}.atahualpa-editorial header{padding:.55rem .7rem;background:#edefe5}.atahualpa-editorial h1{font-size:1.15rem;margin:0}.atahualpa-editorial p{margin:.2rem 0;color:var(--quiet);font-size:.85rem}.atahualpa-panorama img{width:100%;display:block;aspect-ratio:5;object-fit:cover;filter:saturate(.65)}.atahualpa-grid{display:block}.atahualpa-tile{border-bottom:1px dotted #909c8a;padding:.8rem 0}.atahualpa-tile a,.atahualpa-tile:not(.has-cover) a{display:flex;flex-direction:row;gap:.7rem;align-items:flex-start;padding:.2rem;background:none;min-height:0;text-align:left}.atahualpa-tile img{width:24%;flex:0 0 24%;aspect-ratio:1.3}.atahualpa-tile h2{font-size:clamp(1.13rem,2.42vw,1.65rem);padding:0}.entry-card time{font-size:.72rem;color:var(--accent)}.entry-dek{margin:.3rem 0;color:var(--quiet);font-size:.88rem}.atahualpa-rail section,.atahualpa-info{background:white;padding:.65rem;margin:0 0 .6rem;border:1px solid var(--line)}.atahualpa-info{align-self:start}.atahualpa-rail h2,.atahualpa-info h2{font-size:.99rem;margin:.1rem 0 .5rem;border-bottom:1px solid var(--line)}.atahualpa-rail input{font:inherit;width:100%;padding:.23rem;border:1px solid #929b8d}.atahualpa-rail button{background:#49674b;color:white;font:inherit;border:0;margin:.38rem 0;padding:.23rem .48rem}
+@media(max-width:760px){.atahualpa-frame{grid-template-columns:1fr}.atahualpa-main,.atahualpa-info,.atahualpa-rail{grid-row:auto;grid-column:1}.atahualpa-panorama img{aspect-ratio:3}}
