@@ -1,0 +1,17 @@
+{
+  "name": "just-write",
+  "title": "Just Write",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A teal native drawer and spacious text-first articles.",
+  "license": "GPL-2.0-or-later",
+  "author": "Ryan Cowles; Firekylin contributors",
+  "homepage": "https://github.com/RCowles/just-write",
+  "firekylin": {
+    "type": "theme",
+    "id": "just-write"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
