@@ -1,0 +1,10 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<section class="excellent-banner"><h1><%= archive.archiveTitle || site.title() %></h1></section>
+<section class="excellent-blog">
+  <% if (!archive.archiveTitle) { %><p class="welcome"><%= site.themeConfig.welcomeText || site.description() %></p><h2>最近文章</h2><% } %>
+  <% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+  <%~ include('./inc/list',{archive}) %>
+</section>
+<% }) %>
