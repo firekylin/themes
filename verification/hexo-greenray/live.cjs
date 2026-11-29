@@ -116,7 +116,20 @@ async function verify() {
       assert.equal(await page.locator('.pagination a[rel="next"]').count(), 1);
       const rail = page.locator('.fk-greenray-rail');
       assert.equal(await rail.evaluate(el=>getComputedStyle(el).position), width > 720 ? 'sticky' : 'static');
-      assert.equal(await rail.evaluate(el=>getComputedStyle(el).alignItems), 'flex-end');
+      // CSSOM canonicalizes flex-end to flow-end on newer Chromium;
+      // assert the visible desktop placement, not the serialized keyword.
+      const railBox = await rail.boundingBox();
+      const mastBox = await rail.locator('.fk-mast').boundingBox();
+      assert(railBox && mastBox);
+      const paddingBottom = await rail.evaluate(el => Number.parseFloat(getComputedStyle(el).paddingBottom));
+      const bottomGap = railBox.y + railBox.height - (mastBox.y + mastBox.height);
+      assert(Math.abs(bottomGap - paddingBottom) <= 1, 'identity ends at rail content bottom');
+      if (width > 720) {
+        assert(railBox.height > mastBox.height + paddingBottom + 100, 'desktop rail has clear space above identity');
+      } else {
+        const mainBox = await page.locator('#main').boundingBox();
+        assert(mainBox && mainBox.y >= railBox.y + railBox.height, 'mobile reading area follows the header');
+      }
       assert.equal(await rail.getByRole('link',{name:'归档'}).getAttribute('href'),'/archives');
       await page.screenshot({ path: path.join(__dirname, 'home-' + width + '.png') });
       await page.locator('.pagination a[rel="next"]').click();
