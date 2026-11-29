@@ -1,0 +1,34 @@
+{
+  "name": "bludit-blogx",
+  "title": "Blog X",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A gray editorial journal with raised monochrome story cards and a separate sidebar.",
+  "license": "MIT",
+  "author": "Diego Najar and Bludit contributors; Firekylin contributors",
+  "homepage": "https://github.com/bludit/bludit/tree/f86f41ed7c0cbd4740652a8755413e926ed68f2e/bl-themes/blogx",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/bludit-blogx"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "bludit-blogx"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

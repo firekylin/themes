@@ -1,0 +1,17 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const home = archive.pageUrl(1).split('?')[0] === '/'
+  && !['category','tag','author','search'].some(kind => archive.is(kind))
+  && (!archive.pagination || archive.pagination.currentPage === 1);
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <div class="fewer-content<%= home ? ' home' : '' %>">
+  <% if(home){ %><aside class="fewer-intro" aria-label="简介"><p><%= site.themeConfig?.intro || site.description() || site.title() %></p></aside><% } %>
+  <div class="fewer-entries">
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <%~ include('./inc/list', { archive }) %>
+  </div></div>
+<% }) %>

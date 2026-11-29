@@ -1,0 +1,34 @@
+{
+  "name": "hexo-quiet-system",
+  "title": "Quiet System",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark data-oriented editorial structure with understated mint accents, status rows and clear reading routes.",
+  "license": "MIT",
+  "author": "1-om; Firekylin contributors",
+  "homepage": "https://github.com/1-om/quiet-system-hexo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-quiet-system"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-quiet-system"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<% const {site}=firekylin; %>
+<section class="quadrat-intro">
+  <span class="quadrat-geometry" aria-hidden="true"></span>
+  <h1><%= site.themeConfig?.intro || site.description() || site.title() %></h1>
+  <a href="/rss.xml">订阅 RSS</a>
+</section>

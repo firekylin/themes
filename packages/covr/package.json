@@ -1,0 +1,17 @@
+{
+  "name": "covr",
+  "title": "Covr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A large full-bleed image journal with title overlays.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/covr/",
+  "firekylin": {
+    "type": "theme",
+    "id": "covr"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

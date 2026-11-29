@@ -1,0 +1,24 @@
+{
+  "name": "quadrat",
+  "title": "Quadrat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A graphic indigo journal with tonal squares and generously spaced article cards.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/quadrat/",
+  "firekylin": {
+    "type": "theme",
+    "id": "quadrat"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}

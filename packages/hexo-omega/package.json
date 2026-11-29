@@ -1,0 +1,34 @@
+{
+  "name": "hexo-omega",
+  "title": "Omega for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm editorial masthead, italic identity and readable sidebar newspaper sheets.",
+  "license": "Apache-2.0",
+  "author": "kavience; Firekylin contributors",
+  "homepage": "https://github.com/kavience/hexo-theme-omega",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-omega"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-omega"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

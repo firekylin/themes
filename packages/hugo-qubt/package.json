@@ -1,0 +1,34 @@
+{
+  "name": "hugo-qubt",
+  "title": "Qubt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered personal introduction and soft modular blog cards with a persistent light/dark switch.",
+  "license": "MIT",
+  "author": "Christian Olsen; Firekylin contributors",
+  "homepage": "https://github.com/chrede88/qubt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-qubt"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-qubt"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

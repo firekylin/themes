@@ -1,0 +1,34 @@
+{
+  "name": "hugo-theme-robotico",
+  "title": "Robotico",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A geometric two-panel blog with a blue-purple masthead and bright article cards.",
+  "license": "MIT",
+  "author": "Wiley McKay Conte; Firekylin contributors",
+  "homepage": "https://github.com/wileybaba/hugo-theme-robotico",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-theme-robotico"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-theme-robotico"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

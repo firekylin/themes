@@ -1,0 +1,34 @@
+{
+  "name": "hugo-theme-walden",
+  "title": "Walden",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paper-white CJK headline index, red details and concise date headings.",
+  "license": "MIT",
+  "author": "Homecat; Firekylin contributors",
+  "homepage": "https://github.com/homecat805/hugo-theme-walden",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-theme-walden"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-theme-walden"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "hugo-scanlines",
+  "title": "Scanlines",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VT220-style phosphor output, selectable color and reduced-motion-safe CRT texture.",
+  "license": "MIT",
+  "author": "W. Troy House; Firekylin contributors",
+  "homepage": "https://github.com/wthouse/scanlines",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-scanlines"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-scanlines"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

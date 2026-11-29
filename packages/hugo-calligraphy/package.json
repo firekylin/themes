@@ -1,0 +1,34 @@
+{
+  "name": "hugo-calligraphy",
+  "title": "Calligraphy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Typography-first journal with asymmetric editorial cards and a featured lead story.",
+  "license": "MIT",
+  "author": "Patrick A Collins; Firekylin contributors",
+  "homepage": "https://github.com/pacollins/calligraphy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-calligraphy"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-calligraphy"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

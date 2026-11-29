@@ -1,0 +1,24 @@
+{
+  "name": "fewer",
+  "title": "Fewer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An understated journal and portfolio with an introduction rail and editorial project grid.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/fewer/",
+  "firekylin": {
+    "type": "theme",
+    "id": "fewer"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "textarea",
+      "name": "intro",
+      "label": "首页简介"
+    }
+  ]
+}

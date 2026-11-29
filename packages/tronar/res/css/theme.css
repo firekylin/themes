@@ -1,0 +1,43 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.tronar-header,.tronar-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.tronar-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.tronar-header nav a{text-decoration:none}
+.tronar-header nav a:hover{text-decoration:underline}
+.tronar-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.tronar-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.tronar-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.tronar-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.tronar-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.tronar-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.tronar-tile a:hover h2{text-decoration:underline}
+.tronar-article,.tronar-comments{width:min(730px,100%);margin:2rem auto}
+.tronar-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.tronar-heading p{font-size:.88rem;color:var(--quiet)}
+.tronar-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.tronar-comments:empty{display:none}
+.pagination,.tronar-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.tronar-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.tronar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tronar-header,.tronar-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.tronar-grid{grid-template-columns:1fr}}
+:root{--paper:#fff;--ink:#23312b;--quiet:#4c6055;--line:#cbd2cb;--wide:min(1300px,calc(100% - 2rem))}
+.tronar-header{padding:.8rem 0}.site-title{font-size:.98rem;letter-spacing:.1em}.tronar-main{width:100%}
+.tronar-lead{display:grid;position:relative;isolation:isolate;align-items:end;background:#44544c;color:white;padding:clamp(1rem,5vw,4rem);min-height:20rem}
+.tronar-lead.has-image{min-height:clamp(22rem,69vh,57rem)}.tronar-lead img{width:100%;height:100%;inset:0;object-fit:cover;position:absolute;z-index:-2}
+.tronar-lead::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 0%,#112019d2 100%)}
+.tronar-lead div{width:min(1120px,100%);margin:auto auto 0}.tronar-lead h1{font:500 clamp(2.6rem,7vw,7.2rem)/.98 Georgia,serif;max-width:17ch;margin:0;text-shadow:0 2px 7px #131f18}
+.tronar-lead h1 a{text-decoration:none}.tronar-lead h1 a:hover{text-decoration:underline}
+.tronar-grid,.tronar-main>.pagination,.tronar-main>h1,.tronar-main>ul,.tronar-main>form{width:min(880px,calc(100% - 2rem));margin:clamp(1rem,4vw,3rem) auto}.tronar-grid{display:flex;flex-direction:column;gap:0}
+.tronar-tile{border-bottom:1px solid var(--line);padding:1.05rem 0}.tronar-tile a{display:grid;grid-template-columns:minmax(0,2fr) minmax(6rem,1fr);grid-template-rows:auto auto;align-items:center}
+.tronar-tile img{grid-column:2;grid-row:1/3;aspect-ratio:4/3}.tronar-tile h2{grid-column:1;font-size:clamp(1.25rem,3vw,2.75rem);font-family:Georgia,serif;font-weight:500}.tronar-tile time{font-size:.8rem;grid-column:1;color:var(--quiet);align-self:start}.tronar-tile:not(.has-cover) a{background:#f0f3f1;text-align:left}
+.tronar-article,.tronar-comments{width:min(730px,calc(100% - 2rem))}

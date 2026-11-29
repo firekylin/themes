@@ -1,0 +1,32 @@
+:root {
+  --background: #f4f6f8;
+  --foreground: #243041;
+  --muted: #66758a;
+  --card: #ffffff;
+  --card-muted: #eef3f8;
+  --border: #d7e0ea;
+  --accent: #607996;
+  --accent-contrast: #ffffff;
+  --danger: #d92d20;
+  --shadow: 0 12px 30px rgba(42,58,88,0.08);
+  --markdown-code-bg: #edf2f7;
+  --markdown-quote: #5d6b7c;
+  --accent-soft: #e5edf4;
+  --accent-soft-text: #49627e;
+  --hero-start: #dce8f8;
+  --hero-end: #f3e9dc;
+  --hero-text: #213047;
+  --hero-subtitle: #51637a;
+  --hero-chip: rgba(255,255,255,0.72);
+  --hero-chip-text: #37506d;
+  --hero-border: rgba(116,137,165,0.24);
+  --hero-orb: rgba(255,255,255,0.38);
+  --composer-scroll-thumb: #8da6bf;
+  --composer-scroll-track: #e8eef5;
+  --content-width: 1320px;
+
+  --bg: var(--background);
+  --bg-elevated: var(--card);
+  --text: var(--foreground);
+  --text-soft: var(--muted);
+}

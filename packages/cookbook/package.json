@@ -1,0 +1,17 @@
+{
+  "name": "cookbook",
+  "title": "Cookbook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An orange illustrated publication and index for recipes and notes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/cookbook/",
+  "firekylin": {
+    "type": "theme",
+    "id": "cookbook"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

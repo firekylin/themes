@@ -1,0 +1,17 @@
+{
+  "name": "tiebreak",
+  "title": "TieBreak",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A classic forest-green sports magazine with a native topics rail.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/tiebreak/",
+  "firekylin": {
+    "type": "theme",
+    "id": "tiebreak"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

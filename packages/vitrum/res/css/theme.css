@@ -1,0 +1,46 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.vitrum-header,.vitrum-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.vitrum-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.vitrum-header nav a{text-decoration:none}
+.vitrum-header nav a:hover{text-decoration:underline}
+.vitrum-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.vitrum-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.vitrum-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.vitrum-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.vitrum-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.vitrum-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.vitrum-tile a:hover h2{text-decoration:underline}
+.vitrum-article,.vitrum-comments{width:min(730px,100%);margin:2rem auto}
+.vitrum-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.vitrum-heading p{font-size:.88rem;color:var(--quiet)}
+.vitrum-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.vitrum-comments:empty{display:none}
+.pagination,.vitrum-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.vitrum-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.vitrum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vitrum-header,.vitrum-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.vitrum-grid{grid-template-columns:1fr}}
+:root{color-scheme:dark;--paper:#07304d;--ink:#a4ffc0;--quiet:#b7f2cb;--line:#356c77;--wide:min(1300px,calc(100% - 2.5rem))}
+.vitrum-header{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:1rem auto 0;padding:.8rem 0}.site-title{letter-spacing:.035em;font-size:1rem}
+.vitrum-lead{padding:clamp(3rem,8vw,7rem) 0 2.5rem;margin-bottom:1.5rem;border-bottom:1px solid var(--line)}
+.vitrum-lead h1{font-size:clamp(2rem,5vw,4.7rem);line-height:1.01;font-weight:610;max-width:26ch;margin:0 0 1.3rem}
+.vitrum-lead p{display:flex;gap:.7rem;flex-wrap:wrap;margin:0 0 2.5rem}.vitrum-lead p a{border:1px solid currentColor;text-decoration:none;padding:.46rem .9rem}.vitrum-lead p a:hover{text-decoration:underline}
+.vitrum-feature{display:grid;grid-template-columns:1.2fr 1fr;gap:1.15rem}
+.vitrum-feature a{text-decoration:none;overflow:hidden}.vitrum-feature img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;filter:grayscale(.9) contrast(1.13)}
+.vitrum-feature a:hover span{text-decoration:underline}.vitrum-feature span{display:block;padding:.45rem;background:#073a42}
+.vitrum-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.vitrum-tile img{aspect-ratio:16/10}.vitrum-tile:not(.has-cover) a,.prose pre{background:#133b4c}
+@media(max-width:650px){:root{--wide:calc(100% - 2rem)}.vitrum-feature{grid-template-columns:1fr}.vitrum-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vitrum-feature a{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;isolation:isolate}
+.vitrum-feature img,.vitrum-feature a::before{grid-area:1/1}
+.vitrum-feature a::before{content:"";background:#00d783;z-index:1;mix-blend-mode:multiply;pointer-events:none}
+.vitrum-feature span{grid-row:2}
