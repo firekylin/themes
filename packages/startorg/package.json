@@ -1,0 +1,24 @@
+{
+  "name": "startorg",
+  "title": "Startorg",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A muted civic field journal with a native photo introduction.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/startorg/",
+  "firekylin": {
+    "type": "theme",
+    "id": "startorg"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "首页组织简介标题"
+    }
+  ]
+}
