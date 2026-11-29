@@ -20,8 +20,8 @@ img,video,audio{max-width:100%;height:auto}
 .fiction-menu nav{position:absolute;top:100%;right:max(1rem,4vw);padding:1rem;background:var(--jacket);border:1px solid var(--line);z-index:1}
 .fiction-main h1.fiction-intro{font-size:clamp(3.1rem,12vw,10rem);line-height:.91;letter-spacing:-.045em;text-align:center;width:min(1100px,calc(100% - 2rem));margin:1.3rem auto clamp(4rem,10vw,8rem)}
 .fiction-list.fiction-home{width:min(1250px,calc(100% - 2rem))}
-.fiction-feature{border:0;margin-bottom:4rem}
-.fiction-feature h2{font-size:clamp(2.55rem,8vw,6rem);max-width:18ch;margin:.3em 0}
+.fiction-entry.fiction-feature{border:0;margin-bottom:4rem}
+.fiction-entry.fiction-feature h2{font-size:clamp(2.55rem,8vw,6rem);max-width:18ch;margin:.3em 0}
 .fiction-feature:nth-child(2){padding-left:12vw}
 .fiction-feature:nth-child(3){padding-left:27vw}
 .feature-cover{width:clamp(4rem,11vw,9rem);aspect-ratio:3/4;object-fit:cover}
