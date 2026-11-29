@@ -1,0 +1,34 @@
+{
+  "name": "nuxt-alpine",
+  "title": "Alpine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet editorial starter with a small wordmark, a split introductory hero and minimal writing cards.",
+  "license": "MIT",
+  "author": "NuxtLabs SAS; Firekylin contributors",
+  "homepage": "https://github.com/clemcode/alpine-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/nuxt-alpine"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "nuxt-alpine"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
