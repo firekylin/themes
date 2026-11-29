@@ -1,0 +1,17 @@
+{
+  "name": "blog-in-a-box",
+  "title": "Blog In A Box",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A classic cyan camera-diary plate followed by dated field entries.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://github.com/Automattic/biab-theme",
+  "firekylin": {
+    "type": "theme",
+    "id": "blog-in-a-box"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

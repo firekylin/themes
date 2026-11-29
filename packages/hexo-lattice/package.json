@@ -1,0 +1,34 @@
+{
+  "name": "hexo-lattice",
+  "title": "Lattice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blue geometric mast with a clean, rail-guided archive.",
+  "license": "MIT",
+  "author": "o2team; Firekylin contributors",
+  "homepage": "https://github.com/o2team/hexo-theme-lattice",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-lattice"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-lattice"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

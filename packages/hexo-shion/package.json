@@ -1,0 +1,34 @@
+{
+  "name": "hexo-shion",
+  "title": "Shion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Alternative image and story columns under a lilac masthead and profile card.",
+  "license": "MIT",
+  "author": "Shionyori; Firekylin contributors",
+  "homepage": "https://github.com/Shionyori/hexo-theme-shion",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-shion"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-shion"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
