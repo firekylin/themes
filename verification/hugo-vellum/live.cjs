@@ -67,6 +67,14 @@ m.build_theme(t,r,m.theme_files(t))`]);
 INSERT INTO fk_post_cate(post_id,cate_id) SELECT id,(SELECT id FROM fk_cate WHERE pathname='notes') FROM fk_post WHERE type=0;
 INSERT INTO fk_tag(name,pathname) VALUES ('Life','life');
 INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE pathname='life') FROM fk_post WHERE type=0;`);
+  const taxonomy = [
+    ['cate', '分类·雪', '雪景'],
+    ['tag', '标签·百分号', '进度%完成']
+  ];
+  for (const [kind, label, slug] of taxonomy) {
+    const created = db.prepare(`INSERT INTO fk_${kind}(name,pathname) VALUES (?,?)`).run(label, slug);
+    db.prepare(`INSERT INTO fk_post_${kind}(post_id,${kind}_id) SELECT id,? FROM fk_post WHERE pathname=?`).run(created.lastInsertRowid, 'letters');
+  }
   fs.writeFileSync(path.join(site, 'themes', name, 'res/fixture.svg'),
     '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270"><rect width="480" height="270" fill="#ddebe5"/><path d="M0 270L210 55L480 270Z" fill="#668c89"/></svg>');
   let errors = '';
@@ -84,6 +92,16 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
     assert.match(html, /<main[^>]*\bid="main"/, route);
     assert.doesNotMatch(html, /PRIVATE_FIXTURE|undefined/, route);
     if (route.startsWith('/attachment/')) assert.match(html, /download>Fixture<\/a>/);
+  }
+  const article = await (await fetch(origin + '/post/letters.html')).text();
+  for (const [kind, label, slug] of taxonomy) {
+    const target = '/' + kind + '/' + encodeURIComponent(slug);
+    assert(article.includes('href="' + target + '"'), 'native taxonomy href: ' + target);
+    const archive = await fetch(origin + target);
+    assert.equal(archive.status, 200, target);
+    const archiveHtml = await archive.text();
+    assert(archiveHtml.includes(label), 'matched taxonomy label: ' + label);
+    assert(archiveHtml.includes('Letters from the mountains'), 'linked article: ' + target);
   }
   db.prepare("UPDATE fk_post SET allow_comment=1 WHERE pathname='letters'").run();
   assert.match(await (await fetch(origin + '/post/letters.html')).text(), /data-comment-config/);
@@ -135,6 +153,17 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
   await toggle.getAttribute('aria-pressed').then(value => assert.equal(value, 'true'));
   await page.goto(origin + '/archives');
   assert.equal(await page.locator('[data-palette-toggle]').getAttribute('aria-pressed'), 'true');
+  for (const [kind, label, slug] of taxonomy) {
+    await page.goto(origin + '/post/letters.html');
+    const link = page.locator('.entry-tags').getByRole('link',{name:kind === 'tag' ? '#' + label : label, exact:true});
+    assert.equal(await link.getAttribute('href'), '/' + kind + '/' + encodeURIComponent(slug));
+    const [route] = await Promise.all([
+      page.waitForNavigation(),
+      link.click()
+    ]);
+    assert.equal(route.status(), 200);
+    assert(await page.getByRole('heading',{name:'Note: Letters from the mountains'}).isVisible());
+  }
   assert.deepEqual(faults, []);
   fs.copyFileSync(path.join(__dirname, 'home-1440.png'), path.join(root, 'packages', name, 'screenshot.png'));
   console.log('Installed ZIP:', paths.length * 2, 'browser routes with no overflow, console or network failures.');
