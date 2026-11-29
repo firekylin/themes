@@ -76,7 +76,7 @@ async function verify() {
       '一封写给春天的信',
       'Five minutes before sunset',
     ];
-    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
+    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><pre><code>example:\n    indented\n' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
     for (const [i, title] of titles.entries()) {
       const day = '2026-11-' + (20 - i) + ' 10:00:00';
       insert.run(0, title, 'note-' + (i + 1), '<p>记录日常里的思考。Writing down the things worth noticing.</p>', '', prose, day, day, '{}');
@@ -119,6 +119,18 @@ async function verify() {
       await page.waitForURL('**/?page=2');
       await page.goto(origin + '/post/note-1.html');
       assert.equal(await page.locator('.fk-prose h2').textContent(), '阅读与记录');
+      assert.deepEqual(await page.locator('.fk-prose pre code').evaluate(code => {
+        const text = code.firstChild;
+        const first = new Range();
+        const indent = new Range();
+        first.setStart(text, 0);
+        first.setEnd(text, 1);
+        indent.setStart(text, 13);
+        indent.setEnd(text, 14);
+        const a = first.getBoundingClientRect();
+        const b = indent.getBoundingClientRect();
+        return [getComputedStyle(code).whiteSpace, b.y > a.y, b.x > a.x, code.parentElement.scrollWidth > code.parentElement.clientWidth];
+      }), ['pre', true, true, true], 'fenced code preserves lines and indentation, and scrolls within its block');
       await page.screenshot({ path: path.join(__dirname, 'post-' + width + '.png') });
       await page.goto(origin + '/attachment/image-file.html');
       assert.equal(await page.locator('.fk-media a[download]').count(), 1);

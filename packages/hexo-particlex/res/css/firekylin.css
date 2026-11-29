@@ -39,3 +39,5 @@ main{min-width:0}
 @media(max-width:740px){.fk-particlex .fk-grid{display:block}.fk-particlex .fk-card,.fk-particlex .fk-profile,.fk-particlex .fk-article{padding:1.2rem}}
 
 .fk-particlex #main{min-width:0;margin-right:0}
+
+.fk-particlex .fk-prose pre,.fk-particlex .fk-prose pre code{white-space:pre}
