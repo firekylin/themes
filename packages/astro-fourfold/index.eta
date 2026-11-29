@@ -1,0 +1,18 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } else { %>
+<section class="fourfold-intro">
+<p class="fourfold-edition">刊物 · 写作索引</p><h1><%= site.title() %></h1>
+<% const intro = config.welcomeText || site.description(); if (intro) { %><p><%= intro %></p><% } %>
+</section>
+<nav class="fourfold-sections" aria-label="刊物目录">
+<a href="/archives"><span>01</span><strong>时间归档</strong></a>
+<a href="/categories"><span>02</span><strong>栏目索引</strong></a>
+<a href="/tags"><span>03</span><strong>主题标签</strong></a>
+<a href="/rss.xml"><span>04</span><strong>订阅更新</strong></a>
+</nav>
+<% } %>
+<% if (archive.archiveDescription) { %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>
