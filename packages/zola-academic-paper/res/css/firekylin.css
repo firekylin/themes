@@ -1,0 +1,17 @@
+*,*::before,*::after { box-sizing:border-box; }
+body { margin:0; }
+.research-site { max-width:71.25rem; margin:auto; padding:1rem; border-bottom:1px solid var(--color-border); }
+.research-site,.research-site nav,.pagination,.search-form,.research-links { display:flex; flex-wrap:wrap; align-items:center; gap:.8rem; }
+.research-site { justify-content:space-between; }
+.research-links { justify-content:center; }
+.research-site a { font-weight:500; }
+.research-intro { margin-top:3rem; }
+.header h1,.header a { white-space:normal; overflow-wrap:anywhere; }
+.post,#publications { max-width:55rem; margin-inline:auto; }
+.content-list { list-style:none; padding:0; }
+.title-list { border-bottom:1px solid var(--color-border); display:flex; align-items:baseline; flex-wrap:wrap; gap:.4rem 1rem; padding:.6rem 0; }
+.post-content :is(img,iframe),.attachment-media :is(img,video,audio) { max-width:100%; }
+.post-content img { height:auto; }
+.post-content pre,.post-content .table-scroll { overflow:auto; max-width:100%; }
+.skip-link:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
