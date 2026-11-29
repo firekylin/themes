@@ -1,0 +1,8 @@
+<% const archive=firekylin.archive; %>
+<% if (archive.have()) { %><ul class="entries content-list">
+<% while(archive.next()){ %><li class="title-list capsule-post">
+<time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+<h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<% const summary=archive.excerpt(150); if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+</li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
