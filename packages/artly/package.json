@@ -1,0 +1,17 @@
+{
+  "name": "artly",
+  "title": "Artly",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A soft gray artwork magazine with an offset opening spread.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/artly/",
+  "firekylin": {
+    "type": "theme",
+    "id": "artly"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
