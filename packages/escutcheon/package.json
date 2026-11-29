@@ -1,0 +1,17 @@
+{
+  "name": "escutcheon",
+  "title": "Escutcheon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A smoky reading archive with a tall cyan masthead and left-hand dates.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/escutcheon/",
+  "firekylin": {
+    "type": "theme",
+    "id": "escutcheon"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
