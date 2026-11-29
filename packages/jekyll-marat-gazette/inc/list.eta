@@ -1,0 +1,15 @@
+<% const {archive,gazette} = firekylin; const hasPosts=archive.have(); %>
+<% if (hasPosts) { const first = archive.next(); %>
+<% if (first && gazette) { %>
+<p class="marat-date"><span>本页最新文章日期</span> <time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time></p>
+<% } %>
+<ul class="content-list entries <%= gazette?'marat-typeset':'' %>">
+<% if(first) do { %>
+  <li class="title-list">
+    <h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+    <% const summary=archive.excerpt(190); if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+  </li>
+<% } while (archive.next()); %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

@@ -1,0 +1,52 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,system-ui,sans-serif);line-height:1.6}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.125em}
+:focus-visible{outline:2px solid var(--link);outline-offset:.22em}
+.skip-link{position:absolute;left:1rem;top:-6rem;background:var(--bg);padding:.55rem}
+.skip-link:focus{top: .55rem;z-index:1}
+.masthead,main,footer{width:min(calc(100% - 2.5rem),var(--width,52rem));margin-inline:auto}
+.masthead{display:flex;align-items:baseline;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.masthead nav,.pagination,footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.site-title{font-weight:750;text-decoration:none;color:var(--ink)}
+main{padding-block:2.1rem 3rem;min-height:65vh;overflow-wrap:anywhere}
+main h1{margin:.2em 0;line-height:1.12;font-size:clamp(2rem,6vw,3.4rem);font-family:var(--display,var(--font,system-ui,sans-serif))}
+.entries{list-style:none;padding:0;margin:0}
+.content-meta,time,.entry-summary,.post-author{color:var(--muted)}
+.entry-summary,.post-author{margin:.3rem 0 0}
+.content-link{font-size:1.1rem;font-weight:650}
+.pagination{margin-top:2rem;align-items:center;justify-content:space-between}
+footer{padding-block:1.4rem 2rem;justify-content:space-between;border-top:1px solid var(--rule);color:var(--muted)}
+input,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:.35rem;padding:.4rem .55rem;max-width:100%}
+form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.post-content{margin-block:1.6rem;min-width:0}
+.post-content pre,.post-content .table-scroll{overflow:auto;max-width:100%}
+.post-content :is(img,video,iframe,audio){max-width:100%}
+.post-content :is(img,video){height:auto}
+.post-content blockquote{border-inline-start:.2rem solid var(--rule);margin-inline:0;padding-inline:1rem;color:var(--muted)}
+.post-tags{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0}
+.attachment-media :is(img,video,audio){max-width:100%}
+.attachment-media :is(img,video){height:auto}
+
+:root{color-scheme:light;--bg:#f4eddf;--ink:#2b2520;--muted:#615447;--link:#583021;--rule:#8e7b65;--width:60rem;--font:Georgia,"Noto Serif CJK SC","Songti SC",serif}
+body{background:radial-gradient(ellipse at 15% 25%,#b2874d18,transparent 58%),radial-gradient(ellipse at 88% 49%,#af723616,transparent 49%),var(--bg)}
+.masthead{border-bottom:0;padding-block:1rem;gap:.4rem 1.1rem}.masthead nav a{font-size:.9rem}.site-title{text-transform:uppercase;letter-spacing:.08em}
+main{padding-top:.65rem}
+.marat-intro{max-width:40rem;margin:1.1rem auto 1.65rem;text-align:center}
+.marat-archive{display:block;width:min(80%,26rem);margin:0 auto 1.2rem;border-block:3px double var(--rule);padding:.35rem;font-size:.86rem;letter-spacing:.15em}
+.marat-intro h1{font-weight:530;font-size:clamp(2rem,6.7vw,4.2rem);line-height:1.13;text-transform:uppercase;letter-spacing:.014em}
+.marat-intro p{font-size:1.08rem;line-height:1.47;margin:.7rem auto 0;max-width:40ch}
+.marat-date{max-width:35rem;text-align:center;margin:0 auto 1.25rem;padding:.75rem .3rem;border-bottom:4px double var(--rule);letter-spacing:.1em}
+.marat-date span{display:block;font-size:.74rem;font-weight:600;color:var(--muted)}
+.marat-date time{font-size:1.04rem;color:var(--ink)}
+.marat-typeset{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));row-gap:1.25rem}
+.marat-typeset .title-list{padding:0 1rem .3rem;border:0;border-right:1px solid #aa998178}
+.marat-typeset .title-list:nth-child(3n){border-right:0}
+.marat-typeset .title-list h2{margin:.1em 0 .45em;font-weight:550;line-height:1.21}
+.marat-typeset .title-list h2 a{font:inherit;text-decoration-thickness:1px}
+.marat-typeset .content-meta{font-size:.83rem}.marat-typeset .entry-summary{font-size:1rem;line-height:1.43}
+.entries:not(.marat-typeset) li{margin:.75rem 0;padding:.55rem 0;border-bottom:1px solid var(--rule)}
+.entries:not(.marat-typeset) h2{margin:0;font-size:1.26rem}
+.post-header{max-width:44rem;margin:0 auto 1.15rem;padding:1rem 0;border-block:4px double var(--rule);text-align:center}
+.post-header h1{font-weight:540}.post-content{max-width:44rem;margin-inline:auto}
+@media(max-width:44rem){.marat-typeset{grid-template-columns:1fr;row-gap:0}.marat-typeset .title-list,.marat-typeset .title-list:nth-child(3n){border-right:0;border-bottom:1px solid #aa998178;padding:.75rem .2rem}.marat-intro{margin-top:.6rem}.marat-date{margin-bottom:.55rem}}
