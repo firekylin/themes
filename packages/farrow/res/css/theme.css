@@ -21,7 +21,7 @@ img,video,audio{max-width:100%;height:auto}
 .farrow-article,.farrow-comments{width:min(730px,100%);margin:2rem auto}
 .farrow-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
 .farrow-heading p{font-size:.88rem;color:var(--quiet)}
-.farrow-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.farrow-article-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
 .prose pre{overflow:auto;padding:1rem;background:#f4ece0}
 .prose table{display:block;overflow:auto}
 .farrow-comments:empty{display:none}

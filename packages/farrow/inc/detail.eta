@@ -10,7 +10,7 @@
       <h1><%= archive.title() %></h1>
       <% if (kind === 'post' && !locked) { %><p><time><%= archive.date('YYYY-MM-DD') %></time> · <%= archive.author('display_name') %></p><% } %>
     </header>
-    <% if (cover) { %><img class="farrow-cover" src="<%= src %>" alt=""><% } %>
+    <% if (cover) { %><img class="farrow-article-cover" src="<%= src %>" alt=""><% } %>
     <div class="prose" id="post-content">
       <% if (kind === 'attachment') {
         const media = archive.row?.options?.attachment || {};
