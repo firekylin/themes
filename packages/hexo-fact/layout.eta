@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; const factCategories = (await firekylin.widget('Widget_Metas_Category_List')).stack; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-fact <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-fact-band"><header class="fk-fact-bar"><details class="fk-fact-menu"><summary>菜单</summary><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></details><a class="fk-logo" href="/"><span><%= site.title() %></span> <b>Fact.</b></a><a href="/archives">归档</a></header></div><div class="fk-fact-cols"><main id="main"><%~ block('content') %></main><aside class="fk-fact-rail"><section><h2>文章分类</h2><% for(const item of factCategories.slice(0,9)){ %><a href="/cate/<%= encodeURIComponent(item.pathname) %>"><%= item.name %></a><% } %><a href="/categories">全部分类</a></section><section><h2>快速查找</h2><a href="/archives">文章归档</a><a href="/tags">标签目录</a><a href="/rss.xml">RSS</a></section><form action="/search.html" method="get" role="search"><label for="rail-keyword">搜索</label><input id="rail-keyword" name="keyword" required placeholder="关键词"><button>搜索</button></form></aside></div><div class="fk-fact-bottom"><footer class="fk-footer"><span><%= cfg.footerText || site.description() %></span><span><%= cfg.authorName || site.title() %> · <a href="https://github.com/artchen/hexo-theme-fact">Fact for Hexo</a></span></footer></div>
+</body></html>

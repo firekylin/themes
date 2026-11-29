@@ -1,0 +1,34 @@
+{
+  "name": "hexo-fact",
+  "title": "Fact for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A gray patterned newspaper canvas with bordered content, centered brand and a compact index rail.",
+  "license": "MIT",
+  "author": "artchen; Firekylin contributors",
+  "homepage": "https://github.com/artchen/hexo-theme-fact",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-fact"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-fact"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
