@@ -1,0 +1,11 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><section class="sam-splash">
+ <h1><%= cfg.authorName||site.title() %></h1><div class="sam-splash-links" aria-label="快速跳转"><a class="big-link" href="/archives">归档</a><a class="big-link" href="/tags">标签</a><a class="big-link" href="/search.html">搜索</a></div>
+ <p><%= cfg.intro||site.description() %></p>
+</section><% } %>
+  <ul class="sam-list"><%~ include('./inc/list',{archive}) %></ul>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
