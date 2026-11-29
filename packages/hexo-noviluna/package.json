@@ -1,0 +1,34 @@
+{
+  "name": "hexo-noviluna",
+  "title": "Noviluna",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cool hairlines and date-first rows with a quiet reading layout.",
+  "license": "MIT",
+  "author": "dingyi222666; Firekylin contributors",
+  "homepage": "https://github.com/dingyi222666/hexo-theme-noviluna",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-noviluna"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-noviluna"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
