@@ -997,6 +997,20 @@
     },
     {
       "type": "theme",
+      "name": "dark-academia",
+      "id": "dark-academia",
+      "version": "0.1.0",
+      "title": "Dark Academia",
+      "description": "A literary split-screen theme with a sticky dark masthead and a warm typeset reading column.",
+      "download": "https://github.com/firekylin/themes/releases/download/dark-academia-v0.1.0/dark-academia-0.1.0.zip",
+      "integrity": "sha512-RJk+1qWirxG0t8bLf6h9UwPZc6W8jrKVAxcXKlXlGs1NSTu6OxqUT5HAlcr1IBDaunIrrMzNEj7mCehE6b7bww==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/dark-academia/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "darksimplicity",
       "id": "darksimplicity",
       "version": "0.1.0",
@@ -1389,6 +1403,20 @@
     },
     {
       "type": "theme",
+      "name": "fictionary",
+      "id": "fictionary",
+      "version": "0.1.0",
+      "title": "Fictionary",
+      "description": "A yellow literary archive with hairline rules and a book-jacket article masthead.",
+      "download": "https://github.com/firekylin/themes/releases/download/fictionary-v0.1.0/fictionary-0.1.0.zip",
+      "integrity": "sha512-W2OX3lxaENgT7MiFpJi6gmJQYLsJZbc7dU+X6Sv9WutaDLvDVS7TwmifYPeK26pRNQ6ahTp1C4cjyDSzEcoNAA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/fictionary/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "firekylin",
       "id": "firekylin",
       "version": "0.1.0",
@@ -1747,6 +1775,34 @@
     },
     {
       "type": "theme",
+      "name": "hexo-oranges",
+      "id": "hexo-oranges",
+      "version": "0.1.0",
+      "title": "Oranges",
+      "description": "Minimal monospaced date rails, centered identity and a clean reading column.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-oranges-v0.1.0/hexo-oranges-0.1.0.zip",
+      "integrity": "sha512-8z6m/Jsjj1CHHDeUqI7kBBnCdXkq0OGnJZxV1AH9wrcZR+ufKP7GkeEcFLxr4CppOCQ1+swezLXs+d2Nefca1Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-oranges/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-particlex",
+      "id": "hexo-particlex",
+      "version": "0.1.0",
+      "title": "ParticleX",
+      "description": "Translucent navigation, rounded cards, pastel accents and a profile column.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-particlex-v0.1.0/hexo-particlex-0.1.0.zip",
+      "integrity": "sha512-eqXFvuwH9xJ+NMjHMB1ymCXrYkc9/PS2JsSBQpsSjpXfGfDMQ6zjALKXz0JfeBWLF3d0hLT/OG2paLv2z9f8Dg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-particlex/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-snippet",
       "id": "hexo-snippet",
       "version": "0.1.0",
@@ -1811,6 +1867,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hpstr-hugo-theme-v0.1.0/hpstr-hugo-theme-0.1.0.zip",
       "integrity": "sha512-96/jhxQW5Tcc02Bk/AtjTy41PGckrxS92+vKepmkXMUHAO3PDhTlUZqIen4JGMBRNcaOxd0Zpa6AEBZUZoVWPg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hpstr-hugo-theme/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-blog-awesome",
+      "id": "hugo-blog-awesome",
+      "version": "0.1.0",
+      "title": "Hugo Blog Awesome",
+      "description": "A narrow reading column, centered author bio, compact title/date rows and persistent theme choice.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-blog-awesome-v0.1.0/hugo-blog-awesome-0.1.0.zip",
+      "integrity": "sha512-GUNgM2FZIyjz18aHIqUgbOk4g7nh2rvEpOgGdGUNmofAT0jJKc5Bk7v+zfat+6oyprIZo/iPwkxoWIY9BOdyRw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-blog-awesome/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }

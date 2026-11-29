@@ -1,0 +1,34 @@
+{
+  "name": "hexo-fexo",
+  "title": "Fexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A minimalist personal homepage with a circular author mark, handwritten-inspired masthead and dated index.",
+  "license": "MIT",
+  "author": "forsigner; Firekylin contributors",
+  "homepage": "https://github.com/forsigner/fexo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-fexo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-fexo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
