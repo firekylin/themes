@@ -1,0 +1,34 @@
+{
+  "name": "gatsby-lekoarts-minimal-blog",
+  "title": "LekoArts Minimal Blog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact technical notebook with lavender navigation, a writing list and useful code blocks.",
+  "license": "MIT",
+  "author": "LekoArts; Firekylin contributors",
+  "homepage": "https://github.com/LekoArts/gatsby-themes/tree/0ee600732beb88a49135760df9ed6f4d419fde2e/themes/gatsby-theme-minimal-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/gatsby-lekoarts-minimal-blog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "gatsby-lekoarts-minimal-blog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
