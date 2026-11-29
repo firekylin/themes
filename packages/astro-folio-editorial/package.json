@@ -1,0 +1,34 @@
+{
+  "name": "astro-folio-editorial",
+  "title": "Folio Editorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-slate portfolio journal with a strong masthead and a native taxonomy rail.",
+  "license": "MIT",
+  "author": "Ethan and 柃夏chapu; Firekylin contributors",
+  "homepage": "https://github.com/ethanmakes/astro-folio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-folio-editorial"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-folio-editorial"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

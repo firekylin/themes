@@ -1,0 +1,17 @@
+{
+  "name": "jiestyle-two",
+  "title": "JieStyle Two",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Chinese reading journal with a blue fixed navigation rail and compact dotted rows.",
+  "license": "GPL-3.0-only",
+  "author": "Jarvis Tang; Firekylin contributors",
+  "homepage": "https://github.com/jevantang/JieStyle-Two",
+  "firekylin": {
+    "type": "theme",
+    "id": "jiestyle-two"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
