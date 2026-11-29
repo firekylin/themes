@@ -1,0 +1,17 @@
+{
+  "name": "blogside",
+  "title": "Blogside",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A warm-gray editorial timeline with white readings and a portrait-style sidebar.",
+  "license": "GPL-3.0-only",
+  "author": "Alexander Agnarson; Firekylin contributors",
+  "homepage": "https://github.com/AlxMedia/blogside",
+  "firekylin": {
+    "type": "theme",
+    "id": "blogside"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
