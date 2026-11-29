@@ -1,0 +1,34 @@
+{
+  "name": "hugo-wayline",
+  "title": "Wayline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Technical trace journal with a strong leading story and mature register rows.",
+  "license": "MIT",
+  "author": "Soi; Firekylin contributors",
+  "homepage": "https://github.com/ycrxun/wayline",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-wayline"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-wayline"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

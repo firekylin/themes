@@ -1,0 +1,9 @@
+<% const archive = firekylin.archive; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+<% while (archive.next()) { %>
+  <li class="title-list"><h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+    <% const summary=archive.excerpt(140); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %>
+    <a class="bootlex-read" href="<%= archive.permalink %>">阅读更多</a></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

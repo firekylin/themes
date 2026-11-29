@@ -1,0 +1,35 @@
+:root{--paper:#fff8ee;--ink:#181712;--accent:#501511;--quiet:#55453a;--line:#dbd0c1;--wide:min(1380px,calc(100% - 2.4rem));background:var(--paper);color:var(--ink);font:1.06rem/1.45 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.14em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;inset:0 auto auto 1rem;padding:.4rem .7rem;background:var(--paper);z-index:2;transform:translateY(-150%)}
+.skip:focus{transform:none}
+img,video,audio{max-width:100%;height:auto}
+.blogberry-header,.blogberry-footer{width:var(--wide);margin:auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.55rem 0}
+.site-title{text-decoration:none;font-weight:750;text-transform:uppercase;letter-spacing:.2em;font-size:1.25rem}
+.blogberry-header ul{padding:0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.86rem}
+.blogberry-header nav a{text-decoration:none}
+.blogberry-header nav a:hover{text-decoration:underline}
+.blogberry-main{width:var(--wide);margin:0 auto 3rem;min-height:75vh}
+.blogberry-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem .8rem}
+.blogberry-tile a{display:flex;flex-direction:column;height:100%;gap:.65rem;text-decoration:none}
+.blogberry-tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.blogberry-tile h2{font-size:.95rem;line-height:1.17;margin:0;padding:0 .15rem .3rem;font-weight:650}
+.blogberry-tile:not(.has-cover) a{justify-content:center;background:#f4ece0;padding:1rem;text-align:center;min-height:8rem}
+.blogberry-tile a:hover h2{text-decoration:underline}
+.blogberry-article,.blogberry-comments{width:min(730px,100%);margin:2rem auto}
+.blogberry-heading h1{font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:1.06;margin:.2em 0}
+.blogberry-heading p{font-size:.88rem;color:var(--quiet)}
+.blogberry-cover{display:block;width:100%;object-fit:cover;margin:1.4rem 0}
+.prose pre{overflow:auto;padding:1rem;background:#f4ece0}
+.prose table{display:block;overflow:auto}
+.blogberry-comments:empty{display:none}
+.pagination,.blogberry-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.pagination{margin:1.5rem 0 0}
+.blogberry-footer{border-top:1px solid var(--line);font-size:.91rem;color:var(--quiet)}
+@media(max-width:740px){.blogberry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.blogberry-header,.blogberry-footer{flex-direction:column;gap:.65rem}}
+@media(max-width:310px){.blogberry-grid{grid-template-columns:1fr}}
+:root{--paper:#f8f8f4;--ink:#2c3027;--quiet:#57604b;--accent:#517235;--line:#d9ddcd;--wide:min(1130px,calc(100% - 2rem));font:1.02rem/1.64 system-ui,sans-serif}
+.blogberry-frame{width:var(--wide);margin:auto;display:grid;grid-template-columns:minmax(145px,22fr) minmax(0,78fr);gap:1.4rem;align-items:start}.blogberry-header{width:100%;padding:1.75rem .75rem 0 0;flex-direction:column;align-items:flex-start;gap:.65rem;position:sticky;top:.8rem}.site-title{text-transform:none;letter-spacing:.1em;font-size:1.25rem;font-weight:730;color:#405338}.blogberry-header ul{flex-direction:column;gap:.4rem;color:#526348}.berry-mark{display:block;width:1.85rem;aspect-ratio:1;border-radius:50% 50% 12% 50%;background:#5d7843;box-shadow:9px 4px 0 -5px #a28559;transform:rotate(-20deg)}.blogberry-main{width:100%;margin-top:1.25rem;min-width:0}.blogberry-intro{background:#506b3d;color:#fff;padding:clamp(1rem,5vw,3.85rem);margin:0 0 1.2rem}.blogberry-intro h1{font:530 clamp(1.9rem,5.8vw,4.55rem)/1.06 Georgia,serif;max-width:18ch;letter-spacing:-.035em;margin:0 0 .3em}.blogberry-intro a{color:#fff}.blogberry-grid{display:block}.blogberry-tile{border-bottom:1px solid var(--line);padding:0 0 .75rem;margin:0 0 .75rem}.blogberry-tile a,.blogberry-tile:not(.has-cover) a{display:flex;gap:.85rem;flex-direction:row;align-items:flex-start;justify-content:start;text-align:left;padding:0;min-height:0;background:none}.blogberry-tile img{aspect-ratio:1;object-fit:cover;flex:0 0 min(22%,9.5rem);width:min(22%,9.5rem)}.blogberry-tile .entry-card{min-width:0}.blogberry-tile h2{font-size:clamp(1.14rem,2.65vw,1.75rem);padding:0;font-weight:700}.blogberry-tile time{color:var(--quiet);font-size:.76rem}.blogberry-tile p{margin:.2rem 0;color:var(--quiet);font-size:.91rem}
+@media(max-width:680px){.blogberry-frame{grid-template-columns:1fr;gap:.4rem}.blogberry-header{position:static;padding:1rem 0 0}.blogberry-header ul{flex-direction:row}.blogberry-main{margin-top:0}}

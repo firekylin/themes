@@ -1,0 +1,34 @@
+{
+  "name": "hugo-kopi",
+  "title": "Kopi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compact independent modern two-column reading with zinc/blue ink and persistent palette.",
+  "license": "MIT",
+  "author": "Rahmat Subekti; Firekylin contributors",
+  "homepage": "https://github.com/bect/kopi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-kopi"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-kopi"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "stewart",
+  "title": "Stewart",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An orange and gray editorial stream with a left navigation rail.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/stewart/",
+  "firekylin": {
+    "type": "theme",
+    "id": "stewart"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

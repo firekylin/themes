@@ -1,0 +1,34 @@
+{
+  "name": "hugo-perplex",
+  "title": "Perplex",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Technical editorial reading grid with tabular guides and marginal section links.",
+  "license": "Apache-2.0",
+  "author": "Georg Makowski; Firekylin contributors",
+  "homepage": "https://github.com/bowman2001/perplex",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-perplex"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-perplex"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

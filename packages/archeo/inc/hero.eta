@@ -1,0 +1,15 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let story;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!story&&!locked&&valid(img))story={img,title:archive.title(),url:archive.permalink};
+}
+%>
+<section class="archeo-lead">
+ <div><h1><%= story?.title || site.title() %></h1><p><%= site.description() %></p>
+ <% if(story){ %><a href="<%= story.url %>">阅读精选</a><% }else{ %><a href="/archives">查阅文章</a><% } %></div>
+ <figure><% if(story){ %><img src="<%= story.img %>" alt=""><% }else{ %><span aria-hidden="true"></span><% } %></figure>
+</section>
