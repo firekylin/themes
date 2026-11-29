@@ -57,7 +57,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
   const date = '2026-11-12 10:00:00';
   const row = (type, title, slug, isPublic = 1, options = {}) => seed.run(type, title, slug,
     '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
-    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2 id="field-notes">Field notes</h2><h3 id="second-note">Second note</h3><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
+    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2 id="field-notes">Field notes</h2><p id="field-notes-2">Existing anchor</p><h2>Field notes</h2><h3>Field notes</h3><h3 id="second-note">Second note</h3><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
   row(0, 'Note: Letters from the mountains', 'letters');
   for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i);
   row(0, 'PRIVATE_FIXTURE', 'private-fixture', 0);
@@ -120,6 +120,17 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
         await toc.locator('summary').click();
         assert(await toc.getByRole('link',{name:'Second note'}).isVisible());
         assert.equal(await toc.getByRole('link',{name:'Second note'}).getAttribute('href'), '#second-note');
+        const links = await toc.getByRole('link').evaluateAll(nodes => nodes.map(node => node.getAttribute('href')));
+        assert.deepEqual(links, ['#field-notes','#field-notes-3','#field-notes-4','#second-note']);
+        for (const id of ['field-notes','field-notes-2','field-notes-3','field-notes-4','second-note']) {
+          assert.equal(await page.locator('#' + id).count(), 1, id);
+        }
+        await toc.getByRole('link',{name:'Second note'}).click();
+        assert.equal(new URL(page.url()).hash, '#second-note');
+        await page.goto(origin + route + '#field-notes-3');
+        assert.equal(await page.locator('#field-notes-3').textContent(), 'Field notes');
+        assert.equal(new URL(page.url()).hash, '#field-notes-3');
+
         assert(await page.locator('.post-body pre').isVisible());
         assert.equal(await page.locator('[data-fixture-link]').evaluate(el => getComputedStyle(el).textDecorationLine), 'underline');
         assert(await page.locator('.post-body video').evaluate(el => el.getBoundingClientRect().width <= el.parentElement.getBoundingClientRect().width+1));
