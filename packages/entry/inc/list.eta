@@ -1,0 +1,16 @@
+<% const {archive}=firekylin;
+const weekdays=['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+%>
+<section class="entry-grid" aria-label="日记">
+ <% while(archive.next()){
+   const date=archive.date('YYYY-MM-DD');
+   const day=/^\d{4}-\d{2}-\d{2}$/.test(date) ? new Date(date+'T00:00:00Z').getUTCDay() : NaN;
+ %>
+ <article class="entry-day"><a href="<%= archive.permalink %>">
+    <h2><%= archive.title() %></h2>
+    <time datetime="<%= date %>"><%= weekdays[day] ? weekdays[day]+' · ' : '' %><%= date %></time>
+ </a></article>
+ <% } %>
+ <% if(!archive.have()){ %><p>暂无日记。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>
