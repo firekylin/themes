@@ -1,0 +1,34 @@
+{
+  "name": "wagtail-newsroom",
+  "title": "Newsroom",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A strong headline mast, newspaper feed and topic navigation.",
+  "license": "BSD-3-Clause",
+  "author": "Torchbox Ltd and Wagtail contributors; Firekylin contributors",
+  "homepage": "https://github.com/wagtail/news-template",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/wagtail-newsroom"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "wagtail-newsroom"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
