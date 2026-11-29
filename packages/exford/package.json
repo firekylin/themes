@@ -1,0 +1,19 @@
+{
+  "name":"exford",
+  "title":"Exford",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A crisp white site with a centered masthead, green navigation and a full-width customizable cover and call to action.",
+  "license":"GPL-2.0-or-later",
+  "author":"Automattic; Firekylin contributors",
+  "homepage":"https://wordpress.com/theme/exford/",
+  "firekylin":{"type":"theme","id":"exford"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"heroImage","label":"首页封面 URL","help":"可选。使用 HTTPS 或站点内路径。"},
+    {"type":"text","name":"heroTitle","label":"首页封面标题"},
+    {"type":"textarea","name":"heroText","label":"首页封面描述"},
+    {"type":"text","name":"heroCtaUrl","label":"首页操作按钮链接"},
+    {"type":"text","name":"heroCtaLabel","label":"首页操作按钮文字"}
+  ]
+}

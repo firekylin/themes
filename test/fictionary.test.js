@@ -43,3 +43,20 @@ test('Fictionary renders legitimate attachments', async () => {
   assert.match(html, /<audio .*src="\/uploads\/episode.mp3"/);
   assert.match(html, /href="\/uploads\/episode.mp3" download/);
 });
+
+test('Fictionary restores the magazine cover only at home and uses native post rows', async () => {
+  const config = {homeIntro:'I keep <writing>',logoUrl:'javascript:bad'};
+  const html = await render('fictionary', 'index', {config});
+  assert.match(html, /class="fiction-intro">I keep &lt;writing&gt;/);
+  assert.equal((html.match(/class="fiction-entry fiction-feature"/g) || []).length, 3);
+  assert.doesNotMatch(html, /javascript:bad/);
+  for (const [page,data] of [['index',{currentPage:2}],['cate',{}],['post',{}]]) {
+    assert.doesNotMatch(await render('fictionary',page,{...data,config}), /fiction-intro|fiction-entry fiction-feature/);
+  }
+});
+
+test('Fictionary leaves shared index fallbacks narrow for the filtered archives', async () => {
+  for (const [kind,request] of [['cate','/cate/notes'],['tag','/tag/life'],['author','/author/writer'],['search','/search.html?keyword=notes']]) {
+    assert.doesNotMatch(await render('fictionary','index',{config:{homeIntro:'A'},kind,request}), /fiction-intro|fiction-home/,kind);
+  }
+});

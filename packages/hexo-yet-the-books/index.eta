@@ -1,0 +1,34 @@
+<% layout('./layout');
+   const site = await firekylin.widget('Widget_Options');
+   const archive = await firekylin.widget('Widget_Archive', {type:'index'});
+   const browsing = !archive.is('category') && !archive.is('tag') && !archive.is('author') && !archive.archiveTitle;
+   const categories = browsing ? await firekylin.widget('Widget_Metas_Category_List') : null;
+%>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('hero', () => { %>
+<section class="fk-books-hero">
+  <h1><%= archive.is('category') && archive.archiveTitle ? '《' + archive.archiveTitle + '》的目录' : archive.archiveTitle || site.title() %></h1>
+  <% if (browsing) { %>
+    <p><%= site.description() %></p>
+    <form action="/search.html" role="search"><label for="book-keyword">搜索书架</label><input id="book-keyword" name="keyword" required><button>搜索</button></form>
+  <% } %>
+</section>
+<% }) %>
+<% block('content', () => { %>
+<% if (categories?.have()) { %>
+<section aria-labelledby="bookshelf-heading">
+  <h2 id="bookshelf-heading">书架</h2>
+  <ul class="fk-bookshelf">
+    <% while (categories.next()) { %>
+      <li><a class="fk-book-link" href="<%= categories.permalink %>"><span class="fk-book-name"><%= categories.row.name %></span><span class="fk-book-count"><%= categories.row.count || 0 %> 篇</span></a></li>
+      <% for (const child of categories.row.children || []) { %>
+        <li><a class="fk-book-link" href="/cate/<%= child.pathname %>"><span class="fk-book-name"><%= child.name %></span><span class="fk-book-count"><%= child.count || 0 %> 篇</span></a></li>
+      <% } %>
+    <% } %>
+  </ul>
+</section>
+<% } %>
+<% if (browsing) { %><h2>最近更新</h2><% } %>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>

@@ -1,0 +1,34 @@
+{
+  "name": "hexo-vsc4t",
+  "title": "VSC4T",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark editor workbench with a file-explorer navigation rail and terminal-like article previews.",
+  "license": "MIT",
+  "author": "B143KC47; Firekylin contributors",
+  "homepage": "https://github.com/B143KC47/VSC4T",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-vsc4t"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-vsc4t"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

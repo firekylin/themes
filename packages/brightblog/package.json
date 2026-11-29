@@ -1,0 +1,12 @@
+{
+  "name": "brightblog",
+  "title": "Brightblog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A punchy orange and gold blog with a compact sidebar and split-cover stories.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/brightblog/",
+  "firekylin": { "type": "theme", "id": "brightblog" },
+  "engines": { "firekylin": ">=2.17.1" }
+}

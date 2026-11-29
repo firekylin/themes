@@ -1,0 +1,36 @@
+{
+  "name": "zola-quiet",
+  "title": "Quiet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quiet’s switchable typography and terminal skins with separate light/dark preference.",
+  "license": "MIT",
+  "author": "Ritesh Shrivastav; Firekylin contributors",
+  "homepage": "https://github.com/johnnybravo-xyz/zola-quiet",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-quiet"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-quiet"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍",
+      "help": "留空使用站点简介。"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明",
+      "help": "可选，例如站点内容的许可说明。"
+    }
+  ]
+}

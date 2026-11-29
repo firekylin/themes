@@ -1,0 +1,16 @@
+<% const archive = firekylin.archive; %>
+<% if (archive.have()) { const byYear = new Map();
+  while (archive.next()) {
+    const year = archive.date('YYYY-MM-DD').slice(0,4);
+    if (!byYear.has(year)) byYear.set(year,[]);
+    byYear.get(year).push({title:archive.title(),date:archive.date('YYYY-MM-DD'),url:archive.permalink});
+  }
+  for (const [year,posts] of byYear) { %>
+<h2 class="archive"><%= year %></h2>
+<ul class="archive">
+  <% for (const post of posts) { %>
+    <li class="title-list"><time datetime="<%= post.date %>"><%= post.date.slice(5) %></time> <a href="<%= post.url %>"><%= post.title %></a></li>
+  <% } %>
+</ul>
+<% } } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>

@@ -1,0 +1,34 @@
+{
+  "name": "hexo-laughing",
+  "title": "Laughing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A wide profile banner, dated vertical stories and a lightweight reading column.",
+  "license": "MIT",
+  "author": "boizz; Firekylin contributors",
+  "homepage": "https://github.com/boizz/hexo-theme-laughing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-laughing"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-laughing"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

@@ -22,3 +22,11 @@ a:focus-visible,button:focus-visible { outline:2px solid currentColor; outline-o
 @media(max-width:750px) {
   .halve-grid { grid-template-columns:minmax(0,1fr); grid-template-rows:auto 1fr; }
 }
+/* Keep text links in sync with the actual selected scheme, not the OS. */
+.halve-grid { --halve-link:#215b3e; }
+[data-theme="dark"] .halve-grid { --halve-link:#a4e8b6; }
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme]) .halve-grid { --halve-link:#a4e8b6; }
+  :root:not([data-theme]) body { color-scheme:dark; background:#111113; color:#e6edf3; }
+}
+.halve-grid .block-right a:not(.zola-anchor):not(.title-tag):not(.btn) { color:var(--halve-link); }

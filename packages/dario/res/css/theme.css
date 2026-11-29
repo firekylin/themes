@@ -1,0 +1,25 @@
+:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+.skip { position: absolute; top: -99rem; }
+.skip:focus { top: .5rem; z-index: 9; }
+.prose { min-width: 0; }
+.prose :is(img,picture,video,audio,iframe,svg), .attachment-media { max-width: 100%; }
+.prose :is(img,video,svg) { height: auto; }
+.prose :is(pre,table) { display: block; max-width: 100%; overflow: auto; }
+.prose :is(p,a), h1,h2,h3,h4, .native-nav li { overflow-wrap: anywhere; }
+.pagination,.entry-tags { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pagination { margin-block: 2rem; }
+.entry-tags { padding: 0; list-style: none; }
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-end: 2rem; }
+.search input { max-width: 100%; }
+body{margin:0;} *,*::before,*::after{box-sizing:border-box;} .native-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:0;margin:0;list-style:none;} .native-nav a{color:inherit;}.palette-toggle{padding:.28rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;cursor:pointer;}.author-image{border-radius:50%;object-fit:cover;}.site-foot{margin:3rem auto 0;padding-block:1rem 2rem;border-top:1px solid var(--fk-rule,#ddd);}
+:root{--font-family-base:"Iowan Old Style", "Palatino Linotype", Palatino, Georgia;--fk-rule:var(--border-color);}
+body .dario-row{width:min(100%,620px);display:flex;flex-wrap:wrap;gap:.55rem;padding-inline:20px;}
+.dario-brand {font-size:1.3rem;font-weight:750;color:inherit;text-decoration:none;}
+.dario-header nav{font-size:.75rem;}
+.dario-shell{width:100%;}.dario-intro{margin:2.1rem 0 1.7rem;}
+.dario-intro h1{margin:0;}.dario-list{margin:.5rem 0 2rem;padding-inline-start:1.3em;}
+.dario-list li{margin-block:.45rem;}
+.dario-detail .detail-header{padding:0;}.dario-detail .detail-header div{padding:0;justify-content:start;}
+.dario-detail .post-body a,.dario-list a{text-decoration:underline;text-underline-offset:.15em;}
+@media(max-width:570px){.dario-header nav{order:3;width:100%;}.dario-shell{padding-inline:1rem;}.dario-intro{margin-block:1.1rem;}}
+.dario-heading { overflow-wrap: anywhere; }

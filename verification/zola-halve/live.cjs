@@ -77,7 +77,7 @@ m.build_theme(d, r, m.theme_files(d))
   }
   for (const [i, [title,slug]] of rows.entries()) {
     add(title, slug, {date:'2026-10-' + (28-i) + ' 12:00:00',
-      content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
+      content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories. <a href="/archives">Read the archive</a>.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
   }
   add('About the notebook','about',{type:1});
   add('Hidden Fixture','private',{public:0});
@@ -155,9 +155,38 @@ m.build_theme(d, r, m.theme_files(d))
   assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
   await page.screenshot({path:path.join(__dirname,'dark-390.png')});
   await context.close();
-  const nojs = await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
+  for (const system of ['light','dark']) {
+    const mismatch = await browser.newContext({colorScheme:system});
+    const tab = await mismatch.newPage();
+    await tab.goto(origin);
+    await tab.locator('#theme-toggle').click();
+    const shown = system === 'dark' ? 'light' : 'dark';
+    assert.equal(await tab.locator('html').getAttribute('data-theme'),shown);
+    const check = async (selector) => {
+      const ratios = await tab.locator(selector).evaluateAll(links => {
+        const lightness = color => {
+          const rgb = color.match(/[\d.]+/g).slice(0,3).map(n => Number(n) / 255);
+          const linear = rgb.map(v => v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+          return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
+        };
+        const bg = lightness(getComputedStyle(document.body).backgroundColor);
+        return links.map(link => {
+          const fg = lightness(getComputedStyle(link).color);
+          return (Math.max(bg,fg)+.05)/(Math.min(bg,fg)+.05);
+        });
+      });
+      assert(ratios.length > 0 && ratios.every(ratio => ratio >= 4.5),system + ' OS / selected '+shown + ' ' + selector);
+    };
+    await check('.halve-nav a, .title-list a');
+    await tab.goto(origin+'/post/hello.html');
+    assert.equal(await tab.locator('html').getAttribute('data-theme'),shown);
+    await check('.post-content a');
+    await mismatch.close();
+  }
+  const nojs = await browser.newContext({javaScriptEnabled:false,colorScheme:'dark',viewport:{width:390,height:844}});
   const plain = await nojs.newPage();
   await plain.goto(origin);
+  assert.equal(await plain.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(17, 17, 19)');
   await plain.locator('a[href="/search.html"]').click();
   await plain.locator('#keyword').fill('library');
   await plain.getByRole('button',{name:'搜索'}).click();
