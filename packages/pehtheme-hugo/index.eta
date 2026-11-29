@@ -1,0 +1,9 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><section class="peh-intro"><h1><%= cfg.authorName||site.title() %></h1><p><%= cfg.intro||site.description() %></p></section><% } %>
+  <div class="peh-layout"><section><h2>最近文章</h2><div class="peh-grid"><%~ include('./inc/list',{archive}) %></div></section>
+    <aside class="peh-aside" aria-label="浏览博客"><h2>浏览博客</h2><p><a href="/categories">文章分类</a></p><p><a href="/tags">文章标签</a></p><p><a href="/archives">归档</a></p></aside></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

@@ -1,0 +1,44 @@
+{
+  "name": "pehtheme-hugo",
+  "title": "Pehtheme Hugo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Material-inspired cards, a split content/sidebar layout and soft sky accents.",
+  "license": "MIT",
+  "author": "Fauzan My; Firekylin contributors",
+  "homepage": "https://github.com/fauzanmy/pehtheme-hugo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pehtheme-hugo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pehtheme-hugo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    },
+    {
+      "type": "text",
+      "name": "intro",
+      "label": "作者简介"
+    },
+    {
+      "type": "text",
+      "name": "avatar",
+      "label": "头像 URL"
+    }
+  ]
+}
