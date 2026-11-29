@@ -1,0 +1,17 @@
+{
+  "name": "ari",
+  "title": "Ari",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A classic three-column reading blog, with compact navigation and independent search/index rails.",
+  "license": "GPL-2.0-or-later",
+  "author": "Elmastudio; Firekylin contributors",
+  "homepage": "https://github.com/elmastudio/ari",
+  "firekylin": {
+    "type": "theme",
+    "id": "ari"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
