@@ -1473,6 +1473,34 @@
     },
     {
       "type": "theme",
+      "name": "eleventy-base-blog",
+      "id": "eleventy-base-blog",
+      "version": "0.1.0",
+      "title": "Eleventy Base Blog",
+      "description": "The official Eleventy starter’s blue links, navy dark mode, and reverse-numbered post list.",
+      "download": "https://github.com/firekylin/themes/releases/download/eleventy-base-blog-v0.1.0/eleventy-base-blog-0.1.0.zip",
+      "integrity": "sha512-jMbX/PdW9hwd2Xbv/Q1GUFNTmLgqj9EncKXuSlvOkCc/CEB7NNLsyZ9ecm5g3fxeUMyf/sYkmETzQ2NtQDAz5g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/eleventy-base-blog/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "eleventy-hylia",
+      "id": "eleventy-hylia",
+      "version": "0.1.0",
+      "title": "Hylia",
+      "description": "Eleventy Hylia’s golden full-width welcome banner, serif headings and roomy post rows.",
+      "download": "https://github.com/firekylin/themes/releases/download/eleventy-hylia-v0.1.0/eleventy-hylia-0.1.0.zip",
+      "integrity": "sha512-Rb5a1mUR0b1X7ORycIBr5KILeqQdI3pDoQ5e1Q1vgprVOH9iOSwlEtPy8LPxmsajBP7dZcMhAHh16BWzwDlHSQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/eleventy-hylia/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "er",
       "id": "er",
       "version": "0.1.1",
@@ -1713,6 +1741,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/garfunkel-v0.1.0/garfunkel-0.1.0.zip",
       "integrity": "sha512-ItV/f8y4BLEyOA79WsSO0kAv09mOgDW6JNkD0yUbwyJr4ytktCwUok6pAZDDsBD160WMwJMegMeLzJON5IjAJQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/garfunkel/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "gatsby-starter-blog",
+      "id": "gatsby-starter-blog",
+      "version": "0.1.0",
+      "title": "Gatsby Starter Blog",
+      "description": "Gatsby’s official blog starter: oversized masthead, inline author bio, serif articles and roomy excerpts.",
+      "download": "https://github.com/firekylin/themes/releases/download/gatsby-starter-blog-v0.1.0/gatsby-starter-blog-0.1.0.zip",
+      "integrity": "sha512-vpPfmlFqbZ7amy1tlk3/OG0v78rEEVEwMVhQGgoq9gqG69yOaOQdLbc/56Q53DJfSfiDX0UvpNGcCbyRrFoO8A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/gatsby-starter-blog/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -1971,6 +2013,48 @@
     },
     {
       "type": "theme",
+      "name": "hexo-adagio",
+      "id": "hexo-adagio",
+      "version": "0.1.0",
+      "title": "Adagio",
+      "description": "A calm writing theme with a generous serif masthead and quietly divided articles.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-adagio-v0.1.0/hexo-adagio-0.1.0.zip",
+      "integrity": "sha512-Lgox/KT0hFHoHFO7EYJMXMxXr/0lMiQA656rWwwutaMogoxI2shYVBUfHM9+W48CjbKjVMDxg0qdg6OVfNN35Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-adagio/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-aero",
+      "id": "hexo-aero",
+      "version": "0.1.0",
+      "title": "Aero Glass",
+      "description": "Glossy aqua cards, a translucent title bar and a bright glass-like journal.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-aero-v0.1.0/hexo-aero-0.1.0.zip",
+      "integrity": "sha512-vnutuTBG1ZCVN/fR8Rz3YQouSpCosylp15WzbufOKJgh/lwpetpNwkRU1p/axrluOlBlUmHVl2vE1YS8osNyoA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-aero/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-aero-dual",
+      "id": "hexo-aero-dual",
+      "version": "0.1.0",
+      "title": "Aero Dual",
+      "description": "A colourful panoramic masthead, small date badges and reversible light/dark reading palettes.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-aero-dual-v0.1.0/hexo-aero-dual-0.1.0.zip",
+      "integrity": "sha512-BUHvDLBOiRqkVpEw88h0yyB9th9YBj55EUr/ocBh7TJqyzpQ5hdxisNPXdV4ztJAYAZwrkzHkMLY4a0FcC+jJQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-aero-dual/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-aircloud",
       "id": "hexo-aircloud",
       "version": "0.1.0",
@@ -1979,6 +2063,34 @@
       "download": "https://github.com/firekylin/themes/releases/download/hexo-aircloud-v0.1.0/hexo-aircloud-0.1.0.zip",
       "integrity": "sha512-eBUR840RcraPAw4kX5cPgSKfgRY74Nng/xDG3VDX6AaEvf7BGKPBSO6qO/O1ts4jjXodkQ18vA6AZ23fa8FZXQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-aircloud/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-alog",
+      "id": "hexo-alog",
+      "version": "0.1.0",
+      "title": "Alog",
+      "description": "An editorial dashboard with a home showcase and native media-first article cards.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-alog-v0.1.0/hexo-alog-0.1.0.zip",
+      "integrity": "sha512-Vuu4kKfQMSKkWm0EDcz5lM8sS5v7bGMHe32Ge8Dky2g4e7fAojVFbvShFoQRBxqN4oXvfpwExm9oqYtZFCXXZw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-alog/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hexo-alpha-dust",
+      "id": "hexo-alpha-dust",
+      "version": "0.1.0",
+      "title": "Alpha Dust",
+      "description": "Night-sky console with cyan edges, a static starfield and electric text accents.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-alpha-dust-v0.1.0/hexo-alpha-dust-0.1.0.zip",
+      "integrity": "sha512-8Z5jqlQb4DMspKYjM3I2CTvE8OvTAH2TKxFJUZzIBqulxDuXaX/m/7XcnvWqwt0OJYJfnSgQrM2okKQJntvypg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-alpha-dust/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -3253,6 +3365,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-tikva-v0.1.0/hugo-tikva-0.1.0.zip",
       "integrity": "sha512-M+614UBuRXQTAJ67j5fJX65AbOI4HjcWiT5VvM3sbvjLLhPWgPoG6ngXY1jCKl19zspXFQB594gDkbZk3A7zGw==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-tikva/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-trainsh",
+      "id": "hugo-trainsh",
+      "version": "0.1.0",
+      "title": "Trainsh",
+      "description": "A retro 8-bit RPG blog with pixel-frame styling and persistent retro, light and dark modes.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-trainsh-v0.1.0/hugo-trainsh-0.1.0.zip",
+      "integrity": "sha512-wz2CSFzLdorVz04saCmqmPJY10jnTkS8op0ZpMHdhsf+kvxm7vywtw1mr1l5z5UI77RRCW8zyRLV3DjrL9dHzw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-trainsh/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
