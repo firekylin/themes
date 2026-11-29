@@ -7,3 +7,5 @@
 - Shared Firekylin search, pagination and error templates derive from the native Light port. The original MIT grant is preserved in LICENSE-Light.txt.
 
 - The source includes Apache-2.0 Pictogrammers icons and external Inter attribution separately; those icons, fonts, scripts and demo art do not ship here. Only the MIT theme-specific layout is adapted.
+
+- UPSTREAM-CREDITS.txt records the exact source notices as provenance, not an assertion those components are shipped. Original Apache license remains in the pinned upstream and applies there only to the excluded icons. LICENSE is the pinned TemaBlogger MIT grant; it is not the similarly named icon LICENSE-APACHE-2.0.txt.

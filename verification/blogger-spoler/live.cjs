@@ -59,6 +59,16 @@ async function verify() {
       firekylinVersion: cr('./package.json').version,
     });
     await installer.install(fs.readFileSync(path.join(root, 'dist', slug + '-' + pkg.version + '.zip')));
+    const installed = path.join(site, 'themes', slug);
+    const sourceTerms = fs.readFileSync(path.join(root, 'packages', slug, 'LICENSE'));
+    assert.equal(crypto.createHash('sha256').update(sourceTerms).digest('hex'), '0cc69d2e30a3822d669d3f1ad04d2235ee24b1365dbf0e393f5d6d44d9243bad');
+    assert.match(sourceTerms.toString('utf8'), /^MIT License\r?\n[\s\S]*Copyright \(c\) 2026 TemaBlogger/);
+    assert.deepEqual(fs.readFileSync(path.join(installed, 'LICENSE')), sourceTerms);
+    for (const f of ['LICENSE-Light.txt','NOTICE.md','UPSTREAM-CREDITS.txt']) {
+      assert.deepEqual(fs.readFileSync(path.join(installed, f)),fs.readFileSync(path.join(root,'packages',slug,f)));
+    }
+    assert.equal(fs.existsSync(path.join(installed,'LICENSE-APACHE-2.0.txt')),false);
+
 
     db = new Database(path.join(site, 'data/firekylin.sqlite'));
     const option = db.prepare('INSERT INTO fk_options (key,value) VALUES (?,?) ON CONFLICT (key) DO UPDATE SET value = excluded.value');
