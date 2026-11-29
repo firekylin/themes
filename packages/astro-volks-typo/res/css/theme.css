@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,system-ui,sans-serif);line-height:1.6}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.125em}
+:focus-visible{outline:2px solid var(--link);outline-offset:.22em}
+.skip-link{position:absolute;left:1rem;top:-6rem;background:var(--bg);padding:.55rem}
+.skip-link:focus{top: .55rem;z-index:1}
+.masthead,main,footer{width:min(calc(100% - 2.5rem),var(--width,52rem));margin-inline:auto}
+.masthead{display:flex;align-items:baseline;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.masthead nav,.pagination,footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.site-title{font-weight:750;text-decoration:none;color:var(--ink)}
+main{padding-block:2.1rem 3rem;min-height:65vh;overflow-wrap:anywhere}
+main h1{margin:.2em 0;line-height:1.12;font-size:clamp(2rem,6vw,3.4rem);font-family:var(--display,var(--font,system-ui,sans-serif))}
+.entries{list-style:none;padding:0;margin:0}
+.content-meta,time,.entry-summary,.post-author{color:var(--muted)}
+.entry-summary,.post-author{margin:.3rem 0 0}
+.content-link{font-size:1.1rem;font-weight:650}
+.pagination{margin-top:2rem;align-items:center;justify-content:space-between}
+footer{padding-block:1.4rem 2rem;justify-content:space-between;border-top:1px solid var(--rule);color:var(--muted)}
+input,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:.35rem;padding:.4rem .55rem;max-width:100%}
+form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.post-content{margin-block:1.6rem;min-width:0}
+.post-content pre,.post-content .table-scroll{overflow:auto;max-width:100%}
+.post-content :is(img,video,iframe,audio){max-width:100%}
+.post-content :is(img,video){height:auto}
+.post-content blockquote{border-inline-start:.2rem solid var(--rule);margin-inline:0;padding-inline:1rem;color:var(--muted)}
+.post-tags{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0}
+.attachment-media :is(img,video,audio){max-width:100%}
+.attachment-media :is(img,video){height:auto}
+:root{--bg:#faf9f8;--ink:#212322;--link:#a81521;--muted:#515753;--rule:#bcbfba;--width:70rem}
+.masthead{border-bottom:2px solid var(--ink);align-items:center;padding:1.25rem 0}
+.site-title,.masthead nav{text-transform:uppercase;letter-spacing:.1em;font-weight:800}
+.site-title{color:var(--link)}
+.masthead nav{font-size:.76rem}
+.volks-shell{width:min(calc(100% - 2.5rem),70rem);margin:auto;display:grid;grid-template-columns:12rem minmax(0,1fr);gap:1.7rem}
+.volks-shell main{width:100%;min-width:0}
+.volks-side{padding-top:2rem}
+.volks-side nav{display:grid;gap:.45rem;border:1px solid var(--rule);background:#efefed;padding:.8rem .7rem}
+.volks-side a{font-size:.84rem}
+.volks-side strong{color:var(--link);border-bottom:.27rem solid #a81521;font-size:.87rem;padding-bottom:.35rem}
+.volks-intro{text-align:center;margin-bottom:1.5rem;padding:.9rem 0}
+.volks-intro h1{text-transform:uppercase;color:var(--link);font:880 clamp(2rem,6vw,3.5rem)/1.08 "Arial Narrow",system-ui,sans-serif;letter-spacing:.075em}
+.volks-intro::after{content:"";display:block;width:4.5rem;border-top:.24rem solid #a81521;margin:1rem auto 0}
+.volks-archive{font-size:.78rem}
+.title-list{padding:1.5rem 0;border-bottom:1px solid var(--rule)}
+.title-list h2{margin:.12rem 0;line-height:1.23}
+.title-list h2 .content-link{text-transform:uppercase;letter-spacing:.04em;font-size:1.28rem;color:var(--ink);font-weight:830;text-decoration:none}
+.title-list h2 .content-link:hover{text-decoration:underline;color:var(--link)}
+.title-list time{font:400 .82rem ui-monospace,monospace;color:var(--muted)}
+.volks-read{font:750 .82rem ui-monospace,monospace;color:var(--link);display:inline-block;margin-top:.55rem}
+@media(max-width:655px){.volks-shell{display:block}.volks-side{padding-top:1rem}.volks-side nav{display:flex;flex-wrap:wrap;align-items:center}.volks-side strong{padding-bottom:0}.masthead nav{gap:.25rem .65rem}}
