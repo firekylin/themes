@@ -54,3 +54,9 @@ test('philosophy limits actual featured native entries to the first home route',
     assert.doesNotMatch(await render('philosophy','index',{request,currentPage:request.includes('page=') ? 2 : 1}), /class="philosophy-mosaic"/);
   }
 });
+
+test('Philosophy gives the article byline and skip link contrast in its dark palette', () => {
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/philosophy/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.philosophy-heading p\{[^}]*color:var\(--dim\)/);
+  assert.match(css, /\.skip\{[^}]*background:#191a1a;color:#ededeb/);
+});
