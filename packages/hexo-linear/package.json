@@ -1,0 +1,34 @@
+{
+  "name": "hexo-linear",
+  "title": "Linear",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A single continuous date rail with crimson cues and a tightly set text index.",
+  "license": "MIT",
+  "author": "suenyiyang; Firekylin contributors",
+  "homepage": "https://github.com/suenyiyang/hexo-theme-linear",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-linear"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-linear"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
