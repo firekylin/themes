@@ -1,0 +1,34 @@
+{
+  "name": "hexo-phase",
+  "title": "Phase for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A space-blue and mossy bokeh canvas behind a centered white story sheet.",
+  "license": "MIT",
+  "author": "hexojs; Firekylin contributors",
+  "homepage": "https://github.com/hexojs/hexo-theme-phase",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-phase"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-phase"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
