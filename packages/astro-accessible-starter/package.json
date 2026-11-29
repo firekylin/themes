@@ -1,0 +1,34 @@
+{
+  "name": "astro-accessible-starter",
+  "title": "Accessible Astro Starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Geometric gradient, high-contrast navigation and a keyboard-accessible search panel.",
+  "license": "MIT",
+  "author": "Incluud / Mark Teekman; Firekylin contributors",
+  "homepage": "https://github.com/incluud/accessible-astro-starter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-accessible-starter"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-accessible-starter"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
