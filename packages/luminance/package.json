@@ -1,0 +1,17 @@
+{
+  "name": "luminance",
+  "title": "Luminance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A vintage specimen broadside with expansive text and small inline art stamps.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.com/theme/luminance/",
+  "firekylin": {
+    "type": "theme",
+    "id": "luminance"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
