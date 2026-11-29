@@ -1,0 +1,50 @@
+{
+  "name": "hexo-world",
+  "title": "World for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Clean reading frame on a moss-green field with configurable English/Chinese navigation.",
+  "license": "MIT",
+  "author": "kiwirafe; Firekylin contributors",
+  "homepage": "https://github.com/kiwirafe/hexo-theme-world",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-world"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-world"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    },
+    {
+      "type": "select",
+      "name": "themeLocale",
+      "label": "主题导航语言",
+      "default": "zh-CN",
+      "options": [
+        {
+          "value": "zh-CN",
+          "label": "中文"
+        },
+        {
+          "value": "en",
+          "label": "English"
+        }
+      ]
+    }
+  ]
+}
