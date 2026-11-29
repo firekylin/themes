@@ -1,0 +1,13 @@
+<%
+const {site,archive}=firekylin;
+const valid=url=>/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url||''));
+let panoramic;
+while(archive.next()){
+ const locked=archive.row?.password_protected||archive.row?.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const img=archive.row?.options?.featuredImage;
+ if(!panoramic&&!locked&&valid(img))panoramic={img,title:archive.title(),href:archive.permalink};
+}
+%>
+<section class="saga-editorial"><header><h1><%= panoramic?.title || site.title() %></h1><p><%= site.description() %></p><% if (panoramic) { %><p><a class="read-feature" href="<%= panoramic.href %>">阅读这篇文章</a></p><% } %></header><nav class="saga-directory" aria-label="阅读目录"><a href="/archives">文章归档</a><a href="/categories">分类目录</a><a href="/tags">标签索引</a></nav>
+ <% if(panoramic){ %><a class="saga-panorama" href="<%= panoramic.href %>" aria-label="<%= panoramic.title %>"><img src="<%= panoramic.img %>" alt=""></a><% } %>
+</section>
