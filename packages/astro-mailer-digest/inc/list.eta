@@ -1,0 +1,12 @@
+<% const archive = firekylin.archive; let grouping='', entryIndex=0; %>
+<% if (archive.have()) { %><ul class="content-list entries">
+<% while (archive.next()) { const story=entryIndex===0 || entryIndex===1 || entryIndex===2;
+  const row=archive.row; const locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护'; const cover=!locked&&row.options?.featuredImage;
+  const hasCover=story && typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover);
+  const pager=archive.pagination; const number=Number(pager?.count) - (Number(pager?.currentPage||1)-1)*Number(pager?.pageSize||0)-entryIndex; %>
+
+<li class="title-list<%= entryIndex++ === 0 ? ' first-entry' : '' %><%= story ? ' mailer-story' : ' mailer-ledger' %>"><a class="mailer-card-link" href="<%= archive.permalink %>">
+  <% if (hasCover) { %><img class="mailer-cover" src="<%= cover %>" alt="" loading="lazy"><% } else if(story) { %><span class="mailer-cover mailer-art" aria-hidden="true"></span><% } %>
+  <div class="mailer-body"><% if(number>0) { %><span class="mailer-number" aria-hidden="true">#<%= String(number).padStart(2,'0') %></span><% } %><h2 class="content-link"><%= archive.title() %></h2><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><% if(story) { %><% const summary=archive.excerpt(132); if (summary) { %><p class="entry-summary"><%= summary %></p><% } %><% } %></div></a></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination', {archive}) %>
