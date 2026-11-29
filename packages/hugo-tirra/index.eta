@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'});  const topicList=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if(!archive.archiveTitle){ %><header class="tir-hero"><p class="tir-section">笔记目录</p><h1><%= cfg.authorName||site.title() %></h1><p><%= site.description() %></p></header><% } %>
+  <div class="tir-layout"><nav class="tir-explorer" aria-label="目录浏览"><strong>目录浏览</strong><details open><summary>分类</summary><ul><% while(topicList.next()){ %><li><a href="<%= topicList.permalink %>"><%= topicList.row.name %> (<%= topicList.row.count %>)</a></li><% } %></ul></details></nav><section class="tir-flow"><%~ include('./inc/list',{archive}) %></section></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>

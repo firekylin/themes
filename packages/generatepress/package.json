@@ -1,0 +1,17 @@
+{
+  "name": "generatepress",
+  "title": "GeneratePress",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Clean white article panels, blue reading links and a native right sidebar.",
+  "license": "GPL-2.0-or-later",
+  "author": "Tom Usborne / EDGE22 Studios LTD.; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/generatepress/",
+  "firekylin": {
+    "type": "theme",
+    "id": "generatepress"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

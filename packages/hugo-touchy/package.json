@@ -1,0 +1,34 @@
+{
+  "name": "hugo-touchy",
+  "title": "Touchy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered personal article stack with varied post format emphasis.",
+  "license": "MIT",
+  "author": "Themefisher; Firekylin contributors",
+  "homepage": "https://github.com/gethugothemes/touchy-hugo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-touchy"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-touchy"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

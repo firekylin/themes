@@ -1,0 +1,34 @@
+{
+  "name": "hexo-iris",
+  "title": "Iris for Hexo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Editorial journals beneath a full-width quotation-style hero and clean typography.",
+  "license": "MIT",
+  "author": "giuem; Firekylin contributors",
+  "homepage": "https://github.com/giuem/hexo-theme-iris",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-iris"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-iris"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

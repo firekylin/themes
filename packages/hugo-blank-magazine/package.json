@@ -1,0 +1,34 @@
+{
+  "name": "hugo-blank-magazine",
+  "title": "Blank Magazine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Print-grade serif editorial sections with a featured cover story, archive grid and pure white margins.",
+  "license": "MIT",
+  "author": "Sherlock Lau; Firekylin contributors",
+  "homepage": "https://github.com/codesign2020/blank-magazine",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-blank-magazine"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-blank-magazine"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
