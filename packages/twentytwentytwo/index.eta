@@ -1,0 +1,12 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const homeLead = archive.pageUrl(1).split('?')[0] === '/' && !archive.archiveTitle && (archive.pagination?.currentPage || 1) === 1;
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if (homeLead) { %><section class="twentytwentytwo-lead"><h1><%= site.description() || site.title() %></h1><svg aria-hidden="true" viewBox="0 0 240 140" xmlns="http://www.w3.org/2000/svg"><path fill="none" stroke="#809175" stroke-width="2" d="M26 129C75 105 124 102 228 117M74 119l17-30m80 20l28-26"/><path d="M78 107C107 87 125 64 149 64c15 0 29 9 30 20-2 23-40 27-69 23l-32 7z" fill="#a0a791"/><path d="M119 100C134 77 158 51 175 50c11 0 19 6 20 16-6 22-45 38-76 34z" fill="#d4c7a8"/><circle cx="187" cy="56" r="2" fill="#22221e"/><path d="m195 53 11 1-9 6m-54 44 11 12m-18-12 6 14" fill="#b28d56" stroke="#b28d56" stroke-width="2" stroke-linecap="round"/><path d="M114 100q19-21 46-23-17 20-46 23Z" fill="#68745f"/></svg></section><% } %>
+  <%~ include('./inc/list', { archive }) %>
+<% }) %>
