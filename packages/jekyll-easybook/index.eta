@@ -1,0 +1,7 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content',()=>{ %>
+<div class="feed-heading"><h1><%= archive.archiveTitle || '文章' %></h1><a class="rss-badge" href="/rss.xml">RSS Feed</a></div>
+<% if(archive.archiveDescription){ %><p><%= archive.archiveDescription %></p><% } %>
+<%~ include('./inc/list',{archive}) %>
+<% }) %>
