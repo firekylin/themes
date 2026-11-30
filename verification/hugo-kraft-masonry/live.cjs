@@ -54,18 +54,18 @@ m.build_theme(t,r,m.theme_files(t))`]);
   option.run('navigation', JSON.stringify([{label: '关于', url: '/page/about.html'}]));
   db.prepare('DELETE FROM fk_post').run();
   const seed = db.prepare('INSERT INTO fk_post (user_id,type,status,title,pathname,summary,markdown_content,content,allow_comment,create_time,update_time,is_public,comment_num,options) VALUES (1,?,3,?,? ,?,?,?,0,?,?,?,0,?)');
-  const row = (type, title, slug, isPublic = 1, options = {}, date = '2026-11-12 10:00:00') => seed.run(type, title, slug,
+  const row = (type, title, slug, isPublic = 1, options = {}, date = '2025-11-12 10:00:00') => seed.run(type, title, slug,
     '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
     'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A short quote.</p></blockquote><ul><li>First note</li></ul><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
-  row(0, 'Note: Letters from the mountains', 'letters', 1, {}, '2026-11-29 10:00:00');
-  for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i, 1, {}, '2026-11-' + String(9 + i).padStart(2, '0') + ' 10:00:00');
+  row(0, 'Note: Letters from the mountains', 'letters', 1, {}, '2025-11-29 10:00:00');
+  for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i, 1, {}, '2025-11-' + String(9 + i).padStart(2, '0') + ' 10:00:00');
   row(0, 'PRIVATE_FIXTURE', 'private-fixture', 0);
   row(0, 'LOCKED_TITLE_FIXTURE', 'locked', 1, {
     postPasswordHash: 'not-used-for-GET', featuredImage: '/LOCKED_MEDIA_FIXTURE.svg'
-  }, '2026-11-15 18:00:00');
+  }, '2025-11-15 18:00:00');
   if (name === 'hugo-kraft-masonry') row(0, 'Note: An illustrated garden', 'garden', 1, {
     featuredImage: '/themes/' + name + '/res/fixture.svg'
-  }, '2026-11-30 10:00:00');
+  }, '2025-11-30 10:00:00');
   row(1, 'About this notebook', 'about');
   row(2, 'A photo', 'photo', 1, {attachment: {url: '/themes/' + name + '/res/fixture.svg', mime: 'image/svg+xml', name: 'Fixture'}});
   db.exec(`INSERT INTO fk_cate(name,pathname) VALUES ('Notes','notes');
