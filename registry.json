@@ -2229,6 +2229,20 @@
     },
     {
       "type": "theme",
+      "name": "bushwick",
+      "id": "bushwick",
+      "version": "0.1.0",
+      "title": "Bushwick",
+      "description": "An asymmetric journal with a full-height landscape mast, oversized rose headlines and an uncluttered reading column.",
+      "download": "https://github.com/firekylin/themes/releases/download/bushwick-v0.1.0/bushwick-0.1.0.zip",
+      "integrity": "sha512-zyRc4/djWGF7vjmxK1kbnpdBv2UA4NPzEa+djOPY00XQEyWtFplwmhpDpWGPoMtojW31IPhDmvmKpFUHJ5HvXw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/bushwick/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "bute",
       "id": "bute",
       "version": "0.1.0",
@@ -18204,6 +18218,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/solo-v0.1.1/solo-0.1.1.zip",
       "integrity": "sha512-ajgVLN0PrdQaMFVC3F4QIkDGfoDrRIrfwsIc7RAQ4PduE5XRy3J2FBMwR1T3ob4LQlDyF3E/ijxIxBPik120lA==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/solo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "sorbet",
+      "id": "sorbet",
+      "version": "0.1.0",
+      "title": "Sorbet",
+      "description": "A colorful tumblelog with a charcoal control bar, native disclosure panels and candy-colored notebook cards.",
+      "download": "https://github.com/firekylin/themes/releases/download/sorbet-v0.1.0/sorbet-0.1.0.zip",
+      "integrity": "sha512-jx8aHbJDbi/GnqIalEf7GVyqtzVtY2lOYAQZM+Aw0IIxdht1TlpKLW9vQoZ2XXMUagl5coMoT4COIvF9to668g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/sorbet/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
