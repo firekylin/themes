@@ -1,0 +1,12 @@
+<% const {archive}=firekylin; const safeURL=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||'')); %>
+<% if(archive.have()){ %><div class="card-grid">
+<% while(archive.next()){ const summary=archive.excerpt(140); const row=archive.row; const locked=row.password_protected || row.title==='此内容被密码保护' || row.options?.postPasswordHash; const cover=!locked && safeURL(row.featuredImage) ? row.featuredImage : ''; %>
+<article class="title-list">
+<a class="card-link" href="<%= archive.permalink %>">
+<span class="card-media" aria-hidden="true"><% if(cover){ %><img class="post-item-cover" src="<%= cover %>" alt="" loading="lazy"><% } %></span>
+<div class="card-inner">
+<h2><%= archive.title() %></h2>
+<% if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+<time class="post-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+</div></a></article><% } %></div><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
