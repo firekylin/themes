@@ -1,0 +1,12 @@
+<% const archive=firekylin.archive, rows=[];
+while(archive.next()){rows.push({title:archive.title(),url:archive.permalink,date:archive.date('YYYY-MM-DD')});}
+%>
+<% if (!rows.length) { %><p>暂无文章。</p><% } else { %>
+<% const groups=firekylin.classic?[rows.slice(0,6),rows.slice(6)].filter(group=>group.length):[rows];
+for (const [index,group] of groups.entries()) { %>
+<% if (firekylin.classic) { %><h2 class="section-label"><%= index===0?'最近文章':'更多文章' %></h2><% } %>
+<ul class="date-ledger yore-list" aria-label="<%= firekylin.classic?(index===0?'最近文章':'更多文章'):'文章列表' %>">
+<% for (const row of group) { %><li><article><% if (firekylin.classic) { %><h3><% } else { %><h2><% } %><a class="entry-title" href="<%= row.url %>"><%= row.title %></a><% if (firekylin.classic) { %></h3><% } else { %></h2><% } %>
+<time datetime="<%= row.date %>"><%= row.date.slice(0,7) %></time></article></li><% } %>
+</ul><% } %>
+<% } %>
