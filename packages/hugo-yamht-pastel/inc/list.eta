@@ -1,0 +1,29 @@
+<% const archive=firekylin.archive;
+const basic={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};
+function excerpt(value){
+ const text=String(value||'').replace(/<\/p\s*>|<br\s*\/?\s*>/gi,' ').replace(/<[^>]*>/g,'')
+ .replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi,(_,key)=>{
+  const ref=key.toLowerCase();
+  if(ref[0]!=='#') return basic[ref];
+  const cp=ref[1]==='x'?Number.parseInt(ref.slice(2),16):Number.parseInt(ref.slice(1),10);
+  return cp>0&&cp<=0x10ffff&&!(cp>=0xd800&&cp<=0xdfff)?String.fromCodePoint(cp):'�';
+ }).trim();
+ const points=Array.from(text);
+ return points.length>230?points.slice(0,230).join('')+'…':text;
+}
+%>
+
+<% const rows=[]; while (archive.next()) { rows.push({
+  date: archive.date('YYYY-MM-DD'), title: archive.title(), url: archive.permalink,
+  summary: excerpt(archive.row?.summary)
+}); } %>
+
+<% if (!rows.length) { %><p>暂无文章。</p><% } else { %>
+<ul class="date-ledger yamht-list" aria-label="文章列表">
+<% for (const [i,row] of rows.entries()) { const titleId='yamht-post-'+i; %><li><article>
+<a href="<%= row.url %>" class="entry-title" aria-labelledby="<%= titleId %>">
+<time class="postmark" datetime="<%= row.date %>"><%= row.date %></time>
+<h2 id="<%= titleId %>"><%= row.title %></h2>
+<% if (row.summary) { %><p class="entry-excerpt"><%= row.summary %></p><% } %>
+</a></article></li><% } %>
+</ul><% } %>
