@@ -1,0 +1,17 @@
+{
+  "name": "minnow",
+  "title": "Minnow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A spare journal with circular masthead links, a typographic entry rail and native disclosure navigation.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/minnow/",
+  "firekylin": {
+    "type": "theme",
+    "id": "minnow"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
