@@ -1,0 +1,17 @@
+{
+  "name": "birdfield",
+  "title": "BirdFIELD",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A pale sage field with a round introduction, compact headlines and recent articles.",
+  "license": "GPL-2.0-only",
+  "author": "Sysbird; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/birdfield/",
+  "firekylin": {
+    "type": "theme",
+    "id": "birdfield"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
