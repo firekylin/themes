@@ -1,0 +1,15 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const config = site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1>
+  <% if(archive.archiveDescription){ %><p><%= archive.archiveDescription %></p><% } %>
+<% } else { %>
+  <header class="luma-hero">
+    <h1><%= config.heroTitle || '欢迎' %></h1>
+    <p class="luma-subtitle"><%= site.title() %> <% if(config.heroHighlight || site.description()){ %><mark class="luma-highlight"><%= config.heroHighlight || '创作与生活' %></mark><% } %></p>
+    <% if(site.description()){ %><p class="luma-description"><%= site.description() %></p><% } %>
+  </header>
+  <h2 class="recent-heading">最近文章</h2>
+<% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>
