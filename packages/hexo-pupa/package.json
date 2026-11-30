@@ -1,0 +1,21 @@
+{
+  "name":"hexo-pupa",
+  "title":"Hexo Pupa",
+  "version":"0.1.0",
+  "private":true,
+  "description":"xwartz's quiet Hexo theme with a slim navigation bar, narrow serif reading column, green accents and month-grouped archives.",
+  "license":"MIT",
+  "author":"xwartz; Firekylin contributors",
+  "homepage":"https://github.com/xwartz/hexo-theme-pupa",
+  "repository":{
+    "type":"git",
+    "url":"https://github.com/firekylin/themes.git",
+    "directory":"packages/hexo-pupa"
+  },
+  "firekylin":{"type":"theme","id":"hexo-pupa"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"logoUrl","label":"站点 Logo URL"},
+    {"type":"text","name":"footerText","label":"页脚文案"}
+  ]
+}

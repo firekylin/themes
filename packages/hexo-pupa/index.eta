@@ -1,0 +1,10 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <div class="entry-header">
+    <h1 class="entry-title"><%= archive.archiveTitle || site.title() %></h1>
+    <% const description=archive.archiveTitle ? archive.archiveDescription : site.description(); if(description){ %><p class="entry-description"><%= description %></p><% } %>
+  </div>
+  <%~ include('./inc/list',{archive}) %>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
