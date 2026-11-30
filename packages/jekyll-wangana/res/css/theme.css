@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,system-ui,sans-serif);line-height:1.6}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.125em}
+:focus-visible{outline:2px solid var(--link);outline-offset:.22em}
+.skip-link{position:absolute;left:1rem;top:-6rem;background:var(--bg);padding:.55rem}
+.skip-link:focus{top: .55rem;z-index:1}
+.masthead,main,footer{width:min(calc(100% - 2.5rem),var(--width,52rem));margin-inline:auto}
+.masthead{display:flex;align-items:baseline;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.masthead nav,.pagination,footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.site-title{font-weight:750;text-decoration:none;color:var(--ink)}
+main{padding-block:2.1rem 3rem;min-height:65vh;overflow-wrap:anywhere}
+main h1{margin:.2em 0;line-height:1.12;font-size:clamp(2rem,6vw,3.4rem);font-family:var(--display,var(--font,system-ui,sans-serif))}
+.entries{list-style:none;padding:0;margin:0}
+.content-meta,time,.entry-summary,.post-author{color:var(--muted)}
+.entry-summary,.post-author{margin:.3rem 0 0}
+.content-link{font-size:1.1rem;font-weight:650}
+.pagination{margin-top:2rem;align-items:center;justify-content:space-between}
+footer{padding-block:1.4rem 2rem;justify-content:space-between;border-top:1px solid var(--rule);color:var(--muted)}
+input,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:.35rem;padding:.4rem .55rem;max-width:100%}
+form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.post-content{margin-block:1.6rem;min-width:0}
+.post-content pre,.post-content .table-scroll{overflow:auto;max-width:100%}
+.post-content :is(img,video,iframe,audio){max-width:100%}
+.post-content :is(img,video){height:auto}
+.post-content blockquote{border-inline-start:.2rem solid var(--rule);margin-inline:0;padding-inline:1rem;color:var(--muted)}
+.post-tags{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0}
+.attachment-media :is(img,video,audio){max-width:100%}
+.attachment-media :is(img,video){height:auto}
+:root{color-scheme:light;--bg:#fff;--ink:#252729;--muted:#535a61;--link:#235875;--rule:#e0e4e5;--width:54rem;--soft:#edf3f2}
+body{background:var(--bg);font-family:Georgia,"Songti SC",serif}
+.wangana-status{height:.3rem;background:#28493f}
+.wangana-shell{width:min(var(--width),100% - 2rem);margin:2.75rem auto;display:grid;grid-template-columns:minmax(7.2rem,9.3rem) minmax(0,1fr);gap:1rem 1.8rem;align-items:start}
+.masthead,main,footer{width:auto;margin:0}
+.masthead{display:block;border:0;padding:0;grid-column:1;grid-row:1}
+.masthead .site-title{padding:0 .46rem;line-height:1.3;display:block;overflow-wrap:anywhere;font-size:1.05rem;margin-bottom:.7rem}
+.masthead nav{display:grid;gap:0;padding:0 .45rem;font-family:system-ui,sans-serif}
+.masthead nav a{display:block;padding:.3rem .45rem;border-bottom:1px solid var(--rule);font-size:.79rem;text-decoration:none;color:var(--link)}
+.wangana-nav-label{margin:0;padding:.4rem .45rem;background:var(--soft);font-weight:700;font-size:.83rem}
+main{grid-column:2;grid-row:1;min-width:0}
+footer{grid-column:2;grid-row:2;padding:.75rem 0;font-family:system-ui,sans-serif}
+.wangana-intro{border-bottom:1px solid var(--rule);padding-bottom:.7rem;margin-bottom:.42rem}
+.wangana-intro h1{font-size:clamp(1.5rem,3.5vw,2.35rem);margin:0;line-height:1.13}
+.wangana-intro p{font-size:.93rem;color:var(--muted);margin:.34rem 0 0}
+.entries .title-list{display:block;position:relative;border-bottom:1px solid var(--rule);padding:.63rem .45rem .65rem}
+.entries .title-list:hover{background:var(--soft)}
+.entries .title-list h2{margin:0 5rem 0 0;font-size:1.19rem;font-weight:500;line-height:1.3}
+.entries .title-list .content-link{font:inherit;text-decoration:none;color:var(--ink)}
+.entries .title-list .content-link:hover{text-decoration:underline}
+.entries .title-list time,.entries details summary{font:normal .77rem/1.45 system-ui,sans-serif;color:var(--muted)}
+.entries details summary{text-align:right;position:absolute;inset:.69rem .46rem auto auto;cursor:pointer}
+.entries .entry-summary{margin:.45rem 0 .07rem;font-size:1rem}
+@media(max-width:39rem){.wangana-shell{grid-template-columns:1fr;margin:1rem auto;gap:.9rem}.masthead,main,footer{grid-column:1;grid-row:auto}.masthead nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem}.masthead nav a{border:0}.wangana-intro{padding-top:.5rem;border-top:1px solid var(--rule)}}
