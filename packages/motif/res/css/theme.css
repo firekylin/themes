@@ -1,0 +1,52 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.65 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid #a85117;outline-offset:4px}
+.skip{position:absolute;left:1rem;top:.5rem;background:white;color:#202020;padding:.5rem .8rem;transform:translateY(-200%);z-index:4}
+.skip:focus{transform:none}
+.nav-row{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.4rem;min-height:3.8rem;padding:.65rem max(1rem,3vw);color:#fff;background:var(--nav);font-size:.86rem;font-weight:700}
+.nav-row ul{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem 1rem;margin:0;padding:0;list-style:none}
+.nav-row li{min-width:0;overflow-wrap:anywhere}
+.nav-row a{text-decoration:none}
+.nav-row a:hover{text-decoration:underline}
+.mast-search summary{cursor:pointer}
+.mast-search form{right:.65rem;top:100%;position:absolute;display:grid;z-index:3;width:min(18rem,calc(100% - 1.3rem));gap:.55rem;background:#fff;color:#222;padding:1rem;border:1px solid #bbb}
+input,button{font:inherit;max-width:100%;min-width:0}
+button{cursor:pointer}
+main{min-height:55vh}
+.directory,.theme-article,.theme-comments,.empty,.search-form,main>h1{width:min(calc(100% - 3rem),48rem);margin:0 auto;overflow-wrap:anywhere}
+.directory,.theme-article,.theme-comments,.empty,main>h1{padding-block:2.1rem}
+.theme-heading h1,.directory h1,main>h1{font:700 clamp(1.7rem,4vw,2.6rem)/1.2 Georgia,serif;margin-top:0}
+.theme-heading p{color:#555}
+.theme-cover{display:block;width:100%;max-height:30rem;object-fit:cover;margin-bottom:1.5rem}
+.prose figure{margin:1rem 0}
+.prose img,.prose video{max-width:100%;height:auto}
+.prose audio,.prose iframe{max-width:100%}
+.prose pre,.prose table{max-width:100%;overflow:auto;background:#efefef;padding:.8rem}
+.prose table{display:block}
+.pagination{display:flex;justify-content:space-between;gap:1rem;width:min(calc(100% - 3rem),var(--frame));margin:auto;padding:1rem 0}
+.theme-article .pagination{width:100%}
+footer{margin-top:2rem;padding:1.7rem 1rem;text-align:center;background:#fff;color:#555;font-size:.88rem;border-top:1px solid #dedede}
+:root{color-scheme:light;--ink:#303030;--paper:#eaeaea;--nav:#2b2b2b;--frame:62rem}
+body{background:repeating-linear-gradient(0deg,#ededed 0,#f1f1f1 1px,#ededed 3px)}
+.paper{width:min(calc(100% - 3rem),73rem);margin:1.6rem auto;background:#e8e8e8;box-shadow:0 0 1.45rem #0001}
+.mast{background:#f9f9f9}
+.brand{display:inline-block;padding:1.2rem 1.8rem;color:#363939;font:700 clamp(1.45rem,3vw,2.3rem)/1.2 Georgia,serif;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.nav-row{justify-content:flex-start;min-height:3.6rem}
+.nav-row a,.mast-search summary{font-size:.78rem;text-transform:uppercase}
+.motif-lead{position:relative;min-height:clamp(22rem,42vw,33rem);display:grid;align-items:end;justify-items:end;background:linear-gradient(139deg,#51615a,#a9af93);padding:1.65rem;isolation:isolate}
+.motif-lead>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.lead-caption{background:#fff;color:#454545;width:min(100%,31rem);padding:1.32rem 1.5rem;overflow-wrap:anywhere;box-shadow:0 .24rem 1rem #0002}
+.lead-caption h1{font:400 clamp(1.28rem,3vw,1.8rem)/1.25 Georgia,serif;margin:0 0 .65rem}
+.lead-caption h1 a{text-decoration:none}
+.lead-caption p{margin:.45rem 0}
+.lead-caption>a{color:#354d3d;font-size:.85rem;font-weight:700}
+.story-index{width:min(calc(100% - 3rem),var(--frame));margin:auto;padding-block:2.3rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem;align-items:start}
+.story{min-width:0;background:#fcfcfc;overflow-wrap:anywhere}
+.story img{display:block;width:100%;aspect-ratio:2.35;object-fit:cover}
+.story-copy{padding:1.2rem 1.35rem}
+.story h2{font:400 1.42rem/1.3 Georgia,serif;margin:0 0 .55rem}
+.story h2 a{text-decoration:none}
+.story p{margin:0}
+@media(max-width:38rem){.paper{width:calc(100% - 1.15rem);margin:.58rem auto}.story-index{grid-template-columns:minmax(0,1fr);width:calc(100% - 1.5rem);padding-top:1.1rem;gap:1.1rem}.motif-lead{min-height:20rem;padding:.9rem}.lead-caption{align-self:end;padding:1rem}.nav-row{padding:.55rem .8rem;gap:.35rem 1rem}.nav-row ul{gap:.35rem .75rem}.brand{padding:.85rem 1rem}}

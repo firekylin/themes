@@ -1,0 +1,17 @@
+{
+  "name": "motif",
+  "title": "Motif",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A paper-framed journal with a charcoal menu, captioned hero and a two-column article panel.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/motif/",
+  "firekylin": {
+    "type": "theme",
+    "id": "motif"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
