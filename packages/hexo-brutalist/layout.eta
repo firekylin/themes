@@ -1,0 +1,31 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const config=site.themeConfig || {};
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for(const {url,label} of site.navigation||[]){
+  if(safe(url)) links.set(url,label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="wrapper">
+    <aside class="side-nav"><div class="side-nav-inner">
+      <nav aria-label="主导航"><ul><% for(const [url,label] of links){ %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+      <div class="divider-bold" aria-hidden="true"></div>
+      <p class="side-site"><%= site.title() %></p>
+    </div></aside>
+    <main id="main" class="content"><%~ block('content') %></main>
+  </div>
+  <footer class="site-footer"><p><%= config.footerText || site.title() %> · <a href="https://github.com/zypeh/hexo-theme-brutalist">Brutalist</a></p>
+    <nav aria-label="页脚"><a href="/">首页</a><a href="/rss.xml">RSS</a><a href="#top">↑ 回到顶部</a></nav>
+  </footer>
+</body></html>
