@@ -1,0 +1,29 @@
+{
+  "name": "hexo-snark",
+  "title": "Snark",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark ocean journal with a fixed reading rail and stacked, richly separated post cards.",
+  "license": "MIT",
+  "author": "litreily; Firekylin contributors",
+  "homepage": "https://github.com/Litreily/hexo-theme-snark/tree/d9507e54dbc26e99dc16cd2189399b14083fc7d0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-snark"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-snark"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
