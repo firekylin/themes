@@ -1,0 +1,23 @@
+<% const site=await firekylin.widget('Widget_Options'); %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="cyber-shell">
+<header class="fire-banner"><a href="/"><%= site.title() %></a><span aria-hidden="true"><%= site.title() %></span></header>
+<div class="cyber-desk">
+<nav class="web-rail" aria-label="主导航"><ul>
+<% const routes=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for (const item of site.navigation||[]) {
+  const href=String(item.url||'');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,item.label);
+}
+for (const [url,label] of routes) { %><li><a href="<%= url %>">~/<%= label %></a></li><% } %>
+</ul></nav>
+<main id="main"><%~ block('content') %></main>
+</div>
+<footer class="web-footer"><a href="https://github.com/isaksolheim/cyberscape">Cyberscape</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+</div></body></html>

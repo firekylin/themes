@@ -1,0 +1,14 @@
+{
+  "name":"hugo-cyberscape-journal",
+  "title":"Cyberscape Journal",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A playful retro personal portal with static starfields, fiery letters and a pink-edged web journal.",
+  "license":"MIT",
+  "author":"Isak Solheim; Firekylin contributors",
+  "homepage":"https://github.com/isaksolheim/cyberscape",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hugo-cyberscape-journal"},
+  "firekylin":{"type":"theme","id":"hugo-cyberscape-journal"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[{"type":"text","name":"greeting","label":"首页欢迎语"}]
+}
