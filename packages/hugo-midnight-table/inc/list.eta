@@ -1,0 +1,38 @@
+<% const archive=firekylin.archive;
+const basic={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};
+function excerpt(value){
+ const text=String(value||'').replace(/<\/p\s*>|<br\s*\/?\s*>/gi,' ').replace(/<[^>]*>/g,'')
+ .replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi,(_,key)=>{
+  const ref=key.toLowerCase();
+  if(ref[0]!=='#') return basic[ref];
+  const cp=ref[1]==='x'?Number.parseInt(ref.slice(2),16):Number.parseInt(ref.slice(1),10);
+  return cp>0&&cp<=0x10ffff&&!(cp>=0xd800&&cp<=0xdfff)?String.fromCodePoint(cp):'�';
+ }).trim();
+ const points=Array.from(text);
+ return points.length>230?points.slice(0,230).join('')+'…':text;
+}
+%>
+
+<% const rows=[]; while (archive.next()) { rows.push({
+  date: archive.date('YYYY-MM-DD'), title: archive.title(), url: archive.permalink,
+  summary: excerpt(archive.row?.summary)
+}); } %>
+
+<% const months=new Map();
+for (const row of rows) {
+ const month=String(row.date||'').slice(0,7);
+ if (!months.has(month)) months.set(month, []);
+ months.get(month).push(row);
+}
+if (!rows.length) { %><p>暂无文章。</p><% } else { %>
+<div class="date-ledger month-list" aria-label="文章列表">
+<% let section = 0; for (const [month, records] of months) { section++; %>
+<section aria-labelledby="table-month-<%= section %>">
+<h2 class="month-heading" id="table-month-<%= section %>"><%= month || '未注明日期' %></h2>
+<ul><% for (const row of records) { %><li><article>
+<time datetime="<%= row.date %>"><%= row.date %></time>
+<h3><a class="entry-title" href="<%= row.url %>"><%= row.title %></a></h3>
+<% if (row.summary) { %><p class="entry-excerpt"><%= row.summary %></p><% } %>
+</article></li><% } %></ul>
+</section><% } %>
+</div><% } %>

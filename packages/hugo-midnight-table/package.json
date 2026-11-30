@@ -1,0 +1,22 @@
+{
+  "name": "hugo-midnight-table",
+  "title": "Midnight Table",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet late-night reading archive with month headings, green accents, and a compact sticky masthead.",
+  "license": "MIT",
+  "author": "yamadatt; Firekylin contributors",
+  "homepage": "https://github.com/yamadatt/hugo-theme-midnight-table",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-midnight-table"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-midnight-table"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
