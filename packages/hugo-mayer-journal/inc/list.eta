@@ -1,0 +1,4 @@
+<% const a=firekylin.archive, groups=new Map();while(a.next()){const date=a.date('YYYY-MM-DD'),month=String(date).slice(0,7);if(!groups.has(month))groups.set(month,[]);groups.get(month).push({date,title:a.title(),url:a.permalink});} %>
+<% if(groups.size){ %><nav class="month-grid" aria-label="月份目录"><% for(const [month,entries] of groups){ %><a class="month-card" href="#journal-<%= month %>"><%= month %> <small><%= entries.length %> 篇</small></a><% } %></nav>
+<% for(const [month,entries] of groups){ %><section class="month-cluster" id="journal-<%= month %>"><h2><%= month %></h2><ul><% for(const row of entries){ %><li class="entry"><time datetime="<%= row.date %>"><%= row.date %></time><a href="<%= row.url %>"><%= row.title %></a></li><% } %></ul></section><% } %>
+<% }else{ %><p>暂无文章。</p><% } %>

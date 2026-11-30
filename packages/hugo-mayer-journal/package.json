@@ -1,0 +1,34 @@
+{
+  "name": "hugo-mayer-journal",
+  "title": "Journal by Dominik Mayer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Journal with a navigable calendar-month archive and compact author-authored dialogue styling.",
+  "license": "MIT",
+  "author": "Dominik Mayer; Firekylin contributors",
+  "homepage": "https://github.com/dominikmayer/journal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-mayer-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-mayer-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
