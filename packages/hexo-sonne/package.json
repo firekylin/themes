@@ -1,0 +1,21 @@
+{
+  "name":"hexo-sonne",
+  "title":"Hexo Sonne",
+  "version":"0.1.0",
+  "private":true,
+  "description":"十界's Sonne theme with a dark full-screen forest landing page, centered links and narrow blue-accented articles.",
+  "license":"MIT",
+  "author":"十界 (jikkai); Firekylin contributors",
+  "homepage":"https://github.com/jikkai/hexo-theme-sonne",
+  "repository":{
+    "type":"git",
+    "url":"https://github.com/firekylin/themes.git",
+    "directory":"packages/hexo-sonne"
+  },
+  "firekylin":{"type":"theme","id":"hexo-sonne"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"heroImage","label":"封面图 URL"},
+    {"type":"text","name":"footerText","label":"页脚文案"}
+  ]
+}
