@@ -1,0 +1,34 @@
+{
+  "name": "dotclear-eastward-journal",
+  "title": "Eastward Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A scenic masthead, two columns of category descriptions and a native recent writing section.",
+  "license": "MIT",
+  "author": "Thomas PENIN; Firekylin contributors",
+  "homepage": "https://github.com/thomaspenin/china-dotclear-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/dotclear-eastward-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "dotclear-eastward-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
