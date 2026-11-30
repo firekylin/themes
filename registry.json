@@ -17762,6 +17762,20 @@
     },
     {
       "type": "theme",
+      "name": "resonar",
+      "id": "resonar",
+      "version": "0.1.0",
+      "title": "Resonar",
+      "description": "A photo-led journal with full-bleed story images, offset dates, and a quiet reading column.",
+      "download": "https://github.com/firekylin/themes/releases/download/resonar-v0.1.0/resonar-0.1.0.zip",
+      "integrity": "sha512-JhUXJ5O1YfBe1mkGrzIztEAnJaDMg6bXfxQl8kVLFpLm2mS3WInGJ0D714fCsQcRawhxrr/cK2sVjAlbyJAmrQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/resonar/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "retro-fitted",
       "id": "retro-fitted",
       "version": "0.1.0",
