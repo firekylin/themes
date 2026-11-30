@@ -1,0 +1,18 @@
+{
+  "name":"hexo-brutalist",
+  "title":"Hexo Brutalist",
+  "version":"0.1.0",
+  "private":true,
+  "description":"zypeh's raw Hexo journal with an oversized headline, bold left navigation, wavy separators and ink-blue links.",
+  "license":"BSD-2-Clause",
+  "author":"zypeh; Firekylin contributors",
+  "homepage":"https://github.com/zypeh/hexo-theme-brutalist",
+  "repository":{
+    "type":"git",
+    "url":"https://github.com/firekylin/themes.git",
+    "directory":"packages/hexo-brutalist"
+  },
+  "firekylin":{"type":"theme","id":"hexo-brutalist"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[{"type":"text","name":"footerText","label":"页脚文案"}]
+}
