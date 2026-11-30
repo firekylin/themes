@@ -1,0 +1,17 @@
+{
+  "name": "catch-box",
+  "title": "Catch Box",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A gray frame around clean boxed articles and independently bordered navigation.",
+  "license": "GPL-3.0-or-later",
+  "author": "Catch Themes; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/catch-box/",
+  "firekylin": {
+    "type": "theme",
+    "id": "catch-box"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
