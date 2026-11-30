@@ -1,0 +1,34 @@
+{
+  "name": "pluxml-contaminated",
+  "title": "Contaminated",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An industrial charcoal journal with an olive print texture, striped separators and a compact right reading rail.",
+  "license": "CC-BY-2.5 AND MIT",
+  "author": "Viktor Persson; Firekylin contributors",
+  "homepage": "https://github.com/pluxml/PluXml-Themes/tree/24ae2127c1d0d87d0a60cbe2f65df1208c25b173/theme-contaminated",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pluxml-contaminated"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pluxml-contaminated"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
