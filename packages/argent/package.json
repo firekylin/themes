@@ -1,0 +1,17 @@
+{
+  "name": "argent",
+  "title": "Argent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A monochrome portfolio with a boxed wordmark, serif introduction and square gallery tiles.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/argent/",
+  "firekylin": {
+    "type": "theme",
+    "id": "argent"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
