@@ -1,0 +1,29 @@
+{
+  "name": "hugo-ed-editions",
+  "title": "Ed Editions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Burgundy centered masthead, a quiet centered reading column and a native keyboard-accessible sidebar.",
+  "license": "MIT",
+  "author": "Serghei Iakovlev, Alex Gil, Karl Stolley, and Mark Otto; Firekylin contributors",
+  "homepage": "https://github.com/sergeyklay/gohugo-theme-ed",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-ed-editions"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-ed-editions"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "editorialIntro",
+      "label": "首页导读"
+    }
+  ]
+}

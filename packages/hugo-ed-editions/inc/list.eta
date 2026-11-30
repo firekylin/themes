@@ -1,0 +1,8 @@
+<% const archive=firekylin.archive; %>
+<% if (archive.have()) { %>
+<ul class="date-ledger edition-list" aria-label="文章列表">
+<% while (archive.next()) { const date=archive.date('YYYY-MM-DD'); %>
+<li><article><a class="entry-title" href="<%= archive.permalink %>"><%= archive.title() %></a>
+<time datetime="<%= date %>"><%= date %></time>
+</article></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>

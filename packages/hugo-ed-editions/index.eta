@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const first = !archive.archiveTitle && Number(archive.pagination?.currentPage || 1) === 1; %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<% if (first) { %>
+<section class="edition-intro">
+<h1>阅读目录</h1>
+<% const introduction = site.themeConfig?.editorialIntro; if (introduction) { %><p><%= introduction %></p><% } %>
+</section>
+<% } else { %><h1><%= archive.archiveTitle || '文章' %></h1><% } %>
+<section class="edition-catalog"><h2>最近刊载</h2>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>
