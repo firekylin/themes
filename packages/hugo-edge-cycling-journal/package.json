@@ -1,0 +1,22 @@
+{
+  "name": "hugo-edge-cycling-journal",
+  "title": "Edge Cycling Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A black and yellow cycling journal with a wide lead entry, paired reading cards, and a split-color masthead.",
+  "license": "MIT",
+  "author": "Michał Paluchowski; Firekylin contributors",
+  "homepage": "https://github.com/mpaluchowski/hugo-edge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-edge-cycling-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-edge-cycling-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
