@@ -1,0 +1,13 @@
+{
+  "name": "jekyll-kagami",
+  "title": "Kagami",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kamikat’s narrow typographic journal with petite-caps navigation, open spacing, and subtle full-bleed entry backgrounds.",
+  "license": "MIT",
+  "author": "kamikat; Firekylin contributors",
+  "homepage": "https://github.com/kamikat/jekyll-theme-kagami",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-kagami"},
+  "firekylin": {"type":"theme","id":"jekyll-kagami"},
+  "engines": {"firekylin":">=2.17.1"}
+}

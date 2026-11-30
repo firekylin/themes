@@ -1,0 +1,7 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<h1 class="list-heading"><%= archive.archiveTitle || site.title() %></h1>
+<% if (archive.archiveDescription || (!archive.archiveTitle && site.description())) { %><p class="list-lead"><%= archive.archiveDescription || site.description() %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>

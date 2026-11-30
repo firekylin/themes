@@ -1,0 +1,33 @@
+/* Native Kagami adaptation. License and affiliation are in NOTICE.md. */
+:root{--paper:#fff;--ink:#3c3c3c;--sub:#646464;--line:#eaeaea;--code:#f3f3fa;--accent:#912d2d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.62 Georgia,'Times New Roman',serif;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip-link{position:fixed;inset:1rem auto auto 1rem;z-index:10;transform:translateY(-200%);background:white;padding:.5em 1em}.skip-link:focus{transform:none}
+main{overflow-inline:clip;overflow-x:clip}
+.wrapper{inline-size:min(100%,680px);margin-inline:auto;padding-inline:clamp(1.25rem,5vw,2.5rem)}
+.site-header{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 1rem;padding-block:2rem .5rem}
+.site-title,.site-nav,.post-meta,.site-footer{font-variant-caps:all-small-caps;letter-spacing:.12em;font-size:.875em}
+.site-title{font-weight:600}.site-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.6rem 1rem;color:var(--sub)}
+h1,h2,h3{font-weight:400;line-height:1.2;margin-block:.7em .45em}
+h1{font-size:clamp(2.3rem,7vw,3.45rem)}.list-heading{margin-block-start:1.25em}.list-lead{color:var(--sub);margin-block:.5rem 2.4rem}
+.post-list{list-style:none;margin:0;padding:0}
+.title-list{position:relative;isolation:isolate;margin:2rem 0}
+.title-list h2{font-size:1.48em;margin:0 0 .22em}.entry-summary{font-size:.9em;margin:.45em 0}
+.post-meta{color:var(--sub)}
+.post-item-cover{position:absolute;inset-block:-.5rem;inset-inline-start:50%;transform:translateX(-50%);inline-size:100vw;max-inline-size:none;block-size:calc(100% + 1rem);object-fit:cover;z-index:-1;opacity:.035;pointer-events:none}
+.title-list:hover .post-item-cover{opacity:.13}
+.post-header{margin-block:3.25rem 1.4rem}.post-content{margin-block:2rem}
+.post-content a{text-decoration:underline}.post-content :is(img,video,iframe,audio){max-inline-size:100%}.post-content img{height:auto}
+.post-content :is(pre,table){display:block;max-inline-size:100%;overflow:auto}.post-content pre{background:var(--code);padding:1rem}
+.post-content :not(pre)>code{color:var(--accent);background:#fff6f6;padding:.15em .25em}
+.post-content blockquote{margin-inline:0;border-inline-start:3px solid var(--line);padding-inline:1em;color:var(--sub)}
+.term-list{display:flex;flex-wrap:wrap;gap:.35rem .7rem;padding:0;list-style:none;font-size:.875em}
+.term-list a{text-decoration:underline}
+.pagination{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;border-block-start:1px solid var(--line);padding-block-start:1rem;font-size:.85em;margin-block-start:3rem}
+.pagination span{color:var(--sub)}
+.site-footer{color:var(--sub);margin-block-start:3rem;padding-block:1.8rem;border-block-start:1px solid var(--line)}
+.site-footer .wrapper{display:flex;justify-content:space-between;gap:1rem}
+input,button{font:inherit;max-inline-size:100%}
+@media(max-width:38rem){.site-header{flex-direction:column;align-items:center;gap:.5rem;padding-block-start:1.35rem}.site-nav{justify-content:center}.list-heading{margin-block-start:.8em}}
