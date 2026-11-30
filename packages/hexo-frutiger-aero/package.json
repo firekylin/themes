@@ -1,0 +1,23 @@
+{
+  "name":"hexo-frutiger-aero",
+  "title":"Hexo Frutiger Aero",
+  "version":"0.1.0",
+  "private":true,
+  "description":"ShinN's Frutiger Aero Hexo theme with floating bubbles, sky-blue glass cards and a framed profile column.",
+  "license":"MIT",
+  "author":"ShinN; Firekylin contributors",
+  "homepage":"https://github.com/tud8951/hexo-theme-frutiger-aero",
+  "repository":{
+    "type":"git",
+    "url":"https://github.com/firekylin/themes.git",
+    "directory":"packages/hexo-frutiger-aero"
+  },
+  "firekylin":{"type":"theme","id":"hexo-frutiger-aero"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[
+    {"type":"text","name":"profileName","label":"侧栏名称"},
+    {"type":"text","name":"profileBio","label":"侧栏简介"},
+    {"type":"text","name":"avatarUrl","label":"头像 URL"},
+    {"type":"text","name":"frameUrl","label":"相框图片 URL"}
+  ]
+}
