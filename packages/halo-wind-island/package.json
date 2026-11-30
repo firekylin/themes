@@ -1,0 +1,29 @@
+{
+  "name": "halo-wind-island",
+  "title": "Wind Island",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet blue island journal anchored by a split welcome stage, round landscape accent, and numbered topic shelf.",
+  "license": "MIT",
+  "author": "dingdangmaoup; Firekylin contributors",
+  "homepage": "https://github.com/HP-L/halo-theme-wind-island/tree/8562408e73d718b982e9cd7b435b31872e6c934e",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/halo-wind-island"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "halo-wind-island"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
