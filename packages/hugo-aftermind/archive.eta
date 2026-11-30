@@ -1,0 +1,35 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', {type:'archive'});
+const years = new Map();
+for (const [month, posts] of Object.entries(archive.grouped)) {
+  const year = month.slice(0,4);
+  if (!years.has(year)) years.set(year, []);
+  years.get(year).push(...posts);
+}
+// Compute calendar days independently of local time and daylight saving.
+const calendarDay = value => Date.parse(String(value || '').slice(0,10) + 'T00:00:00Z') / 86400000;
+%>
+<% block('title', () => { %>归档 - <%= site.title() %><% }) %>
+<% block('content', () => { %>
+<section class="directory"><h1 class="archive-header">归档</h1>
+<% if (!years.size) { %><p>暂无文章。</p><% } %>
+<% for (const [year, posts] of years) { %>
+<section class="archive-year" aria-labelledby="year-<%= year %>">
+  <h2 id="year-<%= year %>"><%= year %> <small><%= posts.length %> 条</small></h2>
+  <ol class="record-list">
+  <% let previousDay; for (const post of posts) {
+    const rawDate = post.create_time;
+    const date = rawDate instanceof Date && Number.isFinite(rawDate.getTime()) ? rawDate.toISOString().slice(0,10) : String(rawDate || '').slice(0,10);
+    const day = calendarDay(date);
+    const gap = previousDay - day;
+    previousDay = day;
+    if (gap >= 30) { %><li class="archive-gap<%= gap >= 90 ? ' archive-gap-long' : '' %>"><span>间隔 <%= gap %> 天</span></li><% } %>
+    <li class="entry"><time datetime="<%= date %>"><%= date %></time><a href="<%= archive.permalinkFor(post) %>"><%= post.title %></a></li>
+  <% } %>
+  </ol>
+</section>
+<% } %>
+</section>
+<% }) %>
