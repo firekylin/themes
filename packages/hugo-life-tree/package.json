@@ -1,0 +1,34 @@
+{
+  "name": "hugo-life-tree",
+  "title": "Life Tree",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serif woodland timeline with a central trunk, staggered branches and a native paginated feed.",
+  "license": "MIT",
+  "author": "iWSheng; Firekylin contributors",
+  "homepage": "https://github.com/wangsirco/loveclaude",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-life-tree"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-life-tree"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
