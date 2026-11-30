@@ -1,0 +1,17 @@
+{
+  "name": "bushwick",
+  "title": "Bushwick",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An asymmetric journal with a full-height landscape mast, oversized rose headlines and an uncluttered reading column.",
+  "license": "GPL-2.0-only",
+  "author": "James Dinsdale and Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/bushwick/",
+  "firekylin": {
+    "type": "theme",
+    "id": "bushwick"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
