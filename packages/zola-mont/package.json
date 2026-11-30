@@ -1,0 +1,34 @@
+{
+  "name": "zola-mont",
+  "title": "Mont by Kyohei Uto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A warm continuous reading feed with an arrow divot and a visible permalink for every entry.",
+  "license": "MIT",
+  "author": "Kyohei Uto; Firekylin contributors",
+  "homepage": "https://github.com/kyoheiu/mont",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-mont"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-mont"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
