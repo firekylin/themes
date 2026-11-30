@@ -1,0 +1,22 @@
+{
+  "name": "hugo-retrocss-9x-journal",
+  "title": "RetroCSS 9x Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Win9x-inspired journal with beveled desktop navigation, navy window bars, and a cyan lead panel.",
+  "license": "MIT",
+  "author": "PhantomPixelDev; Firekylin contributors",
+  "homepage": "https://github.com/PhantomPixelDev/hugo-theme-retrocss",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-retrocss-9x-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-retrocss-9x-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
