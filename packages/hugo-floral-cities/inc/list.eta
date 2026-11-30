@@ -1,0 +1,5 @@
+<% const a=firekylin.archive;let currentYear='',currentMonth='';%><div class="timeline">
+<% while(a.next()){const year=a.date('YYYY'),month=a.date('MM');if(year!==currentYear){if(currentMonth){%></ul></section><%}if(currentYear){%></section><%}currentYear=year;currentMonth='';%><section class="year-block"><h2><%= year %></h2>
+<% }if(month!==currentMonth){if(currentMonth){%></ul></section><%}currentMonth=month;%><section class="month-block"><h3><time datetime="<%= year %>-<%= month %>"><%= month %> 月</time></h3><ul><% } %>
+<li class="entry"><time datetime="<%= a.date('YYYY-MM-DD') %>"><%= a.date('MM-DD') %></time><a href="<%= a.permalink %>"><%= a.title() %></a></li>
+<% }if(currentMonth){%></ul></section></section><%}else{%><p>暂无文章。</p><%}%></div>

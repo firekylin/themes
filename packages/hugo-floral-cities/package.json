@@ -1,0 +1,34 @@
+{
+  "name": "hugo-floral-cities",
+  "title": "Floral Cities",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A web-1999 floral ledger with a monthly timeline, bracketed native tag filter, and framed reading.",
+  "license": "MIT",
+  "author": "Claire Tam; Firekylin contributors",
+  "homepage": "https://github.com/fractuscontext/hugo-theme-floral-cities",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-floral-cities"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-floral-cities"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
