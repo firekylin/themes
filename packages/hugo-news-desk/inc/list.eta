@@ -1,0 +1,36 @@
+<%
+const archive=firekylin.archive;
+const rows=[];
+while (archive.next()) {
+  const row=archive.row||{};
+  const title=archive.title();
+  // The listing API strips the hash before exposing rows. Use the redacted title
+  // as a fallback marker so protected post options never become public media.
+  const locked=row.password_protected || row.options?.postPasswordHash || title==='此内容被密码保护';
+  const media=!locked && (row.featuredImage || row.options?.featuredImage);
+  const cover=typeof media==='string' && /^(https?:\/\/|\/(?!\/))/i.test(media)?media:'';
+  rows.push({date:archive.date('YYYY-MM-DD'),title,url:archive.permalink,summary:locked?'':archive.excerpt(160),cover,author:archive.author()});
+}
+const lead=firekylin.feature?rows.shift():null;
+%>
+<% if(lead) { %>
+<article class="news-lead entry">
+  <% if(lead.cover){ %><img class="lead-visual" src="<%= lead.cover %>" alt="" decoding="async"><% } else { %><div class="lead-visual lead-ink" aria-hidden="true"><span></span></div><% } %>
+  <div class="lead-text">
+    <p class="edition-label">焦点报道</p>
+    <h2><a href="<%= lead.url %>"><%= lead.title %></a></h2>
+    <p class="article-byline"><time datetime="<%= lead.date %>"><%= lead.date %></time><% if(lead.author){ %> · <%= lead.author %><% } %></p>
+    <% if(lead.summary){ %><p><%= lead.summary %></p><% } %>
+  </div>
+</article>
+<% } %>
+<% if(rows.length){ %>
+<% if(lead){ %><h2 class="section-title">近期报道</h2><% } %>
+<div class="recent-reports">
+<% for(const row of rows) { %><article class="report-card entry">
+  <% if(row.cover){ %><img src="<%= row.cover %>" alt="" loading="lazy" decoding="async"><% } %>
+  <div class="report-text"><time datetime="<%= row.date %>"><%= row.date %></time><h2><a href="<%= row.url %>"><%= row.title %></a></h2>
+  <% if(row.summary){ %><p><%= row.summary %></p><% } %></div>
+</article><% } %>
+</div>
+<% }else if(!lead){ %><p>暂无文章。</p><% } %>
