@@ -53,3 +53,15 @@ test('Uses only decorative CSS, outside the native post and index markup',async(
  assert.match(html,/<div class="monster-drips" aria-hidden="true"><\/div>/);
  assert.match(html,/<aside class="monster-rail">/);
 });
+
+test('Article link decoration is not suppressed by the listing-card selector', async () => {
+  const ctx = context('monster', 'post');
+  (await ctx.widget('Widget_Archive')).stack[0].content = '<p>Another <a href="/archives">archive</a> link.</p>';
+  const view = new Eta({ views: path.join(__dirname, '../packages/monster'), varName: 'firekylin' });
+  const html = await view.renderAsync('post', ctx);
+  assert.match(html, /<div class="prose"[^>]*>\s*<p>Another <a href="\/archives">archive<\/a>/);
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/monster/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.monster-article \.prose a\s*\{[^}]*text-decoration:\s*underline/);
+  assert.match(css, /\.monster-article \.prose a:focus-visible\s*\{[^}]*outline:/);
+  assert.doesNotMatch(css, /main article a\s*\{[^}]*text-decoration:\s*none/);
+});

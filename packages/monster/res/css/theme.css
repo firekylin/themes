@@ -23,8 +23,8 @@ main{min-width:0;min-height:55vh}
 .entry-card h2{margin:.35em 0 .2em;line-height:1.15}
 .entry-card p{margin:.4em 0}
 main article img{display:block;width:100%;object-fit:cover}
-main article a{text-decoration:none}
-main article a:hover h2{text-decoration:underline}
+.monster-tile>a{text-decoration:none}
+.monster-tile>a:hover h2{text-decoration:underline}
 time{font:.84rem/1.4 system-ui,sans-serif}
 h1{font-size:clamp(1.65rem,5vw,3.05rem);line-height:1.13}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;border-top:1px solid #c9c9c9;padding:1rem 0 1.5rem}
@@ -46,3 +46,5 @@ body{background:repeating-radial-gradient(ellipse at 12% 1%,#171a16 0 2px,#20221
 .monster-tile h2{color:#344619;font-size:clamp(1.35rem,3.2vw,2.08rem)}
 .monster-footer{padding-inline:.85rem;color:#f7f7e8;background:#161a14;border-color:#a8ca48}
 @media(max-width:43rem){.monster-frame{display:block}.monster-rail{border:0;border-top:1px solid #c4c9a5;padding:0}}
+.monster-article .prose a { text-decoration: underline; text-underline-offset: .16em; }
+.monster-article .prose a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
