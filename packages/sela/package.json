@@ -1,0 +1,17 @@
+{
+  "name": "sela",
+  "title": "Sela",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A vibrant coral navigation band, a central feature card, and a three-column image-led journal.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/sela/",
+  "firekylin": {
+    "type": "theme",
+    "id": "sela"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
