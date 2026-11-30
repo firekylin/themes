@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const first = !archive.archiveTitle && Number(archive.pagination?.currentPage || 1) === 1; %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<% if (first) { %>
+<section class="rosette-intro">
+<h1><%= site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %>
+</section>
+<% } else { %><h1><%= archive.archiveTitle || '文章' %></h1><% } %>
+<section class="rosette-catalog"><h2>所有文章</h2>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>
