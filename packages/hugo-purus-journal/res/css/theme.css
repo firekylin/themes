@@ -1,0 +1,11 @@
+
+*{box-sizing:border-box}body{margin:0;overflow-wrap:anywhere}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}.skip{position:absolute;top:.5rem;left:1rem;transform:translateY(-200%);z-index:10;background:white;padding:.6rem}.skip:focus{transform:none}nav ul,.entry-tags{display:flex;gap:.6rem 1rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}.pagination{display:flex;gap:1rem;flex-wrap:wrap;margin-block:1.5rem}.post-body img,.post-body video,.post-body audio,.post-body iframe,.comment-area img{max-width:100%}.post-body img,.post-body video{height:auto}.post-body pre{max-width:100%;overflow:auto;padding:1rem;background:#e8e6e2;overflow-wrap:normal}.post-body blockquote{border-inline-start:3px solid currentColor;padding-inline-start:1rem;margin-inline:0}.post-body table{display:block;max-width:100%;overflow:auto}.detail,.directory,.search{min-width:0}.search input{max-width:100%}.entry-tags{margin-top:1rem}.attachment-media img{display:block}.date-ledger time,.post-meta{color:var(--muted)}footer{padding-block:1.4rem}button,input{font:inherit}a{text-underline-offset:.15em}header a,footer a{white-space:normal}
+
+:root{color-scheme:light;--muted:#57544f;background:#f2f2f2;color:#282624}
+body{font:1.25rem/1.5 Georgia,"Times New Roman",serif;max-width:960px;margin-inline:auto;padding-inline:clamp(1rem,3vw,1.5rem)}
+a{color:#aa1931}a:visited{color:#665e5e}a:hover{text-decoration-thickness:2px}
+.rosette-mast{padding-block:1.25rem .5rem}
+h1,h2,h3{font-weight:400;font-variant:small-caps;line-height:1.2}h1{font-size:2.2em;margin-block:.6em .35em}
+h2{font-size:1.55em;margin-block:1.2em .5em}.rosette-intro p,.post-body p{text-align:justify}.rosette-catalog{border-top:1px solid #bbb4af;margin-top:1.8rem}
+.rosette-list{padding-inline-start:1.35em}.rosette-list li{padding-block:.48rem}.date-label{display:block;font-size:.86em}.post-meta,.entry-tags,footer,.back{font-size:.85em}footer{border-top:1px solid #bbb4af;margin-top:2.2rem}
+@media(max-width:600px){body{font-size:1.07rem}.rosette-intro p,.post-body p{text-align:start}.rosette-mast{padding-top:1rem}}

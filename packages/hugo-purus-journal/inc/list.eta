@@ -1,0 +1,8 @@
+<% const archive=firekylin.archive; %>
+<% if (archive.have()) { %>
+<ul class="date-ledger rosette-list" aria-label="文章列表">
+<% while (archive.next()) { const date=archive.date('YYYY-MM-DD'); %>
+<li><article><a class="entry-title" href="<%= archive.permalink %>"><%= archive.title() %></a>
+<span class="date-label">刊载于 <time datetime="<%= date %>"><%= date %></time></span>
+</article></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>

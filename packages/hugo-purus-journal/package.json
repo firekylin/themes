@@ -1,0 +1,22 @@
+{
+  "name": "hugo-purus-journal",
+  "title": "Purus Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gray academic reading room, small-cap serif headings, carmine links and a dated writing index.",
+  "license": "MIT",
+  "author": "Bastian Rieck; Firekylin contributors",
+  "homepage": "https://github.com/Pseudomanifold/hugo-purus",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-purus-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-purus-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
