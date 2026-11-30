@@ -1,0 +1,18 @@
+<% const archive=firekylin.archive;
+const segment = value => {
+  const part=String(value||'');
+  return /^(?:[A-Za-z0-9!_~*'().-]|%[0-9a-f]{2})+$/i.test(part)&&!/^(?:\.|%2e){1,2}$/i.test(part)?part:'';
+}; %>
+<% if(archive.have()){ %>
+<div class="slick-feed" aria-label="文章列表">
+<% while(archive.next()){ const date=archive.date('YYYY-MM-DD'); const categories=archive.row?.cate||[]; %>
+<article class="entry">
+<h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<div class="entry-meta"><span>日期 [ <time datetime="<%= date %>"><%= date %></time> ]</span>
+<% for(const c of categories){ const part=segment(c.pathname); if(!part)continue; %>
+<span>分类 [ <a href="/cate/<%= part %>"><%= c.name %></a> ]</span>
+<% } %></div>
+<p class="entry-excerpt"><%= archive.excerpt(240) %></p>
+</article>
+<% } %></div>
+<% } else{ %><p>暂无文章。</p><% } %>
