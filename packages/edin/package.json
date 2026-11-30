@@ -1,0 +1,17 @@
+{
+  "name": "edin",
+  "title": "Edin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A full-width, darkened lead story above a three-column editorial grid and circular menu controls.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/edin/",
+  "firekylin": {
+    "type": "theme",
+    "id": "edin"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
