@@ -50,6 +50,8 @@ m.build_theme(t,r,m.theme_files(t))`]);
   db = new Database(path.join(site, 'data/firekylin.sqlite'));
   const option = db.prepare('INSERT INTO fk_options(key,value) VALUES (?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value');
   option.run('theme', name);
+  const avatarURL = '/themes/' + name + '/res/large-avatar.svg';
+  option.run('themeConfig', JSON.stringify({authorAvatar: avatarURL}));
   option.run('description', 'Small observations, old books, and web notes.');
   option.run('navigation', JSON.stringify([{label: '关于', url: '/page/about.html'}]));
   db.prepare('DELETE FROM fk_post').run();
@@ -81,6 +83,8 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
   }
   fs.writeFileSync(path.join(site, 'themes', name, 'res/fixture.svg'),
     '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270"><rect width="480" height="270" fill="#ddebe5"/><path d="M0 270L210 55L480 270Z" fill="#668c89"/></svg>');
+  fs.writeFileSync(path.join(site, avatarURL.slice(1)),
+    '<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="768" viewBox="0 0 2048 768"><rect width="2048" height="768" fill="#31684f"/></svg>');
   let errors = '';
   server = spawn(process.execPath, [path.join(core, 'bin/firekylin.js')], {cwd: site, stdio: ['ignore', 'ignore', 'pipe']});
   server.stderr.on('data', chunk => {errors += chunk;});
@@ -170,6 +174,15 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
         assert(await page.locator('.post-body pre').isVisible());
         assert(await page.locator('.post-body li').isVisible());
         assert(await page.locator('.bottom-teaser').isVisible());
+        const avatar = page.locator('.bottom-teaser img.author-image');
+        assert(await avatar.isVisible());
+        assert.deepEqual(await avatar.evaluate(img => {
+          const box = img.getBoundingClientRect();
+          const column = img.parentElement.getBoundingClientRect();
+          const style = getComputedStyle(img);
+          return {intrinsicWidth: img.naturalWidth, width: box.width, height: box.height,
+            fitsColumn: box.right <= column.right + 1, fit: style.objectFit, radius: style.borderRadius};
+        }), {intrinsicWidth: 2048, width: 80, height: 80, fitsColumn: true, fit: 'cover', radius: '50%'});
         assert(await page.locator('.bottom-closer .btn').isVisible());
         assert(await page.getByText('1 分钟阅读').isVisible());
         assert.equal(await page.locator('[data-fixture-link]').evaluate(el=>getComputedStyle(el).textDecorationLine),'underline');

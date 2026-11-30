@@ -24,7 +24,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #2a70
 .post-template .content article.entry{padding-block:0 4rem}
 .post .noarticleimage .post-meta{padding-top:0}
 .post .noarticleimage .post-title{font-size:clamp(2.35rem,5vw,3.125rem);line-height:1.1}
-.post .noarticleimage .author-image,.post .bottom-teaser .author-image{object-fit:cover}
+.post .noarticleimage .author-image{object-fit:cover}
+.post .bottom-teaser .author-image{display:block;inline-size:min(80px,100%);max-inline-size:100%;block-size:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;margin-block-end:.75rem}
 .post .post-content :is(img,video,audio,iframe,table){max-width:100%}
 .post .post-content iframe{border:0}
 .post .post-content table{display:block;overflow:auto}
