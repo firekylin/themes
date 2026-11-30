@@ -54,3 +54,14 @@ test('Front page switches on the round intro and exactly two native briefs',asyn
  assert.equal((html.match(/class="birdfield-tile field-brief"/g)||[]).length,2);
  for (const opts of [{currentPage:2},{request:'/author/writer'}]) assert.doesNotMatch(await render('birdfield','index',opts),/class="field-intro"|field-brief/);
 });
+test('Article link decoration is not suppressed by the listing-card selector', async () => {
+  const ctx = context('birdfield', 'post');
+  (await ctx.widget('Widget_Archive')).stack[0].content = '<p>Another <a href="/archives">archive</a> link.</p>';
+  const view = new Eta({ views: path.join(__dirname, '../packages/birdfield'), varName: 'firekylin' });
+  const html = await view.renderAsync('post', ctx);
+  assert.match(html, /<div class="prose"[^>]*>\s*<p>Another <a href="\/archives">archive<\/a>/);
+  const css = require('node:fs').readFileSync(path.join(__dirname, '../packages/birdfield/res/css/theme.css'), 'utf8');
+  assert.match(css, /\.birdfield-article \.prose a\s*\{[^}]*text-decoration:\s*underline/);
+  assert.match(css, /\.birdfield-article \.prose a:focus-visible\s*\{[^}]*outline:/);
+  assert.doesNotMatch(css, /main article a\s*\{[^}]*text-decoration:\s*none/);
+});

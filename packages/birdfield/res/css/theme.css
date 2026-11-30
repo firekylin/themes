@@ -23,8 +23,8 @@ main{min-width:0;min-height:55vh}
 .entry-card h2{margin:.35em 0 .2em;line-height:1.15}
 .entry-card p{margin:.4em 0}
 main article img{display:block;width:100%;object-fit:cover}
-main article a{text-decoration:none}
-main article a:hover h2{text-decoration:underline}
+.birdfield-tile>a{text-decoration:none}
+.birdfield-tile>a:hover h2{text-decoration:underline}
 time{font:.84rem/1.4 system-ui,sans-serif}
 h1{font-size:clamp(1.65rem,5vw,3.05rem);line-height:1.13}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;border-top:1px solid #c9c9c9;padding:1rem 0 1.5rem}
@@ -47,3 +47,5 @@ body{color:#263630;background:#fff;font-family:system-ui,sans-serif}
 .birdfield-tile.field-brief h2{font-size:1rem}
 .birdfield-article{max-width:46rem;margin:auto}
 @media(max-width:40rem){.birdfield-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.birdfield-header nav{width:100%}}
+.birdfield-article .prose a { text-decoration: underline; text-underline-offset: .16em; }
+.birdfield-article .prose a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
