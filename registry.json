@@ -1837,6 +1837,20 @@
     },
     {
       "type": "theme",
+      "name": "blogger-fubarism",
+      "id": "blogger-fubarism",
+      "version": "0.1.0",
+      "title": "Fubarism",
+      "description": "An emerald-on-ink Gothic journal with a luminous masthead and separately framed navigation and reading panels.",
+      "download": "https://github.com/firekylin/themes/releases/download/blogger-fubarism-v0.1.0/blogger-fubarism-0.1.0.zip",
+      "integrity": "sha512-Ha7GvuBm/9LUaioXaec2gIbDDzcdXYYmXP64RuAT6YU0dgaNjTxNSjOPvPNazPPHTukS2nG+2rSiSMWaa5QKHg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/blogger-fubarism/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "blogger-futuremag",
       "id": "blogger-futuremag",
       "version": "0.1.0",
@@ -4583,6 +4597,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/halo-kui-niu-v0.1.0/halo-kui-niu-0.1.0.zip",
       "integrity": "sha512-1tOf3C+h0OBCd4efm6cER83iMyoGPumEjcbbVQBL6UAdAMqGCqiOBysi+7hp9iX4hM0Cgqg8Z6e+X4Vcfvhu1w==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/halo-kui-niu/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "halo-saas-editorial",
+      "id": "halo-saas-editorial",
+      "version": "0.1.0",
+      "title": "SaaS Editorial",
+      "description": "A softly rounded editorial folio with a rules-based writing column and an unboxed utility rail.",
+      "download": "https://github.com/firekylin/themes/releases/download/halo-saas-editorial-v0.1.0/halo-saas-editorial-0.1.0.zip",
+      "integrity": "sha512-/Ol87W3FD1Q49f1qf56Rtak+Oq7TDPLwtEq2NPs1w4oLx6YL4H277yw6HTkO6MXeVWavxEYfPDrGhKKVazbTrQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/halo-saas-editorial/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
