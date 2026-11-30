@@ -1,0 +1,34 @@
+{
+  "name": "zola-mintec",
+  "title": "Mintec by Leander Kohler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A technical article with left author annotations, right section outline, and a quiet center.",
+  "license": "MIT",
+  "author": "Leander Kohler; Firekylin contributors",
+  "homepage": "https://github.com/Coffeeri/mintec-zola-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-mintec"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-mintec"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
