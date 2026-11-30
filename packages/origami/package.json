@@ -1,0 +1,17 @@
+{
+  "name": "origami",
+  "title": "Origami",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A softly textured paper frame with quiet centered photographic entries.",
+  "license": "GPL-2.0-or-later",
+  "author": "SiteOrigin; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/origami/",
+  "firekylin": {
+    "type": "theme",
+    "id": "origami"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
