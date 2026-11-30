@@ -1,0 +1,24 @@
+<% const {archive,serial}=firekylin;
+  const hasPosts=archive.have(); const first=serial&&hasPosts&&archive.next();
+%>
+<% if(first){
+  const row=archive.row, locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+  const cover=!locked&&row.options?.featuredImage; const valid=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover);
+  const summary=archive.excerpt(180); %>
+<article class="title-list strip-feature" aria-labelledby="strip-feature-title">
+  <header><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><h2 id="strip-feature-title"><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2></header>
+  <% if(valid){ %><figure class="strip-frame"><img alt="" src="<%= cover %>"></figure><% } %>
+  <% if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+  <nav class="strip-controls" aria-label="章节导航"><a href="/archives">章节归档</a><a href="<%= archive.permalink %>">阅读本篇</a></nav>
+</article><% } %>
+<% if(hasPosts && (!serial || archive.stack.length>1)){ %>
+<% if(serial){ %><details class="strip-backlist"><summary>本页其他文章</summary><% } %>
+<ul class="content-list entries strip-index">
+<% while(archive.next()){ %>
+<li class="title-list"><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+<div><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a>
+<% const summary=archive.excerpt(135);if(summary){ %><p class="entry-summary"><%= summary %></p><% } %></div></li>
+<% } %>
+</ul><% if(serial){ %></details><% } %>
+<% }else if(!hasPosts){ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
