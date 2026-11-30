@@ -1,0 +1,1 @@
+<% const archive=firekylin.archive;let count=0;while(archive.next()){if(!count++){%><ul><%}%><li><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><a href="<%= archive.permalink %>"><%= archive.title() %></a></li><%}if(count){%></ul><%}else{%><p>暂无文章。</p><%}%>
