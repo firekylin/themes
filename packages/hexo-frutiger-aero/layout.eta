@@ -1,0 +1,50 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const config=site.themeConfig || {};
+const tags=await firekylin.widget('Widget_Metas_Tag_Cloud');
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for(const {url,label} of site.navigation||[]){
+  if(safe(url)) links.set(url,label);
+}
+const pills=[];
+while(tags.next()){
+  if(pills.length<8) pills.push({url:tags.permalink,label:tags.row.name});
+}
+const name=String(config.profileName || site.title() || '');
+const bio=config.profileBio || site.description();
+%>
+<!doctype html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+  <div class="bubble bubble-1" aria-hidden="true"></div><div class="bubble bubble-2" aria-hidden="true"></div><div class="bubble bubble-3" aria-hidden="true"></div>
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="aero-shell">
+    <header class="glass site-header">
+      <a class="logo" href="/"><%= site.title() %></a>
+      <nav aria-label="主导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav>
+    </header>
+    <div class="main-wrapper">
+      <main id="main"><%~ block('content') %></main>
+      <aside class="sidebar" aria-label="站点信息">
+        <section class="glass profile-card">
+          <div class="avatar"><% if(safe(config.avatarUrl)){ %><img src="<%= config.avatarUrl %>" width="92" height="92" alt=""><% } else { %><span aria-hidden="true"><%= Array.from(name || 'F')[0] %></span><% } %></div>
+          <h2><%= name %></h2>
+          <% if(bio){ %><p><%= bio %></p><% } %>
+          <a class="aero-button" href="/rss.xml">订阅 RSS</a>
+        </section>
+        <div class="glass frame-card">
+          <% if(safe(config.frameUrl)){ %><img class="photo-frame" src="<%= config.frameUrl %>" alt="站点相框" width="420" height="252"><% }else{ %><div class="scene" aria-hidden="true"></div><% } %>
+        </div>
+        <% if(pills.length){ %><section class="glass tags-card"><h2>热门标签</h2><div class="tag-pills"><% for(const {url,label} of pills){ %><a href="<%= url %>"><%= label %></a><% } %></div></section><% } %>
+      </aside>
+    </div>
+    <footer class="glass site-footer"><%= site.title() %> · <a href="/rss.xml">RSS</a> · <a href="https://github.com/tud8951/hexo-theme-frutiger-aero">Frutiger Aero</a></footer>
+  </div>
+</body></html>

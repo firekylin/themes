@@ -1,0 +1,68 @@
+/*! Frutiger Aero visual design adapted from ShinN, MIT; see LICENSE. */
+:root{--ink:#123546;--heading:#073d64;--link:#064a78;--glass:rgba(236,249,255,.66);--border:rgba(255,255,255,.66);--shadow:0 8px 27px rgba(19,65,126,.24)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font:400 16px/1.55 'Segoe UI',Tahoma,'Noto Sans CJK SC',sans-serif;overflow-wrap:anywhere;background:radial-gradient(circle at 20% 30%,#ffffff56,transparent 29%),radial-gradient(circle at 85% 70%,#ffffff45,transparent 34%),linear-gradient(135deg,#00d2ff 0%,#3a7bd5 50%,#6dd5ed 100%);background-attachment:fixed}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #073d64;outline-offset:3px}
+h1,h2,h3{margin:0 0 .7rem;color:var(--heading);line-height:1.3}
+p{margin:.45rem 0}
+.visually-hidden,.skip:not(:focus){position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.skip:focus{position:absolute;z-index:3;top:.65rem;left:.65rem;padding:.45rem .75rem;background:white}
+.bubble{position:fixed;border-radius:50%;background:radial-gradient(circle at 30% 30%,#ffffffcf,#ffffff20 76%);box-shadow:inset -5px -5px 15px #29618c38,0 0 25px #ffffff75;pointer-events:none}
+.bubble-1{inset:6% auto auto 2%;width:92px;height:92px}
+.bubble-2{inset:59% 4% auto auto;width:140px;height:140px}
+.bubble-3{inset:41% auto auto 47%;width:78px;height:78px}
+.aero-shell{position:relative;max-width:1280px;margin:auto;padding:20px}
+.glass{border:1px solid var(--border);border-radius:20px;background:var(--glass);box-shadow:var(--shadow);backdrop-filter:blur(10px)}
+.site-header{padding:1.55rem 2.25rem;margin:0 0 1.55rem}
+.logo{display:inline-block;font-size:1.55rem;font-weight:750;text-decoration:none;color:var(--heading);margin-bottom:.55rem}
+.site-header nav{display:flex;flex-wrap:wrap;gap:.35rem 1.15rem}
+.site-header nav a{font-weight:650;text-decoration:none}
+.site-header nav a:hover{text-decoration:underline}
+.main-wrapper{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,300px);gap:1.45rem;align-items:start}
+#main,.sidebar{min-width:0}
+.sidebar{display:grid;gap:1rem}
+.profile-card{text-align:center;padding:1.35rem}
+.profile-card h2{font-size:1.2rem;margin:.65rem 0 .25rem}
+.profile-card p{margin:.35rem 0 1rem}
+.avatar{display:grid;place-items:center;overflow:hidden;width:100px;height:100px;margin:auto;border:5px solid #35aee2;border-radius:50%;background:radial-gradient(circle at 35% 22%,#d6fbff,#6ce2ff 38%,#159cda 77%);box-shadow:0 3px 12px #0b69a180,inset 0 0 14px #ebfcffba;font-size:2.6rem;font-weight:800;color:#073d64}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.aero-button,.tag-pills a{display:inline-block;border:1px solid #fff9;border-radius:12px;padding:.4rem .8rem;background:linear-gradient(#f5fcff,#b4e8ff);box-shadow:0 2px 8px #2a7aa537;font-weight:650;text-decoration:none}
+.frame-card{padding:12px;background:#e2f3ffd9}
+.scene,.photo-frame{display:block;width:100%;height:auto;aspect-ratio:5/3;border:2px solid #fff;border-radius:12px;box-shadow:0 2px 8px #2483a98d;object-fit:cover}
+.scene{background:radial-gradient(ellipse 24% 17% at 28% 27%,white 5%,#f4fcff 51%,transparent 54%),radial-gradient(ellipse 16% 12% at 73% 22%,white 8%,#e7f9ff 57%,transparent 60%),radial-gradient(ellipse 100% 62% at 14% 107%,#6ed216 58%,transparent 59%),radial-gradient(ellipse 100% 75% at 84% 117%,#35ab22 60%,transparent 61%),linear-gradient(#216bd0 0%,#86dfff 64%,#e4ffc3 65%,#76d225 100%)}
+.tags-card{padding:1rem}
+.tags-card h2{font-size:1.1rem}
+.tag-pills{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-pills a{font-size:.8rem;padding:.25rem .6rem}
+.item-list,.archive-list ul{padding:0;margin:0;list-style:none}
+.entry-item,.archive-header,.hentry,.archive-list,.directory{padding:1.35rem 1.65rem;margin-bottom:1rem}
+.entry-item h2{font-size:1.3rem;margin:.5rem 0}
+.entry-item h2 a{text-decoration:none}
+.entry-item h2 a:hover{text-decoration:underline}
+.entry-meta,.archive-list time{font-size:.86rem}
+.entry-item .description{margin:.5rem 0 0}
+.archive-list,.directory{border-radius:20px;background:var(--glass);border:1px solid var(--border)}
+.entry-content h2{margin-top:1.55rem;border-bottom:1px solid #447ea969}
+.entry-content blockquote,.entry-content pre{margin-inline:0;padding:.7rem 1rem;border-left:4px solid #2699cf;background:#ffffff73}
+.entry-content :is(img,video,audio,iframe,table){max-width:100%}
+.entry-content img{height:auto}
+.entry-content iframe{border:0}
+.entry-content :is(pre,table){display:block;overflow:auto}
+.entry-tags{margin-top:.75rem;font-size:.9rem}
+.attachment-media{margin-inline:0}
+.pagination,.post-context{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin:1.25rem 0}
+.pagination a,.post-context a{padding:.4rem .65rem;border:1px solid #f4faff;border-radius:10px;background:#e6f5ffe7}
+.post-context small{display:block}
+.archive-list time{margin-inline-end:.7rem}
+.site-footer{text-align:center;margin-top:1.4rem;padding:1rem;font-size:.9rem}
+form[role=search]{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin:0 0 1rem}
+form[role=search] input{max-width:100%;min-width:0}
+@media(max-width:760px){
+  .aero-shell{padding:12px}
+  .main-wrapper{grid-template-columns:1fr;gap:1rem}
+  .site-header,.entry-item,.archive-header,.hentry{padding:1rem}
+  .sidebar{grid-template-columns:minmax(0,1fr)}
+  .bubble-2{right:1%;width:75px;height:75px}
+}
