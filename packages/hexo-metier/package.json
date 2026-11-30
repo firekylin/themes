@@ -1,0 +1,49 @@
+{
+  "name": "hexo-metier",
+  "title": "Hexo Métier",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Keisuke SATO’s Medium-inspired Hexo theme with a full-width cover, circular masthead, editorial list and serif reading pages.",
+  "license": "MIT",
+  "author": "Keisuke SATO; Firekylin contributors",
+  "homepage": "https://github.com/riaf/hexo-theme-metier",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-metier"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-metier"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "eyecatchImage",
+      "label": "首页封面 URL"
+    },
+    {
+      "type": "text",
+      "name": "closerImage",
+      "label": "文章页底部封面 URL"
+    },
+    {
+      "type": "text",
+      "name": "logo",
+      "label": "站点标志 URL"
+    },
+    {
+      "type": "text",
+      "name": "authorAvatar",
+      "label": "作者头像 URL"
+    },
+    {
+      "type": "text",
+      "name": "authorBio",
+      "label": "作者简介"
+    }
+  ]
+}

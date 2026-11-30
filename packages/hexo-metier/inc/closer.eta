@@ -1,0 +1,9 @@
+<% const site=firekylin.site; const source=String(site.themeConfig?.closerImage||'');
+   const cover=/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(source) ? source : ''; %>
+<div class="bottom-closer">
+  <% if(cover) { %><img class="background-closer-image" src="<%= cover %>" alt=""><% } %>
+  <div class="inner"><p class="blog-title"><%= site.title() %></p>
+    <% if(site.description()){ %><p class="blog-description"><%= site.description() %></p><% } %>
+    <a class="btn" href="/">返回首页</a>
+  </div>
+</div>

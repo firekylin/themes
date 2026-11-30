@@ -1,0 +1,22 @@
+<% layout('./layout');
+  const site = await firekylin.widget('Widget_Options');
+  const archive = await firekylin.widget('Widget_Archive',{type:'index'});
+  const config = site.themeConfig || {};
+  const image = value => /^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||'')) ? value : '';
+  const cover = image(config.eyecatchImage);
+  const logo = image(config.logo);
+%>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('cover',()=>{ %>
+  <div class="eyecatch" aria-hidden="true"><% if(cover){ %><img class="eyecatch-image" src="<%= cover %>" alt=""><% } %></div>
+  <header class="blog-header">
+    <a class="blog-logo" href="/" aria-label="<%= site.title() %>"><% if(logo){ %><img src="<%= logo %>" alt=""><% } else { %><span aria-hidden="true"><%= Array.from(site.title() || 'M')[0].toUpperCase() %></span><% } %></a>
+    <h1 class="blog-title"><%= site.title() %></h1>
+    <% if(site.description()){ %><p class="blog-description"><%= site.description() %></p><% } %>
+  </header>
+<% }) %>
+<% block('content',()=>{ %>
+  <% if(archive.archiveTitle){ %><h2><%= archive.archiveTitle %></h2><% } %>
+  <%~ include('./inc/list',{archive}) %>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
