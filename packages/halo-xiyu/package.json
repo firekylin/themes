@@ -1,0 +1,29 @@
+{
+  "name": "halo-xiyu",
+  "title": "熹屿 Xiyu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A wide sky-blue magazine masthead, cover tiles and a compact field-notes rail.",
+  "license": "MIT",
+  "author": "YBRC114514; Firekylin contributors",
+  "homepage": "https://github.com/YBRC114514/halo-theme-xiyu/tree/388820e98d0653522a2a55a249df3187728d9311",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/halo-xiyu"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "halo-xiyu"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
