@@ -8,12 +8,17 @@ jobs:
   live-site:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    strategy:
+      matrix:
+        core:
+          - ae71b610ed2dcb6e992366bc06080ec51805042c # 2.17.1
+          - 2fc1f34e03aaca0c17f083770b03606f4c805e8f # 2.19.4
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
           repository: firekylin/firekylin
-          ref: e67e879967b1a255b9ee388cec2d6b0cf4e66f82
+          ref: ${{ matrix.core }}
           path: .verification-core
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
@@ -35,5 +40,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: jekyll-hydure-live-evidence
+          name: jekyll-hydure-live-${{ matrix.core }}
           path: verification/jekyll-hydure/
