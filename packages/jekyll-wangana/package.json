@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-wangana",
+  "title": "Wangana",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact navigation rail and dated reading list with native expandable previews.",
+  "license": "MIT",
+  "author": "Nii Adjetey Sowah; Firekylin contributors",
+  "homepage": "https://github.com/thesowah/wangana",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-wangana"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-wangana"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
