@@ -1,0 +1,17 @@
+{
+  "name": "colinear",
+  "title": "Colinear",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A clean boxed magazine with black tab navigation, a wide lead image and native editorial widgets.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/colinear/",
+  "firekylin": {
+    "type": "theme",
+    "id": "colinear"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

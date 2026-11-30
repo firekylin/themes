@@ -1,0 +1,19 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const newest = archive.stack[0];
+const source = String(newest?.options?.featuredImage || '');
+const lead = !archive.archiveTitle && (archive.pagination?.currentPage || 1) === 1
+  && newest && !newest.password_protected && !newest.options?.postPasswordHash
+  && newest.title !== '此内容被密码保护'
+  && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(source);
+%>
+<% block('lead', () => { %>
+  <% if (lead) { %><div class="lead-banner"><a href="<%= archive.permalinkFor(newest) %>" aria-label="<%= newest.title %>"><img src="<%= source %>" alt=""></a></div><% } %>
+<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <%~ include('./inc/list', { archive, leadUrl: lead ? archive.permalinkFor(newest) : '' }) %>
+<% }) %>
