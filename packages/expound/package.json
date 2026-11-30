@@ -1,0 +1,17 @@
+{
+  "name": "expound",
+  "title": "Expound",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A framed magazine with a horizontal lead story and a four-column featured-story strip.",
+  "license": "GPL-2.0-only",
+  "author": "Konstantin Kovshenin; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/expound/",
+  "firekylin": {
+    "type": "theme",
+    "id": "expound"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
