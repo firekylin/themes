@@ -1,0 +1,17 @@
+{
+  "name": "forever",
+  "title": "Forever",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A light wedding journal with a blue masthead, subtle patterned frame and keyboard-friendly cover gallery.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/forever/",
+  "firekylin": {
+    "type": "theme",
+    "id": "forever"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
