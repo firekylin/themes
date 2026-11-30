@@ -1,0 +1,17 @@
+{
+  "name": "pictorico",
+  "title": "Pictorico",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An edge-to-edge tiled photoblog with date flags, square cover cells and a light blue surround.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/pictorico/",
+  "firekylin": {
+    "type": "theme",
+    "id": "pictorico"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
