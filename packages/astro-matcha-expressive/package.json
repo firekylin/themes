@@ -1,0 +1,34 @@
+{
+  "name": "astro-matcha-expressive",
+  "title": "Matcha Expressive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Spring-green reading cards, a soft asymmetric masthead and a native expandable action rail.",
+  "license": "MIT",
+  "author": "H2Sxxa; Firekylin contributors",
+  "homepage": "https://github.com/H2Sxxa/astro-theme-matcha",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-matcha-expressive"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-matcha-expressive"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
