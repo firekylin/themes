@@ -1,0 +1,22 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const nav = new Map((site.navigation || []).map(({ url, label }) => [url, label]));
+for (const [url, label] of [['/archives','归档'], ['/categories','分类'], ['/tags','标签'], ['/search.html','搜索']]) {
+  if (!nav.has(url) && !(url === '/archives' && nav.has('/archive'))) nav.set(url, label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%~ block('title') %></title><meta name="description" content="<%= site.description() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>"></head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<header class="expound-header"><div class="expound-mast"><a class="site-title" href="/"><%= site.title() %></a><p class="site-dek"><%= site.description() %></p></div>
+  <nav aria-label="主导航"><ul>
+    <% for (const [url, label] of nav) { if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(String(url || ''))) { %>
+      <li><a href="<%= url %>"><%= label %></a></li><% }} %>
+  </ul><form action="/search.html" class="expound-search"><label for="expound-query">关键词</label><input id="expound-query" type="search" name="keyword" required><button>搜索</button></form></nav>
+</header>
+<main id="main" class="expound-main"><%~ block('content') %></main>
+<footer class="expound-footer"><span><%= site.description() %></span><a href="https://wordpress.org/themes/expound/">Expound · 上游主题</a></footer>
+</body></html>
