@@ -1,0 +1,22 @@
+<%
+const { archive, front, site, metas } = firekylin;
+const rows = [];
+while (archive.next()) {
+  const title = archive.title() || '未命名';
+  const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || title === '此内容被密码保护';
+  const media = String(archive.row?.options?.featuredImage || '');
+  const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(media) ? media : '';
+  rows.push({title, locked, cover, url: archive.permalink, summary: locked ? '' : archive.row?.summary});
+}
+%>
+<% if (rows.length) { %>
+<section class="story-index" aria-label="文章">
+  <% for (const row of rows) { %>
+  <article class="story"><a class="portrait" href="<%= row.url %>">
+    <% if (row.cover) { %><img src="<%= row.cover %>" loading="lazy" alt=""><% } %>
+    <h2><%= row.title %></h2>
+  </a></article>
+  <% } %>
+</section>
+<% } else { %><p class="empty">暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

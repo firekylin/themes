@@ -1,0 +1,17 @@
+{
+  "name": "snaps",
+  "title": "Snaps",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dramatic dark cover and grey menu above a responsive portrait portfolio.",
+  "license": "GPL-2.0-only",
+  "author": "Graph Paper Press; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/snaps/",
+  "firekylin": {
+    "type": "theme",
+    "id": "snaps"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
