@@ -31,6 +31,12 @@ jobs:
         env:
           FIREKYLIN_CORE_PATH: ${{ github.workspace }}/.verification-core
         run: node --test test/jekyll-gridster.test.js
+      - name: Verify HTTP-only fallback on installed SQLite site
+        env:
+          FIREKYLIN_CHECKOUT: ${{ github.workspace }}/.verification-core
+          PLAYWRIGHT_MODULE: ${{ github.workspace }}/node_modules/playwright-core
+          JEKYLL_GRIDSTER_HTTP_ONLY: '1'
+        run: node verification/jekyll-gridster/live.cjs
       - name: Verify real SQLite site and installed ZIP
         env:
           FIREKYLIN_CHECKOUT: ${{ github.workspace }}/.verification-core

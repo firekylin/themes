@@ -107,7 +107,7 @@ m.build_theme(d, r, m.theme_files(d))
       const response = await fetch(origin+route);
       assert.equal(response.status,200,route);
       const html = await response.text();
-      assert.match(html,/<main id="main">/);
+      assert.match(html,/<main\b[^>]*\sid="main"(?=[\s>])[^>]*>/);
       assert.doesNotMatch(html,/Hidden Fixture|Unpublished Fixture|undefined/,route);
     }
     console.log('11 installed SQLite HTTP routes passed (browser not run)');
