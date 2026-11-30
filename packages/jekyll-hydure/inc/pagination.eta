@@ -1,0 +1,7 @@
+<% const {archive} = firekylin; const pagination = archive.pagination; %>
+<% if (pagination && pagination.totalPages > 1) { %>
+<nav class="pagination" aria-label="分页">
+  <% if (pagination.currentPage < pagination.totalPages) { %><a rel="next" href="<%= archive.pageUrl(pagination.currentPage + 1) %>">← 较早</a><% } else { %><span aria-disabled="true">← 较早</span><% } %>
+  <% if (pagination.currentPage > 1) { %><a rel="prev" href="<%= archive.pageUrl(pagination.currentPage - 1) %>">较新 →</a><% } else { %><span aria-disabled="true">较新 →</span><% } %>
+</nav>
+<% } %>

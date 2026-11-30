@@ -1,0 +1,14 @@
+{
+  "name": "jekyll-hydure",
+  "title": "Hydure",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zivong’s Hydure: a fixed quarter-width cover rail, bottom-aligned navigation, and a serif title/date/excerpt feed.",
+  "license": "MIT",
+  "author": "zivong; Firekylin contributors",
+  "homepage": "https://github.com/zivong/jekyll-theme-hydure",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-hydure"},
+  "firekylin": {"type":"theme","id":"jekyll-hydure"},
+  "engines": {"firekylin":">=2.17.1"},
+  "configElements":[{"name":"cover","type":"text","label":"侧栏封面 URL"},{"name":"footerText","type":"text","label":"页脚文字"}]
+}
