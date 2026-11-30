@@ -2075,6 +2075,20 @@
     },
     {
       "type": "theme",
+      "name": "boardwalk",
+      "id": "boardwalk",
+      "version": "0.1.0",
+      "title": "Boardwalk",
+      "description": "A slim gallery bar above a scrollable row of full-height photographic stories.",
+      "download": "https://github.com/firekylin/themes/releases/download/boardwalk-v0.1.0/boardwalk-0.1.0.zip",
+      "integrity": "sha512-wyXfPRifg30G8E6nT+PxTB5IBDfmMR2cqGyOJLHytmlXZUAMZW2xdvi+jjEcObeKqVJ6tHWHBB7+jjqeOKLdng==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/boardwalk/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "booknest",
       "id": "booknest",
       "version": "0.1.0",
@@ -14159,6 +14173,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/jekyll-simplexity-v0.1.0/jekyll-simplexity-0.1.0.zip",
       "integrity": "sha512-mIRtgLhQ6dqCN2SlQKIRx5qY2u9iuXXtkCnfgcGU3uG8vHc0kEPQRhSKRrFT7peOx90bHxxoSS9UinKSobD88Q==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-simplexity/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "jekyll-slate-simple",
+      "id": "jekyll-slate-simple",
+      "version": "0.1.0",
+      "title": "Slate+Simple",
+      "description": "Photo-led journal with a centered slate masthead, wide photograph panels, white reading cards and warm metadata.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-slate-simple-v0.1.0/jekyll-slate-simple-0.1.0.zip",
+      "integrity": "sha512-3BtW85j6PqQWHmfaJYnlFyS19q9gsCDfpokphkMxPBJiLS+FA03xXxXKvJo3wITBTblNOYh3kRsN42Dmo9dhhQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-slate-simple/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
