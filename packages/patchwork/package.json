@@ -1,0 +1,17 @@
+{
+  "name": "patchwork",
+  "title": "Patchwork",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A handcraft journal on pale fabric with an original geometric quilt and a quiet index.",
+  "license": "GPL-2.0-only",
+  "author": "Caroline Moore; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/patchwork/",
+  "firekylin": {
+    "type": "theme",
+    "id": "patchwork"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
