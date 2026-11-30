@@ -1,0 +1,36 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const nav = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签']]);
+for (const item of site.navigation || []) {
+  const url = String(item?.url || '');
+  if (item?.label && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(url)) nav.set(url, item.label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<header class="mast"><div class="mast-inner">
+  <a class="brand" href="/"><%= site.title() %></a>
+  <div class="mast-tools">
+    <details class="search-tool" name="edin-tools">
+      <summary aria-label="打开搜索"><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" focusable="false"><circle cx="10" cy="10" r="5"/><path d="m14 14 6 6"/></svg></span></summary>
+      <form class="panel" role="search" action="/search.html"><label for="mast-query">关键词</label><input id="mast-query" type="search" name="keyword" required><button>搜索</button></form>
+    </details>
+    <details class="menu-tool" name="edin-tools">
+      <summary aria-label="打开导航"><span class="round" aria-hidden="true">☰</span><span class="menu-label">菜单</span></summary>
+      <nav class="panel" aria-label="主导航"><ul><% for (const [url,label] of nav) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+    </details>
+  </div>
+</div></header>
+<main id="main"><%~ block('content') %></main>
+<footer><a href="/rss.xml">RSS</a> · <a href="https://wordpress.org/themes/edin/">Edin</a></footer>
+</body></html>

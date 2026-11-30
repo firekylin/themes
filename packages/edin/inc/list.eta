@@ -1,0 +1,46 @@
+<%
+const { archive, front } = firekylin;
+const rows = [];
+const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:'\u00a0'};
+function excerpt(summary, limit) {
+  const value = String(summary || '').replace(/<[^>]*>/g, '').replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi, (_, entity) => {
+    const name = entity.toLowerCase();
+    if (!name.startsWith('#')) return entities[name];
+    const code = name.startsWith('#x') ? Number.parseInt(name.slice(2), 16) : Number.parseInt(name.slice(1), 10);
+    return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : '\ufffd';
+  });
+  const points = Array.from(value);
+  return points.length > limit ? points.slice(0, limit).join('') + '…' : value;
+}
+while (archive.next()) {
+  const title = archive.title() || '未命名';
+  const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || title === '此内容被密码保护';
+  const media = String(archive.row?.options?.featuredImage || '');
+  const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(media) ? media : '';
+  rows.push({title, locked, cover, url: archive.permalink, summary: locked ? '' : archive.row?.summary});
+}
+const lead = front && rows.length && !rows[0].locked ? rows.shift() : null;
+%>
+<% if (lead) { %>
+<section class="edin-lead">
+  <% if (lead.cover) { %><img src="<%= lead.cover %>" fetchpriority="high" alt=""><% } %>
+  <div class="lead-copy">
+    <p class="lead-label">最新文章</p>
+    <h1><a href="<%= lead.url %>"><%= lead.title %></a></h1>
+    <% if (lead.summary) { %><p><%= excerpt(lead.summary, 240) %></p><% } %>
+    <a class="lead-link" href="<%= lead.url %>">阅读全文</a>
+  </div>
+</section>
+<% } %>
+<% if (rows.length) { %>
+<section class="story-index" aria-label="文章">
+  <% for (const row of rows) { %>
+    <article class="story">
+      <% if (row.cover) { %><img src="<%= row.cover %>" loading="lazy" alt=""><% } %>
+      <h2><a href="<%= row.url %>"><%= row.title %></a></h2>
+      <% if (row.summary) { %><p><%= excerpt(row.summary, 150) %></p><% } %>
+    </article>
+  <% } %>
+</section>
+<% } else if (!lead) { %><p class="empty">暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
