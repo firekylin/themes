@@ -1,0 +1,5 @@
+# Attribution and license scope
+
+- Original design: **Fubarism**, [Fubarism in Fubarism/blogger-theme-fubarism](https://github.com/Fubarism/blogger-theme-fubarism/tree/55f281c18278c5839ec65c0ee70a45d352054d8d). The complete MIT notice is reproduced verbatim in LICENSE. Preserves the emerald-on-ink serif colorway, centered green title on a luminous mast, wide Book-style double frame around the reading column, separate narrow left frame and striped centered article headings. The corner treatment, mast decorations and texture are original CSS and not extracted from images.
+- Blogger XML, default Blogger widgets, author profile/links, images, favicons, proprietary logos, Google fonts and scripts are not included. The left panel shows only the local site’s categories and tags and opens by native disclosure on mobile. No upstream runtime or artwork is copied. Marketplace screenshots are taken from a locally seeded Firekylin site.
+- Shared Firekylin Light scaffolding is MIT, with its original notice in LICENSE-Light.txt.
