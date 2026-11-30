@@ -1,0 +1,17 @@
+{
+  "name": "bouquet",
+  "title": "Bouquet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A saturated rose botanical journal with decorative CSS petals and a quiet pink reading index.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/bouquet/",
+  "firekylin": {
+    "type": "theme",
+    "id": "bouquet"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

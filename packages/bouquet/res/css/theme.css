@@ -1,0 +1,54 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { line-height: 1.55; }
+body { margin: 0; overflow-wrap: anywhere; }
+a { color: inherit; text-underline-offset: .16em; }
+a:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.skip { position: absolute; inset: .3rem auto auto .7rem; z-index: 2; transform: translateY(-180%); padding: .4rem .7rem; background: #fff; color: #181818; }
+.skip:focus { transform: none; }
+img, audio, video, iframe { max-width: 100%; }
+img, video { height: auto; }
+form input, form button { font: inherit; }
+form input[type=search] { width: min(10rem, 100%); }
+.prose pre, .prose table { display: block; max-width: 100%; overflow: auto; }
+.prose pre { background: #efefef; color: #1c1c1c; padding: 1rem; }
+.pagination { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: space-between; margin: 1.6rem auto; }
+body{background:#fff;color:#2a2726;font-family:Georgia,serif}
+.site-title{text-decoration:none;font-weight:750}
+.site-dek{margin:.4rem 0}
+header nav ul{display:flex;flex-wrap:wrap;gap:.45rem 1rem;list-style:none;margin:0;padding:0;font: .88rem/1.4 system-ui,sans-serif}
+header nav a{text-decoration:none}
+header nav a:hover{text-decoration:underline}
+main{min-width:0;min-height:55vh}
+.entry-card{min-width:0}
+.entry-card h2{margin:.35em 0 .2em;line-height:1.15}
+.entry-card p{margin:.4em 0}
+main article img{display:block;width:100%;object-fit:cover}
+main article a{text-decoration:none}
+main article a:hover h2{text-decoration:underline}
+time{font:.84rem/1.4 system-ui,sans-serif}
+h1{font-size:clamp(1.65rem,5vw,3.05rem);line-height:1.13}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;border-top:1px solid #c9c9c9;padding:1rem 0 1.5rem}
+body{background:#92364f;color:#4b2936}
+.bouquet-header,.bouquet-frame,.bouquet-footer{width:min(1090px,calc(100% - 1.25rem));margin:auto;background:#ffe9ef}
+.bouquet-header{padding-top:1.65rem;position:relative;isolation:isolate;overflow:hidden}
+.bouquet-header .site-title,.bouquet-header .site-dek{display:block;position:relative;margin-inline:1.15rem;max-width:68%}
+.bouquet-header .site-title{text-transform:uppercase;letter-spacing:.07em;font-size:clamp(1.75rem,4.5vw,3.1rem);color:#8c2b4d}
+.bouquet-header .site-dek{color:#684253;margin-top:.1rem}
+.bouquet-blossom{position:absolute;top:0;right:1.8rem;width:min(46%,20rem);height:9rem;z-index:-1;opacity:.78;background:radial-gradient(ellipse at 50% 44%,#ffe8a5 0 5%,transparent 6%),radial-gradient(ellipse at 34% 39%,#e394b3 0 17%,transparent 18%),radial-gradient(ellipse at 62% 25%,#efb8cf 0 18%,transparent 19%),radial-gradient(ellipse at 68% 49%,#c3638b 0 15%,transparent 16%),radial-gradient(ellipse at 45% 65%,#f8cddf 0 20%,transparent 21%);transform:rotate(-13deg)}
+.bouquet-header nav{background:#9a3854;color:#fff;margin-top:1.05rem;border-block:1px solid #822641}
+.bouquet-header nav ul{padding:.7rem 1rem}
+.bouquet-search{margin:.55rem 1rem;display:flex;flex-wrap:wrap;gap:.3rem;align-items:center;font:.86rem system-ui,sans-serif}
+.bouquet-frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(9rem,14rem);gap:.7rem;padding:.65rem}
+.bouquet-main,.bouquet-rail{border:1px solid #c5728d;background:#fff3f7;padding:clamp(.65rem,2vw,1.1rem);min-width:0}
+.bouquet-rail{background:#fbdde7;font:.9rem/1.6 system-ui,sans-serif}
+.bouquet-rail h2{color:#852543;font-size:1rem}
+.bouquet-rail ul{padding-left:1rem}
+.bouquet-tile{border-bottom:1px dotted #a3697d;margin-bottom:1.25rem;padding-bottom:.85rem}
+.bouquet-tile>a{display:grid;grid-template-columns:3.05rem minmax(0,1fr);gap:.56rem;align-items:start}
+.bouquet-tile .entry-card{grid-column:2}
+.bouquet-tile .entry-card h2{color:#852543;font-size:clamp(1.25rem,3.2vw,2.15rem)}
+.bouquet-tile img,.bouquet-cover{aspect-ratio:1.76;margin:.5rem 0}
+.bouquet-tile time{display:grid;place-items:center;min-height:2.75rem;background:#f2cbda;color:#73213b;border-radius:.65rem .08rem .65rem .08rem;font-weight:750}
+.reader-text{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.bouquet-footer{padding-inline:1rem}
+@media(max-width:43rem){.bouquet-frame{display:block}.bouquet-rail{margin-top:.65rem}.bouquet-blossom{right:.25rem;opacity:.45}}
