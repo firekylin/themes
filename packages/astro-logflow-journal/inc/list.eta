@@ -1,0 +1,13 @@
+<% const {archive,dashboard}=firekylin; %>
+<section class="logflow-box"<% if(dashboard){ %> aria-labelledby="logflow-reading"<% } %>>
+<% if(dashboard){ %><header class="logflow-box-header"><h2 id="logflow-reading">本页文章</h2><a href="/tags">主题索引</a></header><% } %>
+<% if(archive.have()){ %><ul class="content-list entries logflow-cells">
+<% while(archive.next()){ %>
+<li class="title-list"><article class="logflow-cell">
+<div><% if(dashboard){ %><h3><% }else{ %><h2><% } %><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a><% if(dashboard){ %></h3><% }else{ %></h2><% } %>
+<% const summary=archive.excerpt(145);if(summary){ %><p class="entry-summary"><%= summary %></p><% } %></div>
+<time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+</article></li><% } %>
+</ul><% }else{ %><p class="logflow-empty">暂无文章。</p><% } %>
+</section>
+<%~ include('./pagination',{archive}) %>
