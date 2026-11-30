@@ -1,0 +1,21 @@
+<% const site = await firekylin.widget('Widget_Options');
+const routes = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','RSS']]);
+for (const entry of site.navigation || []) {
+  const href = String(entry.url || '');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,entry.label);
+} %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body id="top">
+<a class="skip" href="#main">跳到正文</a>
+<header class="island-mast"><div class="mast-inner">
+<a class="wordmark" href="/"><%= site.title() %></a>
+<nav class="wide-menu" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+</div></header>
+<div class="island-shell"><main id="main" tabindex="-1"><%~ block('content') %></main><aside class="island-rail" aria-label="页内导航"><a href="#top">返回顶部 ↑</a></aside></div>
+<footer><a href="https://github.com/bin16/hugo-theme-island">Hugo Island Stack</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+</body></html>
