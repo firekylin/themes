@@ -1,0 +1,17 @@
+{
+  "name": "highwind",
+  "title": "Highwind",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An airy blue-accented blog with a full-width atmospheric masthead, a site monogram and a right-hand reading sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "James Koster; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/highwind/",
+  "firekylin": {
+    "type": "theme",
+    "id": "highwind"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
