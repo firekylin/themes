@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<h1><%= archive.archiveTitle||'文章' %></h1>
+<nav aria-label="筛选文章" class="system-filters"><span>按以下方式浏览：</span><a class="bezel" href="/tags">标签</a><a class="bezel" href="/archives">日期</a></nav>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+<% }) %>

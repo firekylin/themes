@@ -1,0 +1,23 @@
+<% const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>">
+<title><%~ block('title') %></title>
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="sheet system-mast">
+<svg class="diskette" viewBox="0 0 16 16" width="64" height="64" aria-hidden="true" shape-rendering="crispEdges" fill="currentColor"><path d="M2 1h10v1h1v1h1v1h1v11H1V1zm0 1v12h12V4h-2V2h-1v5H4V2zm3 0v4h5V2H9v3H8V2zm-1 7h8v4H4zm1 1v2h6v-2z" fill-rule="evenodd"/></svg>
+<div><a class="system-title" href="/"><%= site.title() %></a>
+<nav aria-label="主导航"><ul>
+<% const routes=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for (const item of site.navigation||[]) {
+  const href=String(item.url||'');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,item.label);
+}
+for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %>
+</ul></nav></div></header>
+<main id="main" class="sheet"><%~ block('content') %></main>
+<footer class="sheet system-footer"><p>Powered by <a href="https://firekylin.org/">Firekylin</a> · <a href="https://github.com/akopdev/hugo-theme-chicago7">Chicago 7</a></p><p><%= cfg.authorName||site.title() %></p></footer>
+</body></html>
