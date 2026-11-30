@@ -1,0 +1,17 @@
+{
+  "name": "scrawl",
+  "title": "Scrawl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A long-form serif journal with drop caps, centered section markers and a toggleable widget sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/scrawl/",
+  "firekylin": {
+    "type": "theme",
+    "id": "scrawl"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
