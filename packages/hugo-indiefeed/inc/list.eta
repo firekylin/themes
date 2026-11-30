@@ -1,0 +1,4 @@
+<% const a=firekylin.archive;let count=0;while(a.next()){if(!count++){%><ul class="entries h-feed"><%}%><li class="entry h-entry">
+<div class="meta"><time class="dt-published" datetime="<%= a.date('YYYY-MM-DD') %>"><%= a.date('YYYY-MM-DD') %></time><a class="u-url bookmark" href="<%= a.permalink %>" aria-label="永久链接：<%= a.title() %>">永久链接</a></div>
+<h2 class="p-name"><a href="<%= a.permalink %>"><%= a.title() %></a></h2><p class="p-summary"><%= a.excerpt(210) %></p></li>
+<%}if(count){%></ul><%}else{%><p>暂无文章。</p><%}%>
