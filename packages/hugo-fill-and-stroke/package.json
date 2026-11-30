@@ -1,0 +1,13 @@
+{
+  "name":"hugo-fill-and-stroke",
+  "title":"Fill and Stroke",
+  "version":"0.1.0",
+  "private":true,
+  "description":"A compact personal journal with broad pale rules, stroke-framed headings, and a local archive-and-feed footer.",
+  "license":"GPL-3.0-only",
+  "author":"knokmki612; Firekylin contributors",
+  "homepage":"https://github.com/knokmki612/hugo-fill-and-stroke",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hugo-fill-and-stroke"},
+  "firekylin":{"type":"theme","id":"hugo-fill-and-stroke"},
+  "engines":{"firekylin":">=2.17.1"}
+}

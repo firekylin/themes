@@ -1,0 +1,30 @@
+<% const site=await firekylin.widget('Widget_Options'); const tags=await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="filled-mast"><div class="measure"><a class="site-title" href="/"><%= site.title() %></a>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %>
+<nav aria-label="主导航"><ul>
+<% const routes=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for (const item of site.navigation||[]) {
+  const href=String(item.url||'');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,item.label);
+}
+for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %>
+</ul></nav></div></header>
+<main id="main" class="measure"><%~ block('content') %></main>
+<footer class="filled-foot"><div class="measure">
+<form class="end-search" action="/search.html" method="get" role="search" aria-label="页脚站内搜索">
+<label for="foot-keyword">⌕ 站内搜索</label><div><input id="foot-keyword" type="search" name="keyword" placeholder="关键词" required><button type="submit">搜索</button></div>
+</form>
+<div class="footer-directories">
+<section><h2>标签</h2><ul><% for(let i=0;i<5&&tags.next();i++){ %><li><a href="<%= tags.permalink %>"><%= tags.row.name %></a> (<%= tags.row.count %>)</li><% } %><li><a href="/tags">全部标签</a></li></ul></section>
+<section><h2>浏览</h2><ul><li><a href="/archives">按月归档</a></li><li><a href="/categories">全部分类</a></li></ul></section>
+<section><h2>订阅</h2><ul><li><a href="/rss.xml">站点 RSS</a></li></ul></section>
+</div>
+</div><div class="foot-note"><a href="https://github.com/knokmki612/hugo-fill-and-stroke">Fill and Stroke</a> · <a href="https://firekylin.org/">Firekylin</a></div></footer>
+</body></html>
