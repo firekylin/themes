@@ -1,0 +1,29 @@
+{
+  "name": "halo-saas-editorial",
+  "title": "SaaS Editorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A softly rounded editorial folio with a rules-based writing column and an unboxed utility rail.",
+  "license": "MIT",
+  "author": "LiuIris0405; Firekylin contributors",
+  "homepage": "https://github.com/YILIU23/halo-theme-saas/tree/9385738efd32f817d9f26c32d65865950c40cb40",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/halo-saas-editorial"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "halo-saas-editorial"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
