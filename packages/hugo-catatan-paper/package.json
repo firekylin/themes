@@ -1,0 +1,22 @@
+{
+  "name": "hugo-catatan-paper",
+  "title": "Catatan Paper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Typewritten archive with an aged paper sheet, a right index rail and compact date-leading entries.",
+  "license": "MIT",
+  "author": "bect; Firekylin contributors",
+  "homepage": "https://github.com/bect/catatan-hugo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-catatan-paper"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-catatan-paper"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
