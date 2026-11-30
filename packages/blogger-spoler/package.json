@@ -1,0 +1,34 @@
+{
+  "name": "blogger-spoler",
+  "title": "Spoler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A violet editorial magazine with asymmetric front-page lead stories above a three-column index.",
+  "license": "MIT",
+  "author": "tema-blogger; Firekylin contributors",
+  "homepage": "https://github.com/tema-blogger/Spoler-Blogger-Theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/blogger-spoler"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "blogger-spoler"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
