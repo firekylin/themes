@@ -1,0 +1,52 @@
+:root{--paper:#fff;--ink:#30333b;--muted:#555c68;--rule:#dde1e6;--focus:#4b21c7;--font:system-ui,"Segoe UI",Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.58 var(--font)}
+.sheet{width:min(75rem,100% - 3rem);margin-inline:auto}
+a{color:#372a6b;text-underline-offset:.2em}
+a:hover{color:#700c7c}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.skip{position:absolute;inset:.7rem auto auto .6rem;z-index:4;background:#fff;padding:.4rem;transform:translateY(-200%)}
+.skip:focus{transform:none}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.art-bar{background:#f4f5f7;margin-bottom:1.4rem}
+.art-nav{display:flex;gap:.65rem 1.25rem;align-items:baseline;flex-wrap:wrap;padding-block:.85rem}
+.site-name{font-size:1.18rem;color:var(--ink);font-weight:680;text-decoration:none;overflow-wrap:anywhere}
+.art-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.37rem 1rem;padding:0;margin:0}
+.art-nav nav a{font-size:.9rem;text-decoration:none}
+.art-nav nav a:hover{text-decoration:underline}
+.frances-grid{display:grid;align-items:start;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.15rem .7rem}
+.art-entry{--tile:#91e714;--tile-text:#182001;min-width:0;margin:0}
+.art-entry.tile-1{--tile:#f41586;--tile-text:#1b0411}
+.art-entry.tile-2{--tile:#7817c5;--tile-text:#fff}
+.art-entry.tile-3{--tile:#00dcbc;--tile-text:#071e1d}
+.art-entry.tile-4{--tile:#331451;--tile-text:#fff}
+.art-entry summary{display:block;cursor:pointer;list-style:none}
+.art-entry summary::-webkit-details-marker{display:none}
+.tile-media,.preview-media{display:grid;place-items:center;aspect-ratio:1;background:var(--tile);color:var(--tile-text);font-size:clamp(1.75rem,4vw,3.8rem);line-height:1;overflow:hidden}
+.tile-media img,.preview-media img{display:block;width:100%;height:100%;object-fit:cover}
+.tile-label{display:block;font-size:.94rem;font-weight:660;padding:.25rem 0;overflow-wrap:anywhere}
+.art-entry[open]{grid-column:1/-1}
+.art-entry[open] summary{width:min(13rem,100%);max-width:50%}
+.art-entry[open] summary .tile-label::after{content:' −';color:var(--muted)}
+.tile-preview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:clamp(1rem,3.6vw,3rem);margin-top:.8rem;background:#f8f9fa;padding:clamp(.75rem,2.6vw,2rem)}
+.preview-media{max-width:100%;font-size:clamp(2.4rem,8vw,6rem)}
+.preview-copy{padding-top:.55rem;overflow-wrap:anywhere}
+.preview-copy h2{font-size:clamp(1.35rem,3.2vw,2.65rem);line-height:1.2;font-weight:550;margin:0 0 .65rem}
+.preview-copy time,.post-meta{color:var(--muted);font-size:.89rem}
+.preview-copy a{font-weight:620}
+.search,.pagination{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-block:1rem}
+input,textarea,button{max-width:100%;font:inherit;color:inherit}
+input,textarea{border:1px solid #7a7884;padding:.2rem .4rem}
+button{border:1px solid #7a7884;background:#f4f3f6;padding:.2rem .4rem}
+.detail{max-width:47rem;margin-inline:auto}
+.detail .back{display:inline-block;margin-bottom:1.2rem}
+.detail h1{font-weight:570;line-height:1.2;overflow-wrap:anywhere}
+.entry-tags{display:flex;flex-wrap:wrap;gap:1rem;list-style:none;padding:0}
+.prose{min-width:0;overflow-wrap:anywhere}
+.prose :is(img,svg,video,audio,iframe,object,embed,canvas,.attachment-media){max-width:100%;max-inline-size:100%}
+.prose img{height:auto}
+.prose pre,.prose table{display:block;max-width:100%;overflow:auto;background:#f2f3f5;padding:.55rem}
+.prose blockquote{margin-inline:0;border-inline-start:3px solid #a7a8af;padding-inline-start:1rem}
+.art-footer{margin-top:1.5rem;border-top:1px solid var(--rule);padding:1rem 0;color:var(--muted)}
+@media(max-width:750px){.frances-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:490px){.sheet{width:calc(100% - 1.8rem)}.frances-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile-preview{grid-template-columns:minmax(0,1fr)}.preview-media{max-width:min(80%,17rem)}}
