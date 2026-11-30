@@ -1,0 +1,11 @@
+<% const archive = firekylin.archive; let hasRows = false; %>
+<div class="post-journal">
+<% while (archive.next()) { hasRows = true; const summary = archive.excerpt(150); const date = archive.date('YYYY-MM-DD'); %>
+  <article class="entry">
+    <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    <% if (summary) { %><p><%= summary %></p><% } %>
+    <time datetime="<%= date %>"><%= date %></time>
+  </article>
+<% } %>
+</div>
+<% if (!hasRows) { %><p>暂无文章。</p><% } %>
