@@ -79,6 +79,12 @@ m.build_theme(d, r, m.theme_files(d))
     add(title, slug, {date:'2026-10-' + (28-i) + ' 12:00:00',
       content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
   }
+  const poster = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720"><rect width="1280" height="720" fill="#315fd5"/></svg>');
+  db.prepare('UPDATE fk_post SET content = content || ? WHERE pathname = ?').run(
+    '<video id="wide-video" width="1280" height="720" controls poster="' + poster + '"></video>' +
+    '<audio id="wide-audio" style="width:1280px" controls></audio>' +
+    '<iframe id="wide-frame" width="1280" height="240" title="Embedded fixture"></iframe>',
+    'hello');
   const salt=Buffer.from('fixed-test-salt');
   const hash=crypto.scryptSync('fixture-only-password',salt,32).toString('base64url');
   add('Locked marker hidden', 'locked', {date:'2026-10-01 12:00:00',
@@ -162,6 +168,14 @@ m.build_theme(d, r, m.theme_files(d))
     await page.goto(origin+'/post/hello.html');
     assert.equal(await page.locator('.post-header h1').innerText(),'笔记本里的小事');
     assert.equal(await page.locator('.post-content h2').first().getAttribute('id'),'notes');
+    if (width === 390) {
+      const column = await page.locator('.post-content').boundingBox();
+      for (const id of ['wide-video', 'wide-audio', 'wide-frame']) {
+        const media = await page.locator('#' + id).boundingBox();
+        assert.ok(media.width <= column.width + 1, id + ' exceeds the article width');
+        if (id === 'wide-video') assert.ok(Math.abs(media.width / media.height - 16 / 9) < 0.02);
+      }
+    }
     await page.screenshot({path:path.join(__dirname,'post-'+width+'.png')});
     await page.goto(origin+'/attachment/fixture.html');
     assert.equal(await page.locator('.attachment-media a[download]').innerText(),'Illustration');
