@@ -1,0 +1,12 @@
+<% const site = await firekylin.widget('Widget_Options'); const cfg = site.themeConfig || {}; %>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%~ block('title') %></title>
+<meta name="description" content="<%= site.description() %>">
+
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head><body class="fk-kui-niu <%~ block('kind') %>"><a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-kui-shell"><header class="fk-kui-bar"><a class="fk-logo" href="/"><%= site.title() %></a><nav class="fk-theme-nav" aria-label="主导航">
+<a href="/">首页</a><a href="/archives">归档</a><a href="/tags">标签</a><a href="/categories">分类</a><a href="/search.html">搜索</a>
+<% for(const item of site.navigation || []){ if(!['/','/archives','/tags','/categories','/search.html'].includes(item.url)){ %><a href="<%= item.url %>"><%= item.label %></a><% } } %>
+</nav></header><div class="fk-kui-mast"><p class="fk-kui-title"><%= site.title() %></p><div><p class="fk-kicker"><%= site.description() %></p><form action="/search.html" method="get" role="search"><label for="rail-keyword">搜索</label><input id="rail-keyword" name="keyword" required placeholder="关键词"><button>搜索</button></form></div></div><main id="main"><%~ block('content') %></main><footer class="fk-footer"><span><%= cfg.footerText || site.title() %></span><a href="/rss.xml">订阅 RSS</a></footer></div>
+</body></html>
