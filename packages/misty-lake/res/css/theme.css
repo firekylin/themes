@@ -1,0 +1,50 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { line-height: 1.55; }
+body { margin: 0; overflow-wrap: anywhere; }
+a { color: inherit; text-underline-offset: .16em; }
+a:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.skip { position: absolute; inset: .3rem auto auto .7rem; z-index: 2; transform: translateY(-180%); padding: .4rem .7rem; background: #fff; color: #181818; }
+.skip:focus { transform: none; }
+img, audio, video, iframe { max-width: 100%; }
+img, video { height: auto; }
+form input, form button { font: inherit; }
+form input[type=search] { width: min(10rem, 100%); }
+.prose pre, .prose table { display: block; max-width: 100%; overflow: auto; }
+.prose pre { background: #efefef; color: #1c1c1c; padding: 1rem; }
+.pagination { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: space-between; margin: 1.6rem auto; }
+:root { --lake-ink:#29352a; --lake-pine:#305633; --lake-line:#d0ddc9; --lake-canvas:#f6f6eb; }
+body { border-top:.28rem solid var(--lake-pine); background:var(--lake-canvas); color:var(--lake-ink); font:1rem/1.6 Georgia,serif; }
+.misty-lake-header,.misty-lake-paper,.misty-lake-footer { width:min(67rem,calc(100% - 2rem)); margin-inline:auto; }
+.misty-lake-header { padding-top:1.65rem; }
+.site-title { font:bold clamp(2rem,5vw,3.2rem)/1.1 Georgia,serif; color:var(--lake-pine); text-decoration:none; }
+.site-dek { margin:.18rem 0 1.4rem; color:#485d44; }
+.misty-lake-header ul { display:flex; flex-wrap:wrap; margin:0; padding:0; gap:0; list-style:none; }
+.misty-lake-header li { border:1px solid var(--lake-line); background:#edf0e6; }
+.misty-lake-header a:not(.site-title) { display:block; padding:.38rem .68rem; font:.88rem system-ui,sans-serif; text-decoration:none; }
+.misty-lake-header a:not(.site-title):hover { text-decoration:underline; }
+.misty-lake-paper { background:white; padding:clamp(.55rem,1.45vw,1.2rem); border:1px solid #e9ede3; }
+.misty-lake-panorama { aspect-ratio:4/1; position:relative; isolation:isolate; overflow:hidden; background:linear-gradient(#dee8df 0%,#eaf1e4 50%,#9bb4a9 51%,#6f8e89 100%); }
+.misty-lake-panorama::before,.misty-lake-panorama::after { content:""; position:absolute; inset:25% 0 0; z-index:-1; background:#6f8b65; clip-path: polygon(0 0,13% 16%,29% 12%,47% 50%,33% 85%,0 100%); }
+.misty-lake-panorama::after { inset:23% 0 0; background:#8ea981; transform:scaleX(-1); }
+.misty-lake-panorama img { width:100%; height:100%; display:block; object-fit:cover; }
+.misty-lake-columns { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,1fr); gap:clamp(.75rem,3vw,2.15rem); padding:1.2rem clamp(.25rem,1.65vw,1.2rem); }
+.misty-lake-main { min-width:0; min-height:44vh; }
+.misty-lake-rail { font:.9rem/1.55 system-ui,sans-serif; }
+.misty-lake-rail section,.misty-lake-search { background:#f2f5ed; padding:.8rem; margin:0 0 .8rem; }
+.misty-lake-rail section h2 { font-size:.95rem; margin:0 0 .4rem; color:var(--lake-pine); }
+.misty-lake-rail ul { margin:.1rem 0; padding-inline-start:1.1rem; }
+.misty-lake-rail p { margin:.2rem 0; }
+.misty-lake-search { display:flex; flex-wrap:wrap; gap:.4rem; }
+.misty-lake-search label { flex-basis:100%; }
+.misty-lake-search input { min-width:0; flex:1 1 6rem; border:1px solid #81967c; }
+.misty-lake-search button { border:1px solid var(--lake-pine); background:#e2ecdc; color:var(--lake-ink); cursor:pointer; }
+.misty-lake-tile { border-bottom:2px solid var(--lake-line); margin-bottom:1.35rem; padding-bottom:1.1rem; }
+.misty-lake-tile > a { display:block; text-decoration:none; }
+.misty-lake-tile h2,.misty-lake-heading h1 { color:var(--lake-pine); margin:.2em 0; line-height:1.17; }
+.misty-lake-tile h2 { font-size:clamp(1.45rem,3vw,2rem); }
+.misty-lake-tile >a:hover h2 { text-decoration:underline; }
+.misty-lake-tile time { font:.85rem system-ui,sans-serif; color:#4c5c4c; }
+.misty-lake-tile img,.misty-lake-cover { display:block; width:100%; aspect-ratio:2.12; object-fit:cover; margin:.5rem 0; }
+.misty-lake-article .prose a { color:var(--lake-pine); text-decoration:underline; }
+.misty-lake-footer { display:flex; flex-wrap:wrap; gap:.5rem; justify-content:space-between; padding:1rem .2rem; }
+@media (max-width:42rem) { .misty-lake-columns { grid-template-columns:minmax(0,1fr); } .misty-lake-panorama { aspect-ratio:3/1; } }
