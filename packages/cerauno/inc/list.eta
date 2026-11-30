@@ -1,0 +1,42 @@
+<%
+const { archive } = firekylin;
+const rows = [];
+const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:'\u00a0'};
+function excerpt(summary, limit) {
+  const value = String(summary || '').replace(/<[^>]*>/g, '').replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi, (_, entity) => {
+    const name = entity.toLowerCase();
+    if (!name.startsWith('#')) return entities[name];
+    const code = name.startsWith('#x') ? Number.parseInt(name.slice(2), 16) : Number.parseInt(name.slice(1), 10);
+    return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : '\ufffd';
+  });
+  const points = Array.from(value);
+  return points.length > limit ? points.slice(0, limit).join('') + '…' : value;
+}
+while (archive.next()) {
+  const title = archive.title() || '未命名';
+  const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || title === '此内容被密码保护';
+  const media = String(archive.row?.options?.featuredImage || '');
+  const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(media) ? media : '';
+  rows.push({title, locked, cover, url: archive.permalink, date: archive.date('YYYY-MM-DD'), author: archive.author(), summary: locked ? '' : archive.row?.summary});
+}
+%>
+<div class="magazine">
+  <section class="story-index" aria-label="文章">
+    <% for (const row of rows) { %>
+      <article class="story">
+        <h2><a href="<%= row.url %>"><%= row.title %></a></h2>
+        <% if (row.cover) { %><img class="story-cover" src="<%= row.cover %>" loading="lazy" alt=""><% } %>
+        <div class="story-bottom"><div class="byline">
+          <time datetime="<%= row.date %>"><%= row.date %></time>
+          <% if (row.author) { %><span><%= row.author %></span><% } %>
+        </div><div>
+          <% if (row.summary) { %><p><%= excerpt(row.summary, 270) %></p><% } %>
+          <a href="<%= row.url %>">阅读全文<span class="sr-only">：<%= row.title %></span></a>
+        </div></div>
+      </article>
+    <% } %>
+    <% if (!rows.length) { %><p class="empty">暂无文章。</p><% } %>
+    <%~ include('./pagination',{archive}) %>
+  </section>
+  <%~ include('./sidebars', { sidebarData: firekylin.sidebarData }) %>
+</div>

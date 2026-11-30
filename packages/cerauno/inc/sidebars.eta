@@ -1,0 +1,13 @@
+<% const { categories, tags, recent } = firekylin.sidebarData; %>
+<aside class="taxonomy" aria-label="分类与标签">
+  <section><h2>分类</h2><ul>
+    <% while (categories.next()) { %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a></li><% } %>
+  </ul></section>
+  <section><h2>标签</h2><div class="tag-cloud">
+    <% while (tags.next()) { %><a href="<%= tags.permalink %>"><%= tags.row.name %></a><% } %>
+  </div></section>
+  <form role="search" action="/search.html"><label for="side-query">站内搜索</label><input id="side-query" type="search" name="keyword" required><button>搜索</button></form>
+</aside>
+<aside class="community" aria-label="近期文章"><section><h2>近期文章</h2><ul>
+  <% while (recent.next()) { if (recent.row?.password_protected || recent.row?.options?.postPasswordHash || recent.title() === '此内容被密码保护') continue; %><li><a href="<%= recent.permalink %>"><%= recent.title() || '未命名' %></a></li><% } %>
+</ul></section><p><a href="/rss.xml">订阅文章 RSS</a></p></aside>
