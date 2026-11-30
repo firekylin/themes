@@ -1,0 +1,29 @@
+<% const archive=firekylin.archive; const entries=[];
+if(archive.have()) while(archive.next()) {
+ const row=archive.row||{};
+ const title=archive.title();
+ const locked=!!(row.isProtected||row.options?.postPasswordHash||/此内容被密码保护/.test(String(title)));
+ const candidate=String(archive.featuredImage||row.featuredImage||row.options?.featuredImage||'');
+ entries.push({title,date:archive.date('YYYY-MM-DD'),url:archive.permalink,
+   image: !locked && /^(https?:\/\/|\/(?!\/))/i.test(candidate) ? candidate : ''});
+}
+const first=entries[0]; %>
+<% if(firekylin.stage && first){ %>
+<figure class="print-exhibit">
+  <div class="print-stage">
+    <div class="print print-back" aria-hidden="true"><% if(entries[2]?.image){ %><img src="<%= entries[2].image %>" alt=""><% } %></div>
+    <div class="print print-middle" aria-hidden="true"><% if(entries[1]?.image){ %><img src="<%= entries[1].image %>" alt=""><% } %></div>
+    <a class="print print-front" href="<%= first.url %>" aria-label="<%= first.title %>">
+      <% if(first.image){ %><img src="<%= first.image %>" alt=""><% } %>
+    </a>
+  </div>
+  <figcaption><span>精选 / Featured</span><strong><%= first.title %></strong><time datetime="<%= first.date %>"><%= first.date %></time></figcaption>
+</figure>
+<% } %>
+<% if(entries.length){ %>
+<ol class="print-index" aria-label="文章列表">
+<% for(const entry of entries){ %>
+<li class="entry"><a href="<%= entry.url %>"><span><%= entry.title %></span><time datetime="<%= entry.date %>"><%= entry.date %></time></a></li>
+<% } %>
+</ol>
+<% }else{ %><p>暂无文章。</p><% } %>

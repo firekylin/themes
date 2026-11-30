@@ -1,0 +1,47 @@
+:root{color-scheme:light;--canvas:#fbfaf7;--surface:#f0eee8;--ink:#201e19;--muted:#54514a;--line:#bdb8ae;--accent:#483407}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--canvas:#181816;--surface:#252521;--ink:#f3efe5;--muted:#d5d0c3;--line:#777366;--accent:#ffdc94}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.19em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+img,video,iframe,audio,svg{max-inline-size:100%}
+h1,h2,p,a{overflow-wrap:anywhere}
+.skip{position:absolute;inset-block-start:.7rem;inset-inline-start:1rem;z-index:4;padding:.5rem 1rem;background:var(--canvas);transform:translateY(-200%)}.skip:focus{transform:none}
+.mast,.shell{width:min(calc(100% - 2.75rem),75rem);margin-inline:auto}
+.mast{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem 2rem;flex-wrap:wrap;padding-block:1.1rem;border-block-end:1px solid var(--line);font-size:.91rem}
+.mast>a{font-weight:650}
+nav ul{display:flex;list-style:none;gap:.4rem 1.15rem;flex-wrap:wrap;padding:0;margin:0}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.shell{min-height:65vh;padding-block:2rem}
+.gallery-heading{width:min(100%,59rem);margin-inline:auto}
+.gallery-heading h1,.article-title{font-size:clamp(1.8rem,5vw,3.15rem);line-height:1.13;letter-spacing:-.05em;margin:.12rem 0}
+.gallery-heading p{margin:.35rem 0;color:var(--muted)}
+.print-exhibit{width:min(100%,59rem);margin:1.4rem auto 2rem}
+.print-stage{position:relative;width:100%;aspect-ratio:2.07;isolation:isolate}
+.print{position:absolute;width:73%;height:79%;box-shadow:0 .75rem 2rem #0004;overflow:hidden}
+.print-back{inset:5% 8% auto auto;background:linear-gradient(162deg,#9bab9f 0 39%,#4f635c 40% 64%,#37423f 65%);}
+.print-middle{inset:auto 5% 6% auto;background:linear-gradient(164deg,#b1a3a1 0 38%,#726078 39% 70%,#4f414f 71%);}
+.print-front{inset:14% auto auto 8%;display:block;background:linear-gradient(152deg,#e3b89d 0 45%,#9a603f 46% 67%,#452d24 68%);}
+.print img{display:block;width:100%;height:100%;object-fit:cover}
+.print-exhibit figcaption{border-block:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr 1fr;align-items:start;gap:.5rem;padding-block:.65rem;font-size:.84rem}
+.print-exhibit figcaption strong{text-align:center;font-weight:550}
+.print-exhibit figcaption time{text-align:end;font-variant-numeric:tabular-nums}
+.print-index{width:min(100%,59rem);margin:1.35rem auto;padding:0;list-style:none;border-block-start:1px solid var(--line)}
+.print-index li{border-block-end:1px solid var(--line)}
+.print-index a{display:flex;justify-content:space-between;gap:.5rem 1rem;align-items:baseline;text-decoration:none;padding:.62rem .15rem}
+.print-index a:hover{background:var(--surface)}
+.print-index time{color:var(--muted);font-size:.8rem;font-variant-numeric:tabular-nums}
+.footer{border:none;border-block-start:1px solid var(--line);color:var(--muted);padding-block:1rem 2rem}
+.detail,.directory,.search-box{max-width:730px;margin-inline:auto}
+.detail-header{margin-bottom:2rem}
+.post-meta{margin-top:.6rem;color:var(--muted)}
+.post-body{font-size:1.08rem}
+.post-body blockquote{border-inline-start:3px solid var(--accent);margin-inline:0;padding-inline:1rem}
+.post-body pre{max-width:100%;overflow:auto;background:var(--surface);padding:1rem;border:1px solid var(--line)}
+.post-body figure{margin-inline:0}
+.post-body video{height:auto}
+.post-body table{display:block;max-inline-size:100%;overflow:auto}
+.entry-tags,.pagination{display:flex;gap:.6rem;flex-wrap:wrap;list-style:none;padding:0}
+.entry-tags a{display:inline-block;border:1px solid var(--line);padding:.15rem .6rem}
+form input,form button{font:inherit;padding:.3rem .5rem;background:var(--surface);color:var(--ink);border:1px solid var(--line);max-width:100%}
+@media(max-width:540px){.mast,.shell{width:calc(100% - 1.65rem)}.shell{padding-block:1.3rem}.print-stage{aspect-ratio:1.4}.print-exhibit figcaption{grid-template-columns:1fr auto}.print-exhibit figcaption strong{grid-column:1/-1;grid-row:2;text-align:start}.print-index a{flex-wrap:wrap}.post-body{font-size:1rem}}
