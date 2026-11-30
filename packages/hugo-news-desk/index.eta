@@ -1,0 +1,12 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const categories=await firekylin.widget('Widget_Metas_Category_List'); const edition=!archive.archiveTitle && Number(archive.pagination?.currentPage||1)<=1; %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <header class="intro"><h1><%= archive.archiveTitle||site.title() %></h1><p><%= archive.archiveTitle?archive.archiveDescription||'':site.description() %></p></header>
+  <section class="publication-feed"><%~ include('./inc/list',{archive,feature:edition}) %></section>
+  <%~ include('./inc/pagination',{archive}) %>
+  <% if(edition && categories.have()) { %>
+  <nav class="news-topics" aria-label="主题目录"><h2>主题目录</h2><ul class="topic-grid">
+  <% while (categories.next()) { %><li><a href="<%= categories.permalink %>"><strong><%= categories.row.name %></strong><span><%= categories.row.count||0 %> 篇文章</span></a></li><% } %>
+  </ul></nav>
+  <% } %>
+<% }) %>
