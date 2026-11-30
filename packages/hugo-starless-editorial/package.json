@@ -1,0 +1,22 @@
+{
+  "name": "hugo-starless-editorial",
+  "title": "Starless Editorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark editorial workspace with a sticky left index, oversized serif titles and compact dated cards.",
+  "license": "MIT",
+  "author": "ruinivist; Firekylin contributors",
+  "homepage": "https://github.com/ruinivist/hugo-starless",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-starless-editorial"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-starless-editorial"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
