@@ -98,7 +98,7 @@ def synchronize(root, target, publish):
         items.append(item)
         next_state[directory.name] = {'id': item['id'], 'hash': fingerprint}
     (root / 'registry.json').write_text(json.dumps({'schemaVersion': 1, 'packages': items},
-                                                  ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+                                                  ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     state_path.write_text(json.dumps(next_state, sort_keys=True, indent=2) + '\n', encoding='utf-8')
 
 
