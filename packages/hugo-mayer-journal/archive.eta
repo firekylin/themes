@@ -1,0 +1,7 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'archive'}); %>
+<% block('title', () => { %>归档 - <%= site.title() %><% }) %>
+<% block('content', () => { %><section class="directory"><h1 class="archive-header">归档</h1>
+<% const groups = Object.entries(archive.grouped).map(([key, posts]) => [String(key).replace(/^(\d{4})年(\d{2})月$/, "$1-$2"), posts]); if (!groups.length) { %><p>暂无文章。</p><% } %>
+<nav class="month-grid" aria-label="月份目录"><% for(const [month,posts] of groups){ %><a class="month-card" href="#journal-<%= month %>"><%= month %><small><%= posts.length %> 篇</small></a><% } %></nav>
+<% for (const [month, posts] of groups) { %><section class="month-cluster" id="journal-<%= month %>"><h2><%= month %></h2><ul><% for (const post of posts) { %><li><a href="<%= archive.permalinkFor(post) %>"><%= post.title %></a></li><% } %></ul></section><% } %>
+</section><% }) %>
