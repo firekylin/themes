@@ -20,3 +20,8 @@ test('Contaminated delegates comments and preserves server-side search paginatio
   assert.match(await render('pluxml-contaminated', 'post', {protected:true}), /protectPassword/);
   assert.match(await render('pluxml-contaminated', 'search', {request:'/search.html?keyword=light%26shade'}), /keyword=light%26shade&amp;page=2/);
 });
+test('Contaminated exposes only the rendered footer setting and keeps article authors', async () => {
+  const manifest = require('../packages/pluxml-contaminated/package.json');
+  assert.deepEqual(manifest.configElements.map(field => field.name), ['footerText']);
+  assert.match(await render('pluxml-contaminated', 'post'), /<span>Writer<\/span>/);
+});
