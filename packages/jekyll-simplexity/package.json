@@ -1,0 +1,29 @@
+{
+  "name": "jekyll-simplexity",
+  "title": "Simplexity",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A monochrome publication with a charcoal navigation band, large dated headlines, azure link states and a three-part footer.",
+  "license": "MIT",
+  "author": "Matei Dorobantu; Firekylin contributors",
+  "homepage": "https://github.com/mateid/simplexity",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-simplexity"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-simplexity"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
