@@ -1,0 +1,25 @@
+<% const archive = firekylin.archive; if (archive.have()) { %>
+<ul class="fk-post-list">
+<% while (archive.next()) {
+ const cover = archive.row?.options?.featuredImage;
+ const unprotected = !archive.row?.password_protected && !archive.row?.options?.postPasswordHash && archive.title() !== '此内容被密码保护';
+%>
+  <li class="fk-saas-entry">
+    <article>
+      <div class="fk-saas-copy">
+        <div class="fk-meta">
+          <% for (const category of archive.row.cate || []) { %><a href="/cate/<%= encodeURIComponent(category.pathname) %>"><%= category.name %></a><% } %>
+          <time><%= archive.date('YYYY-MM-DD') %></time>
+        </div>
+        <h2><a href="<%= archive.permalink %>"><%= archive.title() || '未命名' %></a></h2>
+        <p><%= archive.excerpt(240) %></p>
+        <% if (archive.author('display_name')) { %><p class="fk-meta"><%= archive.author('display_name') %></p><% } %>
+      </div>
+      <% if (unprotected && typeof cover === 'string' && /^(?:https?:\/\/|\/(?![\/\\]))/i.test(cover)) { %>
+        <img class="fk-cover" src="<%= cover %>" alt="" loading="lazy" decoding="async">
+      <% } %>
+    </article>
+  </li>
+<% } %>
+</ul>
+<% } else { %><p class="fk-empty">暂无文章。</p><% } %>

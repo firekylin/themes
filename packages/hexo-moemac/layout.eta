@@ -1,0 +1,76 @@
+<%
+  const site = await firekylin.widget('Widget_Options');
+  const config = site.themeConfig || {};
+  const categories = (await firekylin.widget('Widget_Metas_Category_List')).stack.filter(item => item.name && item.pathname).slice(0, 10);
+  const tags = (await firekylin.widget('Widget_Metas_Tag_Cloud')).stack.filter(item => item.name && item.pathname).slice(0, 10);
+  const nav = [
+    {url: '/', label: '首页'},
+    {url: '/archives', label: '归档'},
+    {url: '/categories', label: '分类'},
+    {url: '/tags', label: '标签'},
+    {url: '/search.html', label: '搜索'}
+  ];
+  for (const item of site.navigation || []) {
+    const url = typeof item?.url === 'string' ? item.url.trim() : '';
+    if (item?.label && /^(?:https?:\/\/|\/(?![\/\\])|#)/i.test(url) && !nav.some(link => link.url === url)) nav.push({url, label: item.label});
+  }
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/firekylin.css') %>">
+</head>
+<body class="<%~ block('kind') %>">
+<a class="fk-skip" href="#main">跳转到正文</a>
+<div class="fk-saas-paper fk-mac-desktop">
+  <header class="fk-saas-bar">
+    <div class="fk-saas-inner">
+      <a class="fk-logo" href="/"><%= site.title() %></a>
+
+    </div>
+  </header>
+  <nav class="fk-theme-nav" aria-label="主导航">
+        <% for (const [i,item] of nav.entries()) { %>
+          <a href="<%= item.url %>"><% if (i < 5) { %><span class="fk-dock-icon" aria-hidden="true"><%= ['⌂','≡','▤','◇','⌕'][i] %></span><% } %><%= item.label %></a>
+        <% } %>
+      </nav>
+  <div class="fk-saas-inner fk-saas-grid">
+    <main id="main" class="fk-mac-window">
+      <div class="fk-mac-caption"><span class="fk-mac-dots" aria-hidden="true"></span><span>阅读窗口</span></div>
+      <div class="fk-mac-body"><%~ block('content') %></div>
+    </main>
+    <aside class="fk-saas-rail" aria-label="站点导览">
+      <section class="fk-saas-site"><div class="fk-mac-caption"><span class="fk-mac-dots" aria-hidden="true"></span><span>网站信息</span></div><h2><%= site.title() %></h2><p><%= site.description() %></p></section>
+      <% const recent = await firekylin.widget('Widget_Contents_Post_Recent', {pageSize: 5}); %>
+      <% if (recent.have()) { %>
+      <section>
+        <div class="fk-mac-caption"><span class="fk-mac-dots" aria-hidden="true"></span><span>最新文章</span></div><h2 class="fk-mac-visually-hidden">最新文章</h2>
+        <ul><% while (recent.next()) { %><li><a href="<%= recent.permalink %>"><%= recent.title() || '未命名' %></a></li><% } %></ul>
+      </section>
+      <% } %>
+      <section>
+  <h2><a href="/categories">分类</a></h2>
+  <% if (categories.length) { %>
+  <ul><% for (const item of categories) { %><li><a href="/cate/<%= encodeURIComponent(item.pathname) %>"><%= item.name %></a><% if (Number.isFinite(Number(item.count))) { %><span><%= item.count %></span><% } %></li><% } %></ul>
+  <% } else { %><p>暂无分类。</p><% } %>
+</section>
+<section>
+  <h2><a href="/tags">标签</a></h2>
+  <% if (tags.length) { %>
+  <ul class="fk-tags"><% for (const item of tags) { %><li><a href="/tag/<%= encodeURIComponent(item.pathname) %>">#<%= item.name %></a></li><% } %></ul>
+  <% } else { %><p>暂无标签。</p><% } %>
+</section>
+    </aside>
+  </div>
+  <footer class="fk-footer">
+  <span><%= config.footerText || site.title() %></span>
+  <span><a href="/rss.xml">订阅 RSS</a> · <a href="https://github.com/s-Ruthless/moeMac/tree/31e46f417920879927748580bb8c6dedffcb8aaa">屿</a></span>
+</footer>
+
+</div>
+</body>
+</html>
