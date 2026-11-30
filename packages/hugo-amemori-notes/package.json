@@ -1,0 +1,22 @@
+{
+  "name": "hugo-amemori-notes",
+  "title": "Amemori Notes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A left-set, lightweight journal with blue links, system colors, and five recent notes.",
+  "license": "MIT",
+  "author": "umehina; Firekylin contributors",
+  "homepage": "https://github.com/umehina/amemori",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-amemori-notes"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-amemori-notes"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
