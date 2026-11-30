@@ -1,0 +1,29 @@
+{
+  "name": "blogger-fubarism",
+  "title": "Fubarism",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An emerald-on-ink Gothic journal with a luminous masthead and separately framed navigation and reading panels.",
+  "license": "MIT",
+  "author": "Fubarism; Firekylin contributors",
+  "homepage": "https://github.com/Fubarism/blogger-theme-fubarism/tree/55f281c18278c5839ec65c0ee70a45d352054d8d",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/blogger-fubarism"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "blogger-fubarism"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
