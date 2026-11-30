@@ -1,0 +1,26 @@
+<% const archive=firekylin.archive; let index=0; %>
+<% if (archive.have()) { %>
+<div class="masonry">
+<% while (archive.next()) {
+  const row=archive.row;
+  const date=archive.date('YYYY-MM-DD');
+  const wide=index++%7===0;
+  // Firekylin 2.19.3 redacts this listing title and removes the hash, but retains other options.
+  const protectedRow=row?.password_protected || row?.options?.postPasswordHash || archive.title()==='此内容被密码保护';
+  const candidate=!protectedRow && (row?.featuredImage || row?.options?.featuredImage);
+  const cover=typeof candidate==='string' && /^(https?:\/\/|\/(?!\/))/i.test(candidate)?candidate:'';
+%>
+<article class="entry<%= wide?' tile-wide':'' %>">
+  <a class="tile-link" href="<%= archive.permalink %>">
+    <% if (cover) { %><img class="tile-art" src="<%= cover %>" alt="" loading="lazy" decoding="async"><% }
+    else if (wide) { %><div class="tile-art tile-drawn" aria-hidden="true"><span></span></div><% } %>
+    <div class="tile-body">
+      <time datetime="<%= date %>"><%= date %></time>
+      <h2><%= archive.title() %></h2>
+      <% if (!protectedRow) { const summary=archive.excerpt(140); if(summary){ %><p><%= summary %></p><% } } %>
+    </div>
+  </a>
+</article>
+<% } %>
+</div>
+<% } else { %><p>暂无文章。</p><% } %>

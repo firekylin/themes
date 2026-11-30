@@ -1,0 +1,34 @@
+{
+  "name": "hugo-kraft-masonry",
+  "title": "Kraft Masonry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Warm bento journal with alternating wide cards and server-rendered category navigation.",
+  "license": "MIT",
+  "author": "biccio; Firekylin contributors",
+  "homepage": "https://github.com/biccio/hugo-kraft-masonry",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-kraft-masonry"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-kraft-masonry"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
