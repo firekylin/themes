@@ -1,0 +1,17 @@
+{
+  "name": "tonal",
+  "title": "Tonal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A monochrome image-led journal with a centered masthead, broad imagery and a narrow reading measure.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/tonal/",
+  "firekylin": {
+    "type": "theme",
+    "id": "tonal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
