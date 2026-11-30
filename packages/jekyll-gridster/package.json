@@ -1,0 +1,13 @@
+{
+  "name": "jekyll-gridster",
+  "title": "Gridster",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DigitalMind’s Gridster: an indigo menu bar, bold grid mark and four-column Material media-card magazine.",
+  "license": "MIT",
+  "author": "DigitalMind; Firekylin contributors",
+  "homepage": "https://github.com/DigitalMindCH/gridster-jekyll-theme",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-gridster"},
+  "firekylin": {"type":"theme","id":"jekyll-gridster"},
+  "engines": {"firekylin":">=2.17.1"}
+}
