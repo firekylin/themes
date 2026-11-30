@@ -1,0 +1,44 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+a{color:inherit}
+a:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip:focus{position:absolute;z-index:5;top:0;left:0;padding:.45rem;background:#fff;color:#111}
+nav ul,.date-ledger,.entry-tags{margin:0;padding:0;list-style:none}
+nav ul,.entry-tags{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.date-ledger li{margin:0}
+.entry-title{text-decoration:none}
+.entry-title:hover{text-decoration:underline}
+.pagination{display:flex;flex-wrap:wrap;gap:.85rem;margin:2rem 0 0}
+main,article,aside{min-width:0;overflow-wrap:anywhere}
+.post-body{line-height:1.7}
+.post-body a{text-decoration:underline}
+.post-body pre{max-width:100%;overflow:auto;background:#eee;padding:1rem}
+.post-body blockquote{margin:1em 0;padding:.15rem 1rem;border-inline-start:3px solid #888}
+.post-body img,.post-body video,.post-body audio,.post-body iframe{max-width:100%!important}
+.post-body img,.post-body video{height:auto}
+.post-body table{display:block;overflow:auto;width:max-content;max-width:100%}
+input{max-width:100%}
+footer{padding:1rem;text-align:center;font-size:.8rem}
+:root{color-scheme:light;--paper:#f7f3eb;--card:#fcfaF4;--ink:#26241f;--muted:#63574b;--mark:#874732;--frame:#bb8d79;--rule:#ddd6c8;--grid:#d8baa567;font:17px/1.72 Georgia,"Songti SC","Noto Serif CJK SC",serif}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#252320;--card:#302b28;--ink:#f2e6d4;--muted:#d2c1b0;--mark:#f3b99d;--frame:#91685c;--rule:#695749;--grid:#91685c49}}
+body{background:var(--paper);color:var(--ink)}
+.xuanzhi-mast{border-bottom:1px solid var(--rule);background:var(--card)}
+.mast-inner,.xuanzhi-shell{width:min(calc(100% - 2rem),980px);margin:auto}
+.mast-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem .8rem;padding:.75rem 0}
+.wordmark{color:var(--mark);font-weight:620;text-decoration:none}
+.wide-menu ul{gap:.35rem .85rem;font-size:.88rem}
+.xuanzhi-shell{min-height:56vh;padding:1.55rem 0}
+.xuanzhi-banner{padding:1.1rem 1.2rem;margin-bottom:1.35rem;border:1px solid var(--frame);background-color:var(--card);background-image:repeating-linear-gradient(90deg,transparent 0 25px,var(--grid) 25px 26px),repeating-linear-gradient(0deg,transparent 0 25px,var(--grid) 25px 26px)}
+.xuanzhi-banner p{margin:.3rem 0;color:var(--muted)}.xuanzhi-banner .edition-label{display:table;margin:0;padding:0 .3rem;letter-spacing:.13em;color:var(--mark);background:var(--card);font-size:.78rem}
+.xuanzhi-banner h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:.25rem 0 .4rem}
+.xuanzhi-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+.xuanzhi-list article{height:100%;padding:.35rem;background:var(--card);border:1px solid var(--rule)}
+.xuanzhi-list .entry-title{height:100%;display:block;padding:1rem 1.1rem .75rem;border:1px solid var(--frame);text-decoration:none}
+.xuanzhi-list .entry-title:hover h2,.xuanzhi-list .entry-title:focus-visible h2{text-decoration:underline;color:var(--mark)}
+.xuanzhi-list h2{font-size:1.22rem;line-height:1.35;margin:.65rem 0 .35rem}
+.xuanzhi-list .postmark{display:table;margin-inline-start:auto;padding:0 .3rem;border:1px solid var(--frame);font-size:.75rem;letter-spacing:.07em;color:var(--mark)}
+.xuanzhi-list p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.65}
+.post-body pre{background:var(--card);color:var(--ink)}
+footer{border-top:1px solid var(--rule);color:var(--muted)}
+@media(max-width:620px){.xuanzhi-list{grid-template-columns:1fr}.xuanzhi-banner{padding:.75rem}.mast-inner nav{width:100%}}
