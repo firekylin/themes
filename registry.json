@@ -12065,6 +12065,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-slick-journal",
+      "id": "hugo-slick-journal",
+      "version": "0.1.0",
+      "title": "Slick Journal",
+      "description": "A two-line paper masthead and unboxed serif journal with bracketed metadata.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-slick-journal-v0.1.0/hugo-slick-journal-0.1.0.zip",
+      "integrity": "sha512-+O5jHg/jGWNlaypGe9cCAeO/8xGKVtFxIRw80/KZvGljaDylAhxLQXhdvsrcGC06yPBfffvuIKgRtfiDzDyO3A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-slick-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-smigle",
       "id": "hugo-smigle",
       "version": "0.1.1",
