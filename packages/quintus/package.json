@@ -1,0 +1,17 @@
+{
+  "name": "quintus",
+  "title": "Quintus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An old-style journal with a charcoal title block, ruby-striped backdrop, parchment reading area and circular date stamps.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/quintus/",
+  "firekylin": {
+    "type": "theme",
+    "id": "quintus"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
