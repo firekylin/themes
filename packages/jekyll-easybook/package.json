@@ -1,0 +1,14 @@
+{
+  "name": "jekyll-easybook",
+  "title": "EasyBook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Laobubu’s EasyBook: a slate toolbar, framed paper article feed, and a gray profile and recent-post rail.",
+  "license": "MIT",
+  "author": "laobubu; Firekylin contributors",
+  "homepage": "https://github.com/laobubu/jekyll-theme-EasyBook",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-easybook"},
+  "firekylin": {"type":"theme","id":"jekyll-easybook"},
+  "engines": {"firekylin":">=2.17.1"},
+  "configElements":[{"name":"avatar","type":"text","label":"侧栏头像 URL"},{"name":"author","type":"text","label":"作者名称"},{"name":"profile","type":"text","label":"作者简介"}]
+}

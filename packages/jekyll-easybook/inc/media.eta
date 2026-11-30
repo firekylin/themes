@@ -1,0 +1,9 @@
+<% const archive = firekylin.archive; const asset = archive.row.options?.attachment; const url = String(asset?.url || ''); const mime = String(asset?.mime || ''); %>
+<% if (/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(url)) { %>
+<section class="attachment-media" aria-label="附件">
+  <% if (mime.startsWith('image/')) { %><img src="<%= url %>" alt="<%= archive.title() %>">
+  <% } else if (mime.startsWith('audio/')) { %><audio src="<%= url %>" controls preload="metadata"></audio>
+  <% } else if (mime.startsWith('video/')) { %><video src="<%= url %>" controls preload="metadata"></video><% } %>
+  <p><a href="<%= url %>" download><%= asset.name || archive.title() %></a></p>
+</section>
+<% } %>
