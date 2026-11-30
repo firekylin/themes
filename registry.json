@@ -13899,6 +13899,20 @@
     },
     {
       "type": "theme",
+      "name": "jekyll-oceanic-journal",
+      "id": "jekyll-oceanic-journal",
+      "version": "0.1.0",
+      "title": "Oceanic Journal",
+      "description": "A cobalt navigation rail with a ruled edge and a bright serif reading sheet.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-oceanic-journal-v0.1.0/jekyll-oceanic-journal-0.1.0.zip",
+      "integrity": "sha512-h2rFxHHIUc8DB4aFWT+DqFFGZkvECU//2yRgolLfSpnR6kxmXjpw4O/JrKuNdK0/mk4WfYdRZUFeOAX/a/eGeA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-oceanic-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "jekyll-pudhina-blog",
       "id": "jekyll-pudhina-blog",
       "version": "0.1.0",
@@ -15634,6 +15648,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/nikola-cadair-v0.1.0/nikola-cadair-0.1.0.zip",
       "integrity": "sha512-qYIxA3gnqC7T4xKbzsyeTLjBxJttn2+VkE6ncUhMH3/jwxSM2+xisQe/kFZXxtThMhbIeX0GY8Jdt91VCKCy5Q==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/nikola-cadair/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "nikola-nyck-journal",
+      "id": "nikola-nyck-journal",
+      "version": "0.1.0",
+      "title": "Nyck Journal",
+      "description": "An inset blog with a ruled search rail, expanded recent writing and a compact archive tail.",
+      "download": "https://github.com/firekylin/themes/releases/download/nikola-nyck-journal-v0.1.0/nikola-nyck-journal-0.1.0.zip",
+      "integrity": "sha512-rUoC48qttBqd9k6MW587SUpffgPRewwhFEgO8/ZoJej8JVInDWpiEe/yFWJEoB6ojGb7cdE7BKfc8tdmXn9OvQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/nikola-nyck-journal/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
