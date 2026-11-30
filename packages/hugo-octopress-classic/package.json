@@ -1,0 +1,22 @@
+{
+  "name": "hugo-octopress-classic",
+  "title": "Hugo-Octopress Classic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A charcoal masthead, silver navigation strip, serif posts and a restrained archive sidebar.",
+  "license": "MIT",
+  "author": "Parsia Hakimian; Firekylin contributors",
+  "homepage": "https://github.com/parsiya/Hugo-Octopress",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-octopress-classic"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-octopress-classic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

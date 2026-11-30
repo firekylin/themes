@@ -1,0 +1,23 @@
+<% const archive=firekylin.archive;
+const basic={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};
+function excerpt(value){
+ const text=String(value||'').replace(/<\/p\s*>|<br\s*\/?\s*>/gi,' ').replace(/<[^>]*>/g,'')
+ .replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi,(_,key)=>{
+  const ref=key.toLowerCase();
+  if(ref[0]!=='#') return basic[ref];
+  const cp=ref[1]==='x'?Number.parseInt(ref.slice(2),16):Number.parseInt(ref.slice(1),10);
+  return cp>0&&cp<=0x10ffff&&!(cp>=0xd800&&cp<=0xdfff)?String.fromCodePoint(cp):'�';
+ }).trim();
+ const points=Array.from(text);
+ return points.length>230?points.slice(0,230).join('')+'…':text;
+}
+%>
+<% if(archive.have()){ %>
+<ul class="date-ledger octo-list" aria-label="文章列表">
+<% while(archive.next()){ const date=archive.date('YYYY-MM-DD'); const summary=excerpt(archive.row?.summary); %>
+<li><article>
+<p class="date-label"><time datetime="<%= date %>"><%= date %></time></p>
+<h2><a class="entry-title" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<% if(summary){ %><p class="entry-excerpt"><%= summary %></p><% } %>
+<a class="read-more" href="<%= archive.permalink %>">继续阅读 →</a>
+</article></li><% } %></ul><% } else { %><p>暂无文章。</p><% } %>

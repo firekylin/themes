@@ -1,0 +1,25 @@
+<% const site = await firekylin.widget('Widget_Options');
+const routes = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','RSS']]);
+for (const entry of site.navigation || []) {
+  const href = String(entry.url || '');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,entry.label);
+} %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="octo-shell">
+<header class="octo-mast"><a href="/"><%= site.title() %></a><p><%= site.description() %></p></header>
+<div class="octo-toolbar"><nav aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+<form action="/search.html" method="get"><label><span class="sr-only">搜索文章</span><input type="search" name="keyword" placeholder="Search"></label></form>
+</div>
+<div class="octo-columns"><main id="main"><%~ block('content') %></main>
+<aside aria-label="侧栏"><section><h2>关于本站</h2><p><%= site.description() %></p></section><section><h2>Collections</h2><ul>
+<% for(const [url,label] of routes){ if(url==='/archives'||url==='/categories'||url==='/tags'||url.startsWith('/page/')) { %><li><a href="<%= url %>"><%= label %></a></li><% } } %></ul></section></aside></div>
+</div>
+<footer><a href="https://github.com/parsiya/Hugo-Octopress">Hugo-Octopress Classic</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+</body></html>
