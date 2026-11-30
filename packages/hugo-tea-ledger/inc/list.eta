@@ -1,0 +1,8 @@
+<% const archive=firekylin.archive, rows=[];
+while(archive.next()){rows.push({title:archive.title(),url:archive.permalink,date:archive.date('YYYY-MM-DD')});}
+%>
+<% if (!rows.length) { %><p>暂无文章。</p><% } else { %>
+<ul class="date-ledger tea-list" aria-label="文章列表">
+<% for (const row of rows) { %><li><article><h2><a class="entry-title" href="<%= row.url %>"><%= row.title %></a></h2>
+<time datetime="<%= row.date %>"><%= row.date %></time></article></li><% } %>
+</ul><% } %>
