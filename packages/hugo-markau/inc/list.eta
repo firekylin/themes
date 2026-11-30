@@ -1,0 +1,1 @@
+<% const a=firekylin.archive;let count=0;%><ul class="markau-ledger"><%while(a.next()){count++;const date=a.date('YYYY-MM-DD');%><li class="entry"><a href="<%= a.permalink %>"><strong><%= a.title() %></strong><time datetime="<%= date %>"><%= date %></time></a></li><%}%></ul><%if(!count){%><p>暂无文章。</p><%}%>
