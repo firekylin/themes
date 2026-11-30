@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const cfg=site.themeConfig||{}; %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<% if(!archive.archiveTitle && (!archive.pagination || archive.pagination.currentPage<=1)){ %>
+<section class="rose-intro" aria-labelledby="intro-title">
+<img class="rose-emblem" alt="" src="<%= site.themeUrl('res/rose.svg') %>" width="126" height="126">
+<h1 id="intro-title"><%= cfg.intro||site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %>
+</section><% } %>
+<section id="writing" class="rose-writing" aria-labelledby="writing-title">
+<h2 id="writing-title"><%= archive.archiveTitle||'最近文章' %></h2>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section><% }) %>

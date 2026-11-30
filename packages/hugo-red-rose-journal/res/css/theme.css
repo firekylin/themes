@@ -1,0 +1,42 @@
+:root{color-scheme:dark;--night:#090806;--white:#f6f3f6;--dim:#c6bac5;--lavender:#d8affe;--rule:#342a34;--font:Inter,"Segoe UI",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--white);font:1rem/1.6 var(--font);min-height:100vh}
+.sheet{width:min(100% - 3rem,64rem);margin-inline:auto}
+a{color:var(--lavender);text-underline-offset:.21em}
+a:hover{color:var(--white)}
+:focus-visible{outline:2px solid var(--lavender);outline-offset:4px}
+.skip{position:absolute;inset:.6rem auto auto .55rem;z-index:2;background:var(--night);padding:.4rem;transform:translateY(-180%)}
+.skip:focus{transform:none}
+.rose-mast{display:flex;align-items:baseline;justify-content:space-between;gap:.7rem 1rem;padding-block:2rem 1rem;flex-wrap:wrap}
+.site-name{font-size:1.28rem;font-weight:650;text-decoration:none;color:var(--white);overflow-wrap:anywhere}
+.rose-mast ul{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem 1.05rem;padding:0;margin:0}
+.rose-mast nav a{color:var(--white);font-size:.91rem;font-weight:650;text-decoration:none}
+.rose-mast nav a:hover{text-decoration:underline}
+.rose-intro{display:grid;justify-items:center;text-align:center;padding:clamp(3rem,9vw,7.6rem) 0 clamp(3.4rem,8vw,6rem)}
+.rose-emblem{width:126px;height:126px;border-radius:50%;object-fit:cover;display:block;margin-bottom:1.6rem}
+.rose-intro h1{font-size:clamp(1.75rem,4.4vw,2.55rem);margin:.1rem 0 .6rem;overflow-wrap:anywhere}
+.rose-intro p{color:var(--dim);max-width:55ch;margin:0;overflow-wrap:anywhere}
+.rose-writing,.detail,.directory,.search,.date-ledger,.pagination{max-width:47rem;margin-inline:auto}
+.rose-writing{border-top:1px solid var(--rule);padding:1.35rem 0 1rem}
+.rose-writing h2{font-size:clamp(1.15rem,3vw,1.32rem);font-weight:650;margin:0 0 1rem}
+.date-ledger{list-style:none;padding:0}
+.date-ledger li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.75rem;align-items:baseline;padding:.42rem 0;overflow-wrap:anywhere}
+.date-ledger time,.post-meta{color:var(--dim);white-space:nowrap;font-size:.87rem;font-variant-numeric:tabular-nums}
+.search,.pagination{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin-block:1rem 1.4rem}
+main>h1{max-width:47rem;margin-inline:auto}
+input,textarea,button{max-width:100%;font:inherit;color:inherit}
+input,textarea{background:#1b151b;border:1px solid #776b78;border-radius:.25rem;padding:.18rem .48rem}
+button{border:1px solid #9c75ad;background:#291c33;border-radius:.28rem;padding:.18rem .55rem}
+.detail{padding:2.2rem 0 1.2rem}
+.detail .back{display:inline-block;margin-bottom:1rem}
+.detail-header{margin-bottom:1.5rem}
+.detail-header h1{font-size:clamp(1.75rem,4.4vw,2.55rem);line-height:1.18;overflow-wrap:anywhere}
+.entry-tags{display:flex;gap:1rem;flex-wrap:wrap;list-style:none;padding:0}
+.prose{min-width:0;overflow-wrap:anywhere}
+.prose :is(img,svg,video,audio,iframe,object,embed,canvas,.attachment-media){max-width:100%;max-inline-size:100%}
+.prose img{height:auto}
+.prose pre,.prose table{display:block;max-width:100%;overflow:auto;background:#201921;padding:.8rem}
+.prose blockquote{margin-inline:0;border-inline-start:3px solid #a273af;padding-inline-start:1rem;color:var(--dim)}
+.rose-footer{padding:2rem 0 2.75rem;text-align:center;color:var(--dim);font-size:.91rem;overflow-wrap:anywhere}
+.rose-footer p{margin:.55rem 0}
+@media(max-width:520px){.sheet{width:calc(100% - 2rem)}.rose-mast{padding-top:1.2rem}.rose-intro{padding-top:3rem}.rose-emblem{width:104px;height:104px}.date-ledger li{grid-template-columns:6rem minmax(0,1fr);gap:.48rem}}
