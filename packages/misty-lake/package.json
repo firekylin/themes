@@ -1,0 +1,24 @@
+{
+  "name": "misty-lake",
+  "title": "Misty Lake",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A muted green journal with a panoramic header and a small utility sidebar.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/misty-lake/",
+  "firekylin": {
+    "type": "theme",
+    "id": "misty-lake"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "panoramaImage",
+      "label": "横幅图片 URL（可选）"
+    }
+  ]
+}
