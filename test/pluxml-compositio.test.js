@@ -20,3 +20,8 @@ test('Compositio delegates comments and preserves server-side search pagination'
   assert.match(await render('pluxml-compositio', 'post', {protected:true}), /protectPassword/);
   assert.match(await render('pluxml-compositio', 'search', {request:'/search.html?keyword=light%26shade'}), /keyword=light%26shade&amp;page=2/);
 });
+test('Compositio exposes only the rendered footer setting and keeps article authors', async () => {
+  const manifest = require('../packages/pluxml-compositio/package.json');
+  assert.deepEqual(manifest.configElements.map(field => field.name), ['footerText']);
+  assert.match(await render('pluxml-compositio', 'post'), /<span>Writer<\/span>/);
+});
