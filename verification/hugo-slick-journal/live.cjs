@@ -55,7 +55,9 @@ m.build_theme(t,r,m.theme_files(t))`]);
   db.prepare('DELETE FROM fk_post').run();
   const seed = db.prepare('INSERT INTO fk_post (user_id,type,status,title,pathname,summary,markdown_content,content,allow_comment,create_time,update_time,is_public,comment_num,options) VALUES (1,?,3,?,? ,?,?,?,0,?,?,?,0,?)');
   const row = (type, title, slug, isPublic = 1, options = {}, date = '2025-11-12 10:00:00') => seed.run(type, title, slug,
-    '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
+    slug==='letters' ? '<p>Tom &amp; Jerry &lt;b&gt; &#x1F3F8; &amp;lt; &nbsp;</p>' :
+      slug==='locked' ? '<p>LOCKED_SUMMARY_FIXTURE</p>' :
+      '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
     'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2>Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A short quote.</p></blockquote><ul><li>First note</li></ul><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><iframe width="1280" height="240" title="Embedded fixture"></iframe><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
   row(0, 'Note: Letters from the mountains', 'letters', 1, {}, '2025-11-29 10:00:00');
   for (let i = 0; i < 11; i++) row(0, 'Note ' + (i + 1) + ': Small things worth remembering', 'note-' + i, 1, {}, '2025-11-' + String(9 + i).padStart(2, '0') + ' 10:00:00');
@@ -92,7 +94,7 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
     assert.equal(response.status, 200, route);
     const html = await response.text();
     assert.match(html, /<main[^>]*\bid="main"/, route);
-    assert.doesNotMatch(html, /PRIVATE_FIXTURE|LOCKED_TITLE_FIXTURE|LOCKED_MEDIA_FIXTURE|undefined/, route);
+    assert.doesNotMatch(html, /PRIVATE_FIXTURE|LOCKED_TITLE_FIXTURE|LOCKED_MEDIA_FIXTURE|LOCKED_SUMMARY_FIXTURE|undefined/, route);
     if (route.startsWith('/attachment/')) assert.match(html, /download>Fixture<\/a>/);
   }
   const home = await (await fetch(origin + '/')).text();
@@ -101,7 +103,7 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
   assert.equal(locked.status,200);
   const lockedHtml = await locked.text();
   assert.match(lockedHtml,/name="protectPassword"/);
-  assert.doesNotMatch(lockedHtml,/LOCKED_TITLE_FIXTURE|LOCKED_MEDIA_FIXTURE|data-comment-config/);
+  assert.doesNotMatch(lockedHtml,/LOCKED_TITLE_FIXTURE|LOCKED_MEDIA_FIXTURE|LOCKED_SUMMARY_FIXTURE|data-comment-config/);
   const article = await (await fetch(origin + '/post/letters.html')).text();
   for (const [kind, label, slug] of taxonomy) {
     const target = '/' + kind + '/' + encodeURIComponent(slug);
@@ -156,6 +158,11 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
         assert(await page.getByRole('heading',{name:'Note: Letters from the mountains'}).isVisible());
         await page.goto(origin + '/');
         await page.screenshot({path: path.join(__dirname, 'home-' + width + '.png')});
+      }
+      if (route==='/' || route.startsWith('/search')) {
+        const excerpt = page.locator('.entry').filter({has:page.getByRole('link',{name:'Note: Letters from the mountains',exact:true})}).locator('.entry-excerpt');
+        assert.equal(await excerpt.textContent(),'Tom & Jerry <b> 🏸 &lt; \u00a0');
+        assert.equal(await excerpt.locator('b').count(),0,'decoded markup remains text');
       }
       if (route.startsWith('/post/')) {
         assert(await page.locator('.post-body pre').isVisible());

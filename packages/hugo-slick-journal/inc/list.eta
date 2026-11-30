@@ -1,4 +1,16 @@
 <% const archive=firekylin.archive;
+// Strip markup first: entity-encoded angle brackets represent text, not tags.
+const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:'\u00a0'};
+const visibleExcerpt = summary => {
+  const text = String(summary||'').replace(/<[^>]*>/g,'').replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi, (_,entity) => {
+    const name = entity.toLowerCase();
+    if(name[0]!=='#') return entities[name];
+    const code = name[1]==='x' ? Number.parseInt(name.slice(2),16) : Number.parseInt(name.slice(1),10);
+    return code>0 && code<=0x10ffff && !(code>=0xd800 && code<=0xdfff) ? String.fromCodePoint(code) : '\ufffd';
+  });
+  const points = Array.from(text);
+  return points.length>240 ? points.slice(0,240).join('')+'...' : text;
+};
 const segment = value => {
   const part=String(value||'');
   return /^(?:[A-Za-z0-9!_~*'().-]|%[0-9a-f]{2})+$/i.test(part)&&!/^(?:\.|%2e){1,2}$/i.test(part)?part:'';
@@ -12,7 +24,7 @@ const segment = value => {
 <% for(const c of categories){ const part=segment(c.pathname); if(!part)continue; %>
 <span>分类 [ <a href="/cate/<%= part %>"><%= c.name %></a> ]</span>
 <% } %></div>
-<p class="entry-excerpt"><%= archive.excerpt(240) %></p>
+<p class="entry-excerpt"><%= visibleExcerpt(archive.row?.summary) %></p>
 </article>
 <% } %></div>
 <% } else{ %><p>暂无文章。</p><% } %>
