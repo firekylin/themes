@@ -1,0 +1,30 @@
+{
+  "theme": "cleanr",
+  "origin": "disposable SQLite fixture",
+  "browser": "131.0.6778.0",
+  "width": [
+    1200,
+    390
+  ],
+  "routes": [
+    "/",
+    "/?page=2",
+    "/post/entry-0.html",
+    "/post/private.html",
+    "/page/about.html",
+    "/cate/reading",
+    "/tag/journal",
+    "/author/fixture-admin",
+    "/archives",
+    "/search.html?keyword=reading"
+  ],
+  "checks": [
+    "zip install",
+    "native HTML on every listed route",
+    "locked fixture absent",
+    "Wide rule-divided Georgia reading column with red visual day and semantically complete timestamp within headline",
+    "no horizontal overflow",
+    "JavaScript disabled",
+    "real local cover loaded and native keyboard-accessible search; article inline link underlined by default and visible solid keyboard focus"
+  ]
+}

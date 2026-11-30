@@ -1,0 +1,17 @@
+{
+  "name": "cleanr",
+  "title": "Cleanr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A bookish article column and simple rail, with a compact red day beside each headline.",
+  "license": "GPL-2.0-or-later",
+  "author": "Chandra Maharzan; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/cleanr/",
+  "firekylin": {
+    "type": "theme",
+    "id": "cleanr"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
