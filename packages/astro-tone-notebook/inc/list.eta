@@ -1,0 +1,24 @@
+<% const {archive,showLead}=firekylin; const entries=[];
+while(archive.next()){
+ const row=archive.row; const locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const path=showLead && entries.length===0 && !locked && row.options?.featuredImage;
+ const cover=typeof path==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(path)?path:'';
+ entries.push({date:archive.date('YYYY-MM-DD'),href:archive.permalink,title:archive.title(),summary:archive.excerpt(170),cover});
+} %>
+<% if(entries.length){ %>
+<% if(showLead && entries.length>1){ %>
+<nav aria-label="快速阅读" class="tone-jump"><ul>
+  <% for(const entry of entries.slice(1,3)){ %><li><a href="<%= entry.href %>"><%= entry.title %></a><time datetime="<%= entry.date %>"><%= entry.date %></time></li><% } %>
+</ul></nav><% } %>
+<ul class="content-list entries tone-stream">
+<% for(const [i,entry] of entries.entries()){ const lead=showLead&&i===0; %>
+<li class="title-list<%= lead?' tone-lead':'' %>"><article>
+  <div class="tone-copy">
+    <time class="content-meta" datetime="<%= entry.date %>"><%= entry.date %></time>
+    <h2><a class="content-link" href="<%= entry.href %>"><%= entry.title %></a></h2>
+    <% if(entry.summary){ %><p class="entry-summary"><%= entry.summary %></p><% } %>
+  </div>
+  <% if(lead){ %><div class="tone-media"><% if(entry.cover){ %><img src="<%= entry.cover %>" alt=""><% } %></div><% } %>
+</article></li><% } %>
+</ul><% } else { %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,system-ui,sans-serif);line-height:1.6}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.125em}
+:focus-visible{outline:2px solid var(--link);outline-offset:.22em}
+.skip-link{position:absolute;left:1rem;top:-6rem;background:var(--bg);padding:.55rem}
+.skip-link:focus{top: .55rem;z-index:1}
+.masthead,main,footer{width:min(calc(100% - 2.5rem),var(--width,52rem));margin-inline:auto}
+.masthead{display:flex;align-items:baseline;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding-block:1.5rem;border-bottom:1px solid var(--rule)}
+.masthead nav,.pagination,footer{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.site-title{font-weight:750;text-decoration:none;color:var(--ink)}
+main{padding-block:2.1rem 3rem;min-height:65vh;overflow-wrap:anywhere}
+main h1{margin:.2em 0;line-height:1.12;font-size:clamp(2rem,6vw,3.4rem);font-family:var(--display,var(--font,system-ui,sans-serif))}
+.entries{list-style:none;padding:0;margin:0}
+.content-meta,time,.entry-summary,.post-author{color:var(--muted)}
+.entry-summary,.post-author{margin:.3rem 0 0}
+.content-link{font-size:1.1rem;font-weight:650}
+.pagination{margin-top:2rem;align-items:center;justify-content:space-between}
+footer{padding-block:1.4rem 2rem;justify-content:space-between;border-top:1px solid var(--rule);color:var(--muted)}
+input,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:.35rem;padding:.4rem .55rem;max-width:100%}
+form[role=search]{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.post-content{margin-block:1.6rem;min-width:0}
+.post-content pre,.post-content .table-scroll{overflow:auto;max-width:100%}
+.post-content :is(img,video,iframe,audio){max-width:100%}
+.post-content :is(img,video){height:auto}
+.post-content blockquote{border-inline-start:.2rem solid var(--rule);margin-inline:0;padding-inline:1rem;color:var(--muted)}
+.post-tags{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;padding:0}
+.attachment-media :is(img,video,audio){max-width:100%}
+.attachment-media :is(img,video){height:auto}
+
+:root{color-scheme:light dark;--bg:#fff;--ink:#1b2328;--muted:#56626a;--rule:#d7dee2;--link:#1a5d80;--width:59rem;--font:system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#18222d;--ink:#e7eff4;--muted:#bac6d1;--rule:#405061;--link:#9bd9fa}}
+.masthead{border-bottom:0;padding-block:1.35rem}.masthead nav a{text-decoration:none;font-weight:680;font-size:.88rem}.masthead nav a:hover{text-decoration:underline}
+main{padding-top:1rem}
+.tone-intro{margin:3rem 0 1.15rem}.tone-intro h1{font-size:clamp(2rem,7vw,4.2rem);font-weight:770;letter-spacing:-.045em}.tone-intro p{margin:.5rem 0 0;color:var(--muted)}
+.tone-jump{max-width:32rem;border-top:1px solid var(--rule);margin:0 0 4rem;padding:.5rem 0}
+.tone-jump ul{margin:0;padding:0;list-style:none}.tone-jump li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem;padding:.2rem 0}.tone-jump a{font-weight:650;text-decoration:none}.tone-jump a:hover{text-decoration:underline}.tone-jump time{font-size:.87rem}
+.tone-stream .tone-lead{border-top:0;padding:0;margin:0 0 2.4rem}
+.tone-lead article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.72fr);align-items:start;gap:2rem}.tone-media{aspect-ratio:.83;border-radius:.8rem;overflow:hidden;background:radial-gradient(ellipse at 110% 0%,#e4f6fb 0 13%,transparent 46%),repeating-linear-gradient(138deg,#5d94ac 0 17%,#a8cde0 20% 40%,#d9edf4 48% 60%)}.tone-media img{display:block;height:100%;width:100%;object-fit:cover}
+.tone-copy h2{margin:.14rem 0;font-weight:720}.tone-lead h2{font-size:clamp(1.8rem,5vw,3.35rem);line-height:1.07;letter-spacing:-.04em}.tone-copy h2 a{font:inherit;color:var(--ink)}.tone-lead .entry-summary{max-width:39ch;font-size:1.07rem}
+.tone-copy time{font-size:.86rem}.tone-stream .title-list:not(.tone-lead){padding:.9rem 0;border-top:1px solid var(--rule)}
+@media(max-width:42rem){.tone-intro{margin:1rem 0 .7rem}.tone-jump{margin-bottom:1.75rem}.tone-lead article{grid-template-columns:1fr;gap:.7rem}.tone-media{aspect-ratio:1.5}}
