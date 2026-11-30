@@ -1,0 +1,14 @@
+{
+  "name": "hugo-386-journal",
+  "title": "Hugo.386 Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cobalt DOS journal with stacked taxonomy windows, a turquoise masthead, and yellow article links.",
+  "license": "Apache-2.0",
+  "author": "JM Fergeau; Firekylin contributors",
+  "homepage": "https://github.com/jmfergeau/hugo.386",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hugo-386-journal"},
+  "firekylin": {"type":"theme","id":"hugo-386-journal"},
+  "engines": {"firekylin":">=2.17.1"},
+  "configElements": [{"type":"text","name":"authorName","label":"作者名"}]
+}
