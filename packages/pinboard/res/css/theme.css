@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+body{margin:0;line-height:1.6}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible,a:focus{outline:2px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;z-index:10;left:12px;top:10px;transform:translateY(-200%);padding:.5rem;background:white;color:#222}
+.skip:focus{transform:none}
+h1,h2,h3,p{overflow-wrap:anywhere}
+form input{padding:.5rem;border:1px solid #aaa;max-width:100%;min-width:0}
+form button{padding:.5rem;border:1px solid transparent;background:#303030;color:white}
+form label{display:block}
+#main,.prose,.story{min-width:0;overflow-wrap:anywhere}
+.prose img,.prose iframe,.prose video,.prose audio,.theme-cover{max-width:100%}
+.prose img,.theme-cover{height:auto}
+.prose pre,.prose table{max-width:100%;overflow:auto}
+.prose pre{padding:1rem;background:#eee}
+.pagination{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0}
+.pagination a,.pagination span{padding:.3rem .6rem;border:1px solid #ccc}
+.story img{display:block;width:100%;object-fit:cover}
+footer{text-align:center;padding:2rem 1rem;font-size:.9rem}
+:root{--accent:#744114;background:repeating-linear-gradient(90deg,#e1c39d 0 2px,#e7cfae 2px 5px,#dec09c 5px 7px,#ead3b3 7px 13px);color:#262420;font:16px/1.53 system-ui,sans-serif}
+.pinboard-frame{max-width:1190px;margin:0 auto;background:#f8f8f8;border:1px solid #ad9779;min-height:100vh}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:2rem clamp(1rem,3vw,2.45rem);border-top:4px solid #151515;background:#f8f8f8}
+.mast-title{font:italic 600 clamp(1.6rem,4.5vw,2.6rem)/1.1 Georgia,serif}.pin-mark{font-size:.8em;margin-right:.42rem}.mast-rss{border-radius:50%;background:#dedbd6;color:#342d25;display:grid;place-items:center;width:3.1rem;height:3.1rem;font-size:.79rem;font-weight:700}
+nav[aria-label="主导航"]{background:#191919;color:#fff}nav[aria-label="主导航"] ul{display:flex;list-style:none;flex-wrap:wrap;margin:0;padding:0 1rem}nav[aria-label="主导航"] a{display:block;padding:.78rem .87rem;font-size:.85rem}nav[aria-label="主导航"] a:hover{background:#323232}
+.feature-band{position:relative;background:#282522}
+.feature-track{display:flex;overflow:auto;scroll-snap-type:x mandatory;margin:0;padding:0;list-style:none}
+.feature-track:focus{outline:2px solid white;outline-offset:-4px}
+.feature-track li{min-width:0;flex:0 0 100%;scroll-snap-align:start}.feature-track a{display:block;position:relative;color:white}
+.feature-track img{display:block;width:100%;aspect-ratio:3.15/1;object-fit:cover;filter:brightness(.82)}
+.feature-track span{position:absolute;right:0;bottom:26%;padding:.5rem 1rem;color:#fff;background:#171410b8;font:400 clamp(1.05rem,3vw,1.85rem) system-ui;max-width:85%;overflow-wrap:anywhere}
+.feature-band nav{display:flex;justify-content:flex-end;gap:.3rem;padding:.32rem .7rem}
+.feature-band nav a{width:1.45rem;height:1.45rem;color:#fff;font:600 .78rem/1.45rem system-ui;text-align:center;border-radius:50%;background:#574538}
+.tagline{text-align:center;margin:0;background:#ecebea;padding:.72rem;font:italic 1.1rem Georgia,serif;border-bottom:1px solid #d8d6d2}
+.reading-desk{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1.15fr);gap:1.6rem;padding:1.4rem 1.25rem 0}
+.story-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.story{background:#fff;box-shadow:0 1px 3px #0002;border:1px solid #e5e0d9;padding:.65rem}
+.story-cover{display:block;margin-bottom:.5rem}.story img,.theme-cover{width:100%;aspect-ratio:1.6/1;object-fit:cover}
+.story h2,.theme-heading h1{font:620 clamp(1.12rem,2.2vw,1.65rem)/1.2 system-ui;margin:0 0 .4rem}.story p{margin:.35rem 0 .55rem;font-size:.9rem}
+.date-flag{display:block;margin-top:.4rem;color:#5d574e;font-size:.76rem}
+.publication-widgets section{border-top:1px solid #d6d1ca;padding:.6rem 0;margin:0 0 .8rem}.publication-widgets p{margin:.25rem 0}.publication-widgets h2{margin:0 0 .35rem;font-size:.97rem}.publication-widgets ul{margin:.2rem 0;padding-left:1.2rem}.publication-widgets input{width:66%}
+.read-more,.prose a,.publication-widgets a{color:var(--accent);text-decoration:underline}
+@media(max-width:730px){.reading-desk{grid-template-columns:minmax(0,1fr);padding:.9rem .8rem 0;gap:1rem}.mast{padding:1.3rem .85rem}.feature-track img{aspect-ratio:2/1}}
+@media(max-width:490px){.story-index{grid-template-columns:minmax(0,1fr)}}
