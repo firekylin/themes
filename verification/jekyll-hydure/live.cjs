@@ -12,6 +12,7 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright-core');
 
 const theme = 'jekyll-hydure';
 const repository = path.resolve(__dirname, '../..');
+const version = require(path.join(repository,'packages',theme,'package.json')).version;
 const core = process.env.FIREKYLIN_CHECKOUT;
 if (!core) throw Error('Set FIREKYLIN_CHECKOUT');
 const port = Number(process.env.JEKYLL_HYDURE_TEST_PORT || 8986);
@@ -55,7 +56,7 @@ m.build_theme(d, r, m.theme_files(d))
     themesPath:path.join(site,'themes'), backupPath:path.join(site,'backups'),
     firekylinVersion:coreRequire('./package.json').version
   });
-  await installer.install(fs.readFileSync(path.join(repository,'dist', theme + '-0.1.0.zip')));
+  await installer.install(fs.readFileSync(path.join(repository,'dist', theme + '-' + version + '.zip')));
   db = new Database(path.join(site, 'data/firekylin.sqlite'));
   function set(key, value) {
     db.prepare('INSERT INTO fk_options (key,value) VALUES (?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value').run(key,value);
@@ -88,10 +89,12 @@ m.build_theme(d, r, m.theme_files(d))
   fs.writeFileSync(path.join(site,'themes',theme,'res','fixture.svg'),
     '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210"><rect width="400" height="210" fill="#b4475a"/></svg>');
   db.exec(`
-    INSERT INTO fk_cate(name,pathname) VALUES ('随笔','notes');
+    INSERT INTO fk_cate(name,pathname) VALUES ('随笔','notes'),('分类百分号','分组%');
     INSERT INTO fk_post_cate(post_id,cate_id) SELECT id,(SELECT id FROM fk_cate WHERE pathname='notes') FROM fk_post WHERE pathname='hello';
-    INSERT INTO fk_tag(name,pathname) VALUES ('生活','life');
+    INSERT INTO fk_post_cate(post_id,cate_id) SELECT id,(SELECT id FROM fk_cate WHERE pathname='分组%') FROM fk_post WHERE pathname='hello';
+    INSERT INTO fk_tag(name,pathname) VALUES ('生活','life'),('手记百分号','手记%');
     INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE pathname='life') FROM fk_post WHERE pathname='hello';
+    INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE pathname='手记%') FROM fk_post WHERE pathname='hello';
   `);
   server = spawn(process.execPath,[path.join(core,'bin/firekylin.js')],{cwd:site,stdio:['ignore','ignore','pipe']});
   let errors = '';
@@ -150,6 +153,20 @@ m.build_theme(d, r, m.theme_files(d))
     assert.equal(await page.locator('.post-header h1').innerText(),'笔记本里的小事');
     assert.equal(await page.locator('.post-content h2').first().getAttribute('id'),'notes');
     await page.screenshot({path:path.join(__dirname,'post-'+width+'.png')});
+    const links = [
+      {name:'分类百分号',path:'/cate/'+encodeURIComponent('分组%')},
+      {name:'#手记百分号',path:'/tag/'+encodeURIComponent('手记%')}
+    ];
+    for (const link of links) {
+      await page.goto(origin+'/post/hello.html');
+      const anchor=page.getByRole('link',{name:link.name,exact:true});
+      const href=await anchor.getAttribute('href');
+      assert.equal(href,link.path);
+      const [response] = await Promise.all([page.waitForNavigation(), anchor.click()]);
+      assert.equal(response?.status(),200,link.name);
+      assert.match(await page.locator('main h1').innerText(),/百分号/);
+    }
+
     await page.goto(origin+'/attachment/fixture.html');
     assert.equal(await page.locator('.attachment-media a[download]').innerText(),'Illustration');
     assert(await page.locator('.attachment-media img').evaluate(img => img.complete && img.naturalWidth > 0));
@@ -165,7 +182,7 @@ m.build_theme(d, r, m.theme_files(d))
   assert.match(await plain.locator('main').innerText(),/A small library/);
   await nojs.close();
   assert.deepEqual(browserErrors,[]);
-  console.log('22 installed SQLite browser routes; dated list, search, pagination, home presentation, article markup and attachments verified');
+  console.log('22 installed SQLite browser routes; dated list, search, pagination, home presentation, article markup, once-encoded taxonomy links and attachments verified');
 })().catch(error => {
   console.error(error);
   process.exitCode = 1;
