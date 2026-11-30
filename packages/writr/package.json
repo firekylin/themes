@@ -1,0 +1,17 @@
+{
+  "name": "writr",
+  "title": "Writr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A bold turquoise navigation rail and charcoal timeline beside light article cards.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/writr/",
+  "firekylin": {
+    "type": "theme",
+    "id": "writr"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
