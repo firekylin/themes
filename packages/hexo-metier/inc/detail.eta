@@ -39,7 +39,7 @@ const minutes=Math.ceil((rawText.match(/[A-Za-z0-9]+|[\p{Script=Han}\p{Script=Hi
   </div>
   <% if(!protectedForm && firekylin.kind==='post'){ %>
   <footer class="bottom-teaser">
-    <section><h2 class="index-headline"><span>作者</span></h2><% if(avatar){ %><img class="author-image" src="<%= avatar %>" alt=""><% } %><strong><%= author || site.title() %></strong><% if(config.authorBio){ %><p><%= config.authorBio %></p><% } %></section>
+    <section><h2 class="index-headline"><span>作者</span></h2><% if(avatar){ %><img class="author-image" src="<%= avatar %>" width="80" height="80" alt=""><% } %><strong><%= author || site.title() %></strong><% if(config.authorBio){ %><p><%= config.authorBio %></p><% } %></section>
     <section><h2 class="index-headline"><span>订阅与发布</span></h2><a href="/rss.xml">订阅 RSS</a><p>由 Firekylin 发布</p></section>
   </footer>
   <% } %>
