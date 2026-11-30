@@ -1,0 +1,17 @@
+{
+  "name": "spun",
+  "title": "Spun",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A circle-based reading index with optional grayscale art and native links.",
+  "license": "GPL-2.0-or-later",
+  "author": "Caroline Moore; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/spun/",
+  "firekylin": {
+    "type": "theme",
+    "id": "spun"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
