@@ -101,6 +101,20 @@
     },
     {
       "type": "theme",
+      "name": "afterlight",
+      "id": "afterlight",
+      "version": "0.1.0",
+      "title": "Afterlight",
+      "description": "A contrast-safe monochrome journal over a full-screen optional background.",
+      "download": "https://github.com/firekylin/themes/releases/download/afterlight-v0.1.0/afterlight-0.1.0.zip",
+      "integrity": "sha512-mR7ROTCFDxwhZZn6HodVFQRSi6sP5VCjERt/b81v5oM+m14ZjOInj1n9jZdUAYYsByC6PrFZs4Si6V4XmawlRg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/afterlight/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "airspace-hugo",
       "id": "airspace-hugo",
       "version": "0.1.0",
