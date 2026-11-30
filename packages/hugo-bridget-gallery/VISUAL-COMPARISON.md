@@ -1,0 +1,3 @@
+# Visual comparison
+
+The [pinned upstream screenshot](https://github.com/Sped0n/bridget/blob/176936406ddc3d3bce3b34e2be697a682971015e/images/screenshot.jpg) shows staggered, overlapping photographs on a white field with a narrow legend below. The Firekylin screenshot is captured from an installed fixture using original CSS shapes and a synthetic first cover. The stage and spare caption band remain, while source slideshow and lightbox controls are replaced by a normal article link and archive index. Home pages after page one, search and filtered lists render the article index without the featured stage. No external resources or JavaScript are needed by the gallery.
