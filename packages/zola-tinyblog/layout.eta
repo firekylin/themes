@@ -1,0 +1,25 @@
+<% const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; %>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/upstream.css') %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  
+</head>
+<body >
+  <a class="skip" href="#main">К содержимому</a>
+<header class="top"><div class="row">
+      <a class="brand" href="/"><%= site.title() %></a>
+      <nav aria-label="Главное меню"><ul class="native-nav"><% const links=new Map([['/','Главная'],['/archives','Архив'],['/categories','Рубрики'],['/tags','Метки'],['/search.html','Поиск']]);
+for(const item of site.navigation||[]){ if(/^(https?:\/\/|\/(?!\/))/i.test(String(item.url||'')))links.set(item.url,item.label); }
+for(const [url,label] of links){ %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+      
+    </div></header>
+  <main id="main" class="shell"><%~ block('content') %></main>
+  <footer class="site-foot"><p><%= cfg.footerText||site.description() %></p><small><%= cfg.authorName||site.title() %> · <a href="https://github.com/tinyops-ru/tinyblog-zola-theme">TinyBlog by Evgeny Lebedev</a></small></footer>
+</body>
+</html>

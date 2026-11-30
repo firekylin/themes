@@ -1,0 +1,1 @@
+<% const a=firekylin.archive;let count=0; while(a.next()){count++;const date=a.date('YYYY-MM-DD');%><article class="entry"><h2><a href="<%= a.permalink %>"><%= a.title() %></a></h2><time datetime="<%= date %>"><%= String(date).split('-').reverse().join('.') %></time></article><%}if(!count){%><p>Записей пока нет.</p><%}%>

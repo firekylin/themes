@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'search'}); %>
+<% block('title',()=>{ %><%= 'Поиск · '+site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <h1>Поиск</h1>
+<form class="search" action="/search.html" method="get" role="search">
+  <label for="keyword">Запрос</label>
+  <input id="keyword" name="keyword" value="<%= archive.keyword %>" required>
+  <button type="submit">Поиск</button>
+</form>
+  
+  <div class="compact-feed"><%~ include('./inc/list',{archive}) %></div>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
