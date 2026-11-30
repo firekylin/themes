@@ -1,0 +1,29 @@
+{
+  "name": "pluxml-thespring",
+  "title": "The Spring",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A framed botanical journal with a moss-green reading pane and navigation below the entire inset.",
+  "license": "CC-BY-2.5 AND MIT",
+  "author": "Free CSS Templates; Firekylin contributors",
+  "homepage": "https://github.com/pluxml/PluXml-Themes/tree/24ae2127c1d0d87d0a60cbe2f65df1208c25b173/theme-thespring",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pluxml-thespring"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pluxml-thespring"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
