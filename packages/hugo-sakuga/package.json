@@ -1,0 +1,34 @@
+{
+  "name": "hugo-sakuga",
+  "title": "Sakuga by YTSakura233",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Comic-panel editorials with ink outlines, hard shadows and brief CSS-only impact cues.",
+  "license": "MIT",
+  "author": "YTSakura233; Firekylin contributors",
+  "homepage": "https://github.com/YTSakura233/hugo-theme-sakuga",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-sakuga"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-sakuga"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
