@@ -10497,6 +10497,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-kraft-masonry",
+      "id": "hugo-kraft-masonry",
+      "version": "0.1.0",
+      "title": "Kraft Masonry",
+      "description": "Warm bento journal with alternating wide cards and server-rendered category navigation.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-kraft-masonry-v0.1.0/hugo-kraft-masonry-0.1.0.zip",
+      "integrity": "sha512-Pe68Uo3uQXMjsim912jA0kS9fT4qDsl2BF7tSbRe2+fs4io1R0NDwyExwKHeX9cdq7ijGHx39rLEYLD63CzhrQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-kraft-masonry/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-kuan",
       "id": "hugo-kuan",
       "version": "0.1.0",
@@ -13851,6 +13865,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/jekyll-dinky-v0.1.0/jekyll-dinky-0.1.0.zip",
       "integrity": "sha512-UFwKsWpJ9yuguWGssUnO9++ZLi6xlbIHunjZoigjvvdf5m6LvtLT7tt1zcK9Fk16EYtkGF9u4t7AvxZRavJIYg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-dinky/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "jekyll-emergence",
+      "id": "jekyll-emergence",
+      "version": "0.1.0",
+      "title": "Emergence",
+      "description": "Academic editorial theme with a light-weight period-marked heading, numbered taxonomy navigation and flat, ordered publication entries.",
+      "download": "https://github.com/firekylin/themes/releases/download/jekyll-emergence-v0.1.0/jekyll-emergence-0.1.0.zip",
+      "integrity": "sha512-V1MT/LhPmFN2FQKIye7Y3FkGteK1OKtaqoqp40YdOoNrqFIrWNpt+X3ci5o8UsD3ADFHlmImFOHSziyQIR/Vvw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/jekyll-emergence/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
