@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="field"><stop stop-color="#25231b"/><stop offset="1" stop-color="#0e1714"/></radialGradient>
+    <linearGradient id="petal" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f64a5a"/><stop offset=".58" stop-color="#a51532"/><stop offset="1" stop-color="#470b1c"/></linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="64" fill="url(#field)"/>
+  <path d="M64 68C60 84 70 96 63 128M59 94C40 87 38 77 32 79C34 98 46 108 63 104M65 111C78 89 90 87 100 91C94 110 81 116 65 117M41 59C23 64 16 72 12 89C32 84 40 76 48 64M82 60C102 65 108 57 116 63C104 79 89 82 75 74" fill="#355844" stroke="#4a6e51" stroke-width="2"/>
+  <path d="M63 80c-9-6-32-9-33-28c-1-9 4-15 10-17c0-13 14-24 26-16c10-7 26 0 27 11c18 4 21 27 6 39c-12 12-26 4-36 11z" fill="#6f1129"/>
+  <path d="M39 37c-11 12 1 25 17 29c-4-7-3-17-1-22c-7 4-12 4-16-7zm53-3c13 1 15 17 3 25c-2-9-9-11-17-13c8-1 14-4 14-12zm-37 38c5-11 26-21 38-12c-4 15-23 16-38 12z" fill="url(#petal)"/>
+  <path d="M44 32c3-9 14-11 22-7c5-4 17-6 22 2c10 15-16 16-21 24c-6 8-6 15-7 17c-9-11-5-21 2-27c-14 1-20-2-18-9z" fill="url(#petal)"/>
+  <path d="M55 35c4-7 17-9 22-3c3 4-3 7-9 7c5-2 5-5 2-5c-4-1-9 1-15 1z" fill="#ff7b79"/>
+  <path d="M21 33l2 6 6 2-6 2-2 6-2-6-6-2 6-2zm84-12 2 4 4 2-4 2-2 4-2-4-4-2 4-2z" fill="#d38a83" opacity=".65"/>
+</svg>

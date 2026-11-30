@@ -1,0 +1,14 @@
+{
+  "name": "hugo-red-rose-journal",
+  "title": "Red Rose Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A nearly black personal journal with a circular original red-rose emblem, spare masthead, and quiet writing list.",
+  "license": "MIT",
+  "author": "Aziz (httpsecure); Firekylin contributors",
+  "homepage": "https://github.com/httpsecure/hugo-theme-red-rose",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hugo-red-rose-journal"},
+  "firekylin":{"type":"theme","id":"hugo-red-rose-journal"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[{"type":"text","name":"intro","label":"首页问候"},{"type":"text","name":"authorName","label":"作者名"}]
+}
