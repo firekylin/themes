@@ -1,0 +1,26 @@
+<% const site = await firekylin.widget('Widget_Options'); const config = site.themeConfig || {}; const safeURL = value => /^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||'')); const cover=safeURL(config.cover) ? config.cover : ''; %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>">
+<title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body class="jekyll-hydure">
+<a class="skip-link" href="#main">跳转到正文</a>
+<header class="hydure-rail">
+<% if (cover) { %><img class="rail-cover" src="<%= cover %>" alt=""><% } %>
+<div class="rail-inner">
+<a class="site-title" href="/"><%= site.title() %></a>
+<% if(site.description()){ %><p class="tagline"><%= site.description() %></p><% } %>
+<nav aria-label="主导航">
+<% const seen = new Set(); for (const item of [{url:'/',label:'首页'},...(site.navigation || []),{url:'/archives',label:'归档'},{url:'/categories',label:'分类'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]) {
+ if (!safeURL(item.url) || seen.has(item.url)) continue; seen.add(item.url); %>
+<a href="<%= item.url %>"><%= item.label %></a>
+<% } %>
+</nav>
+</div></header>
+<div class="hydure-reading">
+<main id="main"><%~ block('content') %></main>
+<footer class="site-footer"><span><%= config.footerText || site.title() %></span><a href="/rss.xml">RSS</a></footer>
+</div>
+</body></html>
