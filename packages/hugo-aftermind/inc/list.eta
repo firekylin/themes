@@ -1,0 +1,33 @@
+<%
+const archive = firekylin.archive;
+const rows = [];
+while (archive.next()) rows.push({
+  date: archive.date('YYYY-MM-DD'),
+  url: archive.permalink,
+  title: archive.title(),
+  summary: archive.excerpt(190)
+});
+const lead = firekylin.feature ? rows.shift() : null;
+%>
+<% if (lead) { %>
+<section class="lead-grid" aria-label="最新记录">
+  <article class="record-lead entry">
+    <span class="record-kicker">最新记录</span>
+    <time datetime="<%= lead.date %>"><%= lead.date %></time>
+    <h2><a href="<%= lead.url %>"><%= lead.title %></a></h2>
+    <% if (lead.summary) { %><p><%= lead.summary %></p><% } %>
+  </article>
+  <div class="archive-plate" aria-hidden="true"><span class="plate-lines"></span></div>
+</section>
+<% } %>
+<% if (rows.length) { %>
+  <% if (lead) { %><h2 class="record-kicker">近期记录</h2><% } %>
+  <ol class="record-list">
+  <% for (const row of rows) { %>
+    <li class="entry">
+      <time datetime="<%= row.date %>"><%= row.date %></time>
+      <h2><a href="<%= row.url %>"><%= row.title %></a></h2>
+    </li>
+  <% } %>
+  </ol>
+<% } else if (!lead) { %><p>暂无文章。</p><% } %>

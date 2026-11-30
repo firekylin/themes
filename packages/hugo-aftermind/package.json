@@ -1,0 +1,34 @@
+{
+  "name": "hugo-aftermind",
+  "title": "Aftermind",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Archival paper journal with a split lead, a dated system rail and deliberate time gaps.",
+  "license": "MIT",
+  "author": "WayJam So; Firekylin contributors",
+  "homepage": "https://github.com/wayjam/hugo-theme-aftermind",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-aftermind"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-aftermind"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
