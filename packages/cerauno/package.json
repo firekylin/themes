@@ -1,0 +1,17 @@
+{
+  "name": "cerauno",
+  "title": "Cerauno",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A bright magazine with a centered masthead, split story bylines and two useful editorial sidebars.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/cerauno/",
+  "firekylin": {
+    "type": "theme",
+    "id": "cerauno"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
