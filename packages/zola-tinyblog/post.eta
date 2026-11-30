@@ -1,0 +1,6 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'post'}); const found=archive.next(); %>
+<% block('title',()=>{ %><%= found?archive.title()+' · ':'' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(found){ %><%~ include('./inc/detail',{archive,kind:'post'}) %>
+  <%~ firekylin.comment({title:'Комментарии'}) %><% }else{ %><p>Нет содержимого.</p><% } %>
+<% }) %>
