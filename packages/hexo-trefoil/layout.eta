@@ -1,0 +1,32 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const config = site.themeConfig || {};
+const safeUrl = url => /^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(url||''));
+const nav = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签']]);
+for(const item of site.navigation||[]){
+  if(safeUrl(item.url)) nav.set(item.url,item.label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header id="header">
+    <nav id="nav" aria-label="主导航">
+      <a class="site-name" href="/"><% if(safeUrl(config.siteLogo)){ %><img src="<%= config.siteLogo %>" width="24" height="24" alt=""><% } %><%= site.title() %></a>
+      <div class="menus"><% for(const [url,label] of nav){ %><a href="<%= url %>"><%= label %></a><% } %></div>
+      <a class="search-link" href="/search.html" aria-label="搜索"><span aria-hidden="true">⌕</span> 搜索</a>
+    </nav>
+  </header>
+  <main id="main"><%~ block('content') %></main>
+  <footer class="site-footer"><%= config.footerText || site.title() %> · <a href="/rss.xml">RSS</a> · <a href="https://github.com/noionion/hexo-theme-trefoil">Trefoil</a></footer>
+</body>
+</html>

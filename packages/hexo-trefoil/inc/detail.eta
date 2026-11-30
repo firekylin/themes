@@ -1,0 +1,37 @@
+<%
+const {archive,kind} = firekylin;
+const row = archive.row || {};
+const title = archive.title();
+const date = archive.date('YYYY-MM-DD');
+const html = archive.content();
+const locked = row.password_protected || (typeof html==='string' && /<input\b[^>]*\bname=["']protectPassword["']/i.test(html));
+const fields = row.fields || row.options?.fields || {};
+const subtitle = !locked && typeof fields.subtitle==='string' ? fields.subtitle : '';
+const attachment = row.options?.attachment || {};
+const mime = String(attachment.mime||'');
+const canDownload = kind==='attachment' && !locked && /^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(attachment.url||''));
+%>
+<div class="typesetting">
+  <article class="detail">
+    <header class="post-head">
+      <nav class="post-folder" aria-label="文章位置"><a href="/">首页</a> / <%= kind==='post'?'文章':kind==='page'?'页面':'附件' %><% if(!locked){ %><%~ include('./terms',{archive}) %><% } %></nav>
+      <p class="post-meta"><time datetime="<%= date %>"><%= date %></time></p>
+      <h1 class="post-title"><%= title %></h1>
+      <% if(subtitle){ %><p class="subtitle"><%= subtitle %></p><% } %>
+    </header>
+    <div class="post-body">
+      <% if(canDownload){ %><figure class="attachment-media">
+        <% if(mime.startsWith('image/')){ %><img src="<%= attachment.url %>" alt="<%= title %>">
+        <% } else if(mime.startsWith('audio/')){ %><audio src="<%= attachment.url %>" preload="metadata" controls></audio>
+        <% } else if(mime.startsWith('video/')){ %><video src="<%= attachment.url %>" preload="metadata" controls></video><% } %>
+        <p><a href="<%= attachment.url %>" download><%= attachment.name || '下载附件' %></a></p>
+      </figure><% } %>
+      <%~ html %>
+    </div>
+  </article>
+</div>
+<% if(!locked && kind==='post'){ %>
+<nav class="post-context" aria-label="文章导航">
+  <% for(const [relation,label] of [['prev','上一篇'],['next','下一篇']]){ const link = row[relation]; if(link?.pathname && link.title){ %><a rel="<%= relation %>" href="<%= archive.permalinkFor(link) %>"><small><%= label %></small><%= link.title %></a><% } } %>
+</nav>
+<% } %>

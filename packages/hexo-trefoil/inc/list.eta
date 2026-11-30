@@ -1,0 +1,26 @@
+<%
+const archive = firekylin.archive;
+const validSegment = value => /^(?:[A-Za-z0-9!_~*\x27().-]|%[0-9a-f]{2})+$/i.test(value) && !/^(?:\.|%2e){1,2}$/i.test(value);
+const groups = new Map();
+while(archive.next()){
+  const fields = archive.row?.fields || archive.row?.options?.fields || {};
+  const name = firekylin.grouped && typeof fields.seriesName === 'string' ? fields.seriesName.trim() : '';
+  const slug = name && typeof fields.seriesCategory === 'string' ? encodeURIComponent(fields.seriesCategory.trim().toWellFormed()) : '';
+  const key = JSON.stringify([name,slug]);
+  const href = validSegment(slug) ? '/cate/' + slug : '';
+  if(!groups.has(key)) groups.set(key,{name,href,entries:[]});
+  groups.get(key).entries.push({title:archive.title(),url:archive.permalink,date:archive.date('YYYY-MM-DD'),
+    subtitle:typeof fields.subtitle === 'string' ? fields.subtitle : ''});
+}
+%>
+<% if(groups.size){ %><div class="collection-list"><% for(const {name,href,entries} of groups.values()){ %>
+  <section class="collection">
+    <% if(firekylin.grouped){
+      if(href){ %><h2><a href="<%= href %>"><%= name %></a></h2><% }
+      else { %><h2><%= name || '单篇文章' %></h2><% }
+    } %>
+    <ul><% for(const entry of entries){ %>
+      <li class="recent-post"><a class="entry-link" href="<%= entry.url %>"><%= entry.title %><% if(entry.subtitle){ %><span class="subtitle">：<%= entry.subtitle %></span><% } %></a><time datetime="<%= entry.date %>"><%= entry.date %></time></li>
+    <% } %></ul>
+  </section>
+<% } %></div><% } else { %><p>暂无文章。</p><% } %>
