@@ -1,0 +1,5 @@
+<% const a=firekylin.archive;const years=new Map();while(a.next()){const year=String(a.date('YYYY-MM-DD')).slice(0,4);if(!/^\d{4}$/.test(year))continue;if(!years.has(year))years.set(year,[]);years.get(year).push({title:a.title(),date:a.date('YYYY-MM-DD'),link:a.permalink,summary:a.excerpt(180)});} %>
+<% if(years.size>1){%><nav class="year-jumps" aria-label="跳至年份"><ul><% for(const year of years.keys()){%><li><a href="#year-<%= year %>"><%= year %></a></li><%}%></ul></nav><%}%>
+<% for(const [year,rows] of years){ %><section class="year-group" id="year-<%= year %>"><h2><%= year %></h2>
+<% for(const item of rows){ %><article class="record"><time datetime="<%= item.date %>"><%= item.date %></time><h3><a href="<%= item.link %>"><%= item.title %></a></h3><p><%= item.summary %></p></article><% } %></section><% } %>
+<% if(!years.size){%><p>暂无文章。</p><% } %>
