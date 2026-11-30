@@ -1,0 +1,17 @@
+{
+  "name": "hatch",
+  "title": "Hatch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A photographic portfolio with a text-and-image introduction and a responsive mosaic of article covers.",
+  "license": "GPL-2.0-only",
+  "author": "AlienWP; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/hatch/",
+  "firekylin": {
+    "type": "theme",
+    "id": "hatch"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

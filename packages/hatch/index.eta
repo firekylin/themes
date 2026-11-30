@@ -1,0 +1,22 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const featured = (archive.pagination?.currentPage || 1) === 1 ? (archive.stack || []).filter(row => {
+  const image = String(row?.options?.featuredImage || '');
+  return !row.password_protected && !row.options?.postPasswordHash && !!row.title && row.title !== '此内容被密码保护' && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(image);
+}) : [];
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('featured', () => { %>
+  <% if (featured.length) { const lead = featured[0]; %>
+  <section aria-label="精选作品" class="feature-band">
+    <p><%= site.description() %></p>
+    <a href="<%= archive.permalinkFor(lead) %>" aria-label="<%= lead.title %>"><img src="<%= lead.options.featuredImage %>" alt=""></a>
+  </section>
+  <% } %>
+<% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <%~ include('./inc/list', { archive }) %>
+<% }) %>
