@@ -31,7 +31,10 @@ main{min-width:0}
 
 :root{color-scheme:light dark;--bg:#e6eafa;--ink:#29233d;--theme:#4b3c8d;--muted:#544d68;--paper:#faf9fff0;--bar:#e7e2f2;--line:#c6bfd8;--dock:#f2edffef;--wall1:#f6dded;--wall2:#c8e6f9;--shadow:#413d7022}
 body{color:var(--ink);background:radial-gradient(ellipse at 17% 20%,var(--wall1),transparent 50%),radial-gradient(ellipse at 89% 65%,var(--wall2),transparent 55%),var(--bg);min-height:100vh}
-.fk-mac-desktop{padding-bottom:6rem}
+:root{--fk-dock-clearance:calc(6rem + env(safe-area-inset-bottom,0px))}
+.fk-mac-desktop{padding-bottom:var(--fk-dock-clearance)}
+/* Keep links brought into view above the fixed desktop dock. */
+@media(min-width:761px){html{scroll-padding-block-end:var(--fk-dock-clearance)}}
 .fk-saas-inner,.fk-footer{width:min(1120px,calc(100% - 44px));margin-inline:auto}
 .fk-saas-bar{background:var(--paper);border-bottom:1px solid var(--line)}
 .fk-saas-bar .fk-saas-inner{padding:.45rem 0}

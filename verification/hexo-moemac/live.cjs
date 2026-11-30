@@ -136,7 +136,15 @@ async function verify() {
       await page.keyboard.press('Tab');
       assert.equal(await page.evaluate(() => document.activeElement.className), 'fk-skip');
       assert.equal(await page.locator('.fk-skip').evaluate(el=>getComputedStyle(el).outlineStyle), 'solid');
-      await page.locator('.pagination a[rel="next"]').click();
+      const next = page.locator('.pagination a[rel="next"]');
+      if (width === 1440) {
+        await next.evaluate(el => el.scrollIntoView({ block: 'end' }));
+        const nextBounds = await next.boundingBox();
+        const dockBounds = await dock.boundingBox();
+        assert(nextBounds && dockBounds && nextBounds.y + nextBounds.height <= dockBounds.y,
+          'Scrolled pagination must clear the fixed dock');
+      }
+      await next.click();
       await page.waitForURL('**/?page=2');
       await page.goto(origin + '/post/note-1.html');
       assert.equal(await page.locator('.fk-prose h2').textContent(), '阅读与记录');
