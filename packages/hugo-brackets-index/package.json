@@ -1,0 +1,22 @@
+{
+  "name": "hugo-brackets-index",
+  "title": "Brackets Index",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A narrow lavender-framed journal with bracketed identity and date-and-content metadata columns.",
+  "license": "MIT",
+  "author": "Michele Dinelli; Firekylin contributors",
+  "homepage": "https://github.com/micheledinelli/brackets",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-brackets-index"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-brackets-index"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
