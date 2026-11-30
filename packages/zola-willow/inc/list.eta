@@ -1,0 +1,2 @@
+<% const archive=firekylin.archive;const show=Boolean(firekylin.recent);let count=0;while(archive.next()){count++;if(count===1&&show){%><section class="recent-wrap"><h2>最近文章</h2><%}else if(count===6&&show){%></section><h2 class="more-title">全部文章</h2><%}%>
+<div class="entry"><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><a href="<%= archive.permalink %>"><%= archive.title() %></a></div><%}if(show&&count>0&&count<6){%></section><%}else if(!count){%><p>暂无文章。</p><%}%>

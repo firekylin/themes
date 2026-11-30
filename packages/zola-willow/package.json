@@ -1,0 +1,34 @@
+{
+  "name": "zola-willow",
+  "title": "Willow by chaojie",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A floating reader card, dotted menu, and five recent entries before the dated writing index.",
+  "license": "MIT",
+  "author": "chaojie; Firekylin contributors",
+  "homepage": "https://github.com/ischaojie/willow",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/zola-willow"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "zola-willow"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}
