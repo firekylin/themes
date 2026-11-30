@@ -1,0 +1,46 @@
+<% const archive=firekylin.archive;
+const site=firekylin.site;
+const config=site.themeConfig||{};
+const allowURL=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const date=archive.date('YYYY-MM-DD');
+const author=archive.author('display_name') || archive.author();
+const avatar=allowURL(config.authorAvatar) ? config.authorAvatar : '';
+const content=archive.content();
+const protectedForm=archive.row?.password_protected || typeof content==='string' && /<input\b[^>]*\bname=["']protectPassword["']/i.test(content);
+const feature=!protectedForm && firekylin.kind==='post' && allowURL(archive.row?.featuredImage) ? archive.row.featuredImage : '';
+const rawText=protectedForm ? '' : String(archive.row?.markdown_content || content || '').replace(/<[^>]*>|&(?:#\d+|#x[\da-f]+|[a-z][a-z\d]+);/gi,' ');
+const minutes=Math.ceil((rawText.match(/[A-Za-z0-9]+|[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/gu)||[]).length / 220);
+%>
+<article class="entry">
+  <header class="noarticleimage<%= feature ? ' has-cover' : '' %>">
+    <% if(feature){ %><img class="post-feature" src="<%= feature %>" alt=""><% } %>
+    <h1 class="post-title"><%= archive.title() %></h1>
+    <div class="post-meta">
+       <% if(avatar && !protectedForm){ %><img class="author-image" src="<%= avatar %>" alt=""><% } %>
+       <% if(author && !protectedForm){ %><strong><%= author %></strong> · <% } %><time datetime="<%= date %>"><%= date %></time>
+       <% if(minutes){ %> · <span><%= minutes %> 分钟阅读</span><% } %>
+       <% if(!protectedForm){ %><%~ include('./terms',{archive}) %><% } %>
+    </div>
+  </header>
+  <div class="post-body post-content">
+    <% if(!protectedForm && firekylin.kind==='attachment'){
+      const file=archive.row?.options?.attachment||{};
+      const mime=String(file.mime||'');
+      if(allowURL(file.url)){
+    %>
+    <figure class="attachment-media">
+      <% if(mime.startsWith('image/')){ %><img src="<%= file.url %>" alt="<%= archive.title() %>">
+      <% } else if(mime.startsWith('audio/')){ %><audio src="<%= file.url %>" preload="metadata" controls></audio>
+      <% } else if(mime.startsWith('video/')){ %><video src="<%= file.url %>" preload="metadata" controls></video><% } %>
+      <p><a href="<%= file.url %>" download><%= file.name || '下载附件' %></a></p>
+    </figure>
+    <% } } %>
+    <%~ content %>
+  </div>
+  <% if(!protectedForm && firekylin.kind==='post'){ %>
+  <footer class="bottom-teaser">
+    <section><h2 class="index-headline"><span>作者</span></h2><% if(avatar){ %><img class="author-image" src="<%= avatar %>" width="80" height="80" alt=""><% } %><strong><%= author || site.title() %></strong><% if(config.authorBio){ %><p><%= config.authorBio %></p><% } %></section>
+    <section><h2 class="index-headline"><span>订阅与发布</span></h2><a href="/rss.xml">订阅 RSS</a><p>由 Firekylin 发布</p></section>
+  </footer>
+  <% } %>
+</article>
