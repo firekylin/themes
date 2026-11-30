@@ -1,0 +1,22 @@
+{
+  "name": "hugo-island-stack",
+  "title": "Hugo Island Stack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A slate island theme with raised panels, a narrow 12-column reading grid, and automatic dark colors.",
+  "license": "MIT",
+  "author": "bin16; Firekylin contributors",
+  "homepage": "https://github.com/bin16/hugo-theme-island",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-island-stack"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-island-stack"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
