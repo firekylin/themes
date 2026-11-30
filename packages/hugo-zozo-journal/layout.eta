@@ -1,0 +1,23 @@
+<% const site = await firekylin.widget('Widget_Options');
+const routes = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','RSS']]);
+for (const entry of site.navigation || []) {
+  const href = String(entry.url || '');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,entry.label);
+} %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="zozo-sheet">
+<header class="zozo-mast"><nav aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+<div class="zozo-identity"><a class="zozo-wordmark" href="/"><%= site.title() %></a>
+<div class="zozo-description"><p><%= site.description() %></p><a href="/rss.xml" aria-label="RSS">◔ RSS</a></div></div>
+</header>
+<main id="main"><%~ block('content') %></main>
+</div>
+<footer><a href="https://github.com/varkai/hugo-theme-zozo">Zozo Journal</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+</body></html>
