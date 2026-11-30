@@ -1,0 +1,34 @@
+{
+  "name": "blogger-catppuccin-portfolio",
+  "title": "Catppuccin Portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Latte and Mocha folio with a sticky profile card, about section, and softly framed writing grid.",
+  "license": "MIT",
+  "author": "Osman Onur KOÇ; Firekylin contributors",
+  "homepage": "https://github.com/osmanonurkoc/Catpuccin-Portfolio-Blogger/tree/cb0e23bf8d343b57bbc88678a6bd5b33a912c66a",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/blogger-catppuccin-portfolio"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "blogger-catppuccin-portfolio"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    },
+    {
+      "type": "text",
+      "name": "profileBio",
+      "label": "个人简介"
+    }
+  ]
+}
