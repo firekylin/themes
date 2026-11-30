@@ -1,0 +1,17 @@
+{
+  "name": "ryu",
+  "title": "Ryu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A typographic white journal with a compact utility panel and a narrow metadata counterpoint.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/ryu/",
+  "firekylin": {
+    "type": "theme",
+    "id": "ryu"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
