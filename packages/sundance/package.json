@@ -1,0 +1,17 @@
+{
+  "name": "sundance",
+  "title": "Sundance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A soft lavender video journal with teal serif headlines, a horizontal featured rail and a publication sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/sundance/",
+  "firekylin": {
+    "type": "theme",
+    "id": "sundance"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
