@@ -1,0 +1,49 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+a{color:inherit}
+a:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip:focus{position:absolute;z-index:5;top:0;left:0;padding:.45rem;background:#fff;color:#111}
+nav ul,.date-ledger,.entry-tags{margin:0;padding:0;list-style:none}
+nav ul,.entry-tags{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.date-ledger li{margin:0}
+.entry-title{text-decoration:none}
+.entry-title:hover{text-decoration:underline}
+.pagination{display:flex;flex-wrap:wrap;gap:.85rem;margin:2rem 0 0}
+main,article,aside{min-width:0;overflow-wrap:anywhere}
+.post-body{line-height:1.7}
+.post-body a{text-decoration:underline}
+.post-body pre{max-width:100%;overflow:auto;background:#eee;padding:1rem}
+.post-body blockquote{margin:1em 0;padding:.15rem 1rem;border-inline-start:3px solid #888}
+.post-body img,.post-body video,.post-body audio,.post-body iframe{max-width:100%!important}
+.post-body img,.post-body video{height:auto}
+.post-body table{display:block;overflow:auto;width:max-content;max-width:100%}
+input{max-width:100%}
+footer{padding:1rem;text-align:center;font-size:.8rem}
+:root{background:#bfbfbf;color:#111;font:16px/1.56 Arial,Helvetica,sans-serif;--chrome:#eee;--paper:#fff;--bar:#000080;--signal:#20e5ec;--shade:#242424;--bevel:#fff;--blue:#000080}
+.retro-nav{display:flex;align-items:stretch;flex-wrap:wrap;position:relative;background:var(--chrome);box-shadow:0 2px 0 var(--shade),inset 0 1px 0 var(--bevel);border:1px solid var(--shade)}
+.retro-nav .wordmark{background:var(--bar);color:white;font-size:1rem;text-decoration:none;padding:.35rem .8rem;border:2px solid var(--bevel)}
+.retro-nav nav ul{gap:0}
+.retro-nav nav a{display:block;padding:.43rem .85rem;border-inline-end:1px solid #888;text-decoration:none}
+.retro-nav nav a:hover{background:var(--bar);color:#fff}
+.retro-workspace{width:min(100% - 2rem,80rem);margin:2.35rem auto 1.8rem;display:grid;grid-template-columns:15rem minmax(0,1fr);gap:1rem;align-items:start}
+.retro-rail,.retro-list article,.detail{background:var(--paper);border:2px solid var(--shade);border-top-color:var(--bevel);border-inline-start-color:var(--bevel);box-shadow:2px 2px 0 #0005}
+.retro-rail{background:var(--chrome);padding:0 0 .7rem}
+.retro-rail h2,.retro-list h2{font-size:1rem;background:var(--bar);color:white;margin:0;padding:.45rem .7rem}
+.retro-rail p.rail-label{font-size:.78rem;text-transform:uppercase;margin:.55rem 0 .15rem;background:var(--paper);border-block-end:1px solid #888;padding:.15rem .7rem}
+.retro-rail a{display:block;min-height:1.75rem;margin:.25rem .7rem;padding:.03rem .35rem;background:var(--bar);color:#fff;text-decoration:none}
+.retro-rail a:hover{text-decoration:underline}
+.lead-panel{margin:1rem 0 1.8rem}
+.lead-panel h1{font-size:1.9rem;line-height:1.2;background:var(--paper);margin:0 0 .75rem;border-inline-start:.35rem solid var(--bar);padding:.4rem 1rem}
+.lead-panel p{background:var(--signal);color:#071619;margin:0;padding:1.25rem 1.1rem;border:2px solid var(--shade);border-top-color:var(--bevel);border-inline-start-color:var(--bevel)}
+.section-label{font-size:1.05rem;margin:0 0 .5rem}
+.retro-list li+li{margin-top:1rem}
+.retro-list h2 a{display:block;color:white}
+.retro-list h2 a:focus-visible,.retro-nav .wordmark:focus-visible{outline-offset:2px;outline-color:white}
+.record-body{padding:.65rem 1rem}
+.entry-excerpt{margin:0 0 .5rem}
+.date-label{font-size:.83rem;margin:0;color:inherit}
+.detail{padding:clamp(1rem,4vw,2rem)}
+.detail h1{color:var(--blue)}
+@media(max-width:700px){.retro-workspace{grid-template-columns:1fr;gap:1rem;margin:1.1rem auto}.retro-rail a{display:inline-block}.retro-rail{padding-bottom:.35rem}.retro-rail p.rail-label{margin-top:.35rem}.retro-nav nav a{padding:.38rem .54rem}}
+@media(prefers-color-scheme:dark){:root{background:#292b32;color:#eee;--chrome:#383943;--paper:#20212a;--bar:#20277c;--signal:#67d8df;--shade:#080810;--bevel:#6e7081;--blue:#bcc8ff}.post-body pre{background:#14141b}}
