@@ -857,6 +857,20 @@
     },
     {
       "type": "theme",
+      "name": "astro-logflow-journal",
+      "id": "astro-logflow-journal",
+      "version": "0.1.0",
+      "title": "LogFlow Journal",
+      "description": "A compact writing console with layered pixel geometry and clearly divided archive cells.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-logflow-journal-v0.1.0/astro-logflow-journal-0.1.0.zip",
+      "integrity": "sha512-zlL/GGm1ssbVluxMLVSY7VdPt5Da76rjiPWWmxT64nbfS5LlSKH9rfzT+xs/xSYv7P+rd2eSOftTQxjQyQja0g==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-logflow-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "astro-long-section-journal",
       "id": "astro-long-section-journal",
       "version": "0.1.0",
@@ -1201,6 +1215,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/astro-terrazzo-v0.1.0/astro-terrazzo-0.1.0.zip",
       "integrity": "sha512-cSnpK5+tUbn3zEu4hQqpoQ/xWPy1xJNVGio/TMZiVwyw92TWeZ3TdxEo2EZ9g6RdtTMSVq7NTMALssA8kbzHKg==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-terrazzo/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "astro-tone-notebook",
+      "id": "astro-tone-notebook",
+      "version": "0.1.0",
+      "title": "Tone Notebook",
+      "description": "A quiet writing notebook with a compact jump strip and an asymmetrical illustrative lead.",
+      "download": "https://github.com/firekylin/themes/releases/download/astro-tone-notebook-v0.1.0/astro-tone-notebook-0.1.0.zip",
+      "integrity": "sha512-nQ6C2mOFQ3XBLKwpQMfb2vhdnJONm3Aavkman7hvKQgDLUOlnjOHuSDqJXpxHXgFcvP/rAbQ+6d/9sC7bsPUQA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/astro-tone-notebook/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -3041,6 +3069,20 @@
     },
     {
       "type": "theme",
+      "name": "dotclear-eastward-journal",
+      "id": "dotclear-eastward-journal",
+      "version": "0.1.0",
+      "title": "Eastward Journal",
+      "description": "A scenic masthead, two columns of category descriptions and a native recent writing section.",
+      "download": "https://github.com/firekylin/themes/releases/download/dotclear-eastward-journal-v0.1.0/dotclear-eastward-journal-0.1.0.zip",
+      "integrity": "sha512-oBV2UvsTbqx6cZzK6/zoDhDoKI7jB2wee0ffNzHW1YTgENkeXln78R5TRzhuYCQ73jhOf01rSjPEqy6mAEyadg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/dotclear-eastward-journal/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "dotclear-ensemble-journal",
       "id": "dotclear-ensemble-journal",
       "version": "0.1.0",
@@ -4429,6 +4471,34 @@
       "download": "https://github.com/firekylin/themes/releases/download/halo-still-v0.1.0/halo-still-0.1.0.zip",
       "integrity": "sha512-ZdUST/IheDWN4+u19OOu1O6K2SHLBNjupVVmz+X1vuKLNWXpzsq7j4adoHwMhmVS5doUU+0dfW1unecO93zMGQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/halo-still/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "halo-volador",
+      "id": "halo-volador",
+      "version": "0.1.0",
+      "title": "Volador for Firekylin",
+      "description": "A cream drafting-grid engineering journal with an asymmetric index and line-work panel.",
+      "download": "https://github.com/firekylin/themes/releases/download/halo-volador-v0.1.0/halo-volador-0.1.0.zip",
+      "integrity": "sha512-t/SEcvgGYPcaRdqZZEYfrNi0/8n7Y1tIVvBIgHWYB72nuViioYDH0qaHII/d2ITbqaBTM7zegXbqk5ouDoyZHg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/halo-volador/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "halo-warmisland",
+      "id": "halo-warmisland",
+      "version": "0.1.0",
+      "title": "WarmIsland for Firekylin",
+      "description": "A cream and peach landing canvas with a pill navigation bar and softly framed articles.",
+      "download": "https://github.com/firekylin/themes/releases/download/halo-warmisland-v0.1.0/halo-warmisland-0.1.0.zip",
+      "integrity": "sha512-MIa7m8cu2K30gsRcijQlTF6m9e/ImUBnlKf3cCen3qWV5/qk7ZK5scd11z8q96qzq0tzXdUfjZi/BC9jbagmiA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/halo-warmisland/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -10987,6 +11057,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-passage",
+      "id": "hugo-passage",
+      "version": "0.1.0",
+      "title": "Passage by nove-b",
+      "description": "A chronological writing timeline with actual year jump links and native topic filters.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-passage-v0.1.0/hugo-passage-0.1.0.zip",
+      "integrity": "sha512-kbJMVoqERd0CRepV0PrO1fJfqCETYY4P+0oxxRQSPCsv85xceKkLBjZnWGmm9wLauc9lZGoPW8b+gpdOG7T0gA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-passage/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-perplex",
       "id": "hugo-perplex",
       "version": "0.1.0",
@@ -16348,6 +16432,20 @@
     },
     {
       "type": "theme",
+      "name": "pink-touch-2",
+      "id": "pink-touch-2",
+      "version": "0.1.0",
+      "title": "Pink Touch 2",
+      "description": "A silver paper journal with compact pink date ribbons and a central reading lane.",
+      "download": "https://github.com/firekylin/themes/releases/download/pink-touch-2-v0.1.0/pink-touch-2-0.1.0.zip",
+      "integrity": "sha512-shT0VJ0dsl9vxMvSsaTAV/WGDdMmsKh4gWqKRIOBPWkPRRHLVqyqvroPS4/H0lyqvwPaiKkpbLHGWA/tep81sg==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/pink-touch-2/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "pinto",
       "id": "pinto",
       "version": "0.1.0",
@@ -16790,6 +16888,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/raft-v0.1.0/raft-0.1.0.zip",
       "integrity": "sha512-GT0hElSVR4ncemeocmDSURJc3ZSX4EeR9FYRgMF7h1oqLSF8UO4/ghfK7i+p4u/4q0NJ9StKfb2DYfNfI+85EQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/raft/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "raindrops",
+      "id": "raindrops",
+      "version": "0.1.0",
+      "title": "Raindrops",
+      "description": "A dark classic journal with a metallic masthead and reading indexes flanking the central stream.",
+      "download": "https://github.com/firekylin/themes/releases/download/raindrops-v0.1.0/raindrops-0.1.0.zip",
+      "integrity": "sha512-H0RzgXv/SiNhlz1rjBMw6OfDgX0ecqHfz2KRzPGdGqv1/YyaQcR5g2iQD71S4A3HePL6xvRqyaLNnrmZHkadsQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/raindrops/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
@@ -19526,6 +19638,20 @@
     },
     {
       "type": "theme",
+      "name": "zola-mintec",
+      "id": "zola-mintec",
+      "version": "0.1.0",
+      "title": "Mintec by Leander Kohler",
+      "description": "A technical article with left author annotations, right section outline, and a quiet center.",
+      "download": "https://github.com/firekylin/themes/releases/download/zola-mintec-v0.1.0/zola-mintec-0.1.0.zip",
+      "integrity": "sha512-/ZykVXq5D0qaXGbWyCxETyE3Gs6Qotl9dRpVbUSmXhLri5zxyzf3G+4tlxIeICddlSKghT3DPd1OghW5Ypi/Uw==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-mintec/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "zola-oceanic-zen",
       "id": "zola-oceanic-zen",
       "version": "0.1.1",
@@ -19730,6 +19856,34 @@
       "download": "https://github.com/firekylin/themes/releases/download/zola-vonge-v0.1.0/zola-vonge-0.1.0.zip",
       "integrity": "sha512-kX4Dvxstjb7sDbFa9+CcR8C18NF53c7RxNei7svK+fJTLWYM19hA9VuFR+Dz+XYT7qb66Iy1wDYYrpnokBVlqQ==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-vonge/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "zola-wallace",
+      "id": "zola-wallace",
+      "version": "0.1.0",
+      "title": "Wallace",
+      "description": "A classic directory navigation with ruled entries and stable continuation bookmarks.",
+      "download": "https://github.com/firekylin/themes/releases/download/zola-wallace-v0.1.0/zola-wallace-0.1.0.zip",
+      "integrity": "sha512-a/6D7Itp/YkvTHhozLtDDdzqVkTGuiPLfqGhlvUoNN45czB0rKeDAUSrD463u/X0kuzrUT+B2IjKhDau11qC9Q==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-wallace/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "zola-willow",
+      "id": "zola-willow",
+      "version": "0.1.0",
+      "title": "Willow by chaojie",
+      "description": "A floating reader card, dotted menu, and five recent entries before the dated writing index.",
+      "download": "https://github.com/firekylin/themes/releases/download/zola-willow-v0.1.0/zola-willow-0.1.0.zip",
+      "integrity": "sha512-O6yUGyEWMfXn/drCzGLijRFamSOtk6NLu6qbDJCoRYqy+B9nzPb6WXSatHm+O8SkUsM7teGibtEzqEBlS4Jf+A==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/zola-willow/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
