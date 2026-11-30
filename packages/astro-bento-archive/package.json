@@ -1,0 +1,34 @@
+{
+  "name": "astro-bento-archive",
+  "title": "Bento Archive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An adaptive bento archive with a native no-script list switch and browse rail.",
+  "license": "MIT",
+  "author": "dgddgd314; Firekylin contributors",
+  "homepage": "https://github.com/dgddgd314/astro-bento-blog-template",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/astro-bento-archive"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "astro-bento-archive"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

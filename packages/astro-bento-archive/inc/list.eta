@@ -1,0 +1,22 @@
+<% const {archive,bento,categories}=firekylin; %>
+<% if(bento){ %><div class="bento-frame"><div class="bento-view" role="group" aria-label="布局选择与文章">
+<input class="bento-mode" id="bento-mode-grid" type="radio" name="bento-view" checked>
+<input class="bento-mode" id="bento-mode-list" type="radio" name="bento-view">
+<div class="bento-switch">
+<label for="bento-mode-grid">卡片</label><label for="bento-mode-list">列表</label>
+</div><% } %>
+<% if(archive.have()){ %><ul class="content-list entries <%= bento?'bento-entries':'' %>">
+<% while(archive.next()){
+ const row=archive.row, locked=row.password_protected||row.options?.postPasswordHash||archive.title()==='此内容被密码保护';
+ const cover=bento&&!locked&&row.options?.featuredImage, valid=typeof cover==='string' && /^(?:\/(?![\/\\])|https?:\/\/)[^\s<>\\]+$/i.test(cover); %>
+<li class="title-list bento-item"><article>
+<% if(valid){ %><img class="bento-cover" src="<%= cover %>" alt="" loading="lazy"><% } %>
+<div class="bento-copy"><h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<% const summary=archive.excerpt(140);if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+<time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time></div>
+</article></li><% } %></ul><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
+<% if(bento){ %></div>
+<aside class="bento-side" aria-label="阅读分类"><h2>分类浏览</h2>
+<ul><% if(categories&&categories.have()){for(let n=0;n<8&&categories.next();n++){ %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a></li><% }} %>
+<li><a href="/categories">所有分类</a></li><li><a href="/tags">标签</a></li><li><a href="/rss.xml">RSS</a></li></ul></aside></div><% } %>
