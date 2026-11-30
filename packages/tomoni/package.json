@@ -1,0 +1,17 @@
+{
+  "name": "tomoni",
+  "title": "Tomoni",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet clay-color reading surface for native articles and mixed-language text.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/tomoni/",
+  "firekylin": {
+    "type": "theme",
+    "id": "tomoni"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
