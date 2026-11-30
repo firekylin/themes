@@ -1,0 +1,22 @@
+{
+  "name": "hugo-ice-journal",
+  "title": "Hugo Ice Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cool blue-accented Chinese editorial journal with concise dated summaries and native article metadata.",
+  "license": "MIT",
+  "author": "MegaShow; Firekylin contributors",
+  "homepage": "https://github.com/MegaShow/hugo-ice",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-ice-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-ice-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
