@@ -1,0 +1,29 @@
+{
+  "name": "pluxml-meosaic",
+  "title": "Meosaic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A tactile scrapbook with an independent date margin, paper writing column and folded yellow note rail.",
+  "license": "CC-BY-2.5 AND MIT",
+  "author": "Free CSS Templates; Firekylin contributors",
+  "homepage": "https://github.com/pluxml/PluXml-Themes/tree/24ae2127c1d0d87d0a60cbe2f65df1208c25b173/theme-meosaic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pluxml-meosaic"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pluxml-meosaic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}

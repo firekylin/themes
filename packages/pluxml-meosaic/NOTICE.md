@@ -1,0 +1,5 @@
+# Attribution and license scope
+
+- Original design: **Meosaic**, by **Free CSS Templates** (original URL: http://www.freecsstemplates.org), under [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/). The exact stylesheet default.css of the [pinned PluXml leaf](https://github.com/pluxml/PluXml-Themes/tree/24ae2127c1d0d87d0a60cbe2f65df1208c25b173/theme-meosaic), archive object `81ba080415c2a2cc306b4917f8e6726203c4ce97`, expressly states the original grant. LICENSE contains the complete license text from [SPDX's terms copy](https://github.com/spdx/license-list-data/blob/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/CC-BY-2.5.txt).
+- The native responsive design adaptation is CC BY 2.5. The illustrated date margin, writing paper and note rail are newly drawn in editable CSS. No archive image, PHP source, fonts, tracking, scripts or demo data ship.
+- Separately authored framework scaffolding from Firekylin Light is MIT, as identified in LICENSE-Light.txt. Both scopes are present in the package.
