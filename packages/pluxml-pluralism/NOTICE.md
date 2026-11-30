@@ -1,0 +1,5 @@
+# Attribution and license scope
+
+- Original design: **Pluralism**, by **Free CSS Templates** (original attribution URL: http://www.freecsstemplates.org), under [Creative Commons Attribution 2.5](https://creativecommons.org/licenses/by/2.5/). The grant is in the stylesheet header of the [exact PluXml leaf](https://github.com/pluxml/PluXml-Themes/tree/24ae2127c1d0d87d0a60cbe2f65df1208c25b173/theme-pluralism), archive object `295acba99fc0184ba9ac2dbe7d07879cff0b9e0f`. LICENSE reproduces the complete legal terms from that exact archive. Only the expressly granted first-party design is adapted.
+- The editable Firekylin design adaptation uses CC BY 2.5. Changes include responsive CSS, original CSS-only gradients in place of old illustrations, improved focus and contrast, native link targets, and independent Eta markup. No archive PHP, images, vendors, fonts, demo content, or script dependencies ship.
+- The separately authored shared error, comment, pagination, and search scaffolding from Firekylin Light is MIT as identified in LICENSE-Light.txt. Both scopes are present in the package.
