@@ -6871,6 +6871,20 @@
     },
     {
       "type": "theme",
+      "name": "hexo-moemac",
+      "id": "hexo-moemac",
+      "version": "0.1.0",
+      "title": "moeMac",
+      "description": "A polished desktop notebook with translucent window panels, colored status dots, and a link-based bottom dock.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexo-moemac-v0.1.0/hexo-moemac-0.1.0.zip",
+      "integrity": "sha512-pKib8MVnhpp/3Gqsvz5O7iR8avO08LtAXQ8CGpi9zvopknPpqaj8ge+dLbgGriQ8vxru8Val0EWxldv+IkJC3w==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexo-moemac/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-monie",
       "id": "hexo-monie",
       "version": "0.1.0",
