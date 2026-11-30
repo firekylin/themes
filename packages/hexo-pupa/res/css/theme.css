@@ -1,0 +1,58 @@
+/*! Pupa theme motifs from xwartz/hexo-theme-pupa (MIT), adapted for Firekylin. See LICENSE. */
+:root{--ink:#444443;--muted:#66686a;--green:#42b983;--strong-green:#18704e;--line:#e9e9e7}
+*{box-sizing:border-box}
+.pupa{margin:0;color:var(--ink);background:#fff;font:400 18px/1.75 Georgia,'Noto Serif CJK SC','PingFang SC',serif;overflow-wrap:anywhere}
+a{color:#434344;text-underline-offset:.22em}
+a:hover{color:var(--strong-green)}
+::selection{background:#222;color:#f9f9f9}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--strong-green);outline-offset:4px}
+.skip{position:absolute;z-index:2;top:.5rem;left:.5rem;padding:.25rem .5rem;background:white;clip-path:inset(100%)}
+.skip:focus{clip-path:none}
+.site-header{padding:20px 0;border-bottom:1px solid #f2f2f0}
+.header-inner,.container{margin-inline:auto;padding-inline:16px}
+.header-inner{max-width:860px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.header-inner nav{display:flex;gap:.35rem 1rem;flex-wrap:wrap}
+.header-inner nav a,.entry-meta,.site-footer{font-family:'Avenir Next',Optima,'Noto Sans CJK SC',sans-serif}
+.header-inner nav a{font-size:16px;text-transform:uppercase;text-decoration:none;border-bottom:2px solid transparent}
+.header-inner nav a:hover,.header-inner nav a:focus-visible{border-color:var(--green)}
+.brand{flex:none;text-decoration:none;line-height:0}
+.logo{width:24px;height:24px;display:block;object-fit:contain}
+.brand-mark{display:grid;place-items:center;width:24px;height:24px;border:2px solid var(--green);border-radius:50%;color:#286048;font:bold 13px/1 Georgia,serif}
+.container{max-width:760px;min-height:65vh}
+.entry-header{padding:2rem 0 1rem;border-bottom:1px solid var(--line);margin-bottom:1.5rem}
+.entry-title{font-size:clamp(1.65rem,4.5vw,1.875rem);line-height:1.4;margin:.6em 0}
+.entry-description{margin:.6rem 0;color:var(--muted);font:400 20px/1.6 'Helvetica Neue','Noto Sans CJK SC',sans-serif}
+.entry-list,.archive-list ul{padding:0;list-style:none}
+.entry-item{margin:25px 0 35px;min-height:50px}
+.entry-meta{font-size:14px;color:var(--muted)}
+.post-count::before{content:' · ';white-space:pre}
+.post-count{font-size:13px}
+.entry-item .post-name{font-size:24px;line-height:1.45;margin:8px 0 12px}
+.entry-item a,.archive-list a{text-decoration:none}
+.entry-item a:hover,.archive-list a:hover{text-decoration:underline}
+.entry-item .description{margin:0;font-size:16px}
+.entry-year{font-size:22px;margin:28px 0 16px}
+.archive-list time{margin-inline-end:1rem;color:var(--muted);font:400 .9rem 'Helvetica Neue',Arial,sans-serif}
+.entry-content h2{margin-top:2em;border-bottom:1px solid var(--line)}
+.entry-content a{border-bottom:1px solid #777;text-decoration:none}
+.entry-content a:hover{border-color:var(--green)}
+.entry-content blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid var(--green)}
+.entry-content :is(img,video,audio,iframe,table){max-width:100%}
+.entry-content img{height:auto}
+.entry-content :is(pre,table){display:block;overflow:auto}
+.entry-content pre{padding:.75rem;background:#f7f7f5;border-radius:3px}
+.entry-tags{font:400 13px/1.7 'Helvetica Neue','Noto Sans CJK SC',sans-serif}
+.entry-tags a{display:inline-block}
+.attachment-media{margin-inline:0}
+.pagination,.post-context{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin:2.5rem 0;font-size:.95rem}
+.post-context small{display:block;color:var(--muted)}
+.site-footer{margin-top:3rem;text-align:center;border-top:1px solid var(--line);padding:1.25rem;color:var(--muted);font-size:13px}
+form[role=search]{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+form[role=search] input{max-width:100%;min-width:0}
+@media(max-width:440px){
+  .site-header{padding:.8rem 0}
+  .header-inner nav{gap:.2rem .55rem}
+  .header-inner nav a{font-size:14px}
+  .entry-description{font-size:17px}
+  .entry-item .post-name{font-size:21px}
+}

@@ -1,0 +1,23 @@
+<% const archive=firekylin.archive;
+const basic={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};
+function excerpt(value){
+  const plain=String(value||'').replace(/<\/p\s*>|<br\s*\/?\s*>/gi,' ').replace(/<[^>]*>/g,'')
+    .replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi,(_,key)=>{
+      const ref=key.toLowerCase();
+      if(ref[0]!=='#') return basic[ref];
+      const cp=ref[1]==='x'?Number.parseInt(ref.slice(2),16):Number.parseInt(ref.slice(1),10);
+      return cp>0&&cp<=0x10ffff&&!(cp>=0xd800&&cp<=0xdfff)?String.fromCodePoint(cp):'�';
+    }).trim();
+  const points=Array.from(plain);
+  return points.length>240 ? points.slice(0,240).join('')+'…' : plain;
+}
+%>
+<% if(archive.have()){ %><ul class="entry-list"><% while(archive.next()){
+  const date=archive.date('YYYY-MM-DD'); const summary=excerpt(archive.row?.summary);
+%>
+  <li class="entry-item"><article>
+    <div class="entry-meta"><time datetime="<%= date %>"><%= date %></time></div>
+    <h2 class="post-name"><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    <% if(summary){ %><p class="description"><%= summary %></p><% } %>
+  </article></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>

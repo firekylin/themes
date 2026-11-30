@@ -1,0 +1,30 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const config=site.themeConfig || {};
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for(const {url,label} of site.navigation||[]){
+  if(safe(url)) links.set(url,label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body class="pupa">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="<%= site.title() %>">
+        <% if(safe(config.logoUrl)){ %><img class="logo" src="<%= config.logoUrl %>" width="24" height="24" alt=""><% } else { %><span class="brand-mark" aria-hidden="true"><%= Array.from(site.title() || 'P')[0] %></span><% } %>
+      </a>
+      <nav aria-label="主导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav>
+    </div>
+  </header>
+  <main id="main" class="container"><%~ block('content') %></main>
+  <footer class="site-footer"><%= config.footerText || site.title() %> · <a href="/rss.xml">RSS</a> · <a href="https://github.com/xwartz/hexo-theme-pupa">Pupa</a></footer>
+</body></html>
