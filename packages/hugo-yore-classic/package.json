@@ -1,0 +1,22 @@
+{
+  "name": "hugo-yore-classic",
+  "title": "Yore Classic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "High-contrast reading column with a centered introduction and a month-dated recent-post index.",
+  "license": "MIT",
+  "author": "ZhenShuo2021; Firekylin contributors",
+  "homepage": "https://github.com/ZhenShuo2021/hugo-yore",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-yore-classic"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-yore-classic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
