@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-oceanic-journal",
+  "title": "Oceanic Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cobalt navigation rail with a ruled edge and a bright serif reading sheet.",
+  "license": "MIT",
+  "author": "Karl Nicoll; Firekylin contributors",
+  "homepage": "https://github.com/karlnicoll/jekyll-oceanic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-oceanic-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-oceanic-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
