@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-soot-spirits",
+  "title": "Soot Spirits",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Charcoal greeting, a clean reading stream and modular native sidebar cards.",
+  "license": "MIT",
+  "author": "Abhishek Nagekar / Soot Spirits contributors; Firekylin contributors",
+  "homepage": "https://github.com/abhn/Soot-Spirits",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-soot-spirits"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-soot-spirits"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "welcomeText",
+      "label": "首页介绍"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}
