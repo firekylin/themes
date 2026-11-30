@@ -1,0 +1,29 @@
+{
+  "name": "jekyll-slate-simple",
+  "title": "Slate+Simple",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Photo-led journal with a centered slate masthead, wide photograph panels, white reading cards and warm metadata.",
+  "license": "MIT",
+  "author": "Benjamin J. Radford; Nathan A. Rooy; Firekylin contributors",
+  "homepage": "https://github.com/benradford/Slate-and-Simple-Jekyll-Theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-slate-simple"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-slate-simple"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    }
+  ]
+}

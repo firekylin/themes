@@ -1,0 +1,20 @@
+<% const {archive} = firekylin; %>
+<% if(archive.have()){ %><ol class="content-list entries">
+<% while(archive.next()){ const summary=archive.excerpt(220);
+  // Older Firekylin versions redact the text of protected list entries but can retain featuredImage.
+  const protectedEntry = archive.row.password_protected || archive.row.options?.postPasswordHash ||
+    (archive.title() === '此内容被密码保护' && summary === '这篇文章受密码保护。');
+  const cover=protectedEntry ? '' : String(archive.row.featuredImage || ''); %>
+<li class="title-list"><article class="slate-panel">
+  <% if (/^(?:\/(?!\/)|https?:\/\/)/i.test(cover)) { %>
+    <img class="panel-cover" src="<%= cover %>" alt="" loading="lazy">
+  <% } else { %>
+    <div class="panel-fallback" aria-hidden="true"></div>
+  <% } %>
+  <div class="panel-copy">
+    <h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+    <% if(summary){ %><p class="entry-excerpt"><%= summary %></p><% } %>
+    <time class="entry-date" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+  </div>
+</article></li><% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
