@@ -1,0 +1,17 @@
+{
+  "name": "resonar",
+  "title": "Resonar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A photo-led journal with full-bleed story images, offset dates, and a quiet reading column.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/resonar/",
+  "firekylin": {
+    "type": "theme",
+    "id": "resonar"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

@@ -1,0 +1,20 @@
+<% const { archive } = firekylin; %>
+<% if (!archive.have()) { %><p class="empty">暂无文章。</p><% } %>
+<section class="story-index" aria-label="文章">
+<% while (archive.next()) {
+  const title = archive.title() || '未命名';
+  const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || title === '此内容被密码保护';
+  const media = String(archive.row?.options?.featuredImage || '');
+  const cover = !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(media) ? media : '';
+  const date = locked ? '' : archive.date('YYYY-MM-DD');
+%>
+  <article class="story">
+    <% if (cover) { %><div class="story-cover"><img loading="lazy" src="<%= cover %>" alt=""></div><% } %>
+    <div class="story-copy">
+      <div class="story-date"><% if (date) { %><time datetime="<%= date %>"><%= date %></time><% } %></div>
+      <div class="story-body"><h2><a href="<%= archive.permalink %>"><%= title %></a></h2>
+      <% if (!locked) { %><div class="excerpt"><%= archive.excerpt(220) %></div><% } %></div>
+    </div>
+  </article>
+<% } %>
+</section><%~ include('./pagination',{archive}) %>
