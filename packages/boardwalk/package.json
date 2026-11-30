@@ -1,0 +1,17 @@
+{
+  "name": "boardwalk",
+  "title": "Boardwalk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A slim gallery bar above a scrollable row of full-height photographic stories.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/boardwalk/",
+  "firekylin": {
+    "type": "theme",
+    "id": "boardwalk"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
