@@ -1,0 +1,17 @@
+<% const archive=firekylin.archive; let index=0; %>
+<% if (archive.have()) { %>
+<section class="life-tree" aria-label="文章时间线">
+  <div class="tree-trunk" aria-hidden="true"></div>
+  <ol class="tree-items">
+  <% while (archive.next()) { const date=archive.date('YYYY-MM-DD'); %>
+    <li class="tree-item<%= index++%2 ? ' tree-right':'' %>">
+      <article class="tree-card entry">
+        <time datetime="<%= date %>"><%= date %></time>
+        <h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+        <% if (!archive.row?.password) { const summary=archive.excerpt(150); if (summary) { %><p><%= summary %></p><% } } %>
+      </article>
+    </li>
+  <% } %>
+  </ol>
+</section>
+<% } else { %><p>暂无文章。</p><% } %>
