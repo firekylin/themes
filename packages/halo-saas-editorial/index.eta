@@ -1,0 +1,8 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type: 'index'}); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <header class="fk-saas-mast"><h1><%= archive.archiveTitle || site.title() %></h1><p><%= site.description() %></p></header>
+  <%~ include('./inc/list', {archive}) %>
+  <%~ include('./inc/pagination', {archive}) %>
+<% }) %>
