@@ -1,0 +1,7 @@
+<% const archive=firekylin.archive; const pagination=archive.pagination; %>
+<% if(pagination && pagination.totalPages>1){ %>
+<nav class="pagination" aria-label="分页">
+<% if(pagination.currentPage>1){ %><a rel="prev" href="<%= archive.pageUrl(pagination.currentPage-1) %>">上一页</a><% }else{ %><span aria-disabled="true">上一页</span><% } %>
+<span><%= pagination.currentPage %> / <%= pagination.totalPages %></span>
+<% if(pagination.currentPage<pagination.totalPages){ %><a rel="next" href="<%= archive.pageUrl(pagination.currentPage+1) %>">下一页</a><% }else{ %><span aria-disabled="true">下一页</span><% } %>
+</nav><% } %>
