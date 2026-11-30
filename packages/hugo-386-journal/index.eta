@@ -1,0 +1,10 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const heading=archive.archiveTitle||'文章目录'; %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<section class="dos-intro"><h1><%= heading %></h1>
+<% if(!archive.archiveTitle && site.description()){ %><p><%= site.description() %></p><% } %>
+</section>
+<section aria-label="文章"><h2 class="list-title">日志文件</h2>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %></section>
+<% }) %>

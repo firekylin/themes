@@ -1,0 +1,31 @@
+<% const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{};
+const categories=await firekylin.widget('Widget_Metas_Category_List');
+const tags=await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="system-menu" aria-label="主导航"><ul class="screen">
+<% const routes=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for (const item of site.navigation||[]) {
+  const href=String(item.url||'');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,item.label);
+}
+for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %>
+</ul></nav>
+<header class="screen"><a class="screen-banner" href="/"><%= site.title() %></a></header>
+<div class="screen workspace">
+<main id="main"><%~ block('content') %></main>
+<aside class="panel-rail" aria-label="按分类或标签浏览">
+<% for(const [name,route,widget] of [['分类','/categories',categories],['标签','/tags',tags]]){ %>
+<section><h2><a href="<%= route %>"><%= name %></a></h2>
+<div class="dos-panel"><ul>
+<% for (let i=0;i<8 && widget.next();i++){ %><li><a href="<%= widget.permalink %>"><%= widget.row.name %></a></li><% } %>
+</ul><a class="panel-more" href="<%= route %>">查看全部</a></div>
+</section><% } %>
+</aside></div>
+<footer class="screen system-footer"><%= cfg.authorName||site.title() %> · <a href="https://firekylin.org/">Firekylin</a> · <a href="https://github.com/jmfergeau/hugo.386">Hugo.386</a></footer>
+</body></html>
