@@ -1,0 +1,17 @@
+{
+  "name": "vertigo",
+  "title": "Vertigo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A black single-column journal with vivid orange type and offset strokes.",
+  "license": "GPL-2.0-or-later",
+  "author": "Matthew Buchanan; Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/vertigo/",
+  "firekylin": {
+    "type": "theme",
+    "id": "vertigo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
