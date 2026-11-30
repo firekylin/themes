@@ -1,0 +1,13 @@
+{
+  "name": "jekyll-persephone",
+  "title": "Persephone",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zhangshiyu’s Persephone with an airy writing list, short rule arrows, a slim article column, and a split year archive.",
+  "license": "MIT",
+  "author": "zhangshiyu; Firekylin contributors",
+  "homepage": "https://github.com/erlzhang/jekyll-theme-persephone",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-persephone"},
+  "firekylin": {"type":"theme","id":"jekyll-persephone"},
+  "engines": {"firekylin":">=2.17.1"}
+}

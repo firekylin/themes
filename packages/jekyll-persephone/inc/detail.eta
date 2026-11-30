@@ -1,0 +1,25 @@
+<% const {archive, kind} = firekylin; %>
+<% if (archive.next()) { const content = archive.content(); const locked=archive.row?.password_protected || typeof content==='string' && (content.includes('name="protectPassword"') || content.includes("name='protectPassword'")); %>
+<% if(kind==='post'){ %><nav class="archive-back" aria-label="文章导航"><a href="/archives"><span aria-hidden="true">←</span> 归档</a></nav><% } %>
+<article class="post">
+  <header class="post-header">
+    <% if (kind==='post' && !locked && archive.row.cate?.length) { %><ul class="term-list" aria-label="分类">
+      <% for(const item of archive.row.cate){ %><li><a class="category" href="/cate/<%= item.pathname || '' %>"><%= item.name %></a></li><% } %>
+    </ul><% } %>
+    <h1><%= archive.title() %></h1>
+    <% if (kind==='post' && !locked) { const author=archive.author('display_name'); %>
+      <div class="post-meta"><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><% if(author){ %> · <%= author %><% } %></div>
+    <% } %>
+  </header>
+  <div class="post-content">
+    <% if (!locked && kind === 'attachment') { %><%~ include('./media', {archive}) %><% } %>
+    <%~ content %>
+  </div>
+  <% if (!locked && kind==='post' && archive.row.tag?.length) { %>
+    <ul class="term-list" aria-label="标签">
+      <% for (const item of archive.row.tag) { %><li><a class="tag" href="/tag/<%= item.pathname || '' %>">#<%= item.name %></a></li><% } %>
+    </ul>
+  <% } %>
+  <% if(!locked){ %><%~ firekylin.comment({title:'评论'}) %><% } %>
+</article>
+<% } else { %><h1>暂无内容</h1><% } %>
