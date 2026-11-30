@@ -1,0 +1,15 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const archive=await firekylin.widget('Widget_Archive',{type:'index'});
+const config=site.themeConfig||{};
+layout('./layout');
+%>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <header class="home-head">
+    <h1 class="home-title"><%= archive.archiveTitle || site.title() %></h1>
+    <% const description=archive.archiveTitle ? archive.archiveDescription : config.subtitle || site.description(); if(description){ %><p class="home-sub"><%= description %></p><% } %>
+  </header>
+  <%~ include('./inc/list',{archive}) %>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
