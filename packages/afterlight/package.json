@@ -1,0 +1,24 @@
+{
+  "name": "afterlight",
+  "title": "Afterlight",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A contrast-safe monochrome journal over a full-screen optional background.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/afterlight/",
+  "firekylin": {
+    "type": "theme",
+    "id": "afterlight"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "backgroundImage",
+      "label": "页面背景图片 URL（可选）"
+    }
+  ]
+}
