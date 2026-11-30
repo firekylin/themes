@@ -1,0 +1,22 @@
+{
+  "name": "hugo-yamht-pastel",
+  "title": "Yamht Pastel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A clean monosurface theme with light and dark pastels, horizontally ruled entries, and a keyboard-ready mobile menu.",
+  "license": "MIT",
+  "author": "dmfcat; Firekylin contributors",
+  "homepage": "https://github.com/dmfcat/yamht",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-yamht-pastel"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-yamht-pastel"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
