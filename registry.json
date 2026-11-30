@@ -8705,6 +8705,20 @@
     },
     {
       "type": "theme",
+      "name": "hugo-aftermind",
+      "id": "hugo-aftermind",
+      "version": "0.1.0",
+      "title": "Aftermind",
+      "description": "Archival paper journal with a split lead, a dated system rail and deliberate time gaps.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-aftermind-v0.1.0/hugo-aftermind-0.1.0.zip",
+      "integrity": "sha512-MoyU/ctA3MGSEeHT68BFJM9VS3PAEOr4HojdKbqd5hVvw+AdFr8ecmos1KRPwwK7VmucnKdi4vTMHMVBCn6dsA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-aftermind/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hugo-aio",
       "id": "hugo-aio",
       "version": "0.1.0",
@@ -13067,6 +13081,20 @@
       "download": "https://github.com/firekylin/themes/releases/download/hugo-wayline-v0.1.0/hugo-wayline-0.1.0.zip",
       "integrity": "sha512-8jL9awaQgybuwFMIaSRUZDhuoylJg7qtVOrfJAuPOpgovQ4ND1kFRMFivWIco3g36Y8dKJIU5BFQme8VToqF/g==",
       "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-wayline/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
+      "name": "hugo-weblog-capsule",
+      "id": "hugo-weblog-capsule",
+      "version": "0.1.0",
+      "title": "Weblog by J. Nuck",
+      "description": "Compact journal with a floating twin capsule header and quiet browser-native light and dark layouts.",
+      "download": "https://github.com/firekylin/themes/releases/download/hugo-weblog-capsule-v0.1.0/hugo-weblog-capsule-0.1.0.zip",
+      "integrity": "sha512-xD1eMZ/PNTxD2wjB8XYDNqmuKaZffzwIGwzZnEYlNrsRu45KW8XA0D8qZwGP1bhCX3GCgEoJFg0kTJsZMq+vTA==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hugo-weblog-capsule/screenshot.png",
       "engines": {
         "firekylin": ">=2.17.1"
       }
