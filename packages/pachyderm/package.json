@@ -1,0 +1,17 @@
+{
+  "name": "pachyderm",
+  "title": "Pachyderm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A sunny microblog journal with original paper animals, warm colors and round date stamps.",
+  "license": "GPL-2.0-only",
+  "author": "Caroline Moore; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/pachyderm/",
+  "firekylin": {
+    "type": "theme",
+    "id": "pachyderm"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
