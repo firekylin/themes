@@ -1,0 +1,17 @@
+{
+  "name": "sorbet",
+  "title": "Sorbet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A colorful tumblelog with a charcoal control bar, native disclosure panels and candy-colored notebook cards.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/sorbet/",
+  "firekylin": {
+    "type": "theme",
+    "id": "sorbet"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
