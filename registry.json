@@ -4869,6 +4869,20 @@
     },
     {
       "type": "theme",
+      "name": "hexa",
+      "id": "hexa",
+      "version": "0.1.0",
+      "title": "Hexa",
+      "description": "A geometric journal with hexagon navigation and a colored story timeline.",
+      "download": "https://github.com/firekylin/themes/releases/download/hexa-v0.1.0/hexa-0.1.0.zip",
+      "integrity": "sha512-iK47+nqKax31wqNVrDcv4YqJ9sHVicUG2rtEumtQ4f37Eh6wlJ9AWdQPXci27FM/KFkoUvIQ4VDvCJSO5DmprQ==",
+      "screenshot": "https://raw.githubusercontent.com/firekylin/themes/main/packages/hexa/screenshot.png",
+      "engines": {
+        "firekylin": ">=2.17.1"
+      }
+    },
+    {
+      "type": "theme",
       "name": "hexo-3-hexo",
       "id": "hexo-3-hexo",
       "version": "0.1.0",
