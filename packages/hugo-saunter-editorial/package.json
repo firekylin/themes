@@ -1,0 +1,22 @@
+{
+  "name": "hugo-saunter-editorial",
+  "title": "Saunter Editorial",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Micro.blog editorial design with oversized serif headlines, understated article separators and blue date pills.",
+  "license": "MIT",
+  "author": "Jared Stoneberg; Firekylin contributors",
+  "homepage": "https://github.com/rocksoup/mbtheme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-saunter-editorial"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-saunter-editorial"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
