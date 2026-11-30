@@ -1,0 +1,17 @@
+{
+  "name": "coraline",
+  "title": "Coraline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A classic bright weblog with a centered title, green header illustration, dark navigation and a ruled sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/coraline/",
+  "firekylin": {
+    "type": "theme",
+    "id": "coraline"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
