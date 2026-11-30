@@ -1,0 +1,26 @@
+{
+  "name": "hexo-trefoil",
+  "title": "Hexo Trefoil",
+  "version": "0.1.0",
+  "private": true,
+  "description": "noionion's single-column Hexo blog, with ruled-paper article typography, blue links and optional category-linked collections.",
+  "license": "MIT",
+  "author": "noionion; Firekylin contributors",
+  "homepage": "https://github.com/noionion/hexo-theme-trefoil",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-trefoil"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-trefoil"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {"type": "text", "name": "siteLogo", "label": "站点图标 URL"},
+    {"type": "text", "name": "footerText", "label": "页脚文案"}
+  ]
+}

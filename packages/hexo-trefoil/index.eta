@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <h1 class="page-title"><%= archive.archiveTitle || '文章合集' %></h1>
+  <% if(!archive.archiveTitle && site.description()){ %><p class="site-description"><%= site.description() %></p><% } %>
+  <%~ include('./inc/list',{archive,grouped:!archive.archiveTitle}) %>
+  <%~ include('./inc/pagination',{archive}) %>
+<% }) %>
