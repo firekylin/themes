@@ -1,0 +1,53 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { line-height: 1.55; }
+body { margin: 0; overflow-wrap: anywhere; }
+a { color: inherit; text-underline-offset: .16em; }
+a:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.skip { position: absolute; inset: .3rem auto auto .7rem; z-index: 2; transform: translateY(-180%); padding: .4rem .7rem; background: #fff; color: #181818; }
+.skip:focus { transform: none; }
+img, audio, video, iframe { max-width: 100%; }
+img, video { height: auto; }
+form input, form button { font: inherit; }
+form input[type=search] { width: min(10rem, 100%); }
+.prose pre, .prose table { display: block; max-width: 100%; overflow: auto; }
+.prose pre { background: #efefef; color: #1c1c1c; padding: 1rem; }
+.pagination { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: space-between; margin: 1.6rem auto; }
+body{background:#fff;color:#2a2726;font-family:Georgia,serif}
+.site-title{text-decoration:none;font-weight:750}
+.site-dek{margin:.4rem 0}
+header nav ul{display:flex;flex-wrap:wrap;gap:.45rem 1rem;list-style:none;margin:0;padding:0;font: .88rem/1.4 system-ui,sans-serif}
+header nav a{text-decoration:none}
+header nav a:hover{text-decoration:underline}
+main{min-width:0;min-height:55vh}
+.entry-card{min-width:0}
+.entry-card h2{margin:.35em 0 .2em;line-height:1.15}
+.entry-card p{margin:.4em 0}
+main article img{display:block;width:100%;object-fit:cover}
+.scrapbook-tile>a{text-decoration:none}
+.scrapbook-tile>a:hover h2{text-decoration:underline}
+time{font:.84rem/1.4 system-ui,sans-serif}
+h1{font-size:clamp(1.65rem,5vw,3.05rem);line-height:1.13}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;border-top:1px solid #c9c9c9;padding:1rem 0 1.5rem}
+body{background:#fffdf5;color:#41342b}
+.scrapbook-header,.scrapbook-frame,.scrapbook-footer{width:min(1030px,calc(100% - 1.6rem));margin:auto}
+.scrapbook-header{display:grid;grid-template-columns:1fr auto;gap:.5rem 1rem;align-items:center;padding:1.3rem .2rem .65rem}
+.scrapbook-header .site-title{font-size:clamp(1.75rem,4vw,2.75rem);color:#57331e;font-style:italic}
+.scrapbook-header .site-dek{grid-column:2;color:#604838}
+.scrapbook-header nav{grid-column:1/-1;border-block:1px dashed #aa9276;padding:.4rem}
+.scrapbook-search{display:flex;flex-wrap:wrap;align-items:center;gap:.36rem;font:.85rem system-ui,sans-serif}
+.scrapbook-stamp{width:2.7rem;height:1.95rem;transform:rotate(-8deg);background:repeating-linear-gradient(25deg,#c47f3d 0 4px,#e9c392 4px 8px);border:1px solid #a3703e;grid-column:1;grid-row:1}
+.scrapbook-header .site-title{grid-row:1;grid-column:1;padding-left:3.5rem}
+.scrapbook-frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(8rem,12rem);gap:.85rem;background:#f4ead9;border:1px dashed #8a6949;padding:.85rem}
+.scrapbook-main{background:#fffcf3;padding:clamp(.8rem,2.5vw,1.35rem);border:1px solid #c1a98a}
+.scrapbook-rail{font:.92rem/1.55 Georgia,serif;color:#694731}
+.scrapbook-rail h2{font-size:1.1rem}.scrapbook-rail ul{padding-inline-start:1.1rem}
+.scrapbook-tile{border-bottom:1px dotted #aa9276;margin:0 0 1rem;padding-bottom:.7rem}
+.scrapbook-tile figure{position:relative;margin:.45rem auto .55rem;padding:.33rem;background:#fff;border:1px solid #b7a389;box-shadow:0 1px 3px #4a352633}
+.scrapbook-tile figure::after{content:"";position:absolute;top:-.24rem;left:14%;width:3.25rem;height:.62rem;transform:rotate(-9deg);background:#d1a85fcc;pointer-events:none}
+.scrapbook-tile figure img,.scrapbook-cover{display:block;width:100%;aspect-ratio:1.78;object-fit:cover}
+.scrapbook-tile time,.scrapbook-heading p{color:#674733}
+.scrapbook-tile h2{font-size:clamp(1.35rem,3.15vw,2rem);color:#5f3a28}
+.scrapbook-footer{margin-top:.85rem;border-color:#aa9276}
+.scrapbook-article .prose a{text-decoration:underline}
+.scrapbook-article .prose a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:42rem){.scrapbook-frame,.scrapbook-header{display:block}.scrapbook-stamp{display:inline-block}.scrapbook-header .site-title{padding-left:.4rem}.scrapbook-search{margin-top:.6rem}}
