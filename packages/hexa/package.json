@@ -1,0 +1,17 @@
+{
+  "name": "hexa",
+  "title": "Hexa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A geometric journal with hexagon navigation and a colored story timeline.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/hexa/",
+  "firekylin": {
+    "type": "theme",
+    "id": "hexa"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
