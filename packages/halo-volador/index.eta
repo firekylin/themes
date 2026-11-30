@@ -1,0 +1,8 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('hero', () => { if(!archive.archiveTitle && (!firekylin.ctx || (firekylin.ctx.path === "/" && Number(firekylin.ctx.query?.page || 1) <= 1))){ const newest = archive.stack[0]; %><header class="fk-vol-hero"><div><p class="fk-vol-kicker">站点索引 / BLOG INDEX</p><h1><%= site.title() %></h1><p class="fk-vol-caption"><%= site.description() %></p><% if(newest){ %><section class="fk-vol-latest"><span class="fk-vol-kicker">最新文章</span><h2><a href="<%= archive.permalinkFor(newest) %>"><%= newest.title || "未命名" %></a></h2><a href="/archives">阅读归档</a></section><% } %></div><div class="fk-vol-diagram" aria-hidden="true"><span></span><span></span><span></span></div></header><% } }) %>
+<% block('content', () => { %>
+<% if(archive.archiveTitle){ %><h1><%= archive.archiveTitle %></h1><% } %>
+<%~ include('./inc/list',{archive}) %><%~ include('./inc/pagination',{archive}) %>
+<% }) %>
