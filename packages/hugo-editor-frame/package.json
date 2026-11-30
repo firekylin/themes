@@ -1,0 +1,34 @@
+{
+  "name": "hugo-editor-frame",
+  "title": "Editor Frame",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monospace editor chrome with a Dired-style article buffer, modeline, and a separate echo area.",
+  "license": "MIT",
+  "author": "Arthur Heymans; Firekylin contributors",
+  "homepage": "https://github.com/ArthurHeymans/hugo-emacs-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-editor-frame"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-editor-frame"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者名"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚简介"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<% const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>">
+<title><%~ block('title') %></title>
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head>
+<body class="editor-frame">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<div class="row">
+<a class="brand" href="/"><%= site.title() %></a>
+<nav aria-label="主导航"><ul class="native-nav">
+<% const routes=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for (const item of site.navigation||[]) { if (/^(https?:\/\/|\/(?!\/))/i.test(String(item.url||''))) routes.set(item.url,item.label); }
+for (const [url,name] of routes) { %><li><a href="<%= url %>"><%= name %></a></li><% } %>
+</ul></nav>
+</div></header>
+<main id="main" class="shell"><%~ block('content') %></main>
+<footer class="editor-footer">
+<div class="mode-line"><span class="buffer-label"><%~ block('buffer') %></span><span class="mode-name"><%~ block('mode') %></span><span>只读</span></div>
+<div class="echo-line"><span aria-hidden="true">&gt;</span> <%= cfg.footerText||site.description() %></div>
+<div class="site-foot"><%= cfg.authorName||site.title() %> · <a href="https://github.com/ArthurHeymans/hugo-emacs-theme">Editor Frame</a></div>
+</footer>
+</body></html>

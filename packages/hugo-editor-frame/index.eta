@@ -1,0 +1,9 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="buffer-heading"><h1><%= archive.archiveTitle||site.title() %></h1><p><%= site.description() %></p></header>
+<div class="publication-feed"><%~ include('./inc/list',{archive}) %></div>
+<%~ include('./inc/pagination',{archive}) %>
+<% }) %>
+<% block('buffer',()=>{ %>*posts*<% }) %>
+<% block('mode',()=>{ %>Dired<% }) %>
