@@ -1,0 +1,13 @@
+{
+  "name":"hugo-frances-gallery",
+  "title":"Frances Gallery",
+  "version":"0.1.0",
+  "private":true,
+  "description":"An art-journal grid with bright square previews, keyboard-operable expansion and native article links.",
+  "license":"MIT",
+  "author":"Michael Crawford; Firekylin contributors",
+  "homepage":"https://github.com/mcrwfrd/hugo-frances-theme",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hugo-frances-gallery"},
+  "firekylin":{"type":"theme","id":"hugo-frances-gallery"},
+  "engines":{"firekylin":">=2.17.1"}
+}
