@@ -1,0 +1,15 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type:'index'}); const categories = await firekylin.widget('Widget_Metas_Category_List'); const config = site.themeConfig; %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+<header class="publication-hero">
+  <h1><%= archive.archiveTitle || config.publicationTitle || '作品' %><span aria-hidden="true">.</span></h1>
+</header>
+<nav class="taxonomy-tabs" aria-label="内容分类">
+  <a href="/"<% if (!archive.archiveTitle) { %> aria-current="page"<% } %>><span>00</span> 全部</a>
+  <% let ordinal=0; while(categories.next()) { const category = categories.row; ordinal++; %>
+    <a href="<%= categories.permalink %>"<% if (archive.is('cate') && (category.pathname === archive.archiveSlug || (!archive.archiveSlug && category.name === archive.archiveTitle))) { %> aria-current="page"<% } %>><span><%= String(ordinal).padStart(2,'0') %></span> <%= category.name %></a>
+  <% } %>
+</nav>
+<% const intro = archive.archiveDescription || (!archive.archiveTitle && site.description()); if(intro){ %><p class="publication-intro"><%= intro %></p><% } %>
+<%~ include('./inc/list', {archive}) %>
+<% }) %>

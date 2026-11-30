@@ -1,0 +1,34 @@
+{
+  "name": "jekyll-emergence",
+  "title": "Emergence",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Academic editorial theme with a light-weight period-marked heading, numbered taxonomy navigation and flat, ordered publication entries.",
+  "license": "MIT",
+  "author": "Sung-Min Park; Firekylin contributors",
+  "homepage": "https://github.com/sungmin-park-dev/emergence-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/jekyll-emergence"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "jekyll-emergence"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚说明"
+    },
+    {
+      "type": "text",
+      "name": "publicationTitle",
+      "label": "首页栏目标题"
+    }
+  ]
+}
