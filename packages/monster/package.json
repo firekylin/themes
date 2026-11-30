@@ -1,0 +1,17 @@
+{
+  "name": "monster",
+  "title": "Monster",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A playful autumn reading sheet, dark patterned margins and an original green drip accent.",
+  "license": "GPL-2.0-or-later",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/monster/",
+  "firekylin": {
+    "type": "theme",
+    "id": "monster"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
