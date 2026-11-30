@@ -1,0 +1,20 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const cfg=site.themeConfig||{}; const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<% if(!archive.archiveTitle && Number(archive.pagination?.currentPage||1)===1){ %>
+<section class="web-intro">
+<div><h1><%= cfg.greeting||'欢迎来访！' %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %><p class="web-stream">★ <a href="/archives">从归档开始探索</a> ★</p></div>
+<figure class="pixel-stamp">
+<svg width="128" height="128" viewBox="0 0 24 24" aria-hidden="true" shape-rendering="crispEdges">
+<path d="M2 10h2v2H2zm16-8h2v2h-2zM9 1h2v2H9zM3 18h2v2H3zm18-6h2v2h-2z" fill="#3744da"/>
+<path d="M10 3h4v2h2v3h3v4h2v4h-4v3H7v-3H3v-4h2V8h3V5h2z" fill="#122e87"/>
+<path d="M10 5h4v2h2v9H8V7h2zm-4 5h2v5H5v-3h1zm10 0h2v2h1v3h-3z" fill="#f13f91"/>
+<path d="M10 8h4v4h-4z" fill="#a9fffd"/>
+<path d="M10 16h4v3h1v2H9v-2h1zm1 5h2v2h-2z" fill="#ff6d1c"/>
+</svg><figcaption>Web voyager · 001</figcaption></figure></section>
+<% }else{ %><h1><%= archive.archiveTitle||'文章' %></h1><% } %>
+<section aria-label="最近文章"><h2 class="web-reading-title">最近文章</h2>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %></section>
+<% }) %>
