@@ -1,0 +1,34 @@
+{
+  "name": "pluxml-compositio",
+  "title": "Compositio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A narrow ice-blue desktop publication with a top tab strip, marginal post badges and a stacked color-block rail.",
+  "license": "CC-BY-SA-3.0 AND MIT",
+  "author": "Design Disease; Firekylin contributors",
+  "homepage": "https://github.com/pluxml/PluXml-Themes/tree/24ae2127c1d0d87d0a60cbe2f65df1208c25b173/theme-compositio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/pluxml-compositio"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "pluxml-compositio"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "authorName",
+      "label": "作者"
+    },
+    {
+      "type": "text",
+      "name": "footerText",
+      "label": "页脚文案"
+    }
+  ]
+}
