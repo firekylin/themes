@@ -1,0 +1,22 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+const slides = (archive.pagination?.currentPage || 1) === 1 ? (archive.stack || []).filter(row => {
+  const image = String(row?.options?.featuredImage || '');
+  return !row.password_protected && !row.options?.postPasswordHash && !!row.title && row.title !== '此内容被密码保护' && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(image);
+}).slice(0, 4) : [];
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <% if (slides.length) { %>
+  <section aria-label="精选文章" class="gallery">
+    <ul class="gallery-track" tabindex="0">
+      <% for (const [i, row] of slides.entries()) { %><li id="cover-<%= i + 1 %>"><a href="<%= archive.permalinkFor(row) %>"><img src="<%= row.options.featuredImage %>" alt=""><span><%= row.title %></span></a></li><% } %>
+    </ul>
+    <% if (slides.length > 1) { %><nav aria-label="精选文章索引"><% for (const [i, row] of slides.entries()) { %><a href="#cover-<%= i + 1 %>" aria-label="<%= row.title %>"><%= i + 1 %></a><% } %></nav><% } %>
+  </section>
+  <% } %>
+  <%~ include('./inc/list', { archive }) %>
+<% }) %>
