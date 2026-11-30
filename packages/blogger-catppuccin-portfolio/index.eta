@@ -1,0 +1,10 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const archive = await firekylin.widget('Widget_Archive', {type: 'index'}); %>
+<% block('kind', () => { %>fk-home<% }) %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <header class="fk-saas-mast fk-portfolio-about"><span class="fk-portfolio-kicker">个人主页 / PORTFOLIO</span><h1>关于 <%= site.title() %></h1><p><%= site.description() %></p><a class="fk-profile-pill" href="#writing">浏览写作 ↓</a></header>
+  <section aria-labelledby="writing"><h2 id="writing" class="fk-writing">最近写作</h2>
+  <%~ include('./inc/list', {archive}) %>
+  <%~ include('./inc/pagination', {archive}) %>
+  </section>
+<% }) %>
