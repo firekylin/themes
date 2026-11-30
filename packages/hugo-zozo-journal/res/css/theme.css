@@ -1,0 +1,42 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+a{color:inherit}
+a:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip:focus{position:absolute;z-index:5;top:0;left:0;padding:.45rem;background:#fff;color:#111}
+nav ul,.date-ledger,.entry-tags{margin:0;padding:0;list-style:none}
+nav ul,.entry-tags{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.date-ledger li{margin:0}
+.entry-title{text-decoration:none}
+.entry-title:hover{text-decoration:underline}
+.pagination{display:flex;flex-wrap:wrap;gap:.85rem;margin:2rem 0 0}
+main,article,aside{min-width:0;overflow-wrap:anywhere}
+.post-body{line-height:1.7}
+.post-body a{text-decoration:underline}
+.post-body pre{max-width:100%;overflow:auto;background:#eee;padding:1rem}
+.post-body blockquote{margin:1em 0;padding:.15rem 1rem;border-inline-start:3px solid #888}
+.post-body img,.post-body video,.post-body audio,.post-body iframe{max-width:100%!important}
+.post-body img,.post-body video{height:auto}
+.post-body table{display:block;overflow:auto;width:max-content;max-width:100%}
+input{max-width:100%}
+footer{padding:1rem;text-align:center;font-size:.8rem}
+:root{background:#f5f5f5;color:#222;font-family:system-ui,sans-serif;font-size:16px}
+.zozo-sheet{width:min(100% - 3rem,64rem);margin:3.6rem auto 0;background:#fff;box-shadow:0 0 30px #00000005}
+.zozo-mast,#main{width:min(100% - 6rem,51rem);margin:auto}
+.zozo-mast{padding-top:2.1rem}
+.zozo-mast nav ul{justify-content:flex-end}
+.zozo-mast nav a{text-decoration:none;font-size:.85rem;color:#4d4d4d}
+.zozo-mast nav a:hover,.zozo-description a:hover{color:#111;text-decoration:underline}
+.zozo-identity{display:flex;justify-content:space-between;gap:2rem;margin:5rem 0 6rem;align-items:flex-start}
+.zozo-wordmark{display:block;text-decoration:none;font-family:Georgia,serif;color:#111;font-weight:800;line-height:1.02;font-size:2.3rem;max-width:10ch}
+.zozo-description{text-align:right;color:#585858;font-size:.85rem}
+.zozo-description p{margin:.1rem 0 .4rem}
+.zozo-description a{font-size:.75rem;text-decoration:none}
+#main{padding-bottom:4rem}
+.zozo-list article{padding:0 0 2.25rem;margin:0 0 2.5rem;border-bottom:1px solid #ececec}
+.zozo-list h2{font-size:1.25rem;letter-spacing:.025em;margin:0 0 .7rem}
+.entry-excerpt{color:#444;font-size:.95rem;line-height:1.75;margin:.2rem 0 .75rem}
+.date-label{margin:0;color:#575757;font-size:.76rem}
+.detail-header h1{font-family:Georgia,serif;line-height:1.2;font-size:clamp(2rem,6vw,3rem)}
+footer{color:#555}
+@media(max-width:620px){.zozo-sheet{width:calc(100% - 1rem);margin:.5rem auto 0}.zozo-mast,#main{width:calc(100% - 2rem)}.zozo-mast{padding-top:1.2rem}.zozo-mast nav ul{gap:.35rem .75rem}.zozo-identity{margin:2.75rem 0 3rem;gap:.8rem}.zozo-wordmark{font-size:1.8rem}.zozo-list article{padding-bottom:1.5rem;margin-bottom:1.8rem}}

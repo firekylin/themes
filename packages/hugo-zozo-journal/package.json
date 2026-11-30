@@ -1,0 +1,22 @@
+{
+  "name": "hugo-zozo-journal",
+  "title": "Zozo Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An airy white inset journal, quiet top-right navigation, and a compact two-line masthead.",
+  "license": "MIT",
+  "author": "VarKai; Firekylin contributors",
+  "homepage": "https://github.com/varkai/hugo-theme-zozo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-zozo-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-zozo-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
