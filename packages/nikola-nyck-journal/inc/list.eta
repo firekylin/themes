@@ -1,0 +1,13 @@
+<% const {archive,homesheet}=firekylin; let i=0; %>
+<% if(archive.have()){ %><ol class="content-list entries nyck-stream">
+<% while(archive.next()){
+ const expanded=homesheet&&i<3;
+ if(homesheet&&i===3){ %></ol><h2 class="nyck-tail-title">本页其他文章</h2><ol class="content-list entries nyck-tail"><% }
+ i++; %>
+<li class="title-list<%= expanded?' nyck-expanded':'' %>">
+ <% if(expanded){ %><article><h2><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+ <time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time>
+ <% const summary=archive.excerpt(285);if(summary){ %><p class="entry-summary"><%= summary %></p><% } %>
+ </article><% }else{ %><a class="content-link" href="<%= archive.permalink %>"><%= archive.title() %></a><time class="content-meta" datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><% } %>
+</li><% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
