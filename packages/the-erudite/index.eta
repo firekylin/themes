@@ -1,0 +1,10 @@
+<%
+layout('./layout');
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+%>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <div class="front-stories"><%~ include('./inc/list', { archive }) %></div>
+<% }) %>
