@@ -1,0 +1,43 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+a{color:inherit}
+a:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip:focus{position:absolute;z-index:20;top:0;left:0;padding:.45rem;background:#fff;color:#111}
+nav ul,.date-ledger,.entry-tags{margin:0;padding:0;list-style:none}
+nav ul,.entry-tags{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.date-ledger li{margin:0}
+.entry-title{text-decoration:none}
+.entry-title:hover{text-decoration:underline}
+.pagination{display:flex;flex-wrap:wrap;gap:.85rem;margin:2rem 0 0}
+main,article,aside{min-width:0;overflow-wrap:anywhere}
+.post-body{line-height:1.7}
+.post-body a{text-decoration:underline}
+.post-body pre{max-width:100%;overflow:auto;background:#eee;padding:1rem}
+.post-body blockquote{margin:1em 0;padding:.15rem 1rem;border-inline-start:3px solid #888}
+.post-body img,.post-body video,.post-body audio,.post-body iframe{max-width:100%!important}
+.post-body img,.post-body video{height:auto}
+.post-body table{display:block;overflow:auto;width:max-content;max-width:100%}
+input{max-width:100%}
+footer{padding:1rem;text-align:center;font-size:.8rem}
+:root{color-scheme:light;--bg:#254275;--chrome:#ece9d8;--blue:#0a246a;--ink:#141421;--link:#15229e;--rule:#000080;font:16px/1.55 'Comic Sans MS',system-ui,sans-serif}
+body{background-color:var(--bg);background-image:radial-gradient(circle at 15px 17px,#fff 0 1px,transparent 1.8px),radial-gradient(circle at 41px 52px,#aac5ef 0 1px,transparent 1.8px),linear-gradient(#2f507b,#142452);background-size:62px 70px,91px 83px,100% 100%;background-attachment:fixed;color:var(--ink)}
+a{color:var(--link)}.reading-grid{width:min(calc(100% - 2rem),1000px);margin:1.2rem auto}
+.shed-mast{border:4px ridge #f2f0e4;background:var(--chrome);box-shadow:3px 4px 0 #112657}
+.mast-inner{display:grid;gap:.28rem}.mast-brand{padding:1.2rem .75rem .85rem;text-align:center;background:#0d153e}
+.mast-brand p{color:#fff0ab;margin:.25rem 0}.mast-brand .welcome{font-size:.78rem;letter-spacing:.12em}
+.wordmark{display:inline-block;font:900 clamp(1.6rem,5vw,2.75rem)/1.15 ui-monospace,monospace;color:#fff;text-decoration:none}
+.rainbow{background-image:linear-gradient(95deg,#ffae99,#fff995,#b5fdaa,#92eaff,#e5b9fa);background-clip:text;color:transparent}
+.wide-menu{padding:.32rem .55rem}.wide-menu ul{justify-content:center;gap:.32rem}.wide-menu a{display:block;background:#dfdfce;border:2px outset #eee;padding:.15rem .48rem;font-weight:750;font-size:.82rem;text-decoration:none}
+.geo-layout{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:.8rem;margin-top:.8rem;align-items:start}
+.webring,.shed-shell{background:var(--chrome);border:4px ridge #f5f2e0;box-shadow:3px 4px 0 #112657}.webring{padding:.35rem}
+.panel-bar,.edition-banner h1{margin:0;background:linear-gradient(90deg,#07226b,#1f61a3);color:white;font:730 1rem/1.4 ui-monospace,monospace;padding:.36rem .5rem}
+.webring ul{display:grid;gap:.35rem;padding:.55rem .35rem}.web-badge{background:#14172d;color:#f8f078;text-align:center;font:720 .8rem/1.2 ui-monospace,monospace;border:3px ridge #eac24f;margin:.45rem}
+.shed-shell{padding:.35rem;min-width:0}main{background:#fff;padding:.5rem .62rem 1rem;border:2px inset #ddd}
+.edition-banner h1{font-size:1.12rem}.edition-banner p{margin:.38rem 0}.stripe{height:5px;background:linear-gradient(90deg,#d6214c,#ffd55a,#41be69,#32b5dd,#9b53b9);margin:0 0 .35rem}
+.journal-row{display:grid;gap:.22rem;padding:.55rem .3rem;border-bottom:1px dotted #716f84}.panel-title h2{font-size:1.01rem;line-height:1.25;margin:0}.entry-title{text-decoration:underline}
+.shed-meta,.entry-excerpt{font-size:.82rem;color:#37384e;margin:0}.detail-header h1{font:800 1.8rem/1.2 ui-monospace,monospace;color:var(--blue)}
+footer{border-top:1px solid #b2af9d;padding:.55rem;color:#37384e}
+@media(max-width:660px){.reading-grid{width:calc(100% - .75rem);margin:.45rem auto}.geo-layout{grid-template-columns:1fr;gap:.55rem}.webring ul{display:flex}.web-badge{display:none}}
+
+.rainbow:focus-visible{outline:2px solid #fff;outline-offset:4px}
