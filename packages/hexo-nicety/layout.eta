@@ -1,0 +1,35 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const cfg=site.themeConfig||{};
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const avatar=safe(cfg.avatarUrl)?cfg.avatarUrl:'';
+const initial=Array.from(String(site.title()||'')).find(c=>/\p{L}|\p{N}/u.test(c))||'N';
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','订阅']]);
+for(const {url,label} of site.navigation||[]) if(safe(url)) links.set(url,label);
+%>
+<!doctype html><html lang="zh-CN"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+  <a class="skip" href="#main">跳到正文</a>
+  <details class="drawer">
+    <summary><span aria-hidden="true">☰</span><span class="visually-hidden">作者与导航</span></summary>
+    <aside class="drawer-inner" aria-label="作者资料">
+    <% if(avatar){ %><img class="avatar" src="<%= avatar %>" width="128" height="128" alt=""><% }else{ %>
+    <span class="avatar avatar-initial" aria-hidden="true"><%= initial %></span><% } %>
+    <a class="author-name" href="/"><%= site.title() %></a>
+    <% if(cfg.bio || site.description()){ %><p><%= cfg.bio || site.description() %></p><% } %>
+    <nav aria-label="主导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav>
+    </aside>
+  </details>
+  <div class="reading">
+    <header class="utility">
+      <nav class="quick" aria-label="快捷导航"><a href="/" aria-label="首页">⌂</a><a href="/archives" aria-label="归档">≡</a></nav>
+      <form action="/search.html" method="get" role="search" aria-label="站内搜索"><label class="visually-hidden" for="quick-keyword">关键词</label><input id="quick-keyword" name="keyword" placeholder="搜索文章" required><button type="submit">搜索</button></form>
+    </header>
+    <main id="main" tabindex="-1"><%~ block('content') %></main>
+    <footer class="site-footer"><%= site.title() %> · <a href="/rss.xml">RSS</a> · <a href="https://github.com/Alex1990/hexo-theme-nicety">Nicety</a></footer>
+  </div>
+</body></html>
