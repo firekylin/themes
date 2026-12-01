@@ -1,0 +1,22 @@
+{
+  "name": "hugo-primer-workbench",
+  "title": "Primer Workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A GitHub-style journal with a graphite masthead, taxonomy chips and modular sidebar cards.",
+  "license": "MIT",
+  "author": "Atsushi Nagase; Firekylin contributors",
+  "homepage": "https://github.com/ngs/hugo-primer-blog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-primer-workbench"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-primer-workbench"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

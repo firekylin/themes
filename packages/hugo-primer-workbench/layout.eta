@@ -1,0 +1,31 @@
+<% const site = await firekylin.widget('Widget_Options');
+const tags = await firekylin.widget('Widget_Metas_Tag_Cloud');
+const routes = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','RSS']]);
+for (const entry of site.navigation || []) {
+  const href = String(entry.url || '');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,entry.label);
+} %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="reading-grid"><header class="primer-mast"><div class="mast-inner">
+<a class="wordmark" href="/"><%= site.title() %></a>
+<nav class="wide-menu" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+</div></header>
+<div class="primer-shell"><main id="main" tabindex="-1"><%~ block('content') %></main><aside class="primer-sidebar" aria-label="站点资料">
+<section class="primer-box"><h2>关于本站</h2><div class="primer-avatar" aria-hidden="true"><%= Array.from(String(site.title() || '').trim())[0] || '•' %></div><strong><%= site.title() %></strong><% if(site.description()){ %><p><%= site.description() %></p><% } %></section>
+<nav class="primer-box" aria-label="内容索引"><h2>内容索引</h2><ul>
+<li><a href="/categories">分类</a></li><li><a href="/tags">标签</a></li><li><a href="/archives">按时间归档</a></li><li><a href="/rss.xml">RSS</a></li></ul></nav>
+<% if (tags.have()) { %><nav class="primer-box" aria-label="常用标签"><h2>常用标签</h2><ul>
+<% for (const tag of tags.stack.slice(0,8)) {
+ const segment = String(tag.pathname || '');
+ if (!/^(?:[A-Za-z0-9!_~*\x27().-]|%[0-9a-f]{2})+$/i.test(segment) || /^(?:\.|%2e){1,2}$/i.test(segment)) continue;
+ %><li><a href="/tag/<%= segment %>"><%= tag.name %></a></li><% } %>
+</ul></nav><% } %></aside></div></div>
+<footer><a href="https://github.com/ngs/hugo-primer-blog/tree/95062dced7712c11d72272ad52f18cc4fb5f68e0">Primer Workbench</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+</body></html>
