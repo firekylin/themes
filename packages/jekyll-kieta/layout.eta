@@ -1,0 +1,22 @@
+<% const site=await firekylin.widget('Widget_Options'); const safeURL=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||'')); %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>">
+<title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body class="jekyll-kieta">
+<a class="skip-link" href="#main">跳转到正文</a>
+<div class="shell">
+<header class="kieta-head">
+<a class="site-brand" href="/"><%= site.title() %></a>
+<form class="quick-search" method="get" action="/search.html" role="search"><label class="visually-hidden" for="quick-keyword">站内搜索</label><input id="quick-keyword" type="search" name="keyword" placeholder="搜索"></form>
+<% if(site.description()){ %><div class="subtitle"><span>新</span> <%= site.description() %></div><% } %>
+<a class="all-posts" href="/">全部文章</a>
+<nav class="site-nav" aria-label="主导航">
+<% const seen=new Set(); for(const item of [{url:'/categories',label:'分类'},...(site.navigation||[]),{url:'/archives',label:'归档'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]){
+ if(!safeURL(item.url)||seen.has(item.url)) continue; seen.add(item.url); %><a href="<%= item.url %>"><%= item.label %></a><% } %>
+</nav><a class="subscribe-link" href="/rss.xml">订阅</a></header>
+<main id="main"><%~ block('content') %></main>
+<footer><%= site.title() %> · <a href="/rss.xml">RSS</a></footer>
+</div></body></html>

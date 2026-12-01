@@ -1,0 +1,50 @@
+name: Kieta integration
+on:
+  pull_request:
+    paths: ['packages/jekyll-kieta/**', 'verification/jekyll-kieta/**', 'test/jekyll-kieta.test.js', '.github/workflows/jekyll-kieta.yml']
+permissions:
+  contents: read
+jobs:
+  live-site:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        core:
+          - ae71b610ed2dcb6e992366bc06080ec51805042c # 2.17.1
+          - 2fc1f34e03aaca0c17f083770b03606f4c805e8f # 2.19.4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: firekylin/firekylin
+          ref: ${{ matrix.core }}
+          path: .verification-core
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: pnpm install --frozen-lockfile
+        working-directory: .verification-core
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Verify templates with native Widgets
+        env:
+          FIREKYLIN_CORE_PATH: ${{ github.workspace }}/.verification-core
+        run: node --test test/jekyll-kieta.test.js
+      - name: Verify HTTP-only fallback on installed SQLite site
+        env:
+          FIREKYLIN_CHECKOUT: ${{ github.workspace }}/.verification-core
+          PLAYWRIGHT_MODULE: ${{ github.workspace }}/node_modules/playwright-core
+          JEKYLL_KIETA_HTTP_ONLY: '1'
+        run: node verification/jekyll-kieta/live.cjs
+      - name: Verify real SQLite site and installed ZIP
+        env:
+          FIREKYLIN_CHECKOUT: ${{ github.workspace }}/.verification-core
+          PLAYWRIGHT_MODULE: ${{ github.workspace }}/node_modules/playwright-core
+          CHROMIUM_PATH: /usr/bin/google-chrome
+        run: node verification/jekyll-kieta/live.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jekyll-kieta-live-${{ matrix.core }}
+          path: verification/jekyll-kieta/
