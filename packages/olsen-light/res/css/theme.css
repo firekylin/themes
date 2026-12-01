@@ -1,0 +1,49 @@
+*{box-sizing:border-box}
+body{margin:0;line-height:1.6}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible,a:focus{outline:2px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;z-index:10;left:12px;top:10px;transform:translateY(-200%);padding:.5rem;background:white;color:#222}
+.skip:focus{transform:none}
+h1,h2,h3,p{overflow-wrap:anywhere}
+form input{padding:.5rem;border:1px solid #aaa;max-width:100%;min-width:0}
+form button{padding:.5rem;border:1px solid transparent;background:#303030;color:white}
+form label{display:block}
+#main,.prose,.story{min-width:0;overflow-wrap:anywhere}
+.prose img,.prose iframe,.prose video,.prose audio,.theme-cover{max-width:100%}
+.prose img,.prose video,.theme-cover{height:auto}
+.prose pre,.prose table{max-width:100%;overflow:auto}
+.prose pre{padding:1rem;background:#eee}
+.pagination{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0}
+.pagination a,.pagination span{padding:.3rem .6rem;border:1px solid #ccc}
+.story img{display:block;width:100%;object-fit:cover}
+footer{text-align:center;padding:2rem 1rem;font-size:.9rem}
+:root{--accent:#80591a;background:#fdfdfc;color:#242321;font:16px/1.64 system-ui,sans-serif}
+.olsen-light-frame{max-width:1160px;margin:auto;padding:0 1.35rem}
+.mast-copy{text-align:center;padding:2rem 1rem 1.8rem}
+.mast-title{font:660 clamp(1.85rem,5vw,3.35rem)/1.12 system-ui;letter-spacing:.25em;text-transform:uppercase}
+.mast p{margin:.38rem 0 0;color:#55524d;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase}
+nav[aria-label="主导航"]{border-block:1px solid #e4e2df}
+nav[aria-label="主导航"] ul{display:flex;flex-wrap:wrap;gap:.26rem 1.15rem;list-style:none;margin:0;padding:.55rem 0}
+nav[aria-label="主导航"] a{font-size:.79rem;text-transform:uppercase;letter-spacing:.07em}.mast nav a:hover{color:var(--accent)}
+.magazine{margin:0 0 1.4rem;border-bottom:1px solid #e4e2df}
+.magazine-track{display:flex;overflow:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0}
+.magazine-track:focus{outline:2px solid var(--accent);outline-offset:-3px}
+.magazine-track li{position:relative;display:grid;place-items:center;isolation:isolate;flex:0 0 100%;min-width:0;scroll-snap-align:start;min-height:clamp(280px,37vw,500px);background:#dedbd5;padding:1.4rem}
+.magazine-track img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;filter:saturate(.58)}
+.issue-copy{text-align:center;background:#fff;padding:clamp(1.1rem,4vw,3.4rem);width:min(100%,620px)}
+.issue-copy small{font-size:.74rem;font-weight:700;letter-spacing:.13em}
+.issue-copy h2{font:500 clamp(1.35rem,3.6vw,2.45rem)/1.2 Georgia,serif;text-transform:uppercase;margin:.5rem 0 .68rem;color:#221f1c}
+.issue-link{display:inline-block;color:var(--accent);border:1px solid #d3c9b6;padding:.36rem .63rem;font-size:.84rem}.issue-link:hover{background:#f5efe4}
+.magazine nav{display:flex;justify-content:center;gap:.35rem;padding:.45rem}
+.magazine nav a{background:#f1ede6;color:var(--accent);width:1.43rem;height:1.43rem;text-align:center;border-radius:50%;font:.78rem/1.43rem system-ui}
+.reading-desk{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(0,1.05fr);gap:1.75rem;padding:.75rem 0 0}
+.story{margin:0 0 1.9rem;border-bottom:1px solid #e5e2dd;padding:0 0 1.25rem;text-align:center}
+.story h2,.theme-heading h1{font:500 clamp(1.4rem,3.3vw,2.1rem)/1.23 Georgia,serif;text-transform:uppercase;margin:.15rem 0 .4rem}
+.date-flag{display:block;color:#645e55;letter-spacing:.1em;font-size:.75rem;margin:0 0 .6rem}
+.story-cover{display:block;margin:.5rem 0 .65rem}.story img,.theme-cover{width:100%;aspect-ratio:2.15/1;object-fit:cover}
+.story p{margin:.38rem 0 .55rem}.read-more,.prose a,.publication-widgets a{color:var(--accent);text-decoration:underline;text-underline-offset:.17em}
+.publication-widgets{border-left:1px solid #e5e2dd;padding-left:1.42rem;min-width:0}
+.publication-widgets section{margin:0 0 1.2rem}.publication-widgets h2{font:620 .79rem/1.25 system-ui;text-transform:uppercase;letter-spacing:.08em;background:#242321;color:white;text-align:center;padding:.63rem .45rem;margin:0 0 .45rem}
+.publication-widgets ul{padding-left:1.05rem;margin:.27rem 0}.publication-widgets input{width:66%}
+footer{border-top:1px solid #e5e2dd}
+@media(max-width:690px){.olsen-light-frame{padding:0 .82rem}.mast-copy{padding:1.55rem .7rem 1.1rem}.reading-desk{grid-template-columns:minmax(0,1fr);gap:.5rem}.publication-widgets{border:0;padding:0}.story img,.theme-cover{aspect-ratio:1.7/1}}
