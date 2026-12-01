@@ -1,0 +1,22 @@
+{
+  "name": "hugo-claritas-grid",
+  "title": "Claritas Grid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A geometric monochrome journal with oversized italic headings, a compact contents rail and alternating table rows.",
+  "license": "MIT",
+  "author": "Kazimieras Mikelis; Firekylin contributors",
+  "homepage": "https://github.com/deacaldw/hugo-claritas-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-claritas-grid"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-claritas-grid"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
