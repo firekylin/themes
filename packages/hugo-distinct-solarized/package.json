@@ -1,0 +1,22 @@
+{
+  "name": "hugo-distinct-solarized",
+  "title": "Distinct Solarized",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Solarized reading theme with teal panels, orange headlines, breadcrumb navigation and a side rail.",
+  "license": "BSD-3-Clause",
+  "author": "JD Friedrikson; Firekylin contributors",
+  "homepage": "https://github.com/conn/hugo-theme-distinct",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-distinct-solarized"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-distinct-solarized"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
