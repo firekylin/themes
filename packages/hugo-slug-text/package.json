@@ -1,0 +1,22 @@
+{
+  "name": "hugo-slug-text",
+  "title": "Slug Text",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Narrow left-aligned plaintext journal with bracket navigation, indented dated lists, and directory breadcrumbs.",
+  "license": "MIT",
+  "author": "Previo Prakasa; Firekylin contributors",
+  "homepage": "https://github.com/previoip/hugo-slug",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-slug-text"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-slug-text"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
