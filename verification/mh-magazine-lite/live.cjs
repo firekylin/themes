@@ -128,7 +128,7 @@ async function verify() {
     await context.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
     const page = await context.newPage();
     const checks = [];
-    const routes = ['/', '/?page=2', '/post/note-1.html', '/page/about.html', '/attachment/image-file.html', '/archives', '/categories', '/tags', '/cate/notes', '/tag/life', '/search.html?keyword=quiet'];
+    const routes = ['/', '/?page=2', '/post/note-1.html', '/page/about.html', '/attachment/image-file.html', '/archives', '/categories', '/tags', '/cate/notes', '/tag/life', '/author/fixture-admin', '/search.html?keyword=quiet', '/?cate=notes', '/?tag=life', '/?name=fixture-admin'];
     for (const width of [1440, 390]) {
       await page.setViewportSize({ width, height: width === 1440 ? 1040 : 880 });
       for (const route of routes) {
@@ -136,6 +136,7 @@ async function verify() {
         assert.equal(response.status(), 200, route);
         assert(await page.locator('#main').isVisible(), route);
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), route + ' overflows viewport');
+        assert.equal(await page.locator('#main.front-edition, #main .lead-story').count(), route === '/' ? 2 : 0, route);
         checks.push({ route, width, status: response.status() });
       }
       await page.goto(origin + '/categories');
@@ -149,6 +150,7 @@ async function verify() {
       checks.push({route:childPath,width,status:childResponse.status()});
       assert.equal(new URL(page.url()).pathname, childPath);
       assert.match(await page.locator('#main').innerText(), /读书100%/u);
+      assert.equal(await page.locator('#main.front-edition, #main .lead-story').count(),0);
       assert.equal(await page.locator('#main .story').count(), 1);
       await page.goto(origin);
       assert.equal(await page.locator('.story').count(),4);
