@@ -79,7 +79,7 @@ async function verify() {
       'Five minutes before sunset',
     ];
     fs.copyFileSync(path.join(__dirname, 'fixture.webm'), path.join(site, 'themes', slug, 'res', 'fixture.webm'));
-    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><figure><iframe title="Wide sample" width="1800" height="1012" srcdoc="Wide fixture"></iframe><video controls preload="metadata" src="/themes/sapor/res/fixture.webm" width="1800" height="1012" aria-label="Wide video fixture"></video><audio controls style="width:1800px" aria-label="Wide audio fixture"></audio></figure><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
+    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><figure><iframe title="Wide sample" width="1800" height="1012" srcdoc="Wide fixture"></iframe><iframe title="Square sample" width="720" height="720" srcdoc="Square fixture"></iframe><iframe title="Unspecified dimensions" srcdoc="Default fixture"></iframe><video controls preload="metadata" src="/themes/sapor/res/fixture.webm" width="1800" height="1012" aria-label="Wide video fixture"></video><audio controls style="width:1800px" aria-label="Wide audio fixture"></audio></figure><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
     for (const [i, title] of titles.entries()) {
       const day = '2024-09-' + (20 - i) + ' 10:00:00';
       insert.run(0, title, 'note-' + (i + 1), '<p>记录日常里的思考。Tom &amp; Jerry &lt;b&gt; &#x1F3F8; &amp;lt;.</p>', '', prose, day, day, '{}');
@@ -188,9 +188,17 @@ async function verify() {
       assert.equal(await page.locator('.prose h2').textContent(), '阅读与记录');
       const proseWidth=(await page.locator('.prose').boundingBox()).width;
       for(const element of ['iframe','video','audio']) {
-        const media=await page.locator('.prose '+element).boundingBox();
+        const media=await page.locator('.prose '+element).first().boundingBox();
         assert(media.width>50 && media.width<=proseWidth+1, element+' overflows real article at '+width);
       }
+      for (const [title, expectedWidth, expectedHeight] of [['Wide sample', 1800, 1012], ['Square sample', 720, 720]]) {
+        const frame = page.getByTitle(title);
+        const sizes = await frame.evaluate(el => ({width:el.clientWidth, height:el.clientHeight, available:el.parentElement.clientWidth}));
+        const expected = sizes.width * expectedHeight / expectedWidth;
+        assert(sizes.width <= sizes.available && sizes.width <= expectedWidth, title + ' must fit its parent without growing');
+        assert(Math.abs(sizes.height - expected) <= 2, title + ' must preserve its declared ratio at ' + width + 'px: ' + sizes.height + ' vs ' + expected);
+      }
+      assert.equal(await page.getByTitle('Unspecified dimensions').evaluate(el => el.clientHeight),150);
       const video = page.locator('.prose video');
       await page.waitForFunction(() => document.querySelector('.prose video')?.videoWidth > 0, null, {timeout: 5000});
       const videoBox = await video.boundingBox();
