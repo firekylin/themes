@@ -1,0 +1,14 @@
+{
+  "name":"hexo-paper-journal",
+  "title":"Hexo Paper Journal",
+  "version":"0.1.0",
+  "private":true,
+  "description":"伍酱's serif Paper journal, with hand-drawn outline buttons and dotted post previews.",
+  "license":"MIT",
+  "author":"伍酱 (Yuying Wu); Firekylin contributors",
+  "homepage":"https://github.com/YuyingWu/hexo-theme-paper",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hexo-paper-journal"},
+  "firekylin":{"type":"theme","id":"hexo-paper-journal"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[{"type":"text","name":"footerNote","label":"页脚说明"}]
+}

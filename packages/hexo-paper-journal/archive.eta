@@ -1,0 +1,21 @@
+<%
+layout('./layout');
+const site=await firekylin.widget('Widget_Options');
+const archive=await firekylin.widget('Widget_Archive',{type:'archive'});
+const cats=await firekylin.widget('Widget_Metas_Category_List');
+const tags=await firekylin.widget('Widget_Metas_Tag_Cloud');
+%>
+<% block('title',()=>{ %>归档 · <%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <div class="archive-list"><h1>归档</h1>
+    <section><h2 class="stamp">文章归档</h2>
+    <% const groups=Object.entries(archive.grouped||{}); if(!groups.length){ %><p>暂无文章。</p><% } %>
+    <% for(const [month,rows] of groups){ %><h3><%= String(month).replace(/^(\d{4})年(\d{2})月$/,'$1-$2') %></h3><ul>
+    <% for(const row of rows){ const date=String(row.create_time||'').slice(0,10); %><li><a href="<%= archive.permalinkFor(row) %>"><%= row.title %></a><time datetime="<%= date %>"><%= date %></time></li><% } %></ul><% } %></section>
+    <% for(const [title,widget] of [['分类',cats],['标签',tags]]){ %><section>
+      <h2 class="stamp"><%= title %></h2>
+      <% if(widget.have()){ %><ul><% while(widget.next()){ %><li><a href="<%= widget.permalink %>"><%= widget.row.name %></a></li><% } %></ul>
+      <% }else{ %><p>暂无条目。</p><% } %>
+    </section><% } %>
+  </div>
+<% }) %>
