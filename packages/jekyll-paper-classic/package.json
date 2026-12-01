@@ -1,0 +1,8 @@
+{
+  "name": "jekyll-paper-classic", "title": "Paper Classic", "version": "0.1.0", "private": true,
+  "description": "Ghosind’s Jekyll Paper: a narrow white page, title-and-description masthead and compact date-aligned index.",
+  "license": "MIT", "author": "ghosind.com; Firekylin contributors",
+  "homepage": "https://github.com/ghosind/Jekyll-Paper",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-paper-classic"},
+  "firekylin": {"type":"theme","id":"jekyll-paper-classic"}, "engines": {"firekylin":">=2.17.1"}
+}
