@@ -1,0 +1,9 @@
+<%
+const archive=firekylin.archive;
+const groups=new Map();
+while(archive.next()){
+  const year=archive.date('YYYY');
+  if(!groups.has(year)) groups.set(year,[]);
+  groups.get(year).push({url:archive.permalink,title:archive.title(),date:archive.date('YYYY-MM-DD')});
+}
+%><%~ include('./ledger',{groups}) %>
