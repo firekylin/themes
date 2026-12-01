@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="edition-banner"><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if (!archive.archiveTitle && Number(archive.pagination?.currentPage || 1) === 1 && site.description()) { %><p><%= site.description() %></p><% } %></header>
+<% if (Number(archive.pagination?.currentPage || 1) === 1) { %>
+<section class="section-links" aria-labelledby="browse-heading"><h2 id="browse-heading">浏览站点</h2>
+<ul><li><a href="/archives">归档 <span>按时间阅读</span></a></li>
+<li><a href="/categories">分类 <span>浏览主题分组</span></a></li>
+<li><a href="/tags">标签 <span>查找相关文章</span></a></li></ul></section>
+<h2 class="latest-heading">最新文章</h2><% } %>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+<% }) %>
