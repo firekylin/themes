@@ -1,0 +1,46 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const firstIndex = Boolean(firekylin.frontIndex);
+const recent = await firekylin.widget('Widget_Contents_Post_Recent', {pageSize: 5});
+const latest = [];
+while (recent.next()) {
+  const title = recent.title();
+  if (!title || title === '此内容被密码保护' || recent.row?.password_protected || recent.row?.options?.postPasswordHash) continue;
+  const image = String(recent.row?.options?.featuredImage || '');
+  const cover = /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(image) ? image : '';
+  latest.push({title, url:recent.permalink, date:recent.date('YYYY-MM-DD'), cover});
+}
+const categories = await firekylin.widget('Widget_Metas_Category_List');
+const nav = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签']]);
+for (const item of site.navigation || []) {
+  const url = String(item?.url || '');
+  if (item?.label && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(url)) nav.set(url, item.label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<div class="iconic-one-frame">
+<header class="mast"><div><a class="mast-title" href="/"><%= site.title() %></a><p><%= site.description() %></p></div><a class="head-rss" href="/rss.xml">RSS</a></header><nav aria-label="主导航"><ul><% for (const [url,label] of nav) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+<div class="news-desk">
+<main id="main" class="<%= firstIndex ? 'front-edition' : '' %>">
+<%~ block('content') %></main>
+<aside class="featured-rail" aria-label="站点导览"><div class="mast-tools"><form role="search" action="/search.html"><label for="mast-query">关键词</label><div><input id="mast-query" type="search" name="keyword" required><button>搜索</button></div></form><a href="/rss.xml" class="mast-rss">RSS</a></div><% if(latest.length){ %><section class="recent-rail"><h2>近期文章</h2><ul><% for(const story of latest){ %><li><a href="<%= story.url %>"><span><%= story.title %></span></a></li><% } %></ul></section><% } %>
+<section><h2>分类</h2><ul><% while (categories.next()) { %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a>
+  <% if (categories.row.children?.length) { %><ul><% for (const child of categories.row.children) { %><li><a href="/cate/<%= child.pathname %>"><%= child.name %></a></li><% } %></ul><% } %>
+  </li><% } %></ul></section>
+  <section><h2>归档</h2><p><a href="/archives">全部文章归档</a></p><p><a href="/tags">文章标签</a></p></section>
+</aside>
+</div>
+  <footer><a href="/rss.xml">RSS</a> · <a href="https://wordpress.org/themes/iconic-one/">Iconic One</a></footer>
+</div>
+</body></html>
