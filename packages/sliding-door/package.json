@@ -1,0 +1,17 @@
+{
+  "name": "sliding-door",
+  "title": "Sliding Door",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A framed journal with an expanding keyboard-friendly photo strip, dark navigation, and editorial side rails.",
+  "license": "GPL-2.0-only",
+  "author": "Wayne Connor; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/sliding-door/",
+  "firekylin": {
+    "type": "theme",
+    "id": "sliding-door"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
