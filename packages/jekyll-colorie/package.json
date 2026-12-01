@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-colorie", "title":"Colorie", "version":"0.1.0", "private":true,
+  "description":"Ronalds Vilciņš’s colorful single-column journal with cycling post tiles and white reading sheets.",
+  "license":"MIT", "author":"Ronalds Vilciņš; Firekylin contributors",
+  "homepage":"https://github.com/ronv/colorie",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-colorie"},
+  "firekylin":{"type":"theme","id":"jekyll-colorie"}, "engines":{"firekylin":">=2.17.1"}
+}
