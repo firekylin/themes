@@ -1,0 +1,19 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'archive'}); %>
+<% block('title',()=>{ %>归档 · <%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <div class="archive-list"><h1>归档</h1>
+  <%
+  // Firekylin groups by month; join same-year groups without re-querying posts.
+  const years=new Map();
+  for(const [month, rows] of Object.entries(archive.grouped||{})){
+    const year=String(month).match(/^\d{4}/)?.[0]||'其他';
+    if(!years.has(year)) years.set(year,[]);
+    years.get(year).push(...rows);
+  }
+  if(!years.size){ %><p>暂无文章。</p><% }
+  for(const [year,rows] of years){ %>
+    <section><h2><%= year %></h2><ul><% for(const row of rows){
+      const date=String(row.create_time||'').slice(0,10);
+    %><li><time datetime="<%= date %>"><%= date.slice(5).replace('-','/') %></time><a href="<%= archive.permalinkFor(row) %>"><%= row.title %></a></li><% } %></ul></section>
+  <% } %></div>
+<% }) %>
