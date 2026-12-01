@@ -1,0 +1,22 @@
+{
+  "name": "hugo-breeze-plasma",
+  "title": "Breeze Plasma",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A KDE Breeze-inspired journal with a translucent Places panel, opaque reading cards, and a system-aware palette.",
+  "license": "MIT",
+  "author": "Daniel Sada; Firekylin contributors",
+  "homepage": "https://github.com/danielsada/hugo-breeze-plasma-inspired-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-breeze-plasma"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-breeze-plasma"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
