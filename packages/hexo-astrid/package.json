@@ -1,0 +1,13 @@
+{
+  "name":"hexo-astrid",
+  "title":"Hexo Astrid",
+  "version":"0.1.0",
+  "private":true,
+  "description":"Levan's Astrid, a magazine journal with a charcoal header, gold accents, and a recent-post sidebar.",
+  "license":"MIT",
+  "author":"Levan; Firekylin contributors",
+  "homepage":"https://github.com/Evandoz/hexo-theme-astrid",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hexo-astrid"},
+  "firekylin":{"type":"theme","id":"hexo-astrid"},
+  "engines":{"firekylin":">=2.17.1"}
+}

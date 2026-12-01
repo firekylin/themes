@@ -1,0 +1,44 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const recent=await firekylin.widget('Widget_Contents_Post_Recent',{pageSize:3});
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for(const {url,label} of site.navigation||[]){
+  if(safe(url)) links.set(url,label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar"><div class="header-shell">
+    <a class="site-brand" href="/"><%= site.title() %></a>
+    <nav class="desktop-menu" aria-label="主导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav>
+    <details class="mobile-menu"><summary>菜单</summary><nav aria-label="移动导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav></details>
+  </div></header>
+  <div class="magazine">
+    <main id="main" tabindex="-1"><%~ block('content') %></main>
+    <aside class="sidebar" aria-label="站点信息">
+      <section><h2>近期文章</h2>
+      <% if(recent.have()){ %><ul class="recent-posts"><% while(recent.next()){
+        const row=recent.row||{};
+        const locked=row.password_protected || row.title==='此内容被密码保护';
+        const cover=!locked && safe(row.options?.featuredImage)?row.options.featuredImage:'';
+        const date=recent.date('YYYY-MM-DD');
+      %><li><a href="<%= recent.permalink %>">
+        <% if(cover){ %><img src="<%= cover %>" width="60" height="60" alt="" loading="lazy"><% }else{ %><span class="recent-tile" aria-hidden="true"></span><% } %>
+        <span><%= recent.title() %><time datetime="<%= date %>"><%= date %></time></span>
+      </a></li><% } %></ul><% }else{ %><p>暂无文章。</p><% } %>
+      </section>
+      <section class="site-links" aria-label="常用链接"><a href="/rss.xml">RSS</a><a href="/search.html">搜索</a></section>
+      <section class="browse-links"><h2>浏览</h2><ul><li><a href="/archives">文章归档</a></li><li><a href="/categories">分类目录</a></li><li><a href="/tags">标签目录</a></li></ul></section>
+    </aside>
+  </div>
+  <footer class="site-footer"><%= site.title() %> · <a href="https://github.com/Evandoz/hexo-theme-astrid">Astrid</a></footer>
+</body></html>
