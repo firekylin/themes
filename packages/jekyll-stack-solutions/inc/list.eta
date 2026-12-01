@@ -1,0 +1,10 @@
+<% const {archive}=firekylin; let number=0; %>
+<% if(archive.have()){ %><ol class="post-list">
+<% while(archive.next()){ const date=archive.date('YYYY-MM-DD'); const row=archive.row || {}; const blocked=row.password_protected || row.title==='此内容被密码保护' || row.options?.postPasswordHash; const summary=blocked ? '' : String(row.summary || '').replace(/<[^>]*>/g,'').trim(); const chars=Array.from(summary); %>
+<li class="title-list">
+<span class="row-number" aria-hidden="true"><%= String(++number).padStart(2,'0') %></span>
+<div class="row-content"><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<% if(summary && summary!==row.title){ %><p><%= chars.slice(0,165).join('') %><%= chars.length>165 ? '…' : '' %></p><% } %></div>
+<time datetime="<%= date %>"><%= date %></time>
+</li><% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
