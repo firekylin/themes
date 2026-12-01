@@ -1,0 +1,14 @@
+<% const {metas, label, kind} = firekylin; %>
+<h1><%= label %></h1>
+<% if (metas.have()) { %>
+<ul class="content-list">
+  <% while (metas.next()) { %>
+    <li>
+      <a href="<%= metas.permalink %>"><%= metas.row.name %></a> (<%= metas.row.count || 0 %>)
+      <% if (metas.row.children?.length) { %><ul>
+        <% for (const child of metas.row.children) { %><li><a href="/<%= kind %>/<%= child.pathname || '' %>"><%= child.name %></a> (<%= child.count || 0 %>)</li><% } %>
+      </ul><% } %>
+    </li>
+  <% } %>
+</ul>
+<% } else { %><p>暂无<%= label %>。</p><% } %>
