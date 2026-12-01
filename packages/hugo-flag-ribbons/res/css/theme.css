@@ -1,0 +1,39 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+a{color:inherit}
+a:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip:focus{position:absolute;z-index:20;top:0;left:0;padding:.45rem;background:#fff;color:#111}
+nav ul,.date-ledger,.entry-tags{margin:0;padding:0;list-style:none}
+nav ul,.entry-tags{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.date-ledger li{margin:0}
+.entry-title{text-decoration:none}
+.entry-title:hover{text-decoration:underline}
+.pagination{display:flex;flex-wrap:wrap;gap:.85rem;margin:2rem 0 0}
+main,article,aside{min-width:0;overflow-wrap:anywhere}
+.post-body{line-height:1.7}
+.post-body a{text-decoration:underline}
+.post-body pre{max-width:100%;overflow:auto;background:#eee;padding:1rem}
+.post-body blockquote{margin:1em 0;padding:.15rem 1rem;border-inline-start:3px solid #888}
+.post-body img,.post-body video,.post-body audio,.post-body iframe{max-width:100%!important}
+.post-body img,.post-body video{height:auto}
+.post-body table{display:block;overflow:auto;width:max-content;max-width:100%}
+input{max-width:100%}
+footer{padding:1rem;text-align:center;font-size:.8rem}
+:root{color-scheme:dark;--ink:#f6e6d1;--gold:#efc596;--green:#406d51;--green-light:#b6d8b8;--paper:#272422;font:17px/1.6 Georgia,"Yu Mincho",serif}
+body{background-color:var(--paper);background-image:repeating-linear-gradient(125deg,#ffffff07 0 1px,transparent 1px 4px),radial-gradient(ellipse at 50% 15%,#81624438,transparent 60%);color:var(--ink)}
+a{color:var(--green-light);text-underline-offset:.18em}.shed-mast{padding:3rem 0 1.4rem;text-align:center}
+.wordmark{display:inline-block;color:#fff;font-style:italic;font-size:clamp(1.65rem,5vw,2.5rem);font-weight:550;padding:.16rem 1.6rem .33rem;background:var(--green);text-decoration:none;transform:rotate(-11deg) skewX(-10deg);box-shadow:.27rem .24rem 0 #12241b}
+.mast-brand p{color:var(--gold);margin:1.15rem 0 .75rem;font-size:.91rem}
+.wide-menu ul{justify-content:center;font:.84rem system-ui,sans-serif}.wide-menu{padding:.3rem 0}
+.reading-grid{width:min(calc(100% - 2rem),845px);margin:auto}.shed-shell{min-height:68vh}
+.edition-banner{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.flag-row .panel-title{display:grid;grid-template-columns:minmax(5rem,1fr) minmax(0,3fr);gap:1.1rem;align-items:center;margin:1.15rem 0}
+.flag-row h2{grid-column:2;grid-row:1;margin:0;font-size:1.11rem;font-weight:550}
+.flag-row time{grid-column:1;grid-row:1;text-align:right;color:var(--gold);font-size:.84rem;transform:rotate(16deg) skewX(8deg)}
+.flag-row .entry-title{display:inline-block;padding:.17rem 1.8rem .17rem .75rem;color:#f9fff8;transform:rotate(-7deg) skewX(-7deg);background:linear-gradient(90deg,#274131,var(--green));border-inline-end:.5em solid #8eb58c;box-shadow:0 .18rem #0e1d15}
+.flag-row .entry-title:hover,.flag-row .entry-title:focus-visible{color:white;background:#385f46}
+.detail,.directory{width:min(100%,685px);margin:auto}.detail-header h1,.directory h1{color:var(--gold);text-align:center}
+.detail .back,.archive-rail{color:var(--green-light)}.post-body pre{background:#191817}.post-body blockquote{border-color:#7b9d77}
+footer{color:var(--gold);margin-top:3rem;border-top:1px dotted #92795f}.pagination{justify-content:center}
+@media(max-width:650px){.shed-mast{padding:1.75rem 0 .6rem}.flag-row .panel-title{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;margin:.75rem 0}.flag-row time,.flag-row .entry-title,.wordmark{transform:none}.flag-row time{margin-inline-start:.75rem}.pagination{margin-top:1.25rem}}
