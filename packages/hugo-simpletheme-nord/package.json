@@ -1,0 +1,22 @@
+{
+  "name": "hugo-simpletheme-nord",
+  "title": "SimpleTheme Nord",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Nord notebook with inset site chrome, a split introduction and recent-writing shelf, and automatic light and dark palettes.",
+  "license": "MIT",
+  "author": "1hiking; Firekylin contributors",
+  "homepage": "https://github.com/danielsada/hugo-simpletheme-nord-inspired-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-simpletheme-nord"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-simpletheme-nord"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
