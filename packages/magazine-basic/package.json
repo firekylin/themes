@@ -1,0 +1,17 @@
+{
+  "name": "magazine-basic",
+  "title": "Magazine Basic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monochrome newspaper frame with serif headlines, double navigation, a lead story and two responsive side rails.",
+  "license": "GPL-2.0-only",
+  "author": "c.bavota; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/magazine-basic/",
+  "firekylin": {
+    "type": "theme",
+    "id": "magazine-basic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
