@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const avatar=String(site.themeConfig?.avatar||'').trim(); const safeImage=/^(?:https:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(avatar); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content',()=>{ %>
+<section class="intro">
+<div class="portrait-frame">
+<% if(safeImage){ %><img src="<%= avatar %>" alt="" width="300" height="300" decoding="async"><% }else{ %><div class="portrait-fallback" aria-hidden="true"><%= Array.from(String(site.title() || '?').trim())[0]?.toUpperCase() || '?' %></div><% } %>
+</div>
+<h1 class="feed-heading"><%= site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %>
+<div class="intro-actions"><a class="intro-link" href="#writing">阅读文章</a><a class="intro-archive" href="/archives">查看归档</a></div>
+</section>
+<section id="writing" aria-label="最新文章"><%~ include('./inc/list',{archive}) %></section>
+<% }) %>
