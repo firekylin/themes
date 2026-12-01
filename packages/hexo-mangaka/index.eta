@@ -1,0 +1,31 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const archive=await firekylin.widget('Widget_Archive',{type:'index'});
+const landing=!archive.archiveTitle && (!archive.pagination?.currentPage || archive.pagination.currentPage===1);
+layout('./layout');
+%>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(landing){ %><section class="home-intro comic-panel" aria-labelledby="intro-title">
+    <span class="onomatopoeia" aria-hidden="true">ドン！</span>
+    <h1 id="intro-title"><%= site.title() %></h1>
+    <p class="kicker">日式漫画风 · 博客</p>
+    <p class="speech"><%= site.themeConfig?.speech||site.description()||'打开新的一话。' %></p>
+    <% if(Number.isFinite(archive.pagination?.count)){ %><p class="chapter-count"><strong><%= archive.pagination.count %></strong> 篇文章</p><% } %>
+  </section><% }else{ %><header class="collection-head">
+    <h1><%= archive.archiveTitle || '文章索引' %></h1><% if(archive.archiveDescription){ %><p><%= archive.archiveDescription %></p><% } %>
+  </header><% } %>
+  <div class="chapter-grid">
+    <section class="writing" aria-labelledby="latest-title">
+      <div class="section-heading"><h2 id="latest-title">最新文章</h2><a href="/archives">归档 →</a></div>
+      <%~ include('./inc/list',{archive}) %>
+      <%~ include('./inc/pagination',{archive}) %>
+    </section>
+    <aside class="chapter-sidebar" aria-label="侧栏">
+      <section class="comic-panel profile-card"><div class="profile-seal" aria-hidden="true">作</div><h2><%= site.title() %></h2><p><%= site.themeConfig?.profile||site.description() %></p></section>
+      <section class="comic-panel directory-card"><h2>目录</h2><ul>
+        <li><a href="/archives">归档</a></li><li><a href="/categories">分类</a></li><li><a href="/tags">标签</a></li><li><a href="/rss.xml">RSS 订阅</a></li>
+      </ul></section>
+    </aside>
+  </div>
+<% }) %>
