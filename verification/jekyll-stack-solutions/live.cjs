@@ -133,6 +133,16 @@ m.build_theme(d, r, m.theme_files(d))
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+1), 'Viewport overflow: ' + route);
       assert.doesNotMatch(await page.locator('main').innerText(),/Hidden Fixture|Unpublished Fixture|undefined/,route);
     }
+    await page.goto(origin+'/archives');
+    const archiveRow=page.locator('.year-group .title-list').first();
+    const archiveTitle=await archiveRow.locator('h3').boundingBox();
+    const archiveDate=await archiveRow.locator('time').boundingBox();
+    const archiveBounds=await archiveRow.boundingBox();
+    assert(archiveTitle.width>=archiveBounds.width*0.65, 'Archive title must not occupy the narrow row-number column');
+    assert(width===1440
+      ? archiveDate.x>=archiveTitle.x+archiveTitle.width
+      : archiveDate.y>=archiveTitle.y+archiveTitle.height-1 && Math.abs(archiveDate.x-archiveTitle.x)<2,
+    'Archive date should sit beside the title on desktop and below it on mobile');
     await page.goto(origin);
     assert.equal(await page.locator('.title-list').count(),4);
     assert(await page.locator('.feed-heading').isVisible());

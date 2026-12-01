@@ -41,3 +41,10 @@ h1{font-size:clamp(1.9rem,4vw,2.5rem)}.post-list{list-style:none;padding:0;margi
 .site-footer{padding:1rem 0 3rem;text-align:center;font-size:.87em;color:var(--dim)}
 input,button{font:inherit;max-inline-size:100%}
 @media(max-width:46rem){.journal-grid{grid-template-columns:1fr;gap:1.3rem}.profile{position:static;border-inline-end:0;padding:0 0 .9rem;border-block-end:1px solid var(--line)}.section-links{display:flex;flex-wrap:wrap;align-items:center;margin-block-start:.6rem;padding-block-start:.6rem}.section-links span{margin:0 .35rem 0 0}.title-list{grid-template-columns:1.4rem minmax(0,1fr);gap:.28rem .55rem}.title-list time{grid-column:2}}
+.year-group .title-list{grid-template-columns:minmax(0,1fr) auto}
+.year-group .title-list h3{font-size:1.27rem;margin:0}
+.year-group .title-list h3 a{color:var(--ink)}
+@media(max-width:46rem){
+  .year-group .title-list{grid-template-columns:minmax(0,1fr)}
+  .year-group .title-list time{grid-column:1}
+}
