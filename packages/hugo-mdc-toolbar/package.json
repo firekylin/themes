@@ -1,0 +1,22 @@
+{
+  "name": "hugo-mdc-toolbar",
+  "title": "MDC Toolbar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Material-style publication with a full-width toolbar, a keyboard-operable disclosure menu, and an elevated article grid.",
+  "license": "MIT",
+  "author": "ADARTA Inc.; Firekylin contributors",
+  "homepage": "https://github.com/ADARTA/hugo-mdc-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-mdc-toolbar"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-mdc-toolbar"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
