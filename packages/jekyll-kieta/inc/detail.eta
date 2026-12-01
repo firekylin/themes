@@ -1,0 +1,41 @@
+<% const {archive, kind, site} = firekylin; %>
+<% if (archive.next()) { const content = archive.content(); const locked=archive.row?.password_protected || typeof content==='string' && (content.includes('name="protectPassword"') || content.includes("name='protectPassword'")); %>
+<article class="post<%= kind==='post' && !locked ? ' article-page' : '' %>">
+  <header class="post-header">
+    <% if (kind==='post' && !locked && archive.row.cate?.length) { %><ul class="term-list" aria-label="分类">
+      <% for(const item of archive.row.cate){ %><li><a class="category" href="/cate/<%= item.pathname || '' %>"><%= item.name %></a></li><% } %>
+    </ul><% } %>
+    <h1><%= archive.title() %></h1>
+    <% if(kind==='post' && !locked){ %><span class="mast-count"><strong><%= Number(archive.row.comment_num) || 0 %></strong> 条评论</span><% } %>
+  </header>
+    <% if (kind==='post' && !locked) { const author=archive.author('display_name'); %>
+      <div class="post-meta"><time datetime="<%= archive.date('YYYY-MM-DD') %>"><%= archive.date('YYYY-MM-DD') %></time><% if(author){ %> · <%= author %><% } %></div>
+    <% } %>
+  <div class="reading-layout">
+  <div>
+  <div class="post-content">
+    <% if (!locked && kind === 'attachment') { %><%~ include('./media', {archive}) %><% } %>
+    <%~ content %>
+  </div>
+  <% if (!locked && kind==='post' && archive.row.tag?.length) { %>
+    <ul class="term-list" aria-label="标签">
+      <% for (const item of archive.row.tag) { %><li><a class="tag" href="/tag/<%= item.pathname || '' %>">#<%= item.name %></a></li><% } %>
+    </ul>
+  <% } %>
+  <% if(!locked && kind==='post' && (archive.row.prev?.pathname || archive.row.next?.pathname)){ %>
+<nav class="post-neighbors" aria-label="相邻文章">
+<% if(archive.row.prev?.pathname){ %><div><span>上一篇</span> <a href="<%= archive.permalinkFor(archive.row.prev) %>"><%= archive.row.prev.title %></a></div><% } %>
+<% if(archive.row.next?.pathname){ %><div><span>下一篇</span> <a href="<%= archive.permalinkFor(archive.row.next) %>"><%= archive.row.next.title %></a></div><% } %>
+</nav><% } %>
+  <% if(!locked){ %><%~ firekylin.comment({title:'评论'}) %><% } %>
+  </div>
+  <% if(kind==='post' && !locked){ %>
+  <aside class="notebook-aside" aria-label="站点信息">
+    <h2><%= site.title() %></h2>
+    <% if(site.description()){ %><p><%= site.description() %></p><% } %>
+    <a href="/archives">查看归档</a> · <a href="/rss.xml">订阅 RSS</a>
+  </aside>
+  <% } %>
+  </div>
+</article>
+<% } else { %><h1>暂无内容</h1><% } %>
