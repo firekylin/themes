@@ -1,0 +1,22 @@
+{
+  "name": "hugo-dobbae-journal",
+  "title": "Dobbae Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dobbae’s purple gradient masthead, slim chronology and squared yellow reading links.",
+  "license": "MIT",
+  "author": "Brad Siefert; Firekylin contributors",
+  "homepage": "https://github.com/bradsiefert/dobbae-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-dobbae-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-dobbae-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
