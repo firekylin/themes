@@ -1,0 +1,17 @@
+{
+  "name": "gateway",
+  "title": "Gateway",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An atmospheric journal with a full-bleed cover, circular site mark and a warm invitation to explore its posts.",
+  "license": "GPL-2.0-only",
+  "author": "Rescue Themes; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/gateway/",
+  "firekylin": {
+    "type": "theme",
+    "id": "gateway"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
