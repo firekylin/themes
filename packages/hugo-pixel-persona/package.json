@@ -1,0 +1,22 @@
+{
+  "name": "hugo-pixel-persona",
+  "title": "Pixel Persona",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pixel-edged journal with an illustrated status hero, responsive post grid, and timeline archives.",
+  "license": "MIT",
+  "author": "heavenpls; Firekylin contributors",
+  "homepage": "https://github.com/heavenpls/hugo-theme-pixel-persona",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-pixel-persona"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-pixel-persona"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

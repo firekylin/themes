@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="edition-banner"><div><span class="kicker">PERSONAL BLOG / FIREKYLIN</span><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %>
+<div class="pixel-actions"><a href="/archives">查看时间轴</a><a href="/tags">主题索引</a></div></div>
+<div><div class="monitor-art" aria-hidden="true"></div><p class="pixel-status"><span><b>模式</b> · 阅读</span><span><b>更新</b> · RSS</span></p></div>
+</header>
+<section class="shed-reading" aria-labelledby="pixel-posts"><h2 id="pixel-posts" class="pixel-list-title">最新文章</h2>
+
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>
