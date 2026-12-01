@@ -1,0 +1,50 @@
+/* Native Friday Portfolio. See NOTICE.md. */
+:root{--ink:#24292d;--muted:#555c62;--line:#d9dce0;--green:#176c31;--panel:#f6f7f8;--nav:#31373d}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:white;font:1rem/1.55 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;overflow-wrap:anywhere}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip-link:not(:focus){position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%)}
+.skip-link:focus{position:fixed;inset:.6rem auto auto .6rem;background:white;padding:.4em .8em;z-index:4}
+.friday-head{background:var(--nav);color:white}
+.topbar,.shell,.site-footer{width:min(calc(100% - 2rem),1160px);margin-inline:auto}
+.topbar{min-height:3.65rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1.6rem;flex-wrap:wrap;padding:.55rem 0}
+.site-brand{font-size:1.24rem;font-weight:740;color:white}
+.site-nav{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;font-size:.9em}.site-nav a{color:#e9edef}
+main{min-block-size:31rem;padding:clamp(1.25rem,3vw,2.1rem) 0 2.7rem}
+h1,h2,h3{line-height:1.25;margin-block:.12em .55em}h1{font-size:clamp(1.75rem,4vw,2.5rem)}
+.home-grid,.post.with-rail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.25fr);gap:clamp(1.15rem,3vw,2rem);align-items:start}
+.feed{grid-column:2;grid-row:1}
+.profile-card,.article-rail{padding:1.2rem;background:var(--panel);border:1px solid var(--line);border-radius:.3rem}
+.profile-card{grid-column:1;grid-row:1;text-align:center}
+.profile-initial{display:grid;place-items:center;width:5.7rem;aspect-ratio:1;margin:.2rem auto .9rem;border-radius:50%;background:#dce6de;color:#22512e;font-size:1.65rem;font-weight:750}
+.profile-card p{margin:.45rem 0;color:var(--muted)}.profile-card strong{color:var(--ink);font-size:1.15em}
+.card-links{display:flex;justify-content:center;gap:.95rem;margin:.9rem 0 .1rem;flex-wrap:wrap}
+.article-rail time{font-weight:700}.article-rail>a{display:block;margin-block-start:.7rem}
+.post-list{list-style:none;padding:0;margin:0 0 1.4rem}
+.title-list{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.28rem .75rem;align-items:baseline;padding:.85rem 0 1rem;border-block-end:1px solid var(--line)}
+.title-list>a,.title-list h3{font-size:1.17rem;font-weight:670;margin:0}
+.title-list time{color:var(--muted);font-size:.88em}.excerpt{grid-column:1/-1;color:var(--muted);margin:.2rem 0 0}
+.pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.5rem .8rem;margin:1.55rem 0;font-size:.88em}
+.pagination ol{list-style:none;display:flex;gap:.46rem;padding:0;margin:0}.pagination [aria-disabled]{color:var(--muted)}
+.pagination :is(ol a,[aria-current]){padding:.13em .32em}.pagination [aria-current]{background:var(--panel);border-bottom:1px solid currentColor;font-weight:700}
+.post-header{border-block-end:1px solid var(--line);margin-block-end:1.1rem}
+.post-content{line-height:1.65}.article-body{min-width:0}
+.post-content :is(img,video,audio,iframe){max-inline-size:100%}.post-content img{height:auto}
+.post-content :is(pre,table){display:block;max-inline-size:100%;overflow:auto}
+.post-content pre{background:#f2f4f4;border:1px solid var(--line);padding:1rem}
+.post-content blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid var(--line);color:var(--muted)}
+.term-list{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem .56rem;padding:0;font-size:.85em}
+.term-list a{display:inline-block;padding:.14em .38em;background:white;border:1px solid var(--line);border-radius:.22rem}
+.post-neighbors{margin-block:1.3rem;padding:.7rem 0;border-block-start:1px solid var(--line)}
+.post-neighbors span{color:var(--muted);margin-inline-end:.4rem}
+.site-footer{border-block-start:1px solid var(--line);padding:.7rem 0 2.1rem;color:var(--muted);font-size:.87em}
+input,button{font:inherit;max-inline-size:100%}
+@media(max-width:47rem){
+ .home-grid,.post.with-rail{grid-template-columns:minmax(0,1fr)}
+ .feed,.profile-card{grid-column:1;grid-row:auto}
+ .profile-card{margin-block-start:.55rem}
+ .article-rail{grid-row:2}
+ .title-list{grid-template-columns:minmax(0,1fr);gap:.13rem}
+ .title-list time{grid-column:1}
+}

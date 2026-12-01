@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content',()=>{ %>
+<div class="home-grid">
+<section class="feed"><h1 class="feed-heading">最新文章</h1><%~ include('./inc/list',{archive}) %></section>
+<aside class="profile-card" aria-label="站点简介">
+  <span class="profile-initial" aria-hidden="true"><%= Array.from(String(site.title() || '?')).slice(0,2).join('').toUpperCase() %></span>
+  <p><strong><%= site.title() %></strong></p>
+  <% if(site.description()){ %><p><%= site.description() %></p><% } %>
+  <div class="card-links"><a href="/archives">归档</a><a href="/tags">标签</a><a href="/rss.xml">RSS</a></div>
+</aside>
+</div>
+<% }) %>

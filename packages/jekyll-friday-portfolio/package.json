@@ -1,0 +1,8 @@
+{
+  "name": "jekyll-friday-portfolio", "title": "Friday Portfolio", "version": "0.1.0", "private": true,
+  "description": "Simon Freytag’s Friday: a charcoal navigation bar, pale profile and article rails, and green-accented journals.",
+  "license": "MIT", "author": "Simon Freytag; Firekylin contributors",
+  "homepage": "https://github.com/sfreytag/friday-theme",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-friday-portfolio"},
+  "firekylin": {"type":"theme","id":"jekyll-friday-portfolio"}, "engines": {"firekylin":">=2.17.1"}
+}
