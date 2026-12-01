@@ -1,0 +1,39 @@
+/*! Ygoto3 adaptation from Yusuke Goto (MIT), see LICENSE. */
+:root{--ink:#444;--blue:#217495;--muted:#616161;--line:#ddd}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:400 15px/1.8 "Helvetica Neue",Arial,"Hiragino Kaku Gothic Pro",Meiryo,"PingFang SC",sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue);text-decoration:none;text-underline-offset:.2em}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.visually-hidden,.skip:not(:focus){position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.skip:focus{position:absolute;z-index:3;top:.6rem;left:.6rem;background:white;padding:.4rem .7rem}
+.mast-inner,#main,.site-footer{width:min(500px,calc(100% - 2.5rem));margin-inline:auto}
+.mast-inner{padding-block:1.25rem}
+.site-brand{display:inline-block;font-size:1.1rem;font-weight:800;letter-spacing:.2em;line-height:1.48;color:var(--ink);border-bottom:5px solid var(--ink);padding-bottom:.5rem}
+.nav-brand small{display:block;margin:.45rem 0;color:var(--muted);font-size:.82rem}
+.section-nav{display:flex;flex-wrap:wrap;gap:.38rem .85rem;font-size:.85rem;margin-top:.62rem}
+#main{min-height:55vh;padding-block:.65rem 2.5rem}
+.index-heading h1,.directory h1,.route-head h1,.archive-list h1{font-weight:620;font-size:1.6rem;margin:.4rem 0 .95rem}
+.post-list,.archive-list ul{padding:0;list-style:none;margin:0}
+.entry-item+.entry-item{position:relative;margin-top:3.05rem;padding-top:2.1rem}
+.entry-item+.entry-item::before{content:"";display:block;position:absolute;top:0;left:45%;width:10%;height:5px;background:var(--line)}
+.post-name{margin:0;font-size:1.38rem;line-height:1.37;font-weight:690}
+.post-name a{color:var(--ink)}
+.post-name a:hover{color:var(--blue)}
+.entry-item time,.entry-meta{display:block;text-align:right;color:var(--muted);font-size:.81rem;margin:.45rem 0 .7rem}
+.description{margin:.4rem 0}
+.ledger{margin:1.15rem 0}.ledger h2{font-size:1.2rem;margin:.5rem 0}
+.ledger li{display:flex;align-items:baseline;gap:.65rem;margin:.45rem 0}.ledger time{min-width:3rem;color:var(--muted);font-size:.86rem}
+.entry-header h1{font-size:clamp(1.55rem,5vw,2rem);margin:.35rem 0;font-weight:750;line-height:1.28}
+.entry-content{margin-block:1.1rem}
+.entry-content h2,.entry-content h3{font-size:1.22rem;border-bottom:1px solid var(--line);padding-bottom:.48rem}
+.entry-content blockquote{margin-inline:0;padding:.25rem .9rem;border-inline-start:3px solid #cfcfcf;color:var(--muted)}
+.entry-content :is(img,audio,video,iframe,table){max-width:100%}
+.entry-content :is(img,video){height:auto}.entry-content iframe{border:0}
+.entry-content :is(pre,table){display:block;padding:.78rem;background:#f2f2f2;overflow:auto;border-radius:.25rem}
+.entry-content code{font-family:ui-monospace,monospace}.attachment-media{margin-inline:0}
+.pagination,.post-context{display:flex;gap:.65rem;flex-wrap:wrap;justify-content:center;margin-block:1.85rem}
+.pagination>a,.post-context>a{padding-inline:.45rem}
+.post-context small{display:block;color:var(--muted)}
+.site-footer{border-top:2px solid var(--line);padding:1.3rem 0;color:var(--muted);font-size:.82rem}
+form[role=search]{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.25rem}form[role=search] input{max-width:100%;min-width:0}
