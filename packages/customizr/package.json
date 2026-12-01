@@ -1,0 +1,17 @@
+{
+  "name": "customizr",
+  "title": "Customizr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A white slim masthead, editorial split cover with a rounded image preview, and three understated content links.",
+  "license": "GPL-2.0-only",
+  "author": "Nicolas Guillaume (nikeo); Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/customizr/",
+  "firekylin": {
+    "type": "theme",
+    "id": "customizr"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

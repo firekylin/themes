@@ -1,0 +1,46 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const firstIndex = Boolean(firekylin.frontIndex);
+const featured = [];
+if (firstIndex) {
+  const recent = await firekylin.widget('Widget_Contents_Post_Recent', {pageSize: 5});
+  while (featured.length < 1 && recent.next()) {
+    const title = recent.title();
+    if (!title || title === '此内容被密码保护' || recent.row?.password_protected || recent.row?.options?.postPasswordHash) continue;
+    const cover = String(recent.row?.options?.featuredImage || '');
+    if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(cover)) featured.push({title, url: recent.permalink, cover});
+  }
+}
+const nav = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签']]);
+for (const item of site.navigation || []) {
+  const url = String(item?.url || '');
+  if (item?.label && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(url)) nav.set(url, item.label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<div class="customizr-frame">
+<header class="mastline"><a class="nav-brand" href="/"><%= site.title() %></a><nav aria-label="主导航"><ul><% for (const [url,label] of nav) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav><div class="mast-tools"><form role="search" action="/search.html"><label for="mast-query">关键词</label><div><input id="mast-query" type="search" name="keyword" required><button>搜索</button></div></form><a href="/rss.xml" class="mast-rss">RSS</a></div></header>
+<% if(firstIndex){ const feature = featured[0]; %>
+<section class="landing" aria-label="站点简介">
+ <% if(feature){ %><img class="landing-backdrop" src="<%= feature.cover %>" alt=""><% } %>
+ <div class="landing-inner"><div class="site-intro"><h1><%= site.title() %></h1><p><%= site.description() %></p></div>
+ <% if(feature){ %><a class="feature-link framed-preview" href="<%= feature.url %>"><img class="mast-image" src="<%= feature.cover %>" alt=""><strong><%= feature.title %></strong></a><% } %>
+ </div>
+</section>
+<section class="quick-links" aria-label="浏览站点"><article><h2><a href="/archives">文章归档</a></h2><p>按时间阅读文章</p></article><article><h2><a href="/categories">全部分类</a></h2><p>按主题查找内容</p></article><article><h2><a href="/tags">标签索引</a></h2><p>发现相关内容</p></article></section>
+<% } %>
+<main id="main" class="reading-desk"><%~ block('content') %></main>
+  <footer><a href="/rss.xml">RSS</a> · <a href="https://wordpress.org/themes/customizr/">Customizr</a></footer>
+</div>
+</body></html>
