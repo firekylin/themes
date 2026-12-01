@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="arcade-hero">
+<h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %>
+<nav class="game-menu" aria-label="游戏菜单"><span aria-hidden="true">MENU</span><ul>
+<li><a href="#article-feed">▶ 开始阅读</a></li><li><a href="/archives">文章归档</a></li><li><a href="/search.html">搜索文章</a></li>
+</ul></nav></header>
+<section aria-labelledby="article-feed"><h2 id="article-feed">文章列表</h2>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>

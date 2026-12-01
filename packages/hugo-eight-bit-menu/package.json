@@ -1,0 +1,22 @@
+{
+  "name": "hugo-eight-bit-menu",
+  "title": "Hugo 8-Bit Menu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An arcade-style journal with a centered game menu, pixel-stepped speech balloons and a night-sky palette.",
+  "license": "MIT",
+  "author": "Miguel Simoni; Firekylin contributors",
+  "homepage": "https://github.com/miguelsimoni/hugo-8bits-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-eight-bit-menu"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-eight-bit-menu"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
