@@ -1,0 +1,8 @@
+{
+  "name": "jekyll-stack-solutions", "title": "Stack Solutions", "version": "0.1.0", "private": true,
+  "description": "Agus Makmun’s editorial tech journal: a profile rail, numbered entries, green accents and serif titles.",
+  "license": "MIT", "author": "Agus Makmun; Firekylin contributors",
+  "homepage": "https://github.com/agusmakmun/agusmakmun.github.io",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-stack-solutions"},
+  "firekylin": {"type":"theme","id":"jekyll-stack-solutions"}, "engines": {"firekylin":">=2.17.1"}
+}
