@@ -1,0 +1,11 @@
+<% const archive=firekylin.archive; const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||'')); %>
+<% if(archive.have()){ %><ul class="post-list"><% while(archive.next()){
+  const row=archive.row||{};
+  const locked=row.password_protected || row.title==='此内容被密码保护';
+  const cover=!locked && safe(row.options?.featuredImage)?row.options.featuredImage:'';
+  const date=archive.date('YYYY-MM-DD');
+%><li class="entry-item"><article>
+  <a href="<%= archive.permalink %>"><% if(cover){ %><img src="<%= cover %>" width="400" height="240" loading="lazy" alt=""><% } %>
+   <div class="tile-caption"><h2><%= archive.title() %></h2><time datetime="<%= date %>"><%= date %></time></div>
+  </a>
+</article></li><% } %></ul><% }else{ %><p>暂无文章。</p><% } %>
