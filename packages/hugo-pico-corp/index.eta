@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const categories=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="edition-banner"><span class="journal-kicker">Journal</span><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></header>
+<section class="shed-reading" aria-label="文章列表">
+
+<% const selectedCategory=archive.is("cate") ? "/cate/" + encodeURIComponent(archive.archiveSlug) : ""; const allPosts=!selectedCategory && !archive.is("tag") && !archive.is("author"); %>
+<nav class="category-filter" aria-label="按分类筛选"><ul><li><a href="/"<% if(allPosts){ %> aria-current="page"<% } %>>所有文章</a></li><% while(categories.next()){ %><li><a href="<%= categories.permalink %>"<% if(categories.permalink===selectedCategory){ %> aria-current="page"<% } %>><%= categories.row.name %></a></li><% } %></ul></nav>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>
