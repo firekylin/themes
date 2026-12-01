@@ -1,0 +1,8 @@
+{
+  "name": "jekyll-paper-material", "title": "Paper Material", "version": "0.1.0", "private": true,
+  "description": "İsmail Demirbilek’s Paper for Jekyll: a blue toolbar, round overlapping badge and elevated reading sheet.",
+  "license": "MIT", "author": "İsmail Demirbilek; Firekylin contributors",
+  "homepage": "https://github.com/dbtek/paper",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-paper-material"},
+  "firekylin": {"type":"theme","id":"jekyll-paper-material"}, "engines": {"firekylin":">=2.17.1"}
+}

@@ -1,0 +1,22 @@
+<% const site=await firekylin.widget('Widget_Options'); const safeURL=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||'')); %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body class="jekyll-paper-material">
+<a class="skip-link" href="#main">跳转到正文</a>
+<header class="paper-toolbar"><div class="toolbar-inner">
+<div class="brand-line"><a class="site-brand" href="/"><%= site.title() %></a>
+<a class="quick-search" href="/search.html">搜索</a></div>
+<nav class="site-nav" aria-label="主导航">
+<% const seen=new Set(); for(const item of [{url:'/',label:'首页'},...(site.navigation||[]),{url:'/archives',label:'归档'},{url:'/categories',label:'分类'},{url:'/tags',label:'标签'}]) {
+if(!safeURL(item.url)||seen.has(item.url)) continue; seen.add(item.url); %>
+<a href="<%= item.url %>"><%= item.label %></a><% } %>
+<a class="subscribe-link" href="/rss.xml">订阅</a></nav>
+</div><a class="badge" href="/" aria-label="返回首页"><%= Array.from(String(site.title() || '?').trim())[0]?.toUpperCase() || '?' %></a>
+</header>
+<div class="shell"><main id="main"><%~ block('content') %></main></div>
+<footer class="site-footer"><div><a href="/"><%= site.title() %></a> · <a href="/rss.xml">RSS</a>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></div></footer>
+</body></html>
