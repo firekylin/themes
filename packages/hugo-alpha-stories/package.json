@@ -1,0 +1,22 @@
+{
+  "name": "hugo-alpha-stories",
+  "title": "Alpha Stories",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A spacious writing theme with a centered light-weight title, blue-gray story cards and decorative monograms.",
+  "license": "MIT",
+  "author": "oxypteros; Firekylin contributors",
+  "homepage": "https://github.com/oxypteros/alpha",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-alpha-stories"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-alpha-stories"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
