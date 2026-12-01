@@ -1,0 +1,9 @@
+{
+  "name": "jekyll-derrick", "title": "Derrick", "version": "0.1.0", "private": true,
+  "description": "Artem Sheludko’s Derrick: a centered portrait introduction, periwinkle pill and a serene circular-thumbnail feed.",
+  "license": "MIT", "author": "Artem Sheludko; Firekylin contributors",
+  "homepage": "https://github.com/artemsheludko/derrick",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-derrick"},
+  "firekylin": {"type":"theme","id":"jekyll-derrick"}, "engines": {"firekylin":">=2.17.1"},
+  "configElements": [{"type":"text","name":"avatar","label":"个人照片","help":"使用站内绝对路径或 HTTPS 图片；留空则显示标题首字。"}]
+}
