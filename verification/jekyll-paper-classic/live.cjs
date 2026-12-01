@@ -90,6 +90,8 @@ m.build_theme(d, r, m.theme_files(d))
   db.exec(`
     INSERT INTO fk_cate(name,pathname) VALUES ('随笔','notes');
     INSERT INTO fk_post_cate(post_id,cate_id) SELECT id,(SELECT id FROM fk_cate WHERE pathname='notes') FROM fk_post WHERE pathname='hello';
+    INSERT INTO fk_cate(name,pathname,pid) SELECT '子分类百分号','手记分类%',id FROM fk_cate WHERE pathname='notes';
+    INSERT INTO fk_post_cate(post_id,cate_id) SELECT id,(SELECT id FROM fk_cate WHERE pathname='手记分类%') FROM fk_post WHERE pathname='hello';
     INSERT INTO fk_tag(name,pathname) VALUES ('生活','life'),('手记百分号','手记%');
     INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE pathname='life') FROM fk_post WHERE pathname='hello';
     INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE pathname='手记%') FROM fk_post WHERE pathname='hello';
@@ -133,6 +135,16 @@ m.build_theme(d, r, m.theme_files(d))
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+1), 'Viewport overflow: ' + route);
       assert.doesNotMatch(await page.locator('main').innerText(),/Hidden Fixture|Unpublished Fixture|undefined/,route);
     }
+    await page.goto(origin+'/categories');
+    const child=page.getByRole('link',{name:'子分类百分号',exact:true});
+    const childURL='/cate/'+encodeURIComponent('手记分类%');
+    assert.equal(await child.getAttribute('href'),childURL,'Nested taxonomy pathname must not be encoded twice');
+    const [childResponse]=await Promise.all([
+      page.waitForResponse(response=>new URL(response.url()).pathname===childURL),
+      child.click()
+    ]);
+    assert.equal(childResponse.status(),200);
+    assert.match(await page.locator('main').innerText(),/笔记本里的小事/);
     await page.goto(origin+'/archives');
     const archiveRow=page.locator('.year-group .title-list').first();
     const archiveTitle=await archiveRow.locator('h3').boundingBox();

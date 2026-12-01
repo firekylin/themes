@@ -6,7 +6,7 @@
     <li>
       <a href="<%= metas.permalink %>"><%= metas.row.name %></a> (<%= metas.row.count || 0 %>)
       <% if (metas.row.children?.length) { %><ul>
-        <% for (const child of metas.row.children) { %><li><a href="/<%= kind %>/<%= encodeURIComponent(child.pathname || '') %>"><%= child.name %></a> (<%= child.count || 0 %>)</li><% } %>
+        <% for (const child of metas.row.children) { %><li><a href="/<%= kind %>/<%= child.pathname || '' %>"><%= child.name %></a> (<%= child.count || 0 %>)</li><% } %>
       </ul><% } %>
     </li>
   <% } %>
