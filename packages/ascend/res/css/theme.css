@@ -10,7 +10,7 @@ form button{padding:.5rem;border:1px solid transparent;background:#303030;color:
 form label{display:block}
 #main,.prose,.story{min-width:0;overflow-wrap:anywhere}
 .prose img,.prose iframe,.prose video,.prose audio,.theme-cover{max-width:100%}
-.prose img,.theme-cover{height:auto}
+.prose img,.prose video,.theme-cover{height:auto}
 .prose pre,.prose table{max-width:100%;overflow:auto}
 .prose pre{padding:1rem;background:#eee}
 .pagination{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0}

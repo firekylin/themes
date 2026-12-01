@@ -78,7 +78,8 @@ async function verify() {
       '一封写给春天的信',
       'Five minutes before sunset',
     ];
-    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><figure><iframe title="Wide sample" width="1800" height="1012" srcdoc="Wide fixture"></iframe><video controls width="1800" height="1012" aria-label="Wide video fixture"></video><audio controls style="width:1800px" aria-label="Wide audio fixture"></audio></figure><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
+    fs.copyFileSync(path.join(__dirname, 'fixture.webm'), path.join(site, 'themes', slug, 'res', 'fixture.webm'));
+    const prose = '<p>Here are a few notes about places, seasons and the things we notice.</p><h2 id="reading">阅读与记录</h2><p><strong>Bold words</strong> and <em>italic words</em> belong to the same story.</p><figure><iframe title="Wide sample" width="1800" height="1012" srcdoc="Wide fixture"></iframe><video controls preload="metadata" src="/themes/ascend/res/fixture.webm" width="1800" height="1012" aria-label="Wide video fixture"></video><audio controls style="width:1800px" aria-label="Wide audio fixture"></audio></figure><pre><code>' + 'reading-time-and-stories'.repeat(18) + '</code></pre>';
     for (const [i, title] of titles.entries()) {
       const day = '2024-09-' + (20 - i) + ' 10:00:00';
       insert.run(0, title, 'note-' + (i + 1), '<p>记录日常里的思考。Tom &amp; Jerry &lt;b&gt; &#x1F3F8; &amp;lt;.</p>', '', prose, day, day, '{}');
@@ -174,6 +175,14 @@ async function verify() {
         const media=await page.locator('.prose '+element).boundingBox();
         assert(media.width>50 && media.width<=proseWidth+1, element+' overflows real article at '+width);
       }
+      const video = page.locator('.prose video');
+      await page.waitForFunction(() => document.querySelector('.prose video')?.videoWidth > 0, null, {timeout: 5000});
+      const videoBox = await video.boundingBox();
+      const [intrinsicWidth, intrinsicHeight] = await video.evaluate(el => [el.videoWidth, el.videoHeight]);
+      assert.deepEqual([intrinsicWidth, intrinsicHeight], [320, 180]);
+      const expectedHeight = videoBox.width * intrinsicHeight / intrinsicWidth;
+      console.log('ascend video', cr('./package.json').version, width, videoBox.width, videoBox.height, expectedHeight);
+      assert(Math.abs(videoBox.height - expectedHeight) <= 2, 'Expected responsive video aspect ratio at ' + width + 'px');
       await page.screenshot({ path: path.join(__dirname, 'post-' + width + '.png') });
       await page.goto(origin + '/post/locked.html');
       assert.equal(await page.locator('input[name="protectPassword"]').count(), 1);
