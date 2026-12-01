@@ -1,0 +1,33 @@
+<% const archive=firekylin.archive;
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const basic={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};
+function excerpt(value){
+  const plain=String(value||'').replace(/<\/p\s*>|<br\s*\/?\s*>/gi,' ').replace(/<[^>]*>/g,'')
+    .replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi,(_,key)=>{
+      const ref=key.toLowerCase();
+      if(ref[0]!=='#') return basic[ref];
+      const cp=ref[1]==='x'?Number.parseInt(ref.slice(2),16):Number.parseInt(ref.slice(1),10);
+      return cp>0&&cp<=0x10ffff&&!(cp>=0xd800&&cp<=0xdfff)?String.fromCodePoint(cp):'�';
+    }).trim();
+  const points=Array.from(plain);
+  return points.length>220 ? points.slice(0,220).join('')+'…' : plain;
+}
+%>
+<% if(archive.have()){ %><ul class="post-list"><% while(archive.next()){
+  const row=archive.row||{};
+  const date=archive.date('YYYY-MM-DD');
+  // Core 2.17.1 redacts the title/summary but leaves cover metadata in archive rows.
+  const locked=row.password_protected || row.title==='此内容被密码保护';
+  const summary=locked?'':excerpt(row.summary);
+  const cover=locked?'':row.options?.featuredImage;
+  const thumb=safe(cover)?cover:'';
+%>
+  <li class="entry-item"><article>
+    <% if(thumb){ %><a class="cover-link" href="<%= archive.permalink %>" aria-label="<%= archive.title() %>"><img class="entry-cover" src="<%= thumb %>" width="640" height="360" alt="" loading="lazy"></a><% } %>
+    <div class="entry-copy">
+      <h2 class="post-name"><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+      <div class="entry-meta"><time datetime="<%= date %>"><%= date %></time></div>
+      <% if(summary){ %><p class="description"><%= summary %></p><% } %>
+    </div>
+  </article></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
