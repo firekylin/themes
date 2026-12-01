@@ -1,0 +1,10 @@
+<% const {archive}=firekylin; %>
+<% if(archive.have()){ %><ol class="post-list">
+<% while(archive.next()){ const date=archive.date('YYYY-MM-DD'); const row=archive.row||{}; const blocked=row.password_protected || row.title==='此内容被密码保护' || row.options?.postPasswordHash; const summary=blocked?'':String(row.summary||'').replace(/<[^>]*>/g,'').trim(); const excerpt=Array.from(summary); %>
+<li class="title-list"><div class="index-text"><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<div class="entry-meta"><time datetime="<%= date %>"><%= date %></time><% if(!blocked){ %><span> · <%= Number(row.comment_num)||0 %> 条评论</span><% } %></div>
+<% if(summary && summary!==row.title){ %><p class="excerpt"><%= excerpt.slice(0,160).join('') %><%= excerpt.length>160 ? '…' : '' %></p><% } %>
+<% if(!blocked){ %><a class="read-more" aria-label="继续阅读：<%= archive.title() %>" href="<%= archive.permalink %>">继续阅读</a><% } %>
+</div></li>
+<% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

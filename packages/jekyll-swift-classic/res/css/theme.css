@@ -1,0 +1,42 @@
+/* Native Swift Classic. See NOTICE.md. */
+:root{--ink:#27333a;--muted:#54656c;--mint:#006984;--rule:#d8e5e9;--wash:#f2f8f9}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:white;color:var(--ink);font:1rem/1.62 system-ui,-apple-system,'Segoe UI',sans-serif;overflow-wrap:anywhere}
+a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip-link:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip-link:focus{position:fixed;z-index:5;top:.5rem;left:.5rem;background:white;padding:.4em .8em}
+.swift-head,.feature{background:#007e9d;color:white}.swift-head a{color:white}
+.header-inner,.feature-inner,.shell{margin:auto;width:min(calc(100% - 2rem),1140px)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.3rem 1.3rem;padding:.75rem 0}
+.site-brand{font-size:1.15rem;font-weight:440}.site-nav{display:flex;flex-wrap:wrap;gap:.2rem .92rem;font-size:.9em}
+.feature-inner{padding:clamp(1.55rem,5vw,3.8rem) clamp(0rem,3vw,1.75rem) clamp(1.5rem,6vw,4.4rem)}
+.feature-inner p{margin:.38rem 0 0;color:#ebf9fc}
+.feature-inner .feature-title{margin:0;color:white;font-size:clamp(3rem,7vw,5rem);font-weight:300;line-height:1.2}
+main{min-height:26rem;padding:clamp(1.2rem,3vw,2rem) 0 2.8rem}
+h1,h2,h3{line-height:1.28;margin-block:.18em .45em}h1{font-size:clamp(1.65rem,4vw,2.4rem)}
+.visually-hidden{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+.index-columns{display:grid;align-items:start;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:1.35rem clamp(1.4rem,6vw,4.2rem)}
+.subscription{border:1px solid #4ba6bd;padding:1rem;box-shadow:0 0 2px #3597ad33}
+.subscription h2{font-size:1.12rem}.subscription p{color:var(--muted);font-size:.92rem;margin:.3rem 0 .65rem}
+.feed-button{display:inline-block;background:#006982;color:white;padding:.31rem .75rem;font-size:.88rem}
+.subscription form{display:flex;gap:.25rem;margin-block-start:.9rem}.subscription input{min-width:0;width:100%;border:1px solid #b2cbd1;padding:.35rem .45rem}
+.subscription button{flex:none;border:0;background:#e2f4f7;color:#004b5d;padding:0 .45rem}
+.post-list{list-style:none;padding:0;margin:0 0 1.3rem}.title-list{padding:.95rem 0 1.25rem;border-block-end:1px solid var(--rule)}
+.index-text h2{font-size:1.43rem;font-weight:440;margin:0}.index-text h2>a{color:var(--mint)}.entry-meta{font-size:.88rem;color:var(--muted)}
+.index-text time,.year-group time,.post-line time{font-size:.87em;color:var(--muted);font-style:italic}
+.excerpt{margin:.33rem 0;color:var(--muted)}.read-more{text-decoration:underline;font-size:.92em}
+.year-group .title-list{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.28rem .75rem;align-items:baseline}.year-group h3{font-size:1.12rem;margin:0}
+.pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.55rem .82rem;margin:1.4rem 0;font-size:.92em}
+.pagination ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0}.pagination [aria-disabled]{color:var(--muted)}
+.pagination [aria-current]{color:white;background:var(--mint);padding:.13em .43em}
+.post-line{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.2rem .9rem}.post-line h1{margin-bottom:.25em}
+.post-header{border-block-end:1px solid var(--rule);padding-block-end:.45rem}
+.post-content :is(img,video,audio,iframe){max-inline-size:100%}.post-content img{height:auto}
+.post-content :is(pre,table){display:block;max-inline-size:100%;overflow:auto}.post-content pre{background:var(--wash);border:1px solid var(--rule);padding:1rem}
+.post-content blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid var(--mint);color:var(--muted)}
+.term-list{list-style:none;display:flex;flex-wrap:wrap;gap:.38rem .62rem;padding:0;font-size:.88em}
+.post-neighbors{margin-block:1.2rem;padding:.7rem 0;border-block-start:1px solid var(--rule)}.post-neighbors span{color:var(--muted);margin-inline-end:.3rem}
+.site-footer{border-top:1px solid var(--rule);text-align:center;padding:1.25rem 1rem 2rem;font-size:.88em}
+input,button{font:inherit;max-inline-size:100%}
+@media(max-width:46rem){.index-columns{grid-template-columns:minmax(0,1fr)}.year-group .title-list{grid-template-columns:minmax(0,1fr)}.year-group time{grid-column:1}}
