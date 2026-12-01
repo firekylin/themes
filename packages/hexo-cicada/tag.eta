@@ -1,0 +1,7 @@
+<% layout('./layout'); const site = await firekylin.widget('Widget_Options'); const metas = await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<% block('title', () => { %>标签 - <%= site.title() %><% }) %>
+<% block('mast',()=>{ %><p class="mast-heading">标签</p><% }) %>
+<% block('content', () => { %><section class="directory"><h1 class="archive-header">标签</h1><ul>
+<% while (metas.next()) { %><li><a href="<%= metas.permalink %>"><%= metas.row.name %></a> (<%= metas.row.count %>)
+<% if (metas.row.children && metas.row.children.length) { %><ul><% for (const child of metas.row.children) { const segment = String(child.pathname || ''); if (!/^(?:[A-Za-z0-9!_~*\x27().-]|%[0-9a-f]{2})+$/i.test(segment) || /^(?:\.|%2e){1,2}$/i.test(segment)) continue; %><li><a href="/tag/<%= segment %>"><%= child.name %></a> (<%= child.count %>)</li><% } %></ul><% } %>
+</li><% } %></ul><% if (!metas.have()) { %><p>暂无标签。</p><% } %></section><% }) %>

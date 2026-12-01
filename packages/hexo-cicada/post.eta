@@ -1,0 +1,7 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'post'}); const found=archive.next(); %>
+<% block('title',()=>{ %><%= found?archive.title()+' · ':'' %><%= site.title() %><% }) %>
+<% block('mast',()=>{ %><p class="mast-heading"><%= site.themeConfig?.subtitle||site.description()||site.title() %></p><% }) %>
+<% block('content',()=>{ %>
+  <% if(found){ %><%~ include('./inc/detail',{archive,site,kind:'post'}) %>
+  <%~ firekylin.comment({title:'评论'}) %><% }else{ %><p>暂无内容。</p><% } %>
+<% }) %>

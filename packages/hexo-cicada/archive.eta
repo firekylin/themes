@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'archive'}); %>
+<% block('title',()=>{ %>归档 · <%= site.title() %><% }) %>
+<% block('mast',()=>{ %><p class="mast-heading">归档</p><% }) %>
+<% block('content',()=>{ %>
+<div class="archive-list"><h1>归档</h1>
+<%
+const groups=new Map();
+for(const [month, rows] of Object.entries(archive.grouped||{})){
+  const year=String(month).match(/^\d{4}/)?.[0]||'其他';
+  if(!groups.has(year)) groups.set(year,[]);
+  for(const row of rows) groups.get(year).push({url:archive.permalinkFor(row),title:row.title,date:String(row.create_time||'').slice(0,10)});
+}
+%><%~ include('./inc/ledger',{groups}) %>
+</div><% }) %>

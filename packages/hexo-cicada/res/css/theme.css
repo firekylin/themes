@@ -1,0 +1,43 @@
+/*! Cicada adaptation from likexin (MIT), see LICENSE. */
+:root{--ink:#454e57;--muted:#54595f;--blue:#275475;--link:#346693;--edge:#ded3bd;--field:#fcf8ef}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--field);font:400 16px/1.7 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC",sans-serif;overflow-wrap:anywhere}
+a{color:var(--link);text-decoration:none;text-underline-offset:.21em}
+a:hover{text-decoration:underline}
+:where(a,button,input):focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.skip:not(:focus){position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.skip:focus{position:absolute;z-index:3;top:.5rem;left:.5rem;background:white;padding:.25rem .6rem}
+.cicada-mast{min-height:380px;background:linear-gradient(#fcf8ef,#e4d2a0)}
+.mast-inner{margin-inline:auto;display:flex;justify-content:space-between;align-items:center;gap:.5rem 1rem;min-height:58px;width:min(100% - 3rem,1440px)}
+.site-brand,.mast-inner nav a{font-weight:760;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);padding:.2rem 0}
+.site-brand{font-size:1rem}
+.mast-inner nav{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:.25rem 1.2rem}
+.mast-inner nav a{font-size:.78rem}
+.mast-title{text-align:center;max-width:900px;margin-inline:auto;padding:5.35rem 1.1rem 108px}
+.mast-title p{margin:0}
+.mast-heading{font-size:clamp(1.48rem,4vw,2.15rem);line-height:1.22;font-weight:760;color:var(--muted);margin:0}
+#main,.site-footer{width:min(900px,calc(100% - 2rem));margin-inline:auto}
+#main{position:relative;margin-top:-100px;min-height:40vh}
+.post-list,.archive-list ul{margin:0;padding:0;list-style:none}
+.entry-item,.hentry,.archive-list,.directory,.route-head{background:white;box-shadow:0 11px 30px #5b431013}
+.entry-item+.entry-item{margin-top:2.35rem}
+.entry-cover{display:block;width:100%;height:clamp(9rem,29vw,15.6rem);object-fit:cover;object-position:center}
+.card-copy,.archive-list,.directory,.route-head{padding:clamp(1rem,3vw,1.6rem)}
+.post-name,.hentry h1{color:var(--ink);margin:.15rem 0 .2rem;font-size:clamp(1.45rem,3.7vw,2rem);line-height:1.25}
+.post-name a{color:inherit}
+.entry-meta,.archive-list time{color:var(--muted);font:400 .87rem/1.55 "Songti SC",Georgia,serif}
+.description{margin:.9rem 0 .45rem}
+.read-more{display:inline-block;font-size:.94rem;border-bottom:1px solid #b1c9e0}
+.ledger li{display:flex;flex-wrap:wrap;gap:.3rem .75rem;align-items:baseline;margin:.35rem 0;padding:.35rem 0;border-bottom:1px solid var(--edge)}
+.entry-content h2{margin-top:1.6rem}
+.entry-content blockquote{margin-inline:0;padding:.35rem .85rem;border-inline-start:4px solid #75abea;font:italic 1.02rem/1.65 Georgia,serif;color:var(--muted)}
+.entry-content :is(img,audio,video,iframe,table){max-width:100%}
+.entry-content img{height:auto}.entry-content iframe{border:0}
+.entry-content :is(pre,table){display:block;padding:.8rem;background:#f4efe6;overflow:auto}
+.entry-content code{font-family:ui-monospace,monospace}.attachment-media{margin-inline:0}
+.pagination,.post-context{display:flex;justify-content:space-between;align-items:center;gap:.65rem;flex-wrap:wrap;margin:1.35rem 0}
+.pagination a,.post-context a{padding:.18rem .54rem;border-bottom:1px solid #b1c9e0}.post-context small{display:block;color:var(--muted)}
+.site-footer{text-align:center;font-size:.86rem;color:var(--muted);padding:2rem 0}
+form[role=search]{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}form[role=search] input{max-width:100%;min-width:0}
+.route-head+.post-list{margin-top:1.5rem}
+@media(max-width:680px){.cicada-mast{min-height:300px}.mast-inner{width:calc(100% - 2rem);flex-direction:column;align-items:flex-start;padding:.65rem 0}.mast-inner nav{justify-content:flex-start;gap:.2rem .75rem}.mast-title{padding-top:2.8rem;padding-bottom:74px}#main{margin-top:-65px}.entry-item+.entry-item{margin-top:1.25rem}}
