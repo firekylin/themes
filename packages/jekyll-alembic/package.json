@@ -1,0 +1,9 @@
+{
+  "name":"jekyll-alembic", "title":"Alembic", "version":"0.1.0", "private":true,
+  "description":"David Darnes’s Alembic: a pale feature band, bold serif copy and teal links for a simple editorial site.",
+  "license":"MIT", "author":"David Darnes; Firekylin contributors",
+  "homepage":"https://github.com/daviddarnes/alembic",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-alembic"},
+  "firekylin":{"type":"theme","id":"jekyll-alembic"}, "engines":{"firekylin":">=2.17.1"},
+  "configElements":[{"type":"text","name":"cover","label":"横幅图片","help":"可选，站内绝对路径或 HTTPS 图片。"}]
+}

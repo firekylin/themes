@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const cover=String(site.themeConfig?.cover||'').trim(); const safeImage=/^(?:https:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(cover); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('feature',()=>{ %>
+<div class="feature">
+<% if(safeImage){ %><img src="<%= cover %>" alt=""><% } %>
+<div class="feature-inner"><p class="feature-title"><%= site.title() %></p>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></div>
+</div>
+<% }) %>
+<% block('content',()=>{ %>
+<h1 class="feed-heading">最新文章</h1>
+<nav class="jump-links" aria-label="快捷入口"><a href="#writing">浏览文章</a><a href="/archives">文章归档</a><a href="/rss.xml">订阅 RSS</a></nav>
+<section id="writing" aria-label="最新文章"><%~ include('./inc/list',{archive}) %></section>
+<% }) %>
