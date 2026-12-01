@@ -1,0 +1,17 @@
+{
+  "name": "revelar",
+  "title": "Revelar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A photography portfolio with a mint header stripe, two large lead tiles, and a compact three-column gallery.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/revelar/",
+  "firekylin": {
+    "type": "theme",
+    "id": "revelar"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
