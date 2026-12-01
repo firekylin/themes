@@ -1,0 +1,34 @@
+<%
+const {archive,kind}=firekylin;
+const row=archive.row||{};
+const title=archive.title();
+const date=archive.date('YYYY-MM-DD');
+const body=archive.content();
+const locked=row.password_protected || (typeof body==='string' && /<input\b[^>]*\bname=["']protectPassword["']/i.test(body));
+const safeUrl=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const file=row.options?.attachment||{};
+const mime=String(file.mime||'');
+const allowMedia=kind==='attachment' && !locked && safeUrl(file.url);
+%>
+<article class="hentry">
+  <header class="entry-header">
+  <div class="heading-copy">
+    <h1><%= title %></h1>
+    <div class="entry-meta"><span aria-hidden="true">◷</span> <time datetime="<%= date %>"><%= date %></time><% if(!locked){ %><span class="entry-tags"><%~ include("./terms",{archive}) %></span><% } %></div>
+  </div></header>
+  <div class="entry-content post-body">
+    <% if(allowMedia){ %><figure class="attachment-media">
+      <% if(mime.startsWith('image/')){ %><img src="<%= file.url %>" alt="<%= title %>">
+      <% }else if(mime.startsWith('audio/')){ %><audio src="<%= file.url %>" controls preload="metadata"></audio>
+      <% }else if(mime.startsWith('video/')){ %><video src="<%= file.url %>" controls preload="metadata"></video><% } %>
+      <p><a href="<%= file.url %>" download><%= file.name || '下载附件' %></a></p>
+    </figure><% } %>
+    <%~ body %>
+  </div>
+</article>
+<% if(!locked && kind==='post'){ %><nav class="post-context" aria-label="文章导航"><%
+  for(const [rel,caption] of [['prev','上一篇'],['next','下一篇']]){
+    const item=row[rel]; if(item?.pathname && item.title){
+  %><a rel="<%= rel %>" href="<%= archive.permalinkFor(item) %>"><small><%= caption %></small><%= item.title %></a><%
+    }
+  } %></nav><% } %>
