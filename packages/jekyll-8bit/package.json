@@ -1,0 +1,13 @@
+{
+  "name": "jekyll-8bit",
+  "title": "8bit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Juliano Fernandes’s 8bit: sky-blue pixel panels, an amber credit box, and classic arcade typography.",
+  "license": "MIT",
+  "author": "Juliano Fernandes; Firekylin contributors",
+  "homepage": "https://github.com/julianolf/jekyll-theme-8bit",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-8bit"},
+  "firekylin": {"type":"theme","id":"jekyll-8bit"},
+  "engines": {"firekylin":">=2.17.1"}
+}
