@@ -1,0 +1,17 @@
+{
+  "name": "book-lite",
+  "title": "Book Lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A book-like single-column theme with a broad title backdrop, centered classical typography and large drop caps.",
+  "license": "GPL-2.0-only",
+  "author": "Chandra Maharzan; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/book-lite/",
+  "firekylin": {
+    "type": "theme",
+    "id": "book-lite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
