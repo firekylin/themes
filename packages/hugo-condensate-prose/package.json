@@ -1,0 +1,22 @@
+{
+  "name": "hugo-condensate-prose",
+  "title": "Condensate Prose",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Typography-first journal with a centered avatar and slab-style headings, double-rule tagline, and subdued mode-aware accents.",
+  "license": "MIT",
+  "author": "James Espinosa and Seth Lilly; Firekylin contributors",
+  "homepage": "https://github.com/jamesejr/hugo-theme-condensate",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-condensate-prose"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-condensate-prose"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
