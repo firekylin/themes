@@ -1,0 +1,27 @@
+<% const site = await firekylin.widget('Widget_Options');
+const routes = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','RSS']]);
+for (const entry of site.navigation || []) {
+  const href = String(entry.url || '');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,entry.label);
+} %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="reading-grid"><header class="ink-mast"><div class="mast-inner">
+<a class="wordmark" href="/"><%= site.title() %></a>
+<nav class="wide-menu" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+</div></header>
+<div class="ink-shell"><main id="main" tabindex="-1"><%~ block('content') %></main><aside class="ink-rail" aria-label="侧边栏">
+<form role="search" class="ink-panel" action="/search.html" method="get">
+<label for="sidebar-search">搜索文章</label>
+<div class="ink-search"><input type="search" id="sidebar-search" name="keyword"><button type="submit">搜索</button></div></form>
+<section class="ink-panel ink-profile" aria-label="站点简介"><div class="ink-avatar" aria-hidden="true"><%= Array.from(String(site.title() || '').trim())[0] || '•' %></div>
+<h2><%= site.title() %></h2><% if(site.description()){ %><p><%= site.description() %></p><% } %></section>
+<nav class="ink-panel ink-directory" aria-label="站点目录"><h2>站点目录</h2><ul><li><a href="/archives">文章归档</a></li><li><a href="/categories">文章分类</a></li><li><a href="/tags">标签</a></li></ul></nav></aside></div></div>
+<footer><a href="https://github.com/yi-Xu-0100/hugo-theme-whiteink/tree/7e84faf1824c5906e6595b9cbbc6a6286afb7593">WhiteInk Notebook</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+</body></html>

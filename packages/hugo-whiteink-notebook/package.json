@@ -1,0 +1,22 @@
+{
+  "name": "hugo-whiteink-notebook",
+  "title": "WhiteInk Notebook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Chinese notebook theme with a bright article panel, a right-hand profile and directory, and native search.",
+  "license": "MIT",
+  "author": "yi_Xu; Firekylin contributors",
+  "homepage": "https://github.com/yi-Xu-0100/hugo-theme-whiteink",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-whiteink-notebook"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-whiteink-notebook"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
