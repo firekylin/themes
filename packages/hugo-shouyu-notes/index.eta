@@ -1,0 +1,12 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const topics=await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="edition-banner"><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></header>
+<section class="shed-reading" aria-label="文章列表">
+<h2 class="section-label">近期文章</h2>
+<% if(topics.have()) { %><nav class="topic-chips" aria-label="热门标签"><% for (let i=0;i<5&&topics.next();i++){ %><a class="topic-chip" href="<%= topics.permalink %>"><%= topics.row.name %></a><% } %></nav><% } %>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>
