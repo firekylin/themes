@@ -1,0 +1,22 @@
+{
+  "name": "hugo-connoisseur-portfolio",
+  "title": "Connoisseur Portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A portfolio-style blog with a large typographic intro, bracket navigation and a two-column article showcase.",
+  "license": "MIT",
+  "author": "Joseph Rex; Firekylin contributors",
+  "homepage": "https://github.com/josephrexme/connoisseur",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-connoisseur-portfolio"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-connoisseur-portfolio"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="portfolio-hero">
+<h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></header>
+<div class="showcase"><nav class="showcase-rail" aria-label="文章导航"><ul>
+<li><a href="/" aria-current="page">文章</a></li><li><a href="/categories">分类</a></li><li><a href="/tags">标签</a></li>
+</ul></nav><section aria-label="文章展示">
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section></div>
+<% }) %>
