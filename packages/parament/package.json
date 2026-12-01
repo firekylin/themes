@@ -1,0 +1,17 @@
+{
+  "name": "parament",
+  "title": "Parament",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark reading theme with charcoal framing, burnt-orange story headers, prominent images and a compact sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/parament/",
+  "firekylin": {
+    "type": "theme",
+    "id": "parament"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
