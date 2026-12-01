@@ -1,0 +1,10 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const archive = await firekylin.widget('Widget_Archive', { type: 'index' });
+%>
+<% layout('./layout', {frontIndex: archive.is('index') && !['category','tag','author','search'].some(type => archive.is(type)) && (!archive.pagination || archive.pagination.currentPage === 1)}); %>
+<% block('title', () => { %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content', () => { %>
+  <% if (archive.archiveTitle) { %><h1><%= archive.archiveTitle %></h1><% } %>
+  <%~ include('./inc/list', { archive }) %>
+<% }) %>
