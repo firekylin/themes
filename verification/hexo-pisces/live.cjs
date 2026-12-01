@@ -60,7 +60,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
       slug==='note-4' ? '<p>Tom &amp; Jerry &lt;b&gt; &#x1F3F8; &amp;lt; &nbsp;</p>' :
       slug==='locked' ? '<p>LOCKED_SUMMARY_FIXTURE</p>' :
       '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
-    'An afternoon on the hillside', '<div class="toc"><ol><li><a href="#field-notes">Field notes</a></li></ol></div><p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2 id="field-notes">Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A short quote.</p></blockquote><ul><li>First note</li></ul><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><iframe width="1280" height="240" title="Embedded fixture"></iframe><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
+    'An afternoon on the hillside', '<div class="toc"><ol><li><a href="#field-notes">Field notes</a></li></ol></div><p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2 id="field-notes">Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A short quote.</p></blockquote><ul><li>First note</li></ul><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><iframe width="1280" height="240" title="Embedded fixture"></iframe><video controls width="1280" height="720" preload="metadata" src="/themes/hexo-pisces/res/fixture.webm"></video>', date, date, isPublic, JSON.stringify(options));
   row(0, 'Note: Letters from the mountains', 'letters', 1, {featuredImage:'/themes/' + name + '/res/fixture.svg'}, '2025-11-29 10:00:00');
   for (let i = 0; i < 11; i++) row(0, ['The text editor on the old desk','Small things worth remembering','Fifteen minutes of quiet','A working collection of bookmarks','The return of the floppy disk','Notes from the train','Pages from an empty notebook','A little afternoon light','A film in black and white','How to take better notes','The last day of summer'][i] + ' · Note ' + (i + 1), 'note-' + i, 1, {}, '2025-11-' + String(9 + i).padStart(2, '0') + ' 10:00:00');
   row(0, 'PRIVATE_FIXTURE', 'private-fixture', 0);
@@ -88,6 +88,9 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
   db.prepare("INSERT INTO fk_post_cate(post_id,cate_id) SELECT id,? FROM fk_post WHERE pathname='letters'").run(child);
   fs.writeFileSync(path.join(site, 'themes', name, 'res/fixture.svg'),
     '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#9caeb1"/><stop offset="1" stop-color="#e9c69a"/></linearGradient></defs><rect width="480" height="270" fill="url(#g)"/><circle cx="346" cy="79" r="24" fill="#fff1bf"/><path fill="#677e86" d="M0 176l111-81 82 49 81-73 88 90 50-32 68 47v94H0Z"/><path fill="#e9e0cf" d="m185 150 89-79 68 69-47-28-19 10-22-13z"/><path fill="#4d666f" d="M0 208l102-28 88 33 177-40 113 28v69H0Z"/><path fill="#374f54" d="M0 235l47-11 115 17 114-13 91 11 113-28v59H0Z"/></svg>');
+  // Generated solid-color VP8, 320×180; keep the fixture self-contained for CI.
+  fs.writeFileSync(path.join(site, 'themes', name, 'res/fixture.webm'), Buffer.from(
+    'GkXfo59ChoEBQveBAULygQRC84EIQoKEd2VibUKHgQJChYECGFOAZwEAAAAAAAJdEU2bdLpNu4tTq4QVSalmU6yBoU27i1OrhBZUrmtTrIHWTbuMU6uEElTDZ1OsggEkTbuMU6uEHFO7a1OsggJH7AEAAAAAAABZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVSalmsCrXsYMPQkBNgIxMYXZmNjEuNy4xMDNXQYxMYXZmNjEuNy4xMDNEiYhAj0AAAAAAABZUrmvJrgEAAAAAAABA14EBc8WIYD9y1IL/2jecgQAitZyDdW5kiIEAhoVWX1ZQOIOBASPjg4Q7msoA4JGwggFAuoG0moECVbCEVbmBARJUw2f7c3OfY8CAZ8iZRaOHRU5DT0RFUkSHjExhdmY2MS43LjEwM3Nz1mPAi2PFiGA/ctSC/9o3Z8ihRaOHRU5DT0RFUkSHlExhdmM2MS4xOS4xMDEgbGlidnB4Z8ihRaOIRFVSQVRJT05Eh5MwMDowMDowMS4wMDAwMDAwMDAAH0O2dUCd54EAo0CXgQAAgBAPAJ0BKkABtAAARwiFhYiZhIgCAgJ08jo6tL7XtzZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZOcPZObwD++eb8jDRr/82B/7ef+CPLQBxTu2uRu4+zgQC3iveBAfGCAaTwgQM=', 'base64'));
   let errors = '';
   server = spawn(process.execPath, [path.join(core, 'bin/firekylin.js')], {cwd: site, stdio: ['ignore', 'ignore', 'pipe']});
   server.stderr.on('data', chunk => {errors += chunk;});
@@ -209,6 +212,15 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
         for(const selector of ['.post-body video','.post-body audio','.post-body iframe']){
           assert(await page.locator(selector).evaluate(el => el.getBoundingClientRect().width <= el.parentElement.getBoundingClientRect().width+1));
         }
+        await page.waitForFunction(() => document.querySelector('.post-body video')?.readyState >= 1, null, {timeout:8000});
+        const video = await page.locator('.post-body video').evaluate(el => {
+          const {width, height} = el.getBoundingClientRect();
+          return {width, height, naturalWidth:el.videoWidth, naturalHeight:el.videoHeight};
+        });
+        assert.deepEqual([video.naturalWidth, video.naturalHeight], [320, 180]);
+        assert(video.width > 0 && video.width < 1280);
+        assert(Math.abs(video.height - video.width * video.naturalHeight / video.naturalWidth) <= 1,
+          `video at viewport ${width}: ${video.width} × ${video.height} must preserve its 16:9 aspect ratio`);
         await page.screenshot({path: path.join(__dirname, 'post-' + width + '.png')});
       }
     }
