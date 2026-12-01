@@ -29,5 +29,5 @@ test('native search retains query and detail delegates protection/comments to th
 
 test('renders the pinned upstream attribution',async()=>{
  const html=await render(theme,'index');
- assert.ok(html.includes('<footer><a href="https://github.com/danielsada/hugo-royal-docs-inspired-theme/tree/baafd1d247902c76dd5d8773fb66fe6a98ac70fa">'));
+ assert.ok(html.includes('<footer><a href="https://github.com/Princesseuh/hugo-royal-theme/tree/baafd1d247902c76dd5d8773fb66fe6a98ac70fa">'));
 });
