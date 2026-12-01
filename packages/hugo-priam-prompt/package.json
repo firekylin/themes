@@ -1,0 +1,22 @@
+{
+  "name": "hugo-priam-prompt",
+  "title": "Priam Prompt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark developer journal with a blue terminal caret, narrow article rhythm and inset code blocks.",
+  "license": "MIT",
+  "author": "fabston; Firekylin contributors",
+  "homepage": "https://github.com/fabston/hugo-theme-priam",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-priam-prompt"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-priam-prompt"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
