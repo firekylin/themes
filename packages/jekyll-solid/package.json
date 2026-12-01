@@ -1,0 +1,13 @@
+{
+  "name": "jekyll-solid",
+  "title": "Solid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zhuang Ma’s Solid: a thin paper frame, compact blue-linked date rows, and a right-aligned subscription link.",
+  "license": "MIT",
+  "author": "Zhuang Ma; Firekylin contributors",
+  "homepage": "https://github.com/mzlogin/jekyll-theme-solid",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-solid"},
+  "firekylin": {"type":"theme","id":"jekyll-solid"},
+  "engines": {"firekylin":">=2.17.1"}
+}

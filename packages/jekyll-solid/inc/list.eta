@@ -1,0 +1,8 @@
+<% const {archive}=firekylin; const months="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" "); %>
+<% if(archive.have()){ %><ol class="post-list">
+<% while(archive.next()){ const date=archive.date("YYYY-MM-DD"); const [year,month,day]=date.split("-"); const display=months[Number(month)-1] ? months[Number(month)-1]+" "+day+", "+year : date; %>
+<li class="title-list">
+<time datetime="<%= date %>"><%= display %></time>
+<a href="<%= archive.permalink %>"><%= archive.title() %></a>
+</li><% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
