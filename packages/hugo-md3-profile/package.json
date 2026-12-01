@@ -1,0 +1,22 @@
+{
+  "name": "hugo-md3-profile",
+  "title": "MD3 Profile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Material-inspired green profile rail, full pill destinations, and soft tonal reading panels.",
+  "license": "MIT",
+  "author": "Raphaël Weis; Firekylin contributors",
+  "homepage": "https://github.com/raphaelweis/hugo-md3-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-md3-profile"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-md3-profile"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
