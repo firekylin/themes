@@ -1,0 +1,17 @@
+{
+  "name": "blog-way",
+  "title": "Blog Way",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A spacious serif journal with black navigation, bordered image-and-text cards, and an identity sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "ProDesigns; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/blog-way/",
+  "firekylin": {
+    "type": "theme",
+    "id": "blog-way"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

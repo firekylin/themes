@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;line-height:1.6}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible,a:focus{outline:2px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;z-index:10;left:12px;top:10px;transform:translateY(-200%);padding:.5rem;background:white;color:#222}
+.skip:focus{transform:none}
+h1,h2,h3,p{overflow-wrap:anywhere}
+form input{padding:.5rem;border:1px solid #aaa;max-width:100%;min-width:0}
+form button{padding:.5rem;border:1px solid transparent;background:#303030;color:white}
+form label{display:block}
+#main,.prose,.story{min-width:0;overflow-wrap:anywhere}
+.prose img,.prose iframe,.prose video,.prose audio,.theme-cover{max-width:100%}
+.prose img,.prose video,.theme-cover{height:auto}
+.prose pre,.prose table{max-width:100%;overflow:auto}
+.prose pre{padding:1rem;background:#eee}
+.pagination{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0}
+.pagination a,.pagination span{padding:.3rem .6rem;border:1px solid #ccc}
+.story img{display:block;width:100%;object-fit:cover}
+footer{text-align:center;padding:2rem 1rem;font-size:.9rem}
+
+.mast-tools{margin:.12rem 0 .4rem}.mast-tools form>div{display:flex}.mast-tools button{background:var(--accent);flex:none;white-space:nowrap}.mast-tools input{width:100%}.mast-tools label{font-size:.82rem}.head-rss,.mast-rss,.read-more,.prose a{text-decoration:underline}.mast-rss,.read-more,.prose a{color:var(--accent)}
+.story h2{margin:.15rem 0 .45rem;line-height:1.19}.story p{margin:.35rem 0 .65rem}.date-flag{color:#585858;font-size:.8rem}main{min-width:0}
+
+:root{--accent:#895020;background:#fff;color:#262421;font:16px/1.6 Georgia,serif}.mast-tools form>div{display:flex}.mast-tools input{width:100%}.mast-tools button{white-space:nowrap;flex:none}.mast-tools label,.mast-rss{font-size:.82rem}.mast-rss{display:inline-block;margin-top:.3rem}.date-flag{font-size:.8rem}.story p{margin:.52rem 0}.story img{aspect-ratio:1.65}.story h2{margin:.24rem 0 .45rem;line-height:1.25}.read-more,.prose a{color:var(--accent);text-decoration:underline}footer{border-top:1px solid #ddd}
+@supports(aspect-ratio: attr(width type(<number>)) / attr(height type(<number>))){.prose iframe[width][height]:not([width$="%"],[height$="%"]){height:auto;aspect-ratio:attr(width type(<number>)) / attr(height type(<number>))}}
+:root{--accent:#864813}.blog-way-frame>nav{background:#202020;color:white;padding:.35rem max(1rem,calc((100% - 1180px)/2))}.blog-way-frame>nav ul{display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:0;gap:.45rem .95rem}.blog-way-frame>nav a{display:block;padding:.38rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}.blog-way-frame>nav a:hover{text-decoration:underline}.blog-way-frame>nav :focus-visible{outline-color:#fff}.mast{text-align:center;padding:3.4rem 1rem 3.7rem}.mast-title{font:520 clamp(2.1rem,6vw,4rem)/1.13 Georgia,serif;text-transform:uppercase;letter-spacing:.13em}.mast p{margin:.6rem 0 0;color:#64605d;letter-spacing:.15em;font-size:.92rem}
+.news-desk{max-width:1170px;margin:auto;padding:.95rem 1rem;display:grid;grid-template-columns:minmax(0,2.35fr) minmax(0,1.12fr);gap:1.6rem}.featured-rail{min-width:0}.featured-rail section{border:1px solid #e0deda;margin:1rem 0;padding:.62rem .8rem}.featured-rail h2{font:600 1rem Georgia,serif;letter-spacing:.1em;margin:.22rem 0 .55rem}.identity{text-align:center}.featured-rail .identity{margin-top:0;padding:1rem}.identity span{display:grid;place-items:center;width:5rem;height:5rem;border-radius:50%;background:#eadbc8;color:#54402c;font:2.15rem Georgia,serif;margin:.75rem auto}.identity strong{letter-spacing:.1em}.featured-rail ul{padding-left:1rem}.featured-rail a{color:var(--accent);text-decoration:underline}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;border:1px solid #e0deda;padding:1rem;margin:0 0 1.65rem}.story:not(.has-cover){grid-template-columns:minmax(0,1fr)}.story h2{font:520 clamp(1.14rem,3vw,1.6rem)/1.2 Georgia,serif;letter-spacing:.065em;text-transform:uppercase}.date-flag{color:#864813}.story img{aspect-ratio:1.47}
+@media(max-width:710px){.mast{padding:1.9rem 1rem}.news-desk,.story{grid-template-columns:minmax(0,1fr);gap:.66rem}.story{margin-bottom:.8rem}}
