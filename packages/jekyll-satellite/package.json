@@ -1,0 +1,14 @@
+{
+  "name": "jekyll-satellite",
+  "title": "Satellite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Yankos’s Satellite: an orbital backdrop, profile and category rail, and a traffic-light reading window.",
+  "license": "MIT",
+  "author": "Yankos; Firekylin contributors",
+  "homepage": "https://github.com/byanko55/jekyll-theme-satellite",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-satellite"},
+  "firekylin": {"type":"theme","id":"jekyll-satellite"},
+  "engines": {"firekylin":">=2.17.1"},
+  "configElements":[{"name":"avatar","type":"text","label":"侧栏头像 URL"}]
+}

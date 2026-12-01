@@ -1,0 +1,31 @@
+<% const site=await firekylin.widget('Widget_Options'); const config=site.themeConfig||{}; const cats=await firekylin.widget('Widget_Metas_Category_List'); const safeURL=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||'')); %>
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>">
+<title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="<%= site.title() %>">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body class="jekyll-satellite">
+<a class="skip-link" href="#main">跳转到正文</a>
+<div class="shell">
+<aside class="orbit-rail" aria-label="站点导航">
+<header class="site-header">
+<a class="site-title" href="/"><%= site.title() %></a>
+<% if(safeURL(config.avatar)){ %><img class="orbit-avatar" src="<%= config.avatar %>" alt="" width="96" height="96"><% }else{ %><span class="orbit-badge" aria-hidden="true">✦</span><% } %>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %>
+</header>
+<nav class="site-nav" aria-label="主导航">
+<% const seen=new Set(); for(const item of [{url:'/',label:'首页'},...(site.navigation||[]),{url:'/archives',label:'归档'},{url:'/categories',label:'分类'},{url:'/tags',label:'标签'},{url:'/search.html',label:'搜索'}]){
+ if(!safeURL(item.url)||seen.has(item.url)) continue; seen.add(item.url); %><a href="<%= item.url %>"><%= item.label %></a><% } %>
+</nav>
+<% if(cats.have()){ %><nav class="orbit-categories" aria-label="主题分类"><p>主题分类</p><ul>
+<% while(cats.next()){ const cat=cats.row; %><li><a href="/cate/<%= cat.pathname || '' %>"><%= cat.name %></a>
+<% if(cat.children?.length){ %><ul><% for(const child of cat.children){ %><li><a href="/cate/<%= child.pathname || '' %>"><%= child.name %></a></li><% } %></ul><% } %></li>
+<% } %></ul></nav><% } %>
+</aside>
+<div class="reading-window">
+<div class="window-toolbar" aria-hidden="true"><i></i><i></i><i></i></div>
+<main id="main"><%~ block('content') %></main>
+</div>
+<footer class="site-footer"><a href="/"><%= site.title() %></a><a href="/rss.xml">RSS</a></footer>
+</div></body></html>
