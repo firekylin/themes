@@ -1,0 +1,54 @@
+/*! Little Boots adaptation from Houfu Ang (MIT), see LICENSE. */
+:root{--ink:#242930;--muted:#535d68;--blue:#075bae;--line:#d9dee4;--soft:#f2f4f6}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:400 16px/1.65 system-ui,"PingFang SC",sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue);text-decoration:none;text-underline-offset:.2em}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #075bae;outline-offset:4px}
+.visually-hidden,.skip:not(:focus){position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.skip:focus{position:absolute;z-index:3;top:.6rem;left:.6rem;background:white;padding:.4rem .7rem}
+.boots-mast{border-bottom:1px solid var(--line);background:#fff}
+.mast-inner,.site-footer,.intro-panel{width:min(1060px,calc(100% - 2rem));margin-inline:auto}
+.mast-inner{padding:.65rem 0;display:flex;justify-content:space-between;align-items:center;gap:.55rem 1rem}
+.site-brand{font-size:1.17rem;font-weight:750;color:var(--ink)}
+.nav-brand small{display:none}
+.section-nav{display:flex;flex-wrap:wrap;gap:.2rem .95rem;font-size:.88rem}
+.section-nav a{display:inline-flex;align-items:center;min-height:33px;color:var(--ink)}
+#main{min-height:57vh}
+.workspace-banner{min-height:clamp(13.3rem,28vw,21rem);position:relative;isolation:isolate;display:grid;place-items:center;text-align:center;color:#fff;background:#344351;overflow:hidden}
+.workspace-banner img,.workspace-banner::after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover}
+.workspace-banner::after{content:"";z-index:-1;background:#10172068}
+.banner-copy{padding:2rem 1.2rem;max-width:850px}
+.banner-copy h1{font-size:clamp(2.25rem,6vw,4.4rem);font-weight:850;line-height:1.12;margin:0}
+.banner-copy h1::after{content:"";display:block;height:3px;width:70px;margin:.7rem auto;background:#fff}
+.banner-copy p{margin:.3rem 0;font-style:italic;font-size:1.09rem}
+.intro-panel{margin-block:1.55rem;background:#e9ecef;border-radius:.35rem;padding:clamp(1.15rem,4vw,2.55rem)}
+.intro-panel h2{font-size:clamp(1.65rem,4vw,2.7rem);font-weight:430;line-height:1.16;margin:0}
+.intro-panel .lead{font-size:1.1rem;margin:.5rem 0}
+.intro-body{padding-top:.7rem;border-top:1px solid #c7ced5}
+.primary{display:inline-block;background:#075bae;color:#fff;border-radius:.25rem;padding:.34rem .8rem;font-weight:600;font-size:.9rem}
+.primary:hover{background:#064b91}
+.article-stream,.archive-list,.directory,.route-head,.index-heading,.hentry,.post-context{width:min(880px,calc(100% - 2rem));margin-inline:auto}
+.article-stream{margin-block:1.35rem}
+.index-heading,.archive-list,.directory,.route-head,.hentry{padding-block:1.15rem}
+.post-list,.archive-list ul{padding:0;list-style:none;margin:0}
+.route-head+.post-list{width:min(880px,calc(100% - 2rem));margin-inline:auto}
+.entry-item{margin-block:1rem;border:1px solid var(--line);border-radius:.3rem;overflow:clip}
+.post-name{font-size:1.38rem;margin:.8rem 1rem .35rem;line-height:1.23}
+.post-name a{color:var(--ink)}
+.description{margin:.35rem 1rem .8rem;color:var(--muted)}
+.card-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.45rem .8rem;padding:.52rem 1rem;background:var(--soft);border-top:1px solid var(--line)}
+.card-footer time,.entry-meta,.ledger time{color:var(--muted);font-size:.88rem;font-style:italic}
+.ledger li{display:flex;gap:.45rem .66rem;margin:.45rem 0}
+.entry-header h1{font-size:clamp(1.8rem,5vw,2.75rem);line-height:1.2;margin:.25rem 0}
+.entry-content{margin:1.4rem 0}
+.entry-content blockquote{margin-inline:0;padding:.3rem .85rem;border-inline-start:4px solid #83a0bc;background:var(--soft)}
+.entry-content :is(img,audio,video,iframe,table){max-width:100%}
+.entry-content :is(img,video){height:auto}.entry-content iframe{border:0}
+.entry-content :is(pre,table){display:block;padding:.8rem;background:var(--soft);overflow:auto}
+.entry-content code{font-family:ui-monospace,monospace}.attachment-media{margin-inline:0}
+.pagination,.post-context{display:flex;gap:.65rem;flex-wrap:wrap;justify-content:space-between;margin-block:1.35rem}
+.post-context small{display:block;color:var(--muted)}
+.site-footer{border-top:1px solid var(--line);text-align:center;padding:1.3rem 0;color:var(--muted);font-size:.85rem}
+form[role=search]{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.25rem}form[role=search] input{max-width:100%;min-width:0}
+@media(max-width:680px){.mast-inner{align-items:flex-start;flex-direction:column}.section-nav{gap:.15rem .7rem}.intro-panel{margin-block:1.15rem}}
