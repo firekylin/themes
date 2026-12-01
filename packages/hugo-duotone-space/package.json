@@ -1,0 +1,22 @@
+{
+  "name": "hugo-duotone-space",
+  "title": "Duotone Space",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A narrow, two-tone reading theme with a violet monospace surface and orange article breadcrumbs.",
+  "license": "MIT",
+  "author": "Ryan Faulhaber; Firekylin contributors",
+  "homepage": "https://github.com/rfaulhaber/duotone-theme-hugo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-duotone-space"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-duotone-space"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
