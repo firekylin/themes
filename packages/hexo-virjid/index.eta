@@ -1,0 +1,31 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const archive=await firekylin.widget('Widget_Archive',{type:'index'});
+const landing=!archive.archiveTitle && (!archive.pagination?.currentPage || archive.pagination.currentPage===1);
+const tags=landing?await firekylin.widget('Widget_Metas_Tag_Cloud'):null;
+const picks=landing?(archive.stack||[]).filter(row=>row.pathname && !row.password_protected && row.title!=='此内容被密码保护').slice(0,3):[];
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+layout('./layout');
+%>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(landing){ %>
+  <header class="skyline"><div class="frame"><h1><%= site.title() %></h1></div></header>
+  <section class="focus"><div class="zone-heading"><h2>FOCUS</h2><p>聚焦</p></div>
+    <% if(picks.length){ %><div class="focus-grid"><% for(const row of picks){ const cover=row.options?.featuredImage; %>
+    <a href="<%= archive.permalinkFor(row) %>"><% if(safe(cover)){ %><img src="<%= cover %>" alt="" width="320" height="150"><% } %><span><%= row.title %></span></a><% } %></div><% }else{ %><p>暂无文章。</p><% } %>
+  </section><% } %>
+  <section class="works content-width">
+    <% if(landing){ %><div class="zone-heading"><h2>WORKS</h2><p>文章与作品</p></div><% }else{ %>
+      <header class="index-header"><h1><%= archive.archiveTitle || '文章索引' %></h1><% if(archive.archiveDescription){ %><p><%= archive.archiveDescription %></p><% } %></header>
+    <% } %>
+    <%~ include('./inc/list',{archive}) %>
+    <%~ include('./inc/pagination',{archive}) %>
+  </section>
+  <% if(landing){ %>
+  <section class="metro"><div class="zone-heading"><h2>TAGS</h2><p>标签</p></div>
+    <nav aria-label="热门标签"><% let remaining=6; while(remaining>0 && tags.next()){ remaining--; %><a href="<%= tags.permalink %>"><%= tags.row.name %></a><% } %><a href="/tags">更多标签</a></nav>
+  </section>
+  <section class="about"><div class="zone-heading"><h2>ABOUT</h2><p>关于本站</p></div><p><%= site.description() || site.title() %></p></section>
+  <% } %>
+<% }) %>
