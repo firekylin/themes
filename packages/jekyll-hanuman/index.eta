@@ -1,0 +1,19 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('feature',()=>{ %>
+<section class="dusk-cover" aria-labelledby="hero-title">
+  <img src="<%= site.themeUrl('res/dusk.svg') %>" alt="" fetchpriority="high">
+  <div class="dusk-copy"><h1 id="hero-title"><%= site.title() %></h1>
+  <% if(site.description()){ %><p><%= site.description() %></p><% } %></div>
+  <a class="dusk-jump" href="#main">继续阅读 <span aria-hidden="true">⌄</span></a>
+</section>
+<% }) %>
+<% block('content',()=>{ %>
+<section class="summary-feed">
+<div class="feed-intro">
+<h2 class="visually-hidden">最新文章</h2>
+<form action="/search.html" method="get"><label class="visually-hidden" for="rail-keyword">关键词</label><input id="rail-keyword" name="keyword" placeholder="搜索文章" type="search"><button type="submit">搜索</button></form>
+</div>
+<%~ include('./inc/list',{archive}) %>
+</section>
+<% }) %>
