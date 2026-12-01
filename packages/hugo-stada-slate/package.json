@@ -1,0 +1,22 @@
+{
+  "name": "hugo-stada-slate",
+  "title": "Stada Slate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Slate reading cards with a right profile rail, illustrated previews and dark mode.",
+  "license": "MIT",
+  "author": "Denis Vdovin; Firekylin contributors",
+  "homepage": "https://github.com/denisotree/hugo-theme-stada",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-stada-slate"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-stada-slate"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

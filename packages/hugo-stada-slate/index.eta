@@ -1,0 +1,13 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<div class="stada-layout"><section class="shed-reading" aria-labelledby="stada-list"><header class="edition-banner"><h1 id="stada-list"><%= archive.archiveTitle || "文章" %></h1></header>
+
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<aside class="stada-profile" aria-labelledby="stada-profile-title">
+<h2 id="stada-profile-title">站点简介</h2><div class="stada-monogram" aria-hidden="true"><%= Array.from(String(site.title()||'').trim())[0]||'✦' %></div>
+<strong><%= site.title() %></strong><% if(site.description()){ %><p><%= site.description() %></p><% } %><div><a href="/rss.xml">订阅 RSS</a></div>
+</aside></div>
+<% }) %>
