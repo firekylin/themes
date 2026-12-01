@@ -1,0 +1,22 @@
+{
+  "name": "hugo-pears-paper",
+  "title": "Pears Paper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Soft rose page, purple topographic chrome and a narrow white-card reading stream based on Pears.",
+  "license": "MIT",
+  "author": "Brad Parbs; Firekylin contributors",
+  "homepage": "https://github.com/bradp/pears",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-pears-paper"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-pears-paper"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
