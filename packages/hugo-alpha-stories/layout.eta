@@ -17,5 +17,5 @@ for (const entry of site.navigation || []) {
 <nav class="wide-menu" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
 </div></header>
 <div class="alpha-shell"><main id="main" tabindex="-1"><%~ block('content') %></main></div></div>
-<footer><a href="https://github.com/deacaldw/hugo-alpha-theme">Alpha Stories</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+<footer><a href="https://github.com/oxypteros/alpha/tree/450e5d28494b0108057b3e0ed8360c4fe42287c3">Alpha Stories</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
 </body></html>

@@ -17,5 +17,5 @@ for (const entry of site.navigation || []) {
 <nav class="wide-menu" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
 </div></header>
 <div class="scratch-shell"><main id="main" tabindex="-1"><%~ block('content') %></main></div></div>
-<footer><a href="https://github.com/deacaldw/hugo-scratch-theme">Scratch Sections</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+<footer><a href="https://github.com/hencter/hugo-scratch-theme/tree/518e86445e3a19e28901d8797632e74d083d4046">Scratch Sections</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
 </body></html>

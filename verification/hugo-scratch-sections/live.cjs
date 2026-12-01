@@ -12,6 +12,7 @@ const {setTimeout: delay} = require('node:timers/promises');
 
 const name = 'hugo-scratch-sections';
 const root = path.resolve(__dirname, '../..');
+const {version} = require(path.join(root, 'packages', name, 'package.json'));
 const core = process.env.FIREKYLIN_CHECKOUT;
 if (!core) throw new Error('Set FIREKYLIN_CHECKOUT to a Firekylin checkout with dependencies installed.');
 const coreRequire = createRequire(path.join(core, 'package.json'));
@@ -46,7 +47,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
   await new ThemeInstaller({
     themesPath: path.join(site, 'themes'), backupPath: path.join(site, 'backups'),
     firekylinVersion: coreRequire('./package.json').version
-  }).install(fs.readFileSync(path.join(root, 'dist', name + '-0.1.0.zip')));
+  }).install(fs.readFileSync(path.join(root, 'dist', name + '-' + version + '.zip')));
   db = new Database(path.join(site, 'data/firekylin.sqlite'));
   const option = db.prepare('INSERT INTO fk_options(key,value) VALUES (?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value');
   option.run('theme', name);
@@ -138,6 +139,7 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
       assert.equal(await page.locator('#main').count(), 1, route);
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), route + ' overflow');
       if (route === '/') {
+        assert.equal(await page.locator('footer a').first().getAttribute('href'), 'https://github.com/hencter/hugo-scratch-theme/tree/518e86445e3a19e28901d8797632e74d083d4046');
         const list = page.locator('.date-ledger');
         assert.equal(await list.locator('li').count(),10);
         assert(await page.locator('.wordmark').isVisible());
