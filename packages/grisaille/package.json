@@ -1,0 +1,17 @@
+{
+  "name": "grisaille",
+  "title": "Grisaille",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A soft gray-and-blue journal with a slab-serif masthead, framed photographs and a ruled sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "Nudge Design; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/grisaille/",
+  "firekylin": {
+    "type": "theme",
+    "id": "grisaille"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
