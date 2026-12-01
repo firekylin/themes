@@ -1,0 +1,22 @@
+{
+  "name": "hugo-sangai-explore",
+  "title": "Sangai Explore",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sky-glass profile, split feature cards, and a responsive explore grid.",
+  "license": "MIT",
+  "author": "Koustubha Naik; Firekylin contributors",
+  "homepage": "https://github.com/Koustubha-naik/hugo-theme-sangai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-sangai-explore"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-sangai-explore"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

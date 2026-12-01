@@ -1,0 +1,26 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'});
+const features=[['sangai-archive','/archives','按时间探索','沿着日期回看文章。'],['sangai-tags','/tags','按标签探索','找到感兴趣的话题。']];
+const home=!archive.archiveTitle;
+%>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<div class="sangai-layout">
+<aside class="sangai-profile" aria-label="站点简介">
+<div class="sangai-avatar" aria-hidden="true"><%= Array.from(String(site.title()||'').trim())[0]||'✦' %></div>
+<% if(home){ %><h1><%= site.title() %></h1><% } else { %><h2><%= site.title() %></h2><% } %>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %>
+<a href="/rss.xml">订阅 RSS</a>
+</aside>
+<section class="shed-reading" aria-labelledby="sangai-list">
+<% if(home){ %>
+<div class="feature-strip" aria-label="探索入口"><% for(const [id,url,title,desc] of features){ %>
+<a id="<%= id %>" class="feature-slide" href="<%= url %>"><span class="feature-art" aria-hidden="true"></span><div><h2><%= title %></h2><p><%= desc %></p></div></a>
+<% } %></div>
+<nav class="feature-dots" aria-label="切换探索入口"><% for(const [id,,title] of features){ %><a href="#<%= id %>" aria-label="显示<%= title %>">●</a><% } %></nav>
+<% } %>
+<% if(home){ %><h2 id="sangai-list" class="explore-title">探索文章</h2><% }else{ %><h1 id="sangai-list" class="explore-title"><%= archive.archiveTitle %></h1><% } %>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+</div>
+<% }) %>
