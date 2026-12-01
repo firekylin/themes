@@ -1,0 +1,22 @@
+{
+  "name": "hugo-fluidity-notes",
+  "title": "Fluidity Notes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Fluent-style journal with a full-width lead item, paired note cards, and a soft blue surface.",
+  "license": "MIT",
+  "author": "WayJam So; Firekylin contributors",
+  "homepage": "https://github.com/wayjam/hugo-theme-fluidity",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-fluidity-notes"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-fluidity-notes"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
