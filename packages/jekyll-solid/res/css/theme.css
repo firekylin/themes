@@ -1,0 +1,27 @@
+/* Native Solid adaptation, independently authored. See NOTICE.md for attribution. */
+:root{--ink:#323438;--muted:#595a5f;--line:#d3d5d7;--link:#204a87;--paper:#fff}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;overflow-wrap:anywhere}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.skip-link{position:fixed;inset:.6rem auto auto .6rem;transform:translateY(-210%);background:var(--paper);padding:.4em .8em;z-index:4}.skip-link:focus{transform:none}
+.shell{width:min(calc(100% - 2rem),880px);margin:1.4rem auto 3rem;border:1px solid var(--line)}
+.solid-head{display:flex;justify-content:space-between;gap:1.2rem;align-items:baseline;padding:.32rem clamp(1rem,5vw,4.6rem);border-block-end:1px solid var(--line);background:#fbfbfb;font-size:.91em}
+.solid-head a{color:var(--muted)}.site-nav{display:flex;flex-wrap:wrap;gap:.2rem .77rem}.subscribe-link{white-space:nowrap}
+main{min-inline-size:0;min-block-size:34rem;padding:clamp(1.2rem,4vw,3.5rem) clamp(1rem,6vw,4.6rem) 2.8rem}
+h1,h2,h3{color:#515359;font-family:Palatino,'Book Antiqua',Georgia,serif;line-height:1.32;margin-block:.12em .65em}
+h1{font-size:clamp(1.58rem,4vw,2.08rem);padding-block-end:.4rem;border-block-end:2px solid var(--line)}
+.post-list{list-style:none;padding:0;margin-block:1.55rem 1.8rem}
+.title-list{display:grid;grid-template-columns:minmax(0,25%) minmax(0,1fr);gap:1.05rem;align-items:baseline;margin-block:.95rem}
+.title-list time{text-align:end;color:var(--muted);font:italic .85em/1.35 Georgia,serif;white-space:nowrap}
+.pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem .8rem;font-size:.82em;color:var(--muted)}
+.pagination ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0}
+.pagination :is(ol a,[aria-current]){padding:.12rem .27rem}.pagination [aria-current]{font-weight:700;border-block-end:1px solid currentColor}
+.post-meta{font-size:.88em;color:var(--muted);font-style:italic}
+.post-content :is(img,video,audio,iframe){max-inline-size:100%}.post-content img{height:auto}
+.post-content :is(pre,table){display:block;max-inline-size:100%;overflow:auto}.post-content pre{background:#f7f8fb;border:1px solid var(--line);padding:1rem}
+.post-content blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid var(--line);color:var(--muted)}
+.term-list{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem .65rem;padding:0;font-size:.86em}
+.post-neighbors{margin-block:1.3rem;padding:.8rem 0;border-block-start:1px solid var(--line);font-size:.9em}.post-neighbors div{margin-block:.36em}.post-neighbors span{background:#586879;padding:.11em .36em;color:white;margin-inline-end:.3rem}
+input,button{font:inherit;max-inline-size:100%}
+@media(max-width:35rem){.shell{width:calc(100% - 1rem);margin:.5rem auto 2rem}.solid-head{gap:.5rem;font-size:.82em}.site-nav{gap:.16rem .44rem}.title-list{grid-template-columns:1fr;gap:.08rem;margin-block:.82rem}.title-list time{text-align:start}}
