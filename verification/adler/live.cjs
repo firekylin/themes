@@ -141,8 +141,10 @@ async function verify() {
       }
       await page.goto(origin + '/categories');
       const childPath = '/cate/' + encodeURIComponent('读书100%');
-      const child = page.locator('#main a[href="' + childPath + '"]');
-      assert.equal(await child.count(), 1);
+      const child = page.locator('#main .directory li > ul a')
+        .getByText('读书100%', {exact: true});
+      assert.equal(await child.count(), 1, 'Expected the child category in the dedicated directory');
+      assert.equal(await child.getAttribute('href'), childPath, 'Category Widget provides an already encoded pathname');
       const response = page.waitForNavigation();
       await child.click();
       assert.equal((await response).status(),200);
