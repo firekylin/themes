@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;line-height:1.6}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible,a:focus{outline:2px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;z-index:10;left:12px;top:10px;transform:translateY(-200%);padding:.5rem;background:white;color:#222}
+.skip:focus{transform:none}
+h1,h2,h3,p{overflow-wrap:anywhere}
+form input{padding:.5rem;border:1px solid #aaa;max-width:100%;min-width:0}
+form button{padding:.5rem;border:1px solid transparent;background:#303030;color:white}
+form label{display:block}
+#main,.prose,.story{min-width:0;overflow-wrap:anywhere}
+.prose img,.prose iframe,.prose video,.prose audio,.theme-cover{max-width:100%}
+.prose img,.theme-cover{height:auto}
+.prose pre,.prose table{max-width:100%;overflow:auto}
+.prose pre{padding:1rem;background:#eee}
+.pagination{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0}
+.pagination a,.pagination span{padding:.3rem .6rem;border:1px solid #ccc}
+.story img{display:block;width:100%;object-fit:cover}
+footer{text-align:center;padding:2rem 1rem;font-size:.9rem}
+:root{--accent:#3d5a70;background:#fff;color:#221f1d;font:17px/1.65 Georgia,serif}
+.mast{position:relative;isolation:isolate;background:#1e2a33;color:#fff;text-align:center}
+.mast-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:grayscale(.58) saturate(.7)}
+.mast::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0d171bb0,#2c3b48ac 52%,#162f4594)}
+.mast-copy{padding:clamp(2.5rem,10vw,8.6rem) 1.2rem clamp(2.5rem,9vw,7.2rem)}
+.mast-title{font:750 clamp(2.45rem,7vw,5.15rem)/1.1 Georgia,serif;text-transform:uppercase;text-shadow:0 1px 8px #16222b}
+.mast p{margin:.65rem 0 0;color:#fff;font-style:italic}
+.mast nav{background:#080c13a0}.mast nav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.05rem;margin:0;padding:.48rem .8rem;list-style:none}
+.mast nav a{font-size:.89rem}.mast nav a:hover{text-decoration:underline}
+.reading-desk{max-width:840px;margin:auto;padding:2.9rem 1.17rem 0}.story{margin:0 0 2.2rem;border-bottom:1px solid #ddd;padding:0 0 1.7rem}
+.story h2,.theme-heading h1{text-align:center;text-transform:uppercase;margin:0 0 .35rem;font:550 clamp(1.45rem,4.2vw,2.18rem)/1.25 Georgia,serif}
+.date-flag{display:block;text-align:center;font-size:.82rem;font-style:italic;margin:.3rem 0 .85rem;color:#544b45}.story p{margin:.45rem 0 .62rem}
+.story-body p::first-letter,.prose>p:first-of-type::first-letter{float:left;margin:.03rem .13rem 0 0;font-size:2.35rem;line-height:.9;font-weight:700;color:#221f1d}
+.read-more,.prose a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em}
+.theme-cover{width:100%;max-height:400px;object-fit:cover}footer{border-top:1px solid #ddd}footer form{margin:0 0 .85rem}
+@media(max-width:600px){.reading-desk{padding-top:1.65rem}}

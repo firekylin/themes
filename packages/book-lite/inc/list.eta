@@ -1,0 +1,34 @@
+<%
+const { archive } = firekylin;
+const entities = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:'\u00a0'};
+function excerpt(summary, limit) {
+  const value = String(summary || '').replace(/<[^>]*>/g, '').replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi, (_, entity) => {
+    const name = entity.toLowerCase();
+    if (!name.startsWith('#')) return entities[name];
+    const code = name.startsWith('#x') ? Number.parseInt(name.slice(2), 16) : Number.parseInt(name.slice(1), 10);
+    return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : '\ufffd';
+  });
+  const points = Array.from(value);
+  return points.length > limit ? points.slice(0, limit).join('') + '…' : value;
+}
+%>
+<% if (archive.have()) { %>
+<section class="story-index" aria-label="文章">
+  <% while (archive.next()) {
+    const title = archive.title() || '未命名';
+    const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || title === '此内容被密码保护';
+    const date = locked ? '' : archive.date('YYYY-MM-DD');
+  %>
+  <article class="story">
+    
+    <h2><a href="<%= archive.permalink %>"><%= title %></a></h2>
+      <% if (date) { %><time class="date-flag" datetime="<%= date %>"><%= date %></time><% } %>
+    <div class="story-body">
+      <% if (!locked && archive.row?.summary) { %><p><%= excerpt(archive.row.summary,230) %></p><% } %>
+      <a class="read-more" href="<%= archive.permalink %>" aria-label="阅读全文：<%= title %>">阅读全文 <span aria-hidden="true">›</span></a>
+    </div>
+    </article>
+  <% } %>
+</section>
+<% } else { %><p class="empty">暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
