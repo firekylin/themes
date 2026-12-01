@@ -1,0 +1,33 @@
+/* Native Tao typography and dark-mode palette. See NOTICE.md. */
+:root{color-scheme:light dark;--paper:#fff;--ink:#343a40;--muted:#5c636a;--link:#bc4604;--line:#9aa0a6;--wash:#f1f3f5}
+@media(prefers-color-scheme:dark){:root{--paper:#212529;--ink:#dee2e6;--muted:#aeb6bf;--link:#74c0fc;--line:#8a939d;--wash:#343a40}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:clamp(1rem,2vw,1.125rem)/1.52 system-ui,-apple-system,'Segoe UI',sans-serif;overflow-wrap:anywhere}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:.18em}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.visually-hidden,.skip-link:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip-link:focus{position:fixed;z-index:5;top:.5rem;left:.5rem;background:var(--paper);padding:.4em .8em}
+.header-inner,.shell,.site-footer{width:min(calc(100% - 2.4rem),600px);margin-inline:auto}
+.tao-head{padding-block:2rem 1.8rem}
+.site-brand{font:800 1.68rem/1.15 'Gill Sans',system-ui,sans-serif;color:var(--ink)}
+.site-caption{margin:.34rem 0 1.5rem;font-weight:650;color:var(--muted);font-size:.9em}
+.site-nav{display:flex;flex-wrap:wrap;gap:.38rem 1.08rem;font-size:.87em;font-weight:650}.site-nav a{color:var(--muted)}
+main{min-height:18rem}
+h1,h2,h3{line-height:1.22;margin-block:0 .55em}h1{font-size:clamp(1.65rem,5vw,2.15rem)}
+.feed-intro{display:flex;justify-content:flex-end;margin-bottom:1.25rem}
+.feed-intro form{display:flex;gap:.22rem;max-width:100%}.feed-intro input{min-width:0;width:9rem}.feed-intro :is(input,button){border:1px solid var(--line);border-radius:5px;background:var(--paper);color:var(--ink);padding:.25rem .4rem;font:inherit;font-size:.8rem}
+.post-list{list-style:none;margin:0;padding:0}
+.tao-feed .title-list{margin-bottom:2.35rem}
+.post-entry h2{font:800 clamp(1.58rem,5vw,2.27rem)/1.19 'Gill Sans',system-ui,sans-serif;margin:0}
+.post-entry p{margin:.85rem 0;color:var(--ink)}.read-more{font-weight:700}
+.thumbnail{display:block;overflow:hidden;border-radius:.55rem;margin-top:1rem}.thumbnail img{display:block;width:100%;height:min(48vw,210px);object-fit:cover}
+.post-entry time,.year-group time,.post-line time{color:var(--muted);font-size:.83em}.post-entry time{display:inline-flex;gap:.32rem;align-items:center;margin-top:.5rem}
+.date-icon{width:.8em;height:.8em;border:1px solid currentColor;border-block-start:3px solid currentColor;border-radius:2px}
+.year-group .title-list{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem .9rem;align-items:baseline;padding-block:.35rem}.year-group h3{font-size:1rem;font-weight:550;margin:0}
+.pagination{display:grid;grid-template-columns:1fr auto 1fr;gap:0;align-items:stretch;margin:1.45rem 0;border:1px solid var(--line);border-radius:.95rem;overflow:hidden;font-size:.8em;text-align:center}.pagination>a,.pagination>[aria-disabled]{padding:.7em .25em;color:var(--muted)}.pagination ol{border-inline:1px solid var(--line);list-style:none;display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:.4rem;padding:.2rem .55rem;margin:0}.pagination a:hover{background:var(--wash)}.pagination [aria-current]{font-weight:700}
+.post-line{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:.2rem .8rem}.post-header{border-bottom:1px solid var(--line);padding-bottom:.52rem}
+.post-content :is(img,video,audio,iframe){max-inline-size:100%}.post-content img{height:auto;border-radius:.5rem}.post-content :is(pre,table){display:block;max-inline-size:100%;overflow:auto}.post-content pre{background:var(--wash);padding:1rem;border-radius:5px}.post-content blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:2px solid var(--line);color:var(--muted)}
+.term-list{list-style:none;display:flex;flex-wrap:wrap;gap:.38rem .62rem;padding:0;font-size:.88em}.post-neighbors{margin-block:1.2rem;padding:.7rem 0;border-block-start:1px solid var(--line)}.post-neighbors span{color:var(--muted);margin-inline-end:.3rem}
+.site-footer{padding:2.5rem 0 1.8rem;color:var(--muted);font-size:.82em}
+input,button{font:inherit;max-width:100%}
+@media(max-width:38rem){.tao-head{padding-block:1.4rem 1.05rem}.year-group .title-list{grid-template-columns:minmax(0,1fr)}}
