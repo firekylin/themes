@@ -1,0 +1,22 @@
+{
+  "name": "hugo-osan-notes",
+  "title": "Osan Notes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blue sticky navigation, compact archive rows, and responsive month rails.",
+  "license": "MIT",
+  "author": "minetaro12 (Oさん); Firekylin contributors",
+  "homepage": "https://github.com/minetaro12/hugo-osan-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-osan-notes"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-osan-notes"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
