@@ -1,0 +1,35 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const coverPost = await firekylin.widget('Widget_Contents_Post_Recent', {pageSize: 1});
+const candidate = coverPost.next() && !coverPost.row?.password_protected && !coverPost.row?.options?.postPasswordHash && coverPost.title() !== '此内容被密码保护' ? String(coverPost.row?.options?.featuredImage || '') : '';
+const mastCover = /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(candidate) ? candidate : '';
+const nav = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签']]);
+for (const item of site.navigation || []) {
+  const url = String(item?.url || '');
+  if (item?.label && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(url)) nav.set(url, item.label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<div class="harmonic-frame">
+    <nav aria-label="主导航"><a class="nav-brand" href="/"><%= site.title() %></a><ul>
+    <% for (const [url,label] of nav) { %><li><a href="<%= url %>"><%= label %></a></li><% } %>
+    </ul><div class="mast-tools"><form role="search" action="/search.html"><label for="mast-query">关键词</label><div><input id="mast-query" type="search" name="keyword" required><button>搜索</button></div></form><a href="/rss.xml" class="mast-rss">RSS</a></div></nav>
+  <header class="mast">
+    <% if (mastCover) { %><img class="mast-image" src="<%= mastCover %>" alt="" fetchpriority="high"><% } %>
+    <div class="mast-copy"><a class="mast-title" href="/"><%= site.title() %></a><p><%= site.description() %></p><a class="read-news" href="#main">最近文章 ↓</a></div>
+  </header>
+  <div class="reading-desk"><main id="main"><%~ block('content') %></main></div>
+  <footer><a href="/rss.xml">RSS</a> · <a href="https://wordpress.org/themes/harmonic/">Harmonic</a></footer>
+</div>
+</body></html>

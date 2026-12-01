@@ -1,0 +1,17 @@
+{
+  "name": "harmonic",
+  "title": "Harmonic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark immersive photography with a full-bleed cover, boxed masthead, sky-blue links and a compact news index.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/harmonic/",
+  "firekylin": {
+    "type": "theme",
+    "id": "harmonic"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
