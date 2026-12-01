@@ -1,0 +1,22 @@
+{
+  "name": "hugo-calendar-logbook",
+  "title": "Calendar Logbook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dated logbook with a real seven-day calendar, anchored entries, and native pagination without JavaScript.",
+  "license": "MIT",
+  "author": "El Flojo; Firekylin contributors",
+  "homepage": "https://github.com/el-flojo/hugo-theme-calendar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-calendar-logbook"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-calendar-logbook"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
