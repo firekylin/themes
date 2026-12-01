@@ -3,7 +3,7 @@
   <% const locked = archive.row?.password_protected || archive.row?.options?.postPasswordHash || archive.title() === '此内容被密码保护';
      const src = String(archive.row?.options?.featuredImage || '');
      const cover = kind === 'post' && !locked && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(src); %>
-  <article class="theme-article reading">
+  <article class="theme-article reading theme-detail">
     <header class="theme-heading<%= cover ? ' has-cover' : '' %>">
 
 

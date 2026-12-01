@@ -135,6 +135,15 @@ async function verify() {
         const response = await page.goto(origin + route);
         assert.equal(response.status(), 200, route);
         assert(await page.locator('#main').isVisible(), route);
+        if (/^\/(?:post|page|attachment)\//.test(route)) {
+          const card = page.locator('#main article.theme-article.reading');
+          const style = await card.evaluate(element => {
+            const css = getComputedStyle(element);
+            return {background: css.backgroundColor, left:parseFloat(css.paddingLeft), top:parseFloat(css.paddingTop)};
+          });
+          assert.equal(style.background, 'rgb(255, 255, 255)', route + ' must render a white detail card');
+          assert(Math.abs(style.left - 25.6) < 0.1 && Math.abs(style.top - 21.6) < 0.1, route + ' must keep the detail card inset');
+        }
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), route + ' overflows viewport');
         assert.equal(await page.locator('.mast-hero').count(), route === '/' ? 1 : 0, route);
         checks.push({ route, width, status: response.status() });
