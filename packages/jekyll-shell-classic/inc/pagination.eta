@@ -1,0 +1,13 @@
+<% const {archive}=firekylin; const p=archive.pagination; if(p && p.totalPages>1){
+ const current=p.currentPage, last=p.totalPages;
+ const pages=Array.from({length:Math.min(last,5)},(_,i)=>Math.max(1,Math.min(current-2,last-4))+i);
+%>
+<nav class="pagination" aria-label="分页">
+<% if(current>1){ %><a rel="prev" href="<%= archive.pageUrl(current-1) %>">‹ 前页</a><% }else{ %><span aria-disabled="true">‹ 前页</span><% } %>
+<ol>
+<% if(pages[0]>1){ %><li><a href="<%= archive.pageUrl(1) %>">1</a></li><% if(pages[0]>2){ %><li aria-hidden="true">…</li><% } } %>
+<% for(const number of pages){ %><li><% if(number===current){ %><span aria-current="page"><%= number %></span><% }else{ %><a href="<%= archive.pageUrl(number) %>"><%= number %></a><% } %></li><% } %>
+<% if(pages.at(-1)<last){ if(pages.at(-1)<last-1){ %><li aria-hidden="true">…</li><% } %><li><a href="<%= archive.pageUrl(last) %>"><%= last %></a></li><% } %>
+</ol>
+<% if(current<last){ %><a rel="next" href="<%= archive.pageUrl(current+1) %>">后页 ›</a><% }else{ %><span aria-disabled="true">后页 ›</span><% } %>
+</nav><% } %>

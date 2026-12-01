@@ -1,0 +1,12 @@
+{
+  "name": "jekyll-shell-classic",
+  "title": "Shell Classic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tareq El Dandachi’s Jekyll Shell Theme: a black monospace terminal, green prompts and dashed navigation.",
+  "license": "MIT",
+  "author": "Tareq El Dandachi; Firekylin contributors",
+  "homepage": "https://github.com/itstorque/jekyll-shell-theme",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-shell-classic"},
+  "firekylin": {"type":"theme","id":"jekyll-shell-classic"}, "engines": {"firekylin":">=2.17.1"}
+}
