@@ -1,0 +1,56 @@
+/*! Paper adaptation, original Hexo theme by 伍酱 / Yuying Wu (MIT). */
+:root{color-scheme:light;--ink:#41403e;--muted:#68665e;--edge:#605d56;--sheet:#fffefc;--line:#bbb6aa;--wash:#f9f6ee}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.8 Georgia,'Songti SC',SimSun,'Noto Serif CJK SC',serif;overflow-wrap:anywhere}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{color:#222}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #3f6380;outline-offset:4px}
+.visually-hidden,.skip:not(:focus){position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.skip:focus{position:absolute;z-index:3;top:.55rem;left:.55rem;background:#fff;padding:.25rem .6rem}
+.paper-sheet{width:min(1020px,calc(100% - 4rem));margin:2rem auto 2.5rem;padding:1.6rem 2.2rem;background:var(--sheet);border:1px solid #a8a49b;border-radius:1% 2% 1% 1% / .8% .7% 1.2% .9%;box-shadow:3px 5px 0 #ebe7de}
+.paper-header{display:flex;align-items:center;justify-content:space-between;gap:1.6rem;padding:1rem 0 1.35rem;margin:0 0 .35rem}
+.paper-brand{font-size:clamp(1.45rem,4vw,2rem);font-weight:700;text-decoration:none;line-height:1.22}
+.menu{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:.55rem .7rem}
+.menu a,.stamp,.pagination a{border:2px solid var(--edge);border-radius:5px 17px 6px 14px / 10px 3px 12px 5px;display:inline-block;padding:.23rem .65rem;text-decoration:none}
+.menu a:nth-child(even),.archive-list section:nth-child(even) .stamp{border-radius:14px 4px 15px 6px / 3px 10px 5px 13px}
+.menu a:hover,.pagination a:hover{background:var(--wash)}
+#main{min-width:0;min-height:45vh}
+.post-list,.archive-list ul{margin:0;padding:0;list-style:none}
+.entry-item{padding:1.5rem .35rem;border-bottom:2px dotted var(--line)}
+.entry-item:last-child{border-bottom:0}
+.post-name,.hentry h1{font-weight:700;font-size:clamp(1.24rem,3.1vw,1.68rem);line-height:1.27;margin:0}
+.post-name a{text-decoration:none}
+.post-name a:hover{text-decoration:underline}
+.entry-meta,.archive-list time{font-size:.84rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.entry-meta{margin-top:.45rem}
+.description{margin:.72rem 0 0;max-width:76ch}
+.hentry,.index-header,.directory,.route-head{padding-top:1.1rem}
+.hentry h1{font-size:clamp(1.55rem,4vw,2.1rem)}
+.entry-content h2{margin-top:1.65rem}
+.entry-content blockquote{margin-inline:0;padding:.45rem 1rem;border-inline-start:4px solid #b5a88f;background:var(--wash)}
+.entry-content :is(img,video,audio,iframe,table){max-width:100%}
+.entry-content img{height:auto}.entry-content iframe{border:0}
+.entry-content :is(pre,table){display:block;overflow:auto;padding:.8rem;background:var(--wash);border:1px solid #ded7c7}
+.entry-content code{font-family:ui-monospace,monospace}
+.attachment-media{margin-inline:0}
+.entry-tags,.post-context small{color:var(--muted)}
+.entry-tags a{margin-inline-end:.65rem}
+.pagination,.post-context{display:flex;justify-content:space-between;align-items:center;gap:.75rem;flex-wrap:wrap;margin:1.5rem 0}
+.post-context small{display:block}
+.archive-list{padding:1.15rem 0 1.5rem}
+.archive-list h1{margin:0 0 1.2rem}
+.archive-list section+section{margin-top:1.8rem}
+.archive-list .stamp{font-size:1.08rem;margin:0 0 .6rem}
+.archive-list h3{margin:.3rem 0 .15rem;font-size:1rem}
+.archive-list li{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.15rem .65rem;padding:.13rem 0}
+.site-footer{font-size:.87rem;text-align:center;color:var(--muted);padding:1.2rem 0 .6rem;margin-top:1.6rem}
+.site-footer p{margin:.1rem 0}
+form[role=search]{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin:.8rem 0}
+form[role=search] input{max-width:100%;min-width:0}
+@media(max-width:700px){
+ .paper-sheet{width:calc(100% - 1.5rem);margin:1rem auto 1.5rem;padding:1rem .9rem}
+ .paper-header{align-items:flex-start;flex-direction:column;gap:.75rem;padding:.45rem 0 .8rem}
+ .menu{justify-content:flex-start;gap:.45rem .5rem}
+ .menu a{padding:.18rem .44rem;font-size:.88rem}
+ .entry-item{padding:1.1rem .12rem}
+}
