@@ -1,0 +1,10 @@
+<% layout('./layout');const site=await firekylin.widget('Widget_Options');const archive=await firekylin.widget('Widget_Archive',{type:'archive'});
+const years=new Map();for(const [month,posts] of Object.entries(archive.grouped)){const year=month.slice(0,4);if(!years.has(year))years.set(year,[]);years.get(year).push(...posts);}
+%>
+<% block('title',()=>{ %>归档 - <%= site.title() %><% }) %>
+<% block('content',()=>{ %><section class="directory"><h1>归档</h1>
+<% if(!years.size){ %><p>暂无文章。</p><% } %>
+<% for(const [year,posts] of years){ %><section class="daemon-year"><h2><%= year %></h2><ul>
+<% for(const post of posts){const date=String(post.create_time||'').slice(0,10); %><li><% if(/^\d{4}-\d{2}-\d{2}$/.test(date)){ %><time datetime="<%= date %>"><%= date.slice(5) %></time><% } %><a href="<%= archive.permalinkFor(post) %>"><%= post.title %></a></li><% } %>
+</ul></section><% } %>
+</section><% }) %>

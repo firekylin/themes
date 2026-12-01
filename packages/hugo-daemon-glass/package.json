@@ -1,0 +1,22 @@
+{
+  "name": "hugo-daemon-glass",
+  "title": "Daemon Glass",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frosted navigation, rounded reading panels and a year-based archive.",
+  "license": "MIT",
+  "author": "daemon365; Firekylin contributors",
+  "homepage": "https://github.com/daemon365/hugo-theme-daemon",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-daemon-glass"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-daemon-glass"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
