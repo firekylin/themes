@@ -1,0 +1,17 @@
+{
+  "name": "optimizer",
+  "title": "Optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A purple-tinted landing cover with centered calls to action, a diamond mark and three icon-led navigation panels.",
+  "license": "GPL-2.0-only",
+  "author": "OptimizerWP; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/optimizer/",
+  "firekylin": {
+    "type": "theme",
+    "id": "optimizer"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
