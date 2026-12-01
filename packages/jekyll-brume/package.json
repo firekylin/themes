@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-brume", "title":"Brume", "version":"0.1.0", "private":true,
+  "description":"Aigars’s mist-gray journal with hanging navigation tabs, avocado links and ruled year-first article listings.",
+  "license":"MIT", "author":"Aigars; Firekylin contributors",
+  "homepage":"https://github.com/aigarsdz/brume",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-brume"},
+  "firekylin":{"type":"theme","id":"jekyll-brume"}, "engines":{"firekylin":">=2.17.1"}
+}

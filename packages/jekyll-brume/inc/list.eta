@@ -1,0 +1,12 @@
+<% const {archive}=firekylin; const groups=new Map();
+while(archive.next()) {
+  const date=archive.date('YYYY-MM-DD'); const year=String(date||'').slice(0,4);
+  if(!groups.has(year)) groups.set(year,[]);
+  groups.get(year).push({date, title:archive.title(), url:archive.permalink});
+} %>
+<% if(!groups.size){ %><p>暂无文章。</p><% } %>
+<% for(const [year, entries] of groups){ %><section class="brume-year">
+<h2><%= year %></h2><ol class="post-list brume-feed">
+<% for(const entry of entries){ %><li class="title-list"><h3><a href="<%= entry.url %>"><%= entry.title %></a></h3><time datetime="<%= entry.date %>"><%= entry.date %></time></li><% } %>
+</ol></section><% } %>
+<%~ include('./pagination',{archive}) %>
