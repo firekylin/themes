@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-mug", "title":"Mug", "version":"0.1.0", "private":true,
+  "description":"Fernando Moreira’s Mug: a misty cover with built-in search and a spare centered article feed.",
+  "license":"MIT", "author":"Fernando Moreira; Firekylin contributors",
+  "homepage":"https://github.com/nandomoreirame/mug",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-mug"},
+  "firekylin":{"type":"theme","id":"jekyll-mug"}, "engines":{"firekylin":">=2.17.1"}
+}

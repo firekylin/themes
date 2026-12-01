@@ -1,0 +1,6 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('mastSearch',()=>{ %>
+<form class="hero-search" action="/search.html" method="get"><label class="visually-hidden" for="hero-keyword">关键词</label><input id="hero-keyword" type="search" name="keyword" placeholder="输入关键词搜索"><button type="submit">搜索</button></form>
+<% }) %>
+<% block('content',()=>{ %><h1 class="feed-heading visually-hidden">最新文章</h1><%~ include('./inc/list',{archive}) %><% }) %>
