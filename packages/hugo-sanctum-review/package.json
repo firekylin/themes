@@ -1,0 +1,22 @@
+{
+  "name": "hugo-sanctum-review",
+  "title": "Sanctum Review",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cool-grey review index, thin split-story bands, left rail, and native topic directory.",
+  "license": "MIT",
+  "author": "Michael Peppler; Firekylin contributors",
+  "homepage": "https://github.com/peppage/sanctum",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-sanctum-review"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-sanctum-review"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
