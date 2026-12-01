@@ -1,0 +1,22 @@
+{
+  "name": "hugo-delic-panels",
+  "title": "Delic Panels",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Alternating teal title heroes and white reading sections, adapted from Delic’s original full-width journal.",
+  "license": "MIT",
+  "author": "9renpoto; Firekylin contributors",
+  "homepage": "https://github.com/9renpoto/delic",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-delic-panels"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-delic-panels"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
