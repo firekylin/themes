@@ -1,0 +1,22 @@
+{
+  "name": "hugo-hugowind-reader",
+  "title": "Hugowind Reader",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet gray-blue reading theme with an orange rule, centered site introduction, and slash-separated navigation.",
+  "license": "MIT",
+  "author": "Ian Rodrigues; Firekylin contributors",
+  "homepage": "https://github.com/ianrodrigues/hugowind",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-hugowind-reader"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-hugowind-reader"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
