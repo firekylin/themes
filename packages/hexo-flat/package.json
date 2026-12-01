@@ -1,0 +1,18 @@
+{
+  "name":"hexo-flat",
+  "title":"Hexo Flat",
+  "version":"0.1.0",
+  "private":true,
+  "description":"Thonatos.Yang's Flat theme with an emerald brand block, dotted pinned rail and airy articles.",
+  "license":"MIT",
+  "author":"Thonatos.Yang; Firekylin contributors",
+  "homepage":"https://github.com/thonatos/hexo-theme-flat",
+  "repository":{
+    "type":"git",
+    "url":"https://github.com/firekylin/themes.git",
+    "directory":"packages/hexo-flat"
+  },
+  "firekylin":{"type":"theme","id":"hexo-flat"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[{"type":"text","name":"logoUrl","label":"标签图标 URL"},{"type":"text","name":"bio","label":"侧栏简介"}]
+}
