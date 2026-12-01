@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;line-height:1.6}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible,a:focus{outline:2px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;z-index:10;left:12px;top:10px;transform:translateY(-200%);padding:.5rem;background:white;color:#222}
+.skip:focus{transform:none}
+h1,h2,h3,p{overflow-wrap:anywhere}
+form input{padding:.5rem;border:1px solid #aaa;max-width:100%;min-width:0}
+form button{padding:.5rem;border:1px solid transparent;background:#303030;color:white}
+form label{display:block}
+#main,.prose,.story{min-width:0;overflow-wrap:anywhere}
+.prose img,.prose iframe,.prose video,.prose audio,.theme-cover{max-width:100%}
+.prose img,.prose video,.theme-cover{height:auto}
+.prose pre,.prose table{max-width:100%;overflow:auto}
+.prose pre{padding:1rem;background:#eee}
+.pagination{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0}
+.pagination a,.pagination span{padding:.3rem .6rem;border:1px solid #ccc}
+.story img{display:block;width:100%;object-fit:cover}
+footer{text-align:center;padding:2rem 1rem;font-size:.9rem}
+:root{--accent:#144854;color:#222a2e;background:#f6f6f5;font:16px/1.58 system-ui,sans-serif}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.2rem .65rem;margin:0;padding:0}nav a{display:block;padding:.41rem .37rem;font-size:.84rem}nav a:hover{text-decoration:underline}.mast-tools{display:flex;gap:.55rem;align-items:end}.mast-tools form>div{display:flex}.mast-tools label{font-size:.76rem}.mast-tools button{white-space:nowrap}.mast-tools input{width:7.25rem}
+.mast{position:relative;isolation:isolate;display:grid;place-items:center;text-align:center;color:white;padding:2rem 1rem}.mast-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.mast::after{content:'';position:absolute;inset:0;z-index:-1}.mast p{margin:.55rem auto;max-width:31rem}.mast-title{overflow-wrap:anywhere}.mast :focus-visible{outline-color:white}
+.reading-desk{max-width:69rem;margin:auto;padding:1.25rem 1.2rem 2.2rem}.story{border-bottom:1px solid #ddd;min-width:0;padding:.8rem 0}.story h2{margin:.35rem 0;font:700 clamp(1.3rem,3vw,2.15rem)/1.15 system-ui,sans-serif}.story img{aspect-ratio:1.77;object-fit:cover}.story p{margin:.4rem 0}.date-flag{color:#566367;font-size:.81rem}.read-more,.prose a{color:var(--accent);text-decoration:underline}footer{border-top:1px solid #ddd}
+:root{--accent:#843a4c;background:#f6f6f4}
+nav[aria-label="站点快捷链接"]{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35rem;padding:.45rem max(1.1rem,calc((100% - 1180px)/2));color:#73384a;background:#f5f2ee}.mast-tools button{background:#5d3d49}
+.mast{background:#536f7a;padding:1.5rem 1rem}.mast.landing{min-height:clamp(16rem,33vw,27rem);padding:5.4rem 1rem 2.1rem}.mast::after{background:linear-gradient(0deg,#203747cf,#46616b9e)}.mast-title{border:2px solid white;display:inline-block;padding:.35em .55em;font:700 clamp(1.55rem,3.7vw,2.85rem)/1.1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase}.mast p{font-family:Georgia,serif;font-style:italic;color:#f2f1ed}
+.site-seal{display:grid;place-items:center;position:absolute;top:.42rem;left:50%;transform:translateX(-50%);width:4.4rem;height:4.4rem;overflow:hidden;border:3px solid #fff;border-radius:50%;background:#eaf0ef;color:#324d55;font-size:1.7rem}.site-seal img{width:100%;height:100%;object-fit:cover}
+nav[aria-label="主导航"]{display:flex;justify-content:center;background:#fff;border-bottom:1px solid #e1ded9;color:#7c3a4b;padding:.6rem .8rem}nav[aria-label="主导航"] ul{justify-content:center}
+.reading-desk{max-width:62rem;padding-top:2rem}.story{background:white;margin-bottom:1.35rem;padding:1rem}.story img{aspect-ratio:2.3}.story h2{font:700 clamp(1.4rem,4vw,2.4rem)/1.15 Georgia,serif}.date-flag{display:inline-block;margin-top:.5rem}.story-cover{display:block}.story h2 a:hover{color:var(--accent)}
+@media(max-width:540px){.mast.landing{min-height:14.5rem;padding-top:5rem}.mast-title{font-size:1.45rem}.site-seal{width:3.75rem;height:3.75rem}.reading-desk{padding:.85rem .6rem 1.3rem}.story{padding:.8rem}.story img{aspect-ratio:1.65}}

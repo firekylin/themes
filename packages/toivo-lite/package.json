@@ -1,0 +1,17 @@
+{
+  "name": "toivo-lite",
+  "title": "Toivo Lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A muted slate journal with a circular site medallion, two balanced navigation bands and broad editorial imagery.",
+  "license": "GPL-2.0-only",
+  "author": "Sami Keijonen; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/toivo-lite/",
+  "firekylin": {
+    "type": "theme",
+    "id": "toivo-lite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
