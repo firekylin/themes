@@ -1,0 +1,22 @@
+{
+  "name": "hugo-flag-ribbons",
+  "title": "Flag Ribbons",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dark patterned paper with green banner, tilted dates, and ribbon-link archive.",
+  "license": "MIT",
+  "author": "linyows; Firekylin contributors",
+  "homepage": "https://github.com/linyows/hugo-theme-flag",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-flag-ribbons"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-flag-ribbons"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
