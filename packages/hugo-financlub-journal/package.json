@@ -1,0 +1,22 @@
+{
+  "name": "hugo-financlub-journal",
+  "title": "Financlub Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A multi-author card journal with Financlub’s dark navbar and a right rail for visible contributors and topics.",
+  "license": "MIT",
+  "author": "Frank Lin; Firekylin contributors",
+  "homepage": "https://github.com/etrobot/hugo-theme-financlub",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-financlub-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-financlub-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
