@@ -1,0 +1,17 @@
+{
+  "name": "blask",
+  "title": "Blask",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A crisp photography portfolio with a pale compact identity rail and a staggered monochrome cover gallery.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/blask/",
+  "firekylin": {
+    "type": "theme",
+    "id": "blask"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
