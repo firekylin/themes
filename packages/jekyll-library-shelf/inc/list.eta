@@ -1,0 +1,12 @@
+<% const {archive}=firekylin; let stripe=0; const safeURL=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||'')); %>
+<% if(archive.have()){ %><ol class="post-list shelf">
+<% while(archive.next()){ const date=archive.date('YYYY-MM-DD'); const row=archive.row||{}; const blocked=row.password_protected || row.title==='此内容被密码保护' || row.options?.postPasswordHash; const image=!blocked && row.options?.featuredImage; const title=archive.title(); %>
+<li class="title-list book">
+<div class="book-cover">
+  <% if(safeURL(image)){ %><img src="<%= image %>" alt="" loading="lazy" decoding="async"><% } else { %>
+  <div class="paper-cover" data-stripe="<%= stripe++ % 4 %>" aria-hidden="true"><span><%= title %></span></div><% } %>
+</div>
+<div class="book-info"><h2><a href="<%= archive.permalink %>"><%= title %></a></h2>
+<time datetime="<%= date %>"><%= date %></time></div>
+</li><% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
