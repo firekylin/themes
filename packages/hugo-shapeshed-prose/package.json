@@ -1,0 +1,22 @@
+{
+  "name": "hugo-shapeshed-prose",
+  "title": "Shapeshed Prose",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A black-ruled serif reading theme with a narrow column and compact dated article index.",
+  "license": "MIT",
+  "author": "George Ornbo; Firekylin contributors",
+  "homepage": "https://github.com/shapeshed/shapeshed-minimal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-shapeshed-prose"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-shapeshed-prose"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
