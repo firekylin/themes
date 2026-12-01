@@ -10,12 +10,24 @@
   const articleHtml = archive.content();
   const outline = [];
   const seen = new Set();
+  const entities = {amp:'&', lt:'<', gt:'>', quot:'"', apos:"'", nbsp:'\u00a0'};
+  const htmlText = value => value.replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:[0-9]+|x[0-9a-f]+));/gi, (_, entity) => {
+    entity = entity.toLowerCase();
+    if (entity[0] !== '#') return entities[entity];
+    const code = entity[1] === 'x' ? Number.parseInt(entity.slice(2), 16) : Number.parseInt(entity.slice(1), 10);
+    return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : '\ufffd';
+  });
   for (const match of String(articleHtml).matchAll(/<h([2-4])\b([^>]*)>([\s\S]*?)<\/h\1>/gi)) {
-    const id = /(?:^|\s)id=(["'])([^"'<>]+)\1/i.exec(match[2])?.[2];
-    const label = match[3].replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').trim();
-    if (!id || !/^[A-Za-z0-9_-]+$/.test(id) || seen.has(id) || !label) continue;
+    const rawId = /(?:^|\s)id=(["'])([^"'<>]+)\1/i.exec(match[2])?.[2];
+    if (!rawId) continue;
+    const id = htmlText(rawId);
+    const label = htmlText(match[3].replace(/<[^>]*>/g,'')).trim();
+    if (seen.has(id) || !label) continue;
+    // Treat the ID as a literal fragment, not as a URL or an already-encoded slug.
+    let fragment;
+    try { fragment = encodeURIComponent(id); } catch { continue; }
     seen.add(id);
-    outline.push({id, label, level:match[1]});
+    outline.push({fragment, label, level:match[1]});
   }
 %>
 <div class="royal-reading<%= outline.length ? ' with-outline' : '' %>"><article class="detail">
@@ -40,5 +52,5 @@
 </ul>
 </article>
 
-<% if(outline.length) { %><aside class="page-rail"><nav aria-label="本文目录"><h2>本文目录</h2><ol><% for(const heading of outline){ %><li class="depth-<%= heading.level %>"><a href="#<%= heading.id %>"><%= heading.label %></a></li><% } %></ol></nav></aside><% } %>
+<% if(outline.length) { %><aside class="page-rail"><nav aria-label="本文目录"><h2>本文目录</h2><ol><% for(const heading of outline){ %><li class="depth-<%= heading.level %>"><a href="#<%= heading.fragment %>"><%= heading.label %></a></li><% } %></ol></nav></aside><% } %>
 </div>

@@ -58,7 +58,7 @@ m.build_theme(t,r,m.theme_files(t))`]);
     slug==='letters' ? '<p>Tom &amp; Jerry &lt;b&gt; &#x1F3F8; &amp;lt; &nbsp;</p>' :
       slug==='locked' ? '<p>LOCKED_SUMMARY_FIXTURE</p>' :
       '<p>An afternoon on the hillside, and some thoughts on good places to read.</p>',
-    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2 id="field-notes">Field notes</h2><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A short quote.</p></blockquote><ul><li>First note</li></ul><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><iframe width="1280" height="240" title="Embedded fixture"></iframe><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
+    'An afternoon on the hillside', '<p><strong>Weeknotes</strong> from the hill and a long <em>autumn walk</em>.</p><h2 id="field-notes">Field notes</h2><h3 id="中文.50%">中文.50%</h3><h4 id="mark&amp;notes">Mark &amp; notes</h4><p>A place to put <a href="/page/about.html" data-fixture-link>things that I want to remember</a>.</p><blockquote><p>A short quote.</p></blockquote><ul><li>First note</li></ul><pre><code>const notes = "keep writing";</code></pre><audio controls style="width:1280px"></audio><iframe width="1280" height="240" title="Embedded fixture"></iframe><video controls width="1280" height="720"></video>', date, date, isPublic, JSON.stringify(options));
   row(0, 'Note: Letters from the mountains', 'letters', 1, {}, '2025-11-29 10:00:00');
   db.prepare("UPDATE fk_post SET update_time='2025-12-01 10:00:00' WHERE pathname='letters'").run();
   for (let i = 0; i < 11; i++) row(0, ['The text editor on the old desk','Small things worth remembering','Fifteen minutes of quiet','A working collection of bookmarks','The return of the floppy disk','Notes from the train','Pages from an empty notebook','A little afternoon light','A film in black and white','How to take better notes','The last day of summer'][i] + ' · Note ' + (i + 1), 'note-' + i, 1, {}, '2025-11-' + String(9 + i).padStart(2, '0') + ' 10:00:00');
@@ -168,11 +168,19 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
       }
       if (route.startsWith('/post/')) {
         assert(await page.locator('.post-body pre').isVisible());
-        const toc = page.getByRole('navigation',{name:'本文目录'}).getByRole('link',{name:'Field notes'});
-        assert.equal(await toc.getAttribute('href'),'#field-notes');
-        await toc.click();
-        assert.equal(new URL(page.url()).hash,'#field-notes');
-        assert(await page.locator('#field-notes').isVisible());
+        const toc = page.getByRole('navigation',{name:'本文目录'});
+        for (const [id, label] of [['field-notes','Field notes'],['中文.50%','中文.50%'],['mark&notes','Mark & notes']]) {
+          const link = toc.getByRole('link',{name:label,exact:true});
+          const expected = '#' + encodeURIComponent(id);
+          assert.equal(await link.getAttribute('href'), expected);
+          const here = new URL(page.url());
+          await link.click();
+          const destination = new URL(page.url());
+          assert.equal(destination.origin, here.origin);
+          assert.equal(destination.pathname, here.pathname);
+          assert.equal(destination.hash, expected);
+          assert.equal(await page.evaluate(value => document.querySelector(':target') === document.getElementById(value), id), true);
+        }
         assert(await page.locator('.post-body li').isVisible());
         assert.equal(await page.locator('[data-fixture-link]').evaluate(el=>getComputedStyle(el).textDecorationLine),'underline');
         assert.equal(await page.locator('.post-body blockquote').evaluate(el=>getComputedStyle(el).borderInlineStartWidth),'3px');
