@@ -1,0 +1,22 @@
+{
+  "name": "hugo-typography-margins",
+  "title": "Typography Margins",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A narrow typographic journal with small-cap headlines and left-side date and detail annotations.",
+  "license": "Apache-2.0",
+  "author": "Daniel Roelfs; Firekylin contributors",
+  "homepage": "https://github.com/danielroelfs/hugo-theme-typography",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-typography-margins"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-typography-margins"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
