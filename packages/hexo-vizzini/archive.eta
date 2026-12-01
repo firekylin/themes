@@ -1,0 +1,10 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'archive'}); %>
+<% block('title',()=>{ %>归档 · <%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% const groups=Object.entries(archive.grouped||{}); if(!groups.length){ %><p>暂无文章。</p><% } %>
+  <div class="archive-list"><h1>归档</h1><% for(const [month,rows] of groups){ %>
+    <section><h2 class="entry-year"><%= String(month).replace(/^(\d{4})年(\d{2})月$/,'$1-$2') %></h2><ul><% for(const row of rows){ const date=String(row.create_time||'').slice(0,10); %>
+      <li><time datetime="<%= date %>"><%= date %></time> <a href="<%= archive.permalinkFor(row) %>"><%= row.title %></a></li>
+    <% } %></ul></section>
+  <% } %></div>
+<% }) %>
