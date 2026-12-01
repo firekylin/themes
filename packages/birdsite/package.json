@@ -1,0 +1,17 @@
+{
+  "name": "birdsite",
+  "title": "Birdsite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A photographic tiled gallery with a ruled left navigation rail, square image entries and a dark site footer.",
+  "license": "GPL-2.0-only",
+  "author": "Sysbird; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/birdsite/",
+  "firekylin": {
+    "type": "theme",
+    "id": "birdsite"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
