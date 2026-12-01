@@ -1,0 +1,22 @@
+{
+  "name": "hugo-memex-feed",
+  "title": "Memex Feed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact IndieWeb-style feed with outlined cards, microformat entry semantics and automatic light/dark reading.",
+  "license": "BSD-2-Clause",
+  "author": "Victoria Drake; Firekylin contributors",
+  "homepage": "https://github.com/billglover/hugo-theme-memex",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-memex-feed"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-memex-feed"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
