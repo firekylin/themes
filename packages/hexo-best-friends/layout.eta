@@ -1,0 +1,30 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const cfg=site.themeConfig||{};
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const avatar=safe(cfg.avatarUrl)?cfg.avatarUrl:'';
+const initial=Array.from(String(site.title()||'')).find(c=>/\p{L}|\p{N}/u.test(c))||'B';
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','RSS']]);
+for(const {url,label} of site.navigation||[]) if(safe(url)) links.set(url,label);
+%>
+<!doctype html><html lang="zh-CN"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="friends-shell">
+    <header class="profile">
+      <div class="profile-scene" aria-hidden="true"></div>
+      <% if(avatar){ %><img class="avatar" src="<%= avatar %>" alt="" width="112" height="112">
+      <% }else{ %><span class="avatar avatar-initial" aria-hidden="true"><%= initial %></span><% } %>
+      <a class="site-brand" href="/"><%= site.title() %></a>
+      <% if(cfg.bio || site.description()){ %><p class="profile-bio"><%= cfg.bio || site.description() %></p><% } %>
+      <div class="profile-links"><a href="/rss.xml">RSS</a><a href="https://github.com/Arsfiqball/hexo-theme-best-friends">Best Friends</a></div>
+      <details class="mobile-menu"><summary>菜单</summary><nav aria-label="移动导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav></details>
+    </header>
+    <main id="main" tabindex="-1"><%~ block('content') %></main>
+    <aside class="right-rail"><nav class="desktop-menu" aria-label="主导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav><a class="back-top" href="#top" aria-label="返回顶部">↑</a></aside>
+  </div>
+</body></html>
