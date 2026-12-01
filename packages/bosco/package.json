@@ -1,0 +1,17 @@
+{
+  "name": "bosco",
+  "title": "Bosco",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet personal journal with a fine red masthead rule, compact letterpress navigation and centered classic headlines.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/bosco/",
+  "firekylin": {
+    "type": "theme",
+    "id": "bosco"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
