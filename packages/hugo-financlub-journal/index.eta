@@ -1,0 +1,16 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const topics=await firekylin.widget('Widget_Metas_Tag_Cloud'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="edition-banner"><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></header>
+<div class="journal-columns"><section class="shed-reading" aria-label="文章列表">
+
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<aside class="contributor-rail" aria-label="作者和标签">
+<% const authors = new Map(); for (const row of archive.stack || []) { const user=row.user; if(user?.name && /^[a-z0-9_@.\-]+$/i.test(user.name) && !/^\.{1,2}$/.test(user.name)) authors.set(user.name,user.display_name||user.name); } %>
+<% if(authors.size){ %><section><h2>本页作者</h2><ul><% for(const [handle, name] of authors){ %><li><a href="/author/<%= encodeURIComponent(handle) %>"><%= name %></a></li><% } %></ul></section><% } %>
+<section><h2><a href="/tags">标签</a></h2><ul><% for(let i=0;i<10&&topics.next();i++){ %><li><a href="<%= topics.permalink %>"><%= topics.row.name %></a></li><% } %></ul></section>
+</aside></div>
+<% }) %>
