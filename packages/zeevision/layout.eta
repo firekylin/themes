@@ -1,0 +1,60 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const firstIndex = Boolean(firekylin.frontIndex);
+const featured = [];
+if (firstIndex) {
+  const recent = await firekylin.widget('Widget_Contents_Post_Recent', {pageSize: 5});
+  while (featured.length < 3 && recent.next()) {
+    const title = recent.title();
+    if (!title || title === '此内容被密码保护' || recent.row?.password_protected || recent.row?.options?.postPasswordHash) continue;
+    const cover = String(recent.row?.options?.featuredImage || '');
+    if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(cover)) featured.push({title, url: recent.permalink, cover});
+  }
+}
+const nav = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签']]);
+for (const item of site.navigation || []) {
+  const url = String(item?.url || '');
+  if (item?.label && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(url)) nav.set(url, item.label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<div class="zeevision-frame">
+<div class="blue-bar"><a class="nav-brand" href="/"><%= site.title() %></a><nav aria-label="主导航"><ul><% for (const [url,label] of nav) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav><div class="mast-tools"><form role="search" action="/search.html"><label for="mast-query">关键词</label><div><input id="mast-query" type="search" name="keyword" required><button>搜索</button></div></form><a href="/rss.xml" class="mast-rss">RSS</a></div></div>
+<% if (firstIndex) { %>
+<section class="feature-desk" aria-label="精选文章">
+<div class="welcome"><a class="mast-title" href="/"><%= site.title() %></a><p><%= site.description() %></p><a class="read-news" href="#main">最近文章</a></div>
+<% if (featured.length) { %>
+<div class="feature-control">
+  <div class="feature-track" id="featured-track">
+  <% for (const [index,story] of featured.entries()) { %>
+    <article id="feature-<%= index + 1 %>"><a href="<%= story.url %>" class="feature-link"><img class="mast-image" src="<%= story.cover %>" alt=""><span><%= story.title %></span></a></article>
+  <% } %>
+  </div>
+  <% if (featured.length > 1) { %><nav aria-label="切换精选" class="feature-pages"><% for (const [index,story] of featured.entries()) { %><a href="#feature-<%= index + 1 %>" aria-label="第 <%= index + 1 %> 篇：<%= story.title %>"><%= index + 1 %></a><% } %></nav><% } %>
+</div>
+<% } %>
+</section>
+<section class="quick-links" aria-label="浏览站点">
+  <p><%= site.description() %></p>
+  <div>
+    <article><h2><a href="/archives">归档</a></h2><p>按时间浏览文章</p></article>
+    <article><h2><a href="/categories">分类</a></h2><p>按主题查找文章</p></article>
+    <article><h2><a href="/tags">标签</a></h2><p>浏览关联内容</p></article>
+  </div>
+</section>
+<% } %>
+<main id="main" class="reading-desk"><%~ block('content') %></main>
+  <footer><a href="/rss.xml">RSS</a> · <a href="https://wordpress.org/themes/zeevision/">zeeVision</a></footer>
+</div>
+</body></html>
