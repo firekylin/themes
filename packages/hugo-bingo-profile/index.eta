@@ -1,0 +1,12 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="bingo-hero">
+<div class="bingo-avatar" aria-hidden="true"><%= Array.from(String(site.title() || '').trim())[0] || '•' %></div>
+<h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></header>
+<section aria-labelledby="bingo-feed"><h2 id="bingo-feed">最近文章</h2>
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>

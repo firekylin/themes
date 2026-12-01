@@ -1,0 +1,22 @@
+{
+  "name": "hugo-bingo-profile",
+  "title": "Bingo Profile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A blue profile journal with a centered circular monogram, slash navigation, and compact dated articles.",
+  "license": "MIT",
+  "author": "Bing-Sheng Chen; Firekylin contributors",
+  "homepage": "https://github.com/gundamew/hugo-bingo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-bingo-profile"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-bingo-profile"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
