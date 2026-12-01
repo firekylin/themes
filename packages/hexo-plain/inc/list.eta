@@ -1,0 +1,8 @@
+<% const archive=firekylin.archive; %>
+<% if(archive.have()){ %><ul class="post-list"><% while(archive.next()){
+  const date=archive.date('YYYY-MM-DD');
+%>
+  <li class="entry-item"><time datetime="<%= date %>"><%= date %></time>
+    <h2 class="post-name"><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+  </li>
+<% } %></ul><% }else{ %><p>暂无文章。</p><% } %>
