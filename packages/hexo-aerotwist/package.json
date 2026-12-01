@@ -1,0 +1,14 @@
+{
+  "name":"hexo-aerotwist",
+  "title":"Hexo Aerotwist",
+  "version":"0.1.0",
+  "private":true,
+  "description":"Shenghao Lei's Aerotwist Hexo theme with a hatched teal masthead, spectrum rules and date-led journal rows.",
+  "license":"MIT",
+  "author":"Shenghao Lei; Firekylin contributors",
+  "homepage":"https://github.com/SevenOutman/hexo-theme-aerotwist",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hexo-aerotwist"},
+  "firekylin":{"type":"theme","id":"hexo-aerotwist"},
+  "engines":{"firekylin":">=2.17.1"},
+  "configElements":[{"type":"text","name":"bio","label":"页脚简介"},{"type":"text","name":"contact","label":"联系信息"}]
+}

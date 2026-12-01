@@ -1,0 +1,33 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const config=site.themeConfig||{};
+const mark=Array.from(String(site.title()||'')).find(c=>/\p{L}|\p{N}/u.test(c))||'A';
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索']]);
+for(const {url,label} of site.navigation||[]){
+  if(safe(url)) links.set(url,label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>">
+  <title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="topbar">
+    <a class="site-brand" href="/"><span class="brand-mark" aria-hidden="true"><%= mark %></span><span><%= site.title() %></span></a>
+    <nav class="desktop-menu" aria-label="主导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav>
+    <details class="mobile-menu"><summary>菜单</summary><nav aria-label="移动导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav></details>
+  </header>
+  <main id="main" tabindex="-1"><%~ block('content') %></main>
+  <footer class="site-footer"><div class="footer-grid">
+    <section><h2>你好</h2><p><%= config.bio || site.description() || site.title() %></p></section>
+    <section><h2>联系</h2><p><%= config.contact || site.title() %></p></section>
+    <section><h2>订阅</h2><a href="/rss.xml">RSS</a></section>
+    <p class="footer-credit">Firekylin · <a href="https://github.com/SevenOutman/hexo-theme-aerotwist">Aerotwist</a></p>
+  </div></footer>
+</body></html>

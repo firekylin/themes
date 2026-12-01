@@ -1,0 +1,14 @@
+<% const archive=firekylin.archive; %>
+<% if(archive.have()){ %><ul class="post-list"><% while(archive.next()){
+  const row=archive.row||{};
+  const date=archive.date('YYYY-MM-DD');
+  const publishedDay=archive.date('DD/MM');
+  const publishedYear=archive.date('YYYY');
+  const locked=row.password_protected || row.title==='此内容被密码保护';
+  const tags=(!locked && Array.isArray(row.tag)?row.tag:[]).map(tag=>tag.name).filter(Boolean);
+%>
+  <li class="entry-item"><a class="entry-link" href="<%= archive.permalink %>">
+    <time class="date-stack" datetime="<%= date %>"><span><%= publishedDay %></span><small><%= publishedYear %></small></time>
+    <span class="entry-copy"><strong><%= archive.title() %></strong><% if(tags.length){ %><small><%= tags.map(tag=>'#'+tag).join(' · ') %></small><% } %></span>
+  </a></li>
+<% } %></ul><% } else { %><p>暂无文章。</p><% } %>
