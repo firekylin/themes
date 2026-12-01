@@ -1,0 +1,8 @@
+{
+  "name": "jekyll-reked", "title": "Reked", "version": "0.1.0", "private": true,
+  "description": "Artem Sheludko’s Reked: a dark hero, red accent and compact editorial summaries in a narrow white column.",
+  "license": "MIT", "author": "Artem Sheludko; Firekylin contributors",
+  "homepage": "https://github.com/artemsheludko/reked",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-reked"},
+  "firekylin": {"type":"theme","id":"jekyll-reked"}, "engines": {"firekylin":">=2.17.1"}
+}
