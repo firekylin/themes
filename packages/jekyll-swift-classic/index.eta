@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('feature',()=>{ %>
+<div class="feature"><div class="feature-inner"><p class="feature-title"><%= site.title() %></p>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></div></div>
+<% }) %>
+<% block('content',()=>{ %>
+<div class="index-columns">
+<section class="summary-feed"><h1 class="feed-heading visually-hidden">最新文章</h1><%~ include('./inc/list',{archive}) %></section>
+<aside class="subscription" aria-label="订阅及搜索">
+<h2>阅读订阅</h2><p>用你的阅读器追踪最新文章。</p><a class="feed-button" href="/rss.xml">订阅 RSS</a>
+<form action="/search.html" method="get"><label class="visually-hidden" for="rail-keyword">关键词</label><input id="rail-keyword" name="keyword" placeholder="搜索文章" type="search"><button type="submit">搜索</button></form>
+</aside></div>
+<% }) %>
