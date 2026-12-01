@@ -26,3 +26,8 @@ test('native search retains query and detail delegates protection/comments to th
   assert.match(await render(theme,'post',{protected:true}),/protectPassword/);
   assert.doesNotMatch(await render(theme,'post',{comments:false}),/id="comments"/);
 });
+
+test('renders the pinned upstream attribution',async()=>{
+  const html = await render(theme,'index');
+  assert.ok(html.includes('<footer><a href="https://github.com/hencter/hugo-scratch-theme/tree/518e86445e3a19e28901d8797632e74d083d4046">'));
+});
