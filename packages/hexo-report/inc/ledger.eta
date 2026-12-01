@@ -1,0 +1,7 @@
+<% const groups=firekylin.groups; %>
+<% if(!groups.size){ %><p>暂无文章。</p><% } %>
+<div class="post-list">
+<% for(const [year,rows] of groups){ %><section class="ledger"><h2><%= year %></h2>
+<ul><% for(const {url,title,date} of rows){ %><li><time datetime="<%= date %>"><%= date %></time><a href="<%= url %>"><%= title %></a></li><% } %></ul>
+</section><% } %>
+</div>

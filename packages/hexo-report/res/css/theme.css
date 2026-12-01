@@ -1,0 +1,46 @@
+/*! Report adaptation from RayK (MIT). */
+:root{--ink:#222831;--muted:#535d6b;--blue:#38699e;--line:#e2e6eb}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:white;font:400 17px/1.72 system-ui,-apple-system,'PingFang SC',sans-serif;overflow-wrap:anywhere}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.19em}
+a:hover{color:var(--blue)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #335f91;outline-offset:4px}
+.visually-hidden,.skip:not(:focus){position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.skip:focus{position:absolute;z-index:3;top:.5rem;left:.5rem;background:white;padding:.25rem .6rem}
+.mast-inner,#main,.site-footer{width:min(850px,calc(100% - 2rem));margin-inline:auto}
+.mast-inner{display:flex;align-items:center;justify-content:space-between;gap:.8rem 1.4rem;min-height:7rem}
+.site-brand{display:flex;align-items:center;gap:.6rem;min-width:0;text-decoration:none;font-size:clamp(1.18rem,2.7vw,1.6rem);font-weight:680;line-height:1.25}
+.subtitle{font-size:.66em;font-weight:450;color:var(--muted)}
+.document-mark{position:relative;flex:none;width:2.55rem;height:1.38rem;margin:.45rem .1rem;background:#4f81bd;border-radius:.19rem;box-shadow:inset 0 -.22rem #315581}
+.document-mark::before,.document-mark::after{content:"";position:absolute;left:24%;width:62%;background:#fff;border:1px solid #627d9d;border-radius:.12rem}
+.document-mark::before{top:-.62rem;height:.75rem;background:repeating-linear-gradient(to bottom,#fff 0 3px,#839ebc 3px 4px,#fff 4px 7px)}
+.document-mark::after{bottom:-.48rem;height:.85rem;background:linear-gradient(to bottom,#fff 30%,#b8cce0 31% 45%,#fff 46%)}
+.mast-inner nav{display:flex;flex-wrap:wrap;align-items:center;gap:.24rem .8rem}
+.mast-inner nav a{border-bottom:3px solid transparent;padding:.08rem 0;text-decoration:none;font-size:.88rem}
+.mast-inner nav a:hover,.mast-inner nav a:focus-visible{border-bottom-color:#4f81bd}
+#main{min-height:54vh}
+.post-list,.archive-list ul{margin:0;padding:0;list-style:none}
+.entry-item{padding:clamp(1.5rem,4vw,2.4rem) 0}
+.entry-item+.entry-item{margin-top:.4rem}
+.post-name,.hentry h1{font-size:clamp(1.55rem,4vw,2.05rem);font-weight:650;line-height:1.25;margin:0}
+.post-name a{text-decoration:none}
+.entry-meta,.archive-list time{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.87rem;margin-top:.65rem}
+.description{max-width:67ch;margin:.9rem 0 .55rem}
+.read-more{display:inline-block;color:var(--blue);font-size:.93rem;margin-top:.1rem;text-decoration:none}
+.read-more:hover{text-decoration:underline}
+.hentry,.route-head,.index-header,.directory,.archive-list{padding-top:1.65rem}
+.entry-content h2{margin-top:1.6rem}
+.entry-content h2>.anchor::after,.entry-content h3>.anchor::after{content:"#";color:var(--blue);margin-inline-end:.3em}
+.entry-content blockquote{margin-inline:0;padding:.45rem 1rem;border:1px solid var(--line);border-inline-start:4px solid #4f81bd;background:#f8faff}
+.entry-content :is(img,audio,video,iframe,table){max-width:100%}
+.entry-content img{height:auto}.entry-content iframe{border:0}.entry-content :is(pre,table){display:block;padding:.8rem;background:#f4f7fa;overflow:auto}
+.entry-content code{font-family:ui-monospace,monospace}.attachment-media{margin-inline:0}
+.ledger h2{line-height:1.2;margin:1.65rem 0 .65rem}
+.ledger li{display:grid;grid-template-columns:6.25rem minmax(0,1fr);align-items:baseline;gap:.55rem;padding:.12rem 0}
+.ledger a,.entry-content a,.entry-tags a{color:var(--blue)}
+.pagination,.post-context{display:flex;justify-content:space-between;align-items:center;gap:.65rem;flex-wrap:wrap;margin:1.35rem 0}
+.post-context small{display:block;color:var(--muted)}
+.site-footer{padding:1.5rem 0;text-align:center;color:var(--muted);font-size:.86rem}
+form[role=search]{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin:.8rem 0}
+form[role=search] input{max-width:100%;min-width:0}
+@media(max-width:680px){.mast-inner{min-height:auto;padding:1.25rem 0;flex-direction:column;justify-content:center}.mast-inner nav{justify-content:center}.site-brand{text-align:center}}
