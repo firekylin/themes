@@ -1,0 +1,15 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% const categories = !archive.archiveTitle ? await firekylin.widget('Widget_Metas_Category_List') : null; %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="edition-banner"><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></header>
+<section class="sanctum-reading" aria-labelledby="sanctum-latest"><h2 id="sanctum-latest" class="section-heading">近期文章</h2>
+
+<%~ include('./inc/list',{archive}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% if(categories && categories.have()){ %><section class="sanctum-types" aria-labelledby="sanctum-categories"><h2 id="sanctum-categories">按分类浏览</h2><ul>
+<% while(categories.next()){ %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a></li><% } %>
+</ul></section><% } %>
+<% }) %>
