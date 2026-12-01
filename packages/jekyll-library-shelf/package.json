@@ -1,0 +1,8 @@
+{
+  "name": "jekyll-library-shelf", "title": "Library Shelf", "version": "0.1.0", "private": true,
+  "description": "Alex Carpenter’s Library: books on a white shelf, portrait covers, and captions beneath pale shelf rules.",
+  "license": "MIT", "author": "Alex Carpenter; Firekylin contributors",
+  "homepage": "https://github.com/alexcarpenter/library-jekyll-theme",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-library-shelf"},
+  "firekylin": {"type":"theme","id":"jekyll-library-shelf"}, "engines": {"firekylin":">=2.17.1"}
+}
