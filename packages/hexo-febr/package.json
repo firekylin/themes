@@ -1,0 +1,13 @@
+{
+  "name":"hexo-febr",
+  "title":"Hexo Febr",
+  "version":"0.1.0",
+  "private":true,
+  "description":"imwu97's Febr theme with charcoal paper, yellow reading buttons and thumbnail-led article cards.",
+  "license":"Apache-2.0",
+  "author":"imwu97; Firekylin contributors",
+  "homepage":"https://github.com/imwu97/hexo-theme-febr",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/hexo-febr"},
+  "firekylin":{"type":"theme","id":"hexo-febr"},
+  "engines":{"firekylin":">=2.17.1"}
+}
