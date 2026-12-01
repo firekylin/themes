@@ -1,0 +1,23 @@
+<% const site = await firekylin.widget('Widget_Options');
+const routes = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','RSS']]);
+for (const entry of site.navigation || []) {
+  const href = String(entry.url || '');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,entry.label);
+} %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="wiki-shell"><div aria-label="站点工具" class="wiki-quick"><a href="/sitemap.xml">站点地图</a><a href="/rss.xml">RSS</a></div><aside class="wiki-rail" aria-label="导航栏">
+<a class="wordmark" href="/"><%= site.title() %></a><p class="wiki-rail-label">站点导航</p>
+
+<nav class="wide-menu" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+<form class="wiki-search" action="/search.html" method="get" role="search"><label for="wiki-query">搜索</label><input id="wiki-query" type="search" name="keyword" required><button type="submit">查找</button></form>
+</aside>
+<main class="wiki-pane" id="main" tabindex="-1"><%~ block('content') %></main>
+<footer><a href="https://github.com/aziyan99/gohugo-theme-hugowi/tree/07c8b77cb4c8a9ee1808f84c2d27b237950f8646">Hugowi Wiki</a> · <a href="https://firekylin.org/">Firekylin</a></footer></div>
+</body></html>

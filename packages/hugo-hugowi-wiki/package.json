@@ -1,0 +1,22 @@
+{
+  "name": "hugo-hugowi-wiki",
+  "title": "Hugowi Wiki",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wiki-style framed reading area, boxed left navigation and compact three-column file index.",
+  "license": "MIT",
+  "author": "Raja Azian; Firekylin contributors",
+  "homepage": "https://github.com/aziyan99/gohugo-theme-hugowi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-hugowi-wiki"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-hugowi-wiki"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
