@@ -1,0 +1,8 @@
+{
+  "name": "jekyll-nando", "title": "Nando", "version": "0.1.0", "private": true,
+  "description": "Fernando Moreira’s personal journal: a teal biography banner, paired outline links, and paper cards with rose accents.",
+  "license": "MIT", "author": "Fernando Moreira; Firekylin contributors",
+  "homepage": "https://github.com/nandomoreirame/nandomoreira-jekyll-theme",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-nando"},
+  "firekylin": {"type":"theme","id":"jekyll-nando"}, "engines": {"firekylin":">=2.17.1"}
+}
