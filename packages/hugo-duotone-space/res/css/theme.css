@@ -1,0 +1,38 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+a{color:inherit}
+a:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip:focus{position:absolute;z-index:20;top:0;left:0;padding:.45rem;background:#fff;color:#111}
+nav ul,.date-ledger,.entry-tags{margin:0;padding:0;list-style:none}
+nav ul,.entry-tags{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.date-ledger li{margin:0}
+.entry-title{text-decoration:none}
+.entry-title:hover{text-decoration:underline}
+.pagination{display:flex;flex-wrap:wrap;gap:.85rem;margin:2rem 0 0}
+main,article,aside{min-width:0;overflow-wrap:anywhere}
+.post-body{line-height:1.7}
+.post-body a{text-decoration:underline}
+.post-body pre{max-width:100%;overflow:auto;background:#eee;padding:1rem}
+.post-body blockquote{margin:1em 0;padding:.15rem 1rem;border-inline-start:3px solid #888}
+.post-body img,.post-body video,.post-body audio,.post-body iframe{max-width:100%!important}
+.post-body img,.post-body video{height:auto}
+.post-body table{display:block;overflow:auto;width:max-content;max-width:100%}
+input{max-width:100%}
+footer{padding:1rem;text-align:center;font-size:.8rem}
+:root{color-scheme:dark;--base:#23232f;--ink:#d2d2f5;--muted:#aaaada;--orange:#ff995a;--rule:#555570;--panel:#37374a;font:16px/1.72 ui-monospace,monospace}
+body{background:var(--base);color:var(--ink)}a{color:var(--orange)}
+.mast-inner,.duo-shell,footer{width:min(calc(100% - 2rem),690px);margin-inline:auto}
+.mast-inner{padding-top:1.6rem}.wordmark{text-decoration:none;font-size:1.19rem}
+.wide-menu ul{gap:.38rem .85rem;font-size:.85rem;margin-top:.4rem}
+.duo-shell{padding:2rem 0 2.6rem;min-height:60vh}
+.edition-banner{padding-bottom:1rem;border-bottom:1px dotted var(--rule)}
+.edition-banner h1{font-size:clamp(1.8rem,4vw,2.55rem);margin:0;line-height:1.16}
+.edition-banner p,.entry-excerpt{color:var(--muted);margin:.4rem 0 0}
+.duo-list li{padding:.74rem 0;border-bottom:1px dotted var(--rule)}
+.duo-list h2{font-size:1.07rem;line-height:1.35;margin:.18rem 0 0}
+.duo-meta{font-size:.76rem;color:var(--muted);margin:0}
+.entry-excerpt{font-size:.87rem}
+.duo-path{display:flex;align-items:baseline;flex-wrap:wrap;gap:.15rem;color:var(--orange);font-size:.91rem;overflow-wrap:anywhere}
+.post-body pre,.post-body :not(pre)>code{background:var(--panel)}
+footer{border-top:1px dotted var(--rule);color:var(--muted);text-align:start}
