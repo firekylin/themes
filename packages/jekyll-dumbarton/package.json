@@ -1,0 +1,9 @@
+{
+  "name": "jekyll-dumbarton", "title": "Dumbarton", "version": "0.1.0", "private": true,
+  "description": "Tyler Butler’s academic theme: a deep teal navigation bar, framed profile introduction and tabbed reading panel.",
+  "license": "MIT", "author": "Tyler Butler; Firekylin contributors",
+  "homepage": "https://github.com/tcbutler320/Jekyll-Theme-Dumbarton",
+  "repository": {"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-dumbarton"},
+  "firekylin": {"type":"theme","id":"jekyll-dumbarton"}, "engines": {"firekylin":">=2.17.1"},
+  "configElements": [{"type":"text","name":"avatar","label":"个人照片","help":"使用站内绝对路径或 HTTPS 图片；留空则显示标题首字。"}]
+}
