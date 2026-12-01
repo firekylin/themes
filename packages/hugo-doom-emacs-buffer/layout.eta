@@ -1,0 +1,23 @@
+<% const site = await firekylin.widget('Widget_Options');
+const routes = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','RSS']]);
+for (const entry of site.navigation || []) {
+  const href = String(entry.url || '');
+  if (/^(?:https?:\/\/[^\s\\]+$|\/(?![\/\\])[^\s\\]*$)/i.test(href)) routes.set(href,entry.label);
+} %>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+<link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="reading-grid"><header class="shed-mast"><div class="mast-inner">
+<a class="wordmark" href="/"><%= site.title() %></a>
+<nav class="wide-menu" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+<details class="buffer-help"><summary>Help</summary><ul><li><kbd>?</kbd> Help</li><li><kbd>b</kbd> Post buffer</li><li><kbd>m</kbd> Home</li><li><kbd>t</kbd> Tags</li><li><kbd>j</kbd> / <kbd>k</kbd> Scroll</li><li><kbd>g</kbd> / <kbd>G</kbd> Start / end</li></ul></details>
+</div></header>
+<div class="shed-shell"><main id="main" tabindex="-1"><%~ block('content') %></main></div></div>
+<footer><a href="https://github.com/andorsk/hugo-doom-emacs-theme/tree/963e61c08b1131b513078f463a1417ffea7dc089">Doom Emacs Buffer</a> · <a href="https://firekylin.org/">Firekylin</a></footer>
+<script src="<%= site.themeUrl('res/keys.js') %>" defer></script>
+</body></html>
