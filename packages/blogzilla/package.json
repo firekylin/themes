@@ -1,0 +1,17 @@
+{
+  "name": "blogzilla",
+  "title": "Blogzilla",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet editorial blog with a centered photo banner, sage accents, and overlapping white story panels.",
+  "license": "GPL-2.0-only",
+  "author": "Nomadic Guy; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/blogzilla/",
+  "firekylin": {
+    "type": "theme",
+    "id": "blogzilla"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
