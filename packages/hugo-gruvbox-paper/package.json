@@ -1,0 +1,22 @@
+{
+  "name": "hugo-gruvbox-paper",
+  "title": "Gruvbox Paper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Gruvbox-style journal with warm cream note sheets, teal titles and a dark charcoal surrounding surface.",
+  "license": "MIT",
+  "author": "Ben Brooks; Firekylin contributors",
+  "homepage": "https://github.com/bbrks/hugo-gruvbox-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-gruvbox-paper"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-gruvbox-paper"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
