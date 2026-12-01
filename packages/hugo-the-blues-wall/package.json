@@ -1,0 +1,22 @@
+{
+  "name": "hugo-the-blues-wall",
+  "title": "The Blues Wall",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A navy, steel and sand journal with a wave-underlined hero, color-scheme-aware reading, and a grid of article tiles.",
+  "license": "Apache-2.0",
+  "author": "Guy Heckman; Firekylin contributors",
+  "homepage": "https://github.com/cyvaquero/hugo-theme-theblues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-the-blues-wall"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-the-blues-wall"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
