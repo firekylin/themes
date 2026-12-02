@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-shinayaka", "title":"Shinayaka", "version":"0.1.0", "private":true,
+  "description":"Erii Kasai’s literary split-column journal with narrow title rails and maroon links on white.",
+  "license":"MIT", "author":"Erii Kasai; Firekylin contributors",
+  "homepage":"https://github.com/ellekasai/shinayaka",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-shinayaka"},
+  "firekylin":{"type":"theme","id":"jekyll-shinayaka"}, "engines":{"firekylin":">=2.17.1"}
+}
