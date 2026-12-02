@@ -1,0 +1,17 @@
+{
+  "name": "ephemeris",
+  "title": "Ephemeris",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A crisp editorial theme with a utility bar, panoramic header photograph, understated blue links, and a compact recent-post thumbnail rail.",
+  "license": "GPL-2.0-only",
+  "author": "Anthony Hortin; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/ephemeris/",
+  "firekylin": {
+    "type": "theme",
+    "id": "ephemeris"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
