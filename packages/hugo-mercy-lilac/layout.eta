@@ -15,7 +15,11 @@ for (const entry of site.navigation || []) {
 <div class="reading-grid"><header class="shed-mast"><div class="mast-inner">
 <div class="mast-brand"><a class="wordmark" href="/"><%= site.title() %></a><% if(site.description()) { %><p><%= site.description() %></p><% } %></div>
 
-<details class="site-navigation" open><summary>菜单</summary><nav class="wide-menu" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav></details>
+<% for (const mobile of [false, true]) { %>
+<% if (mobile) { %><details class="site-navigation" open><summary>菜单</summary><% } %>
+<nav class="wide-menu<%= mobile ? '' : ' desktop-navigation' %>" aria-label="主导航"><ul><% for (const [url,label] of routes) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav>
+<% if (mobile) { %></details><% } %>
+<% } %>
 </div></header>
 <div class="shed-shell"><main id="main" tabindex="-1"><%~ block('content') %></main>
 <footer><a href="https://github.com/leonidboykov/hugo-theme-mercy/tree/0c9b29b01331c46af1fc8d4e6fcee1144945f723">Mercy Lilac</a> · <a href="https://firekylin.org/">Firekylin</a></footer></div></div>

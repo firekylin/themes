@@ -155,6 +155,11 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
           await toggle.focus();
           await page.keyboard.press('Enter');
           assert.equal(await menu.isVisible(),false);
+          await page.setViewportSize({width:1440,height:900});
+          assert(await menu.isVisible(), 'desktop navigation survives a closed mobile disclosure');
+          await page.setViewportSize({width:390,height:900});
+          assert.equal(await menu.isVisible(),false);
+          await toggle.focus();
           await page.keyboard.press('Enter');
           assert(await menu.isVisible());
         }else{
