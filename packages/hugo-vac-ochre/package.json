@@ -1,0 +1,22 @@
+{
+  "name": "hugo-vac-ochre",
+  "title": "Vac Ochre",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An ochre masthead and year-grouped writing index with an unadorned white reading sheet.",
+  "license": "MIT",
+  "author": "Thomas Foerster (tf3); Firekylin contributors",
+  "homepage": "https://github.com/tf3/hugo-theme-vac",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-vac-ochre"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-vac-ochre"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
