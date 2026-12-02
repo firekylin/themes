@@ -1,0 +1,17 @@
+<% const archive=firekylin.archive; %>
+<% if(archive.have()){ %><ul class="post-list"><% while(archive.next()){
+  const row=archive.row||{};
+  const date=archive.date('YYYY-MM-DD');
+  const cover=row.featuredImage||row.options?.featuredImage;
+  const locked=row.password_protected || row.title==='此内容被密码保护';
+  const showCover=!locked && /^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(cover||''));
+%>
+  <li class="entry-item">
+    <a class="project-tile<%= showCover?' has-cover':'' %>" href="<%= archive.permalink %>">
+      <% if(showCover){ %><img class="tile-photo" src="<%= cover %>" alt="" decoding="async"><% } %>
+      <span class="tile-copy"><span class="post-name"><%= archive.title() %></span>
+        <time datetime="<%= date %>"><%= date %></time>
+      </span>
+    </a>
+  </li>
+<% } %></ul><% }else{ %><p>暂无文章。</p><% } %>
