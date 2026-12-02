@@ -1,0 +1,23 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/rss.xml','订阅']]);
+for(const {url,label} of site.navigation||[]) if(safe(url)) links.set(url,label);
+%>
+<!doctype html><html lang="zh-CN"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="container"><header class="site-header">
+    <a class="quick-find" href="/search.html" aria-label="搜索" title="搜索"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5"/></svg></a>
+    <div class="nav-brand"><a class="site-title" href="/"><%= site.title() %></a>
+    <% if(site.description()){ %><small><%= site.description() %></small><% } %></div>
+
+  <nav class="site-nav" aria-label="主导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= label %></a><% } %></nav>
+  </header>
+  <main id="main" class="content-card" tabindex="-1"><%~ block('content') %></main>
+  <footer class="site-footer"><%= site.title() %> <span class="social"><a href="/rss.xml">RSS</a><a href="https://github.com/QuiserDev/hexo-theme-vere">Vere</a></span></footer>
+</div></body></html>
