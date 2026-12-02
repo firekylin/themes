@@ -1,0 +1,17 @@
+{
+  "name": "boxy",
+  "title": "Boxy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A charcoal masthead, cyan navigation, and a left-aligned boxed welcome over a wide image.",
+  "license": "GPL-2.0-only",
+  "author": "N. Venkat Raj; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/boxy/",
+  "firekylin": {
+    "type": "theme",
+    "id": "boxy"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
