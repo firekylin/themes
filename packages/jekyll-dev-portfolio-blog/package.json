@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-dev-portfolio-blog", "title":"Dev Portfolio Blog", "version":"0.1.0", "private":true,
+  "description":"Rohit Jain’s monochrome serif portfolio with a split introduction and a ruled blog index.",
+  "license":"MIT", "author":"Rohit Jain; Firekylin contributors",
+  "homepage":"https://github.com/rohitjain00/dev-portfolio-blog",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-dev-portfolio-blog"},
+  "firekylin":{"type":"theme","id":"jekyll-dev-portfolio-blog"}, "engines":{"firekylin":">=2.17.1"}
+}
