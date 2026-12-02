@@ -1,0 +1,22 @@
+{
+  "name": "hugo-cosmos-catalog",
+  "title": "Cosmos Catalog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A spruce-green journal with a shallow navigation bar and a clean, year-grouped date index.",
+  "license": "MIT",
+  "author": "Houmin (LibraByte); Firekylin contributors",
+  "homepage": "https://github.com/houminz/hugo-theme-cosmos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-cosmos-catalog"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-cosmos-catalog"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
