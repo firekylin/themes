@@ -1,0 +1,22 @@
+{
+  "name": "hugo-bklyn-days",
+  "title": "BKLYN Days",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wide blue navigation, hanging section labels, and large underlined links in a roomy reading column.",
+  "license": "MIT",
+  "author": "Guillermo A. Fisher; Firekylin contributors",
+  "homepage": "https://github.com/guillermoandrae/hugo-bklyn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-bklyn-days"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-bklyn-days"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
