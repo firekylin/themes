@@ -1,0 +1,17 @@
+{
+  "name": "kelly",
+  "title": "Kelly",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A clean single-column personal journal with a turquoise masthead, coral titles, and generous reading space.",
+  "license": "GPL-2.0-only",
+  "author": "Automattic; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/kelly/",
+  "firekylin": {
+    "type": "theme",
+    "id": "kelly"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
