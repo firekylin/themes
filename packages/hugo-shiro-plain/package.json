@@ -1,0 +1,22 @@
+{
+  "name": "hugo-shiro-plain",
+  "title": "Shiro Plain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A left-aligned 830-pixel reading column with plain blue links and a bulleted updates index.",
+  "license": "MIT",
+  "author": "Fu Xie; Firekylin contributors",
+  "homepage": "https://github.com/fuxieorg/hugo-theme-shiro",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-shiro-plain"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-shiro-plain"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

@@ -1,0 +1,11 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="edition-banner"><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></header>
+<section class="shed-reading" aria-labelledby="updates-heading"><h2 class="updates-heading" id="updates-heading">最新更新</h2>
+
+<%~ include('./inc/list',{archive,compact:true}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>
