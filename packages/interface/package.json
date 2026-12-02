@@ -1,0 +1,17 @@
+{
+  "name": "interface",
+  "title": "Interface",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A clean business magazine with a mint introduction strip, wide visual feature, and four evenly spaced browsing shortcuts.",
+  "license": "GPL-2.0-only",
+  "author": "Theme Horse; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/interface/",
+  "firekylin": {
+    "type": "theme",
+    "id": "interface"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
