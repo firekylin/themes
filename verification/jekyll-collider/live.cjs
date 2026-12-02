@@ -75,8 +75,10 @@ m.build_theme(d, r, m.theme_files(d))
     insert.run({title,slug,summary:'A short note about small details and the ideas worth keeping.',type:0,status:3,public:1,markdown:'',
       content:'<p>A short note from the notebook.</p>',date,options:'{}',...options});
   }
+  const htmlSummary = '<p>Fixture <strong>formatted</strong> &amp; &copy; notes</p><p>Second line</p>';
+  const longSummary = '<p>' + '羽&#x1F3F8;'.repeat(112) + '最后</p>';
   for (const [i, [title,slug]] of rows.entries()) {
-    add(title, slug, {options:i===5?JSON.stringify({postPasswordHash:'fixture-unused-hash',featuredImage:'/protected-cover-fixture.svg'}):'{}',date:(i<2?'2026-10-':'2025-10-') + (28-i) + ' 12:00:00',
+    add(title, slug, {...(i===2?{summary:htmlSummary}:i===3?{summary:longSummary}:i===5?{summary:'<p>LOCKED_SUMMARY_MARKER</p>'}:{}),options:i===5?JSON.stringify({postPasswordHash:'fixture-unused-hash',featuredImage:'/protected-cover-fixture.svg'}):'{}',date:(i<2?'2026-10-':'2025-10-') + (28-i) + ' 12:00:00',
       content:'<p>There are days when the best part of writing is noticing what is already here.</p><h2 id="notes">Notes to keep</h2><p>Ordinary details make good stories.</p><pre><code>' + 'quiet_code_fixture_'.repeat(30) + '</code></pre><h3 id="fin">Finishing up</h3><p>Write one sentence tomorrow.</p>'});
   }
   add('About the notebook','about',{type:1});
@@ -163,6 +165,11 @@ m.build_theme(d, r, m.theme_files(d))
     const nav=page.getByRole('navigation',{name:'主导航'});
     assert(await nav.isVisible());
     assert.equal(await nav.locator('.subscribe-link').getAttribute('href'),'/rss.xml');
+    const excerpts=await page.locator('.entry-excerpt').allTextContents();
+    assert.equal(excerpts[0],'A short note about small details and the ideas worth keeping.');
+    assert.equal(excerpts[2],'Fixture formatted & © notes Second line');
+    assert.equal(excerpts[3],'羽🏸'.repeat(110)+'…');
+    assert.equal(await page.locator('.entry-excerpt strong, .entry-excerpt img').count(),0);
     const landing=page.locator('.collider-mast.landing');
     const hero=await landing.boundingBox();
     const feed=await page.locator('#latest').boundingBox();
@@ -187,6 +194,8 @@ m.build_theme(d, r, m.theme_files(d))
     await page.locator('a[rel=next]').click();
     await page.waitForURL('**/?page=2');
     assert.equal(await page.locator('.title-list').count(),2);
+    assert.doesNotMatch(await page.locator('main').innerText(),/LOCKED_SUMMARY_MARKER/);
+    assert.match(await page.locator('main').innerText(),/此文章受密码保护/);
     assert.equal(await page.locator('img[src*=protected-cover-fixture]').count(),0);
     await page.goto(origin+'/post/hello.html');
     assert.equal(await page.locator('.post-header h1').innerText(),'笔记本里的小事');
