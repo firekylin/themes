@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-blogfolio", "title":"BlogFolio for Jekyll", "version":"0.1.0", "private":true,
+  "description":"Logan McCloskey’s turquoise welcome banner and narrow stack of boxed stories.",
+  "license":"MIT", "author":"Logan McCloskey; Firekylin contributors",
+  "homepage":"https://github.com/lamccloskey/jekyll-theme-blogfolio",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-blogfolio"},
+  "firekylin":{"type":"theme","id":"jekyll-blogfolio"}, "engines":{"firekylin":">=2.17.1"}
+}

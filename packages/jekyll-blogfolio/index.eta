@@ -1,0 +1,7 @@
+<% layout('./layout',{blogfolioWelcome:true}); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content',()=>{ %>
+<section class="summary-feed"><h2 class="visually-hidden">最新文章</h2>
+<%~ include('./inc/list',{archive}) %>
+</section>
+<% }) %>
