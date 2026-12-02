@@ -1,0 +1,22 @@
+{
+  "name": "hugo-smartblog-journal",
+  "title": "SmartBlog Journal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Centered black masthead, blue journal dividers and a category and RSS sidebar.",
+  "license": "MIT",
+  "author": "takameron; Firekylin contributors",
+  "homepage": "https://github.com/takameron/hugo_theme_smartblog",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-smartblog-journal"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-smartblog-journal"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
