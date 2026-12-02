@@ -1,0 +1,22 @@
+{
+  "name": "hexo-vere",
+  "title": "Hexo Vere",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Academic notebook with centered cards, a clear reading column and a desktop article outline.",
+  "license": "MIT",
+  "author": "Quiser; Firekylin contributors",
+  "homepage": "https://github.com/QuiserDev/hexo-theme-vere",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-vere"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-vere"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
