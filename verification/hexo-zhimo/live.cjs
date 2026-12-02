@@ -98,15 +98,21 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
     if (i === 119) throw new Error('Fixture startup failed: ' + errors);
     await delay(150);
   }
+  const archiveTitles = new Map([['/cate/notes', 'Notes'], ['/tag/life', 'Life']]);
   for (const route of paths) {
     const response = await fetch(origin + route);
     assert.equal(response.status, 200, route);
     const html = await response.text();
     assert.match(html, /<main[^>]*\bid="main"/, route);
     assert.doesNotMatch(html, /PRIVATE_FIXTURE|LOCKED_TITLE_FIXTURE|LOCKED_MEDIA_FIXTURE|LOCKED_SUMMARY_FIXTURE|undefined/, route);
+    if (archiveTitles.has(route)) {
+      assert(!html.includes('class="zhimo-cover"'), route + ' has homepage cover');
+      assert(html.includes('<h1 class="collection-title">' + archiveTitles.get(route) + '</h1>'), route + ' has its own page title');
+    }
     if (route.startsWith('/attachment/')) assert.match(html, /download>Fixture<\/a>/);
   }
   const home = await (await fetch(origin + '/')).text();
+  assert.match(home,/class="zhimo-cover"/);
   assert.match(home,/此内容被密码保护/);
   const locked = await fetch(origin + '/post/locked.html');
   assert.equal(locked.status,200);
@@ -145,6 +151,10 @@ INSERT INTO fk_post_tag(post_id,tag_id) SELECT id,(SELECT id FROM fk_tag WHERE p
       assert.equal((await page.goto(origin + route)).status(), 200, route);
       assert.equal(await page.locator('#main').count(), 1, route);
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), route + ' overflow');
+      if (archiveTitles.has(route)) {
+        assert.equal(await page.locator('.zhimo-cover').count(), 0, route);
+        assert(await page.getByRole('heading', {level: 1, name: archiveTitles.get(route), exact: true}).isVisible(), route);
+      }
       if (route === '/') {
         const list = page.locator('.post-list');
         assert.equal(await list.locator('li').count(),10);

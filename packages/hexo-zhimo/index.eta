@@ -1,7 +1,8 @@
 <%
 const site=await firekylin.widget('Widget_Options');
 const archive=await firekylin.widget('Widget_Archive',{type:'index'});
-const cover = !archive.pagination || archive.pagination.currentPage<=1;
+const unfilteredIndex = archive.is('index') && !archive.is('cate') && !archive.is('tag') && !archive.is('author');
+const cover = unfilteredIndex && (!archive.pagination || archive.pagination.currentPage <= 1);
 layout('./layout');
 %>
 <% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
