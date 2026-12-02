@@ -1,0 +1,17 @@
+{
+  "name": "storytime",
+  "title": "Storytime",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A full-screen monochrome reading invitation leading into a quiet, narrow serif journal.",
+  "license": "GPL-2.0-only",
+  "author": "Rough Pixels; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/storytime/",
+  "firekylin": {
+    "type": "theme",
+    "id": "storytime"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
