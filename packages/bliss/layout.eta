@@ -1,0 +1,46 @@
+<%
+const site = await firekylin.widget('Widget_Options');
+const firstIndex = Boolean(firekylin.frontIndex);
+const featured = [];
+if (firstIndex) {
+  const recent = await firekylin.widget('Widget_Contents_Post_Recent', {pageSize: 5});
+  while (featured.length < 4 && recent.next()) {
+    const title = recent.title();
+    if (!title || title === '此内容被密码保护' || recent.row?.password_protected || recent.row?.options?.postPasswordHash) continue;
+    const cover = String(recent.row?.options?.featuredImage || '');
+    if (/^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(cover)) featured.push({title, url: recent.permalink, date: recent.date('YYYY-MM-DD'), cover});
+  }
+}
+const nav = new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签']]);
+for (const item of site.navigation || []) {
+  const url = String(item?.url || '');
+  if (item?.label && /^(?:https?:\/\/[^/\s\\]|\/(?![/\\]))/i.test(url)) nav.set(url, item.label);
+}
+%>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%~ block('title') %></title>
+  <meta name="description" content="<%= site.description() %>">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml">
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+<div class="bliss-frame">
+<header class="mastline"><a class="nav-brand" href="/"><%= site.title() %></a><p><%= site.description() %></p></header><div class="bar"><nav aria-label="主导航"><ul><% for (const [url,label] of nav) { %><li><a href="<%= url %>"><%= label %></a></li><% } %></ul></nav><div class="mast-tools"><form role="search" action="/search.html"><label for="mast-query">关键词</label><div><input id="mast-query" type="search" name="keyword" required><button>搜索</button></div></form><a href="/rss.xml" class="mast-rss">RSS</a></div></div>
+<% if (firstIndex && featured.length) { %>
+<section class="billboard" aria-label="精选文章">
+ <div class="lead-grid count-<%= featured.length %>">
+ <% for (const [index,story] of featured.entries()) { %><article id="feature-<%= index + 1 %>"><a class="feature-link" href="<%= story.url %>"><img class="mast-image" src="<%= story.cover %>" alt=""><span class="story-caption"><strong><%= story.title %></strong><time datetime="<%= story.date %>"><%= story.date %></time></span></a></article><% } %>
+ </div>
+</section>
+<% } %>
+
+<% if(firstIndex) { %><section class="quick-link" aria-label="浏览站点"><% for (const [url,name,label,detail] of [['/archives','文章归档','01','按日期回顾更新。'],['/categories','分类目录','02','查看按主题整理的文章。'],['/tags','标签索引','03','继续浏览相关内容。']]) { %><article><a href="<%= url %>"><span aria-hidden="true"><%= label %></span><strong><%= name %></strong></a><p><%= detail %></p></article><% } %></section><% } %>
+<main id="main" class="reading-desk"><%~ block('content') %></main>
+  <footer><a href="/rss.xml">RSS</a> · <a href="https://wordpress.org/themes/bliss/">Bliss by Mardesco</a></footer>
+</div>
+</body></html>

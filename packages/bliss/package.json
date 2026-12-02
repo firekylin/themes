@@ -1,0 +1,17 @@
+{
+  "name": "bliss",
+  "title": "Bliss by Mardesco",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A boxed business journal with muted chrome, a multicolor cover strip, and three circular browsing shortcuts.",
+  "license": "GPL-2.0-only",
+  "author": "Jesse Smith for Mardesco; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/bliss/",
+  "firekylin": {
+    "type": "theme",
+    "id": "bliss"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
