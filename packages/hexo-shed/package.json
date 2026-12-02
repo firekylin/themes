@@ -1,0 +1,22 @@
+{
+  "name": "hexo-shed",
+  "title": "Hexo Shed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TangJiujun\u2019s textured journal with a fixed search bar, translucent article panels, and three sidebar widgets.",
+  "license": "MIT",
+  "author": "TangJiujun; Firekylin contributors",
+  "homepage": "https://github.com/tangjiujun/hexo-theme-shed",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-shed"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-shed"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

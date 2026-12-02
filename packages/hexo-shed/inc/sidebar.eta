@@ -1,0 +1,9 @@
+<% const {recent,cates,tags}=firekylin; %>
+<aside class="shed-side" aria-label="博客索引">
+  <section class="shed-panel"><h2>最近文章</h2>
+  <% if(recent.have()){ %><ul><% for(let n=0;n<5&&recent.next();n++){ %><li><a href="<%= recent.permalink %>"><%= recent.title() %></a></li><% } %></ul><% }else{ %><p>暂无文章。</p><% } %></section>
+  <section class="shed-panel"><h2>分类</h2>
+  <% if(cates.have()){ %><ul><% for(let n=0;n<10&&cates.next();n++){ %><li><a href="<%= cates.permalink %>"><%= cates.row.name %></a> <small>(<%= cates.row.count %>)</small></li><% } %></ul><% }else{ %><p>暂无分类。</p><% } %></section>
+  <section class="shed-panel"><h2>标签云</h2>
+  <% if(tags.have()){ %><ul class="mini-tags"><% for(let n=0;n<15&&tags.next();n++){ %><li><a href="<%= tags.permalink %>"><%= tags.row.name %></a> <small>(<%= tags.row.count %>)</small></li><% } %></ul><% }else{ %><p>暂无标签。</p><% } %></section>
+</aside>

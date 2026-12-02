@@ -1,0 +1,47 @@
+/* Shed's fixed navigation and Bootstrap-era translucent panels, without Bootstrap. */
+:root{--ink:#292929;--sub:#4f4d49;--blue:#245f90;--rule:#b9af9770;--paper:#fffdf5de}
+*{box-sizing:border-box}
+body{margin:0;background:#d4c49c url(../paper.svg) repeat fixed;color:var(--ink);font:1rem/1.58 system-ui,sans-serif;overflow-wrap:anywhere;padding-top:5.5rem}
+a{color:var(--blue);text-underline-offset:.15em}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.skip:not(:focus),.visually-hidden{position:absolute;width:1px;height:1px;padding:0;clip-path:inset(50%);overflow:hidden}
+.skip:focus{position:fixed;z-index:6;top:.3rem;left:.3rem;background:#fff;padding:.3rem}
+.site-header{position:fixed;inset:0 0 auto;z-index:3;background:#fffffff0;box-shadow:0 1px 4px #0002}
+.shed-bar,.shed-frame{width:min(1160px,calc(100% - 2.2rem));margin-inline:auto}
+.shed-bar{display:flex;gap:1rem;align-items:center;min-height:3.3rem}
+.nav-brand{min-width:0}
+.site-title{font-size:1.13rem;text-decoration:none;font-weight:650;color:#404040}
+.nav-brand small{display:block;color:var(--sub);font-size:.72rem}
+.site-nav{display:flex;gap:.35rem .8rem;flex-wrap:wrap;font-size:.9rem}
+.site-nav a{color:var(--sub);text-decoration:none}.site-nav a:hover,.site-nav a:focus-visible{color:var(--blue);text-decoration:underline}
+.quick-search{margin-left:auto}.quick-search input{max-width:100%;width:min(12rem,25vw)}
+.shed-frame{display:grid;grid-template-columns:minmax(0,3fr) minmax(12rem,1fr);gap:1.45rem}
+main,.shed-side{min-width:0}
+.shed-panel,.hentry,.archive-list,.directory,.route-head{background:var(--paper);border-radius:4px;padding:clamp(.8rem,2.2vw,1.25rem);box-shadow:0 1px 3px #4b402a22;margin-bottom:1rem}
+.post-list,.mini-tags{padding:0;margin:0;list-style:none}
+.shed-side h2{font-size:1.09rem;margin:0 0 .25rem}.shed-side ul{margin:.25rem 0;padding-left:1.25rem;font-size:.91rem}
+.shed-side .mini-tags{display:flex;gap:.4rem .65rem;flex-wrap:wrap;padding-left:0}
+.shed-side p{margin:.3rem 0;font-size:.9rem}
+.post-name{margin:0;font-size:clamp(1.3rem,4.1vw,1.85rem);line-height:1.26}
+.post-name a{text-decoration:none}.post-name a:hover,.post-name a:focus-visible{text-decoration:underline}
+.entry-item time,.entry-meta,.archive-item time{color:var(--sub);font-size:.86rem}
+.entry-item time{text-align:right;display:block}
+.description{padding-top:.75rem;border-top:1px solid var(--rule);margin:.65rem 0}
+.read-more{border-top:1px solid var(--rule);text-align:right;margin:.7rem 0 0;padding-top:.45rem;font-size:.9rem}
+.entry-header h1{font-size:clamp(1.5rem,4vw,2.05rem);line-height:1.22;margin:.05rem 0 .45rem}
+.entry-content{border-top:1px solid var(--rule);margin-top:.7rem;padding-top:.75rem}
+.entry-content :is(audio,video,iframe,svg,canvas,img,figure){max-width:100%}
+.entry-content :is(img,video){height:auto}
+.entry-content figure{margin-inline:0}
+.entry-content blockquote{border-left:2px solid var(--blue);margin-inline:0;padding-left:.85rem}
+.entry-content pre{background:#252522;color:#fbf9ed;padding:.7rem;overflow:auto;border-radius:3px}
+.entry-content table{display:block;max-width:100%;overflow:auto}
+.archive-item{display:flex;gap:1rem;padding:.21rem 0}.archive-item time{flex:none}
+.post-context,.pagination{display:flex;gap:.65rem;flex-wrap:wrap;margin:.9rem 0 1.25rem;align-items:center}
+.post-context small{display:block}
+.pagination a,.pagination span,.site-footer>span{background:var(--paper);border-radius:3px;padding:.18rem .5rem}
+.site-footer{text-align:center;color:var(--sub);font-size:.85rem;padding:1.1rem}
+.site-footer .social a+a{margin-left:.65rem}
+.search{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+input,button{font:inherit;padding:.28rem .4rem;border:1px solid #a9a69e;border-radius:4px;max-width:100%;background:#fff;color:var(--ink)}
+@media(max-width:760px){body{padding-top:0}.site-header{position:sticky;top:0;margin-bottom:1rem}.shed-frame{grid-template-columns:minmax(0,1fr);gap:.9rem}.shed-bar{min-height:0;flex-wrap:wrap;padding:.45rem 0;gap:.35rem .65rem}.nav-brand{flex-basis:100%}.quick-search{margin-left:0}.quick-search input{width:min(11rem,100%)}}
