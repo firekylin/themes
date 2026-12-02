@@ -1,0 +1,27 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% if(archive.pagination?.currentPage!==undefined ? Number(archive.pagination.currentPage)===1 : true){ %>
+<% block('feature',()=>{ %>
+<section class="identity-feature" aria-labelledby="identity-title">
+<h1 id="identity-title"><%= site.title() %></h1>
+<div class="identity-split">
+  <p class="identity-copy"><%= site.description() || '个人主页与文章' %></p>
+  <nav class="identity-nav" aria-label="首页导航">
+    <a class="blog-entry" href="#main">博客</a>
+    <% const seen=new Set(['/','#main']); for(const item of [...(site.navigation||[]),{url:'/archives',label:'归档'},{url:'/categories',label:'分类'},{url:'/tags',label:'标签'},{url:'/rss.xml',label:'订阅'}]){
+      if(!/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(item.url||''))||seen.has(item.url)) continue;seen.add(item.url);
+    %><a href="<%= item.url %>"><%= item.label %></a><% } %>
+  </nav>
+</div>
+</section>
+<% }) %>
+<% } %>
+<% block('content',()=>{ %>
+<section class="summary-feed">
+<div class="feed-intro">
+<h2>文章</h2>
+<form action="/search.html" method="get"><label class="visually-hidden" for="rail-keyword">关键词</label><input id="rail-keyword" name="keyword" placeholder="搜索文章" type="search"><button type="submit">搜索</button></form>
+</div>
+<%~ include('./inc/list',{archive}) %>
+</section>
+<% }) %>
