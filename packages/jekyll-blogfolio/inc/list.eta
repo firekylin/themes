@@ -1,0 +1,19 @@
+<% const {archive}=firekylin;
+const symbols={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' ',copy:'©',hellip:'…'};
+const toText=raw=>String(raw||'').replace(/<\/?(?:p|div|li|br|h[1-6])\b[^>]*>/gi,' ').replace(/<[^>]*>/g,'').replace(/&([a-z]+|#(?:x[\da-f]+|\d+));/gi,(full,key)=>{
+  if(key[0]!=='#') return Object.hasOwn(symbols,key)?symbols[key]:full;
+  const hex=key[1].toLowerCase()==='x', n=Number.parseInt(key.slice(hex?2:1),hex?16:10);
+  return n>0 && n<=0x10ffff && !(n>=0xd800 && n<=0xdfff)?String.fromCodePoint(n):'�';
+}).replace(/\s+/g,' ').trim(); %>
+<% if(archive.have()){ %><ol class="post-list blogfolio-feed">
+<% while(archive.next()){
+  const date=archive.date('YYYY-MM-DD'),row=archive.row||{};
+  const locked=row.password_protected || row.title==='此内容被密码保护' || row.options?.postPasswordHash;
+  const summary=locked?'':toText(row.summary); const chars=Array.from(summary);
+%>
+<li class="title-list"><article class="post-entry">
+<header class="entry-heading"><h3><a href="<%= archive.permalink %>"><%= archive.title() %></a></h3><time datetime="<%= date %>"><%= date %></time></header>
+<% if(locked){ %><p>此文章受密码保护。</p><% }else if(summary && summary!==row.title){ %><p><%= chars.slice(0,180).join('') %><%= chars.length>180?'…':'' %></p><% } %>
+</article></li>
+<% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
