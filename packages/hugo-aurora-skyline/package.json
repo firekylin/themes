@@ -1,0 +1,22 @@
+{
+  "name": "hugo-aurora-skyline",
+  "title": "Aurora Skyline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark landscape hero above a spare centered archive with split dates and titles.",
+  "license": "MIT",
+  "author": "Cory Shaw; Firekylin contributors",
+  "homepage": "https://github.com/coryshaw/hugo-aurora-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-aurora-skyline"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-aurora-skyline"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
