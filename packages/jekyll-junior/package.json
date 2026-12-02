@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-junior", "title":"Junior", "version":"0.1.0", "private":true,
+  "description":"Jonathon Belotti’s spare monochrome column with a diagonal menu and date-first editorial typography.",
+  "license":"MIT", "author":"Jonathon Belotti; Firekylin contributors",
+  "homepage":"https://github.com/thundergolfer/junior-theme",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-junior"},
+  "firekylin":{"type":"theme","id":"jekyll-junior"}, "engines":{"firekylin":">=2.17.1"}
+}

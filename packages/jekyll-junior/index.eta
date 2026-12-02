@@ -1,0 +1,11 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content',()=>{ %>
+<section class="summary-feed">
+<div class="feed-intro">
+<h1 class="visually-hidden">文章</h1>
+<form action="/search.html" method="get"><label class="visually-hidden" for="rail-keyword">关键词</label><input id="rail-keyword" name="keyword" placeholder="搜索文章" type="search"><button type="submit">搜索</button></form>
+</div>
+<%~ include('./inc/list',{archive}) %>
+</section>
+<% }) %>
