@@ -1,0 +1,24 @@
+<% const {archive}=firekylin; const months=new Map();
+const dateKey=value=>/^\d{4}-\d{2}-\d{2}$/.test(value)?value:'';
+for(const row of archive.stack || []){
+  const date=dateKey(String(row.create_time||'').slice(0,10));
+  if(!date)continue;
+  const month=date.slice(0,7);
+  if(!months.has(month))months.set(month,new Set());
+  months.get(month).add(date);
+}
+const weekdays=['一','二','三','四','五','六','日'];
+for(const [month,dates] of months){
+  const [year,index]=month.split('-').map(Number);
+  const first=new Date(0);first.setUTCFullYear(year,index-1,1);
+  const last=new Date(0);last.setUTCFullYear(year,index,0);
+  const offset=(first.getUTCDay()+6)%7, days=last.getUTCDate();
+  if(index<1||index>12||!days)continue;
+%>
+<table class="calendar-grid"><caption><%= month %></caption>
+<thead><tr><% for(const day of weekdays){ %><th scope="col">周<%= day %></th><% } %></tr></thead>
+<tbody><% for(let start=1-offset;start<=days;start+=7){ %><tr>
+<% for(let day=start;day<start+7;day++){const date=month+'-'+String(day).padStart(2,'0'); %><td>
+<% if(day>0&&day<=days){if(dates.has(date)){ %><a href="#log-<%= date %>" aria-label="<%= date %> 的文章"><%= day %></a><% }else{ %><span><%= day %></span><% }} %>
+</td><% } %></tr><% } %></tbody>
+</table><% } %>

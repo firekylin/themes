@@ -1,0 +1,20 @@
+<% const archive=firekylin.archive;
+const entities={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};
+function excerpt(value) {
+ const text=String(value||'').replace(/<\/p\s*>|<br\s*\/?\s*>/gi,' ').replace(/<[^>]*>/g,'')
+ .replace(/&(amp|lt|gt|quot|apos|nbsp|#(?:x[0-9a-f]+|[0-9]+));/gi,(_,key)=>{
+  const ref=key.toLowerCase();
+  if(ref[0]!=='#') return entities[ref];
+  const cp=ref[1]==='x'?Number.parseInt(ref.slice(2),16):Number.parseInt(ref.slice(1),10);
+  return cp>0&&cp<=0x10ffff&&!(cp>=0xd800&&cp<=0xdfff)?String.fromCodePoint(cp):'�';
+ }).trim();
+ return Array.from(text).length>210?Array.from(text).slice(0,210).join('')+'…':text;
+}
+if (!archive.have()) { %><p>暂无文章。</p><% } else { %>
+<ul class="date-ledger shed-list" aria-label="文章列表">
+<% const firstDay=new Set(); while (archive.next()) {const date=archive.date('YYYY-MM-DD'), summary=excerpt(archive.row?.summary); %>
+<li><article class="journal-row"<% if(/^\d{4}-\d{2}-\d{2}$/.test(date)&&!firstDay.has(date)){firstDay.add(date); %> id="log-<%= date %>"<% } %>>
+<header class="panel-title"><p class="shed-meta"><time datetime="<%= date %>"><%= date %></time></p><h2><a class="entry-title" href="<%= archive.permalink %>"><%= archive.title() %></a></h2></header>
+<% if(summary){ %><p class="entry-excerpt"><%= summary %></p><% } %>
+</article></li><% } %>
+</ul><% } %>
