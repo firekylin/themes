@@ -1,0 +1,17 @@
+{
+  "name": "profitmag",
+  "title": "ProfitMag",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact news magazine with a headline strip, boxed red identity, asymmetric tiled leads, and a browsing sidebar.",
+  "license": "GPL-2.0-only",
+  "author": "Rigorous Themes; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/profitmag/",
+  "firekylin": {
+    "type": "theme",
+    "id": "profitmag"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
