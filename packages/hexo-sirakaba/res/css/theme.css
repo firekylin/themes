@@ -1,0 +1,35 @@
+/* Adapted from the Sirakaba palette, 白樺バイオーム (MIT). */
+:root{--paper:#f5f5f5;--ink:#333;--subtle:#555;--link:#276497;--accent:#70b52c;--line:#bbb;--surface:#fff}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:100%/1.65 system-ui,"Hiragino Kaku Gothic ProN","Noto Sans CJK JP",sans-serif;overflow-wrap:anywhere}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+.container{width:min(100% - 36px,1120px);margin:auto}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line)}
+.nav-brand small{display:none}.site-title{font-weight:600;font-size:1.12rem;color:var(--ink)}
+.site-nav{display:flex;gap:.4rem 1.2rem;flex-wrap:wrap;font-size:.88rem}.site-nav a{color:var(--ink)}
+.sirakaba-mast{min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:center;text-align:center;align-items:center;gap:.75rem;border-bottom:1px solid var(--line);padding:3rem 1rem;background:linear-gradient(170deg,#ecefe8,#f5f5f5 70%);margin-bottom:2.5rem}
+.sirakaba-mast>span{letter-spacing:.24em;font-size:.78rem;color:var(--subtle)}
+.sirakaba-mast h1{margin:0;font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN",serif;font-weight:600;font-size:clamp(2rem,6vw,4.1rem)}
+.sirakaba-mast p{margin:0;color:var(--subtle)}.sirakaba-mast a{margin:1.3rem auto 0;border-bottom:1px solid var(--accent)}
+.index-heading h2,.archive-header,.search-heading,.collection-title{font-size:1.5rem;margin:1.5rem 0 .85rem;font-weight:600}
+.update-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.83fr);gap:2rem}.update-grid:not(:has(.work-menu)){display:block}
+.work-menu{display:grid;gap:.65rem;align-content:start}.work-menu a{display:block;padding:.65rem 1rem;border-radius:3px;text-align:center;background:var(--ink);color:#eee;font-weight:600;font-size:.9rem}.work-menu a:hover{background:#202020}
+.post-list,.archive-list,.directory ul{padding-left:0;list-style:none}.post-list{margin:0}
+.post-item{display:flex;gap:.15rem 1rem;align-items:baseline;flex-wrap:wrap;margin:0 0 .7rem;padding:.35rem 0;border-bottom:1px solid #ddd}
+.post-name{margin:0;font-size:1rem;font-weight:600}.post-item time,.entry-meta{font-size:.8rem;color:var(--subtle);font-variant-numeric:tabular-nums}.description{flex:0 0 100%;margin:0;color:var(--subtle);font-size:.85rem}
+.read-grid{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:1.5rem;margin:2rem 0}
+.reader{min-width:0;background:var(--surface);padding:clamp(.85rem,3vw,2rem)}
+#main>.hentry{margin-top:1.4rem}.post-title{margin:0;font-weight:600;line-height:1.35}
+.reading-sidebar{min-width:0;font-size:.88rem}.reading-sidebar summary{border-bottom:1px solid var(--line);font-weight:600;cursor:pointer;padding:.4rem}
+.reading-sidebar ul{margin:.6rem 0;list-style:none;padding:0}.reading-sidebar li a{display:block;padding:.27rem .5rem;color:var(--ink)}.reading-sidebar li a:hover{color:var(--link)}
+.post-body{font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN",serif;margin-top:1.5rem;line-height:1.85}
+.prose img,.prose video,.prose audio,.prose iframe{max-width:100%}.prose img,.prose video{height:auto}.prose img{max-height:80vh;object-fit:contain}
+.prose figure{margin:0}.prose pre,.prose table{overflow:auto;max-width:100%}.prose pre{background:#eee;padding:.65rem}.prose table{display:block}
+.prose blockquote{border-left:3px solid var(--accent);padding-left:1rem;margin-left:0}
+.entry-tags,.pagination,.post-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-top:1rem}.post-nav small{display:block;color:var(--subtle)}.archive-list h2{margin-top:1.5rem}
+.site-footer{font-size:.86rem;text-align:center;margin-top:2.5rem;padding:1rem 0 2rem;border-top:1px solid var(--line)}.site-footer a{margin-left:.65rem}
+.directory li{margin:.4rem 0}.directory ul ul{padding-left:1em}.tag-item .count{margin-left:.4em}
+.search{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem}input,button{font:inherit;padding:.25rem .5rem;max-width:100%}
+.visually-hidden,.skip:not(:focus){position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}.skip:focus{display:inline-block;padding:.4rem}
+@media(max-width:640px){.container{width:calc(100% - 24px)}.update-grid,.read-grid{grid-template-columns:minmax(0,1fr);gap:1.2rem}.sirakaba-mast{min-height:calc(100svh - 105px)}.site-nav{gap:.3rem .8rem}}

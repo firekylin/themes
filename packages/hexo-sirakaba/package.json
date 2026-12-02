@@ -1,0 +1,22 @@
+{
+  "name": "hexo-sirakaba",
+  "title": "Hexo Sirakaba",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Japanese indie publishing theme with a full-height mast, dated updates and a two-column reading layout.",
+  "license": "MIT",
+  "author": "白樺バイオーム; Firekylin contributors",
+  "homepage": "https://github.com/SirakabaBiome/hexo-doujin-sirakaba-theme-public",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-sirakaba"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-sirakaba"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
