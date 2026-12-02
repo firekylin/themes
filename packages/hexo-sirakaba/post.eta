@@ -1,0 +1,9 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'post'}); const found=archive.next(); const recent=found&&!archive.row.password_protected?await firekylin.widget('Widget_Contents_Post_Recent',{pageSize:5}):null; %>
+<% block('title',()=>{ %><%= found?archive.title()+' · ':'' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <% if(found){ %><div class="read-grid"><div class="reader"><%~ include('./inc/detail',{archive,site,kind:'post'}) %>
+  <%~ firekylin.comment({title:'评论'}) %></div>
+  <% if(recent?.have()){ %><aside class="reading-sidebar"><details open><summary>最近の記事</summary><ul>
+  <% for(const row of recent.stack.slice(0,5)){ if(row.password_protected||row.title==='此内容被密码保护') continue; %><li><a href="<%= recent.permalinkFor(row) %>"><%= row.title %></a></li><% } %>
+  </ul></details></aside><% } %></div><% }else{ %><p>暂无内容。</p><% } %>
+<% }) %>
