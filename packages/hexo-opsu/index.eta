@@ -1,0 +1,37 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const archive=await firekylin.widget('Widget_Archive',{type:'index'});
+layout('./layout');
+%>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+<% if(!archive.pagination || archive.pagination.currentPage<=1){ %>
+<section class="ops-hero" aria-label="站点控制台">
+  <div class="ops-paper">
+    <p class="ops-kicker"><span class="status-dot" aria-hidden="true"></span> <%= Number(archive.pagination?.count ?? archive.stack.length) %> POSTS</p>
+    <p class="ops-intro"><%= site.description() || site.title() %></p>
+    <form action="/search.html" method="get" class="ops-command" role="search" aria-label="命令搜索">
+      <span aria-hidden="true">&gt;</span><label class="visually-hidden" for="ops-command">站内检索</label><input id="ops-command" name="keyword" placeholder="grep posts" required><button type="submit">搜索 ↵</button>
+    </form>
+    <a class="read-index" href="#posts-index">↓ 开始阅读</a>
+  </div>
+  <div class="ops-terminal">
+    <p class="ops-console-top"><span aria-hidden="true">● ● ●</span><span>01 / LOG PANE</span></p>
+    <p class="ops-prompt">$ tail -n 6 ./posts</p>
+    <ul>
+      <% for(const item of archive.stack.filter(row=>!row.password_protected&&row.title!=='此内容被密码保护').slice(0,6)){ %>
+        <li><time datetime="<%= String(item.create_time||'').slice(0,10) %>"><%= String(item.create_time||'').slice(0,10) %></time> <a href="<%= archive.permalinkFor(item) %>"><%= item.title %></a></li>
+      <% } %>
+    </ul>
+    <p class="ops-prompt last-prompt">$ <span class="ops-caret" aria-hidden="true"></span></p>
+  </div>
+</section>
+<% } %>
+
+  <header class="index-heading" id="posts-index"><h1 class="<%= archive.archiveTitle ? 'collection-title' : 'visually-hidden' %>"><%= archive.archiveTitle || '文章索引' %></h1>
+  <% if(archive.archiveDescription){ %><p><%= archive.archiveDescription %></p><% } %></header>
+  <section class="article-stream ops-index" aria-label="文章">
+    <%~ include('./inc/list',{archive}) %>
+    <%~ include('./inc/pagination',{archive}) %>
+  </section>
+<% }) %>

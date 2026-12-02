@@ -1,0 +1,22 @@
+{
+  "name": "hexo-opsu",
+  "title": "Hexo OPSU",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A tmux-inspired operations journal with split paper and terminal panes, live post data, and system dark mode.",
+  "license": "MIT",
+  "author": "OPSU contributors; Firekylin contributors",
+  "homepage": "https://github.com/dosbat/hexo-theme-opsu",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-opsu"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-opsu"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
