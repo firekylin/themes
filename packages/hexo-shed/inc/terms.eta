@@ -1,0 +1,10 @@
+<% const archive=firekylin.archive;
+for(const [prefix,terms] of [['cate',archive.row?.cate||[]],['tag',archive.row?.tag||[]]]) {
+  // Firekylin already encodes the stored single segment once in ContentsWidget.
+  for(const term of terms) {
+    const segment=String(term.pathname||'');
+    if(!/^(?:[A-Za-z0-9!_~*\x27().-]|%[0-9a-f]{2})+$/i.test(segment) || /^(?:\.|%2e){1,2}$/i.test(segment)) continue;
+%> · <a class="taxonomy" href="/<%= prefix %>/<%= segment %>"><%= prefix==='tag'?'#':'' %><%= term.name %></a><%
+  }
+}
+%>

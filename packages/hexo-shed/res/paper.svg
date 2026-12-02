@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="460" viewBox="0 0 640 460">
+<defs>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".021 .065" numOctaves="4" seed="5" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 .968 0 0 0 0 .875 0 0 0 .45 0"/></filter>
+</defs>
+<path fill="#d4c49c" d="M0 0h640v460H0z"/><path filter="url(#grain)" fill="#fff" d="M0 0h640v460H0z"/>
+<path d="M0 133l45-17 52 2 79-42 63 4 89 37 114 1 95-41 103 20M0 365l57-31 88-17 55-40 76-9 91 20 82-35 98 12 93-22" fill="none" stroke="#fdf4d8" stroke-width="9" opacity=".28"/>
+</svg>
