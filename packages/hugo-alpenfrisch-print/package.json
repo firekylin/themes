@@ -1,0 +1,22 @@
+{
+  "name": "hugo-alpenfrisch-print",
+  "title": "Alpenfrisch Print",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A 52-em professional reading sheet with indigo headings, dated entries and a clean print layout.",
+  "license": "MIT",
+  "author": "Julien Limoges; Firekylin contributors",
+  "homepage": "https://github.com/limoges/alpenfrisch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-alpenfrisch-print"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-alpenfrisch-print"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
