@@ -1,0 +1,22 @@
+{
+  "name": "hugo-simples-ledger",
+  "title": "Simples Ledger",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A restrained 46-rem reading column with date-first monospace entries and ordinary blue links.",
+  "license": "MIT",
+  "author": "Saulo Silva; Firekylin contributors",
+  "homepage": "https://github.com/ssilva/hugo-theme-simples",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-simples-ledger"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-simples-ledger"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
