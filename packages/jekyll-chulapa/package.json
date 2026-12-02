@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-chulapa", "title":"Chulapa", "version":"0.1.0", "private":true,
+  "description":"dieghernan’s editorial blog with a sunset city hero, centered display title and a compact menu.",
+  "license":"MIT", "author":"dieghernan; Firekylin contributors",
+  "homepage":"https://github.com/dieghernan/chulapa",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-chulapa"},
+  "firekylin":{"type":"theme","id":"jekyll-chulapa"}, "engines":{"firekylin":">=2.17.1"}
+}
