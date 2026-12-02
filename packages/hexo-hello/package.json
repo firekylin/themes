@@ -1,0 +1,22 @@
+{
+  "name": "hexo-hello",
+  "title": "Hexo Hello",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Richard Jiang\u2019s editorial journal with a red-period wordmark, ruled menu, and outlined reading links.",
+  "license": "MIT",
+  "author": "Richard Jiang; Firekylin contributors",
+  "homepage": "https://github.com/ahonn/hexo-theme-hello",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-hello"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-hello"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
