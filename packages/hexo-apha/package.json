@@ -1,0 +1,29 @@
+{
+  "name": "hexo-apha",
+  "title": "Hexo Apha",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JonnyJong\u2019s teal full-width journal with a left-aligned masthead, lifted article cards, and optional banner.",
+  "license": "MIT",
+  "author": "JonnyJong; Firekylin contributors",
+  "homepage": "https://github.com/JonnyJong/hexo-theme-apha",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-apha"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-apha"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  },
+  "configElements": [
+    {
+      "type": "text",
+      "name": "bannerUrl",
+      "label": "\u9996\u9875\u6a2a\u5e45\u56fe\u7247\u5730\u5740"
+    }
+  ]
+}
