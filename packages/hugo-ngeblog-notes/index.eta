@@ -1,0 +1,11 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<header class="edition-banner"><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %><a href="/rss.xml">订阅这个博客</a></header>
+<section class="shed-reading" aria-labelledby="recent-writing"><header class="reading-top"><h2 id="recent-writing">最新文章</h2><a href="/archives">全部文章 →</a></header>
+
+<%~ include('./inc/list',{archive,home:true}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section>
+<% }) %>
