@@ -1,0 +1,22 @@
+{
+  "name": "hexo-saas",
+  "title": "Hexo Saas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Outvi V\u2019s airy card journal with a teal masthead, oversized watermark, and system dark mode.",
+  "license": "MIT",
+  "author": "Outvi V; Firekylin contributors",
+  "homepage": "https://github.com/outloudvi/hexo-theme-saas",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-saas"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-saas"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
