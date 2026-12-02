@@ -1,0 +1,14 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const archive=await firekylin.widget('Widget_Archive',{type:'index'});
+layout('./layout');
+%>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+  <header class="index-heading"><h1 class="<%= archive.archiveTitle ? 'collection-title' : 'visually-hidden' %>"><%= archive.archiveTitle || '文章索引' %></h1>
+  <% if(archive.archiveDescription){ %><p><%= archive.archiveDescription %></p><% } %></header>
+  <section class="article-stream lightit-index" aria-label="文章">
+    <%~ include('./inc/list',{archive,headlineOnly:true}) %>
+    <%~ include('./inc/pagination',{archive}) %>
+  </section>
+<% }) %>
