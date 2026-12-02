@@ -1,0 +1,17 @@
+{
+  "name": "ambrosia",
+  "title": "Ambrosia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact striped journal with a left navigation rail, narrow pale reading cards, and vivid orange details.",
+  "license": "GPL-2.0-only",
+  "author": "John Tsevdos; Firekylin contributors",
+  "homepage": "https://wordpress.org/themes/ambrosia/",
+  "firekylin": {
+    "type": "theme",
+    "id": "ambrosia"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
