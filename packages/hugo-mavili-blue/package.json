@@ -1,0 +1,22 @@
+{
+  "name": "hugo-mavili-blue",
+  "title": "Mavili Blue",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A soft blue canvas, wide rounded reading panel and ink-blue article links.",
+  "license": "MIT",
+  "author": "Metin Zorlu; Firekylin contributors",
+  "homepage": "https://github.com/mtnzorlu/mavili",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-mavili-blue"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-mavili-blue"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
