@@ -1,0 +1,22 @@
+{
+  "name": "hugo-baseline-reading",
+  "title": "Baseline Reading",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A 720-pixel reading column with airy typography, gray rules and slate dark mode.",
+  "license": "MIT",
+  "author": "Ivan Malopinsky; Firekylin contributors",
+  "homepage": "https://github.com/imsky/hugo-baseline",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-baseline-reading"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-baseline-reading"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
