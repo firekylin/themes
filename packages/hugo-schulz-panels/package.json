@@ -1,0 +1,22 @@
+{
+  "name": "hugo-schulz-panels",
+  "title": "Schulz Panels",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A graphic homepage with ink-block navigation, a magenta greeting panel and a modular journal.",
+  "license": "MIT",
+  "author": "Daniel Schulz; Firekylin contributors",
+  "homepage": "https://github.com/iamschulz/iamschulz-hugo-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-schulz-panels"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-schulz-panels"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
