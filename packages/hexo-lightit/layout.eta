@@ -1,0 +1,24 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const safe=value=>/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(String(value||''));
+const links=new Map([['/','首页'],['/archives','归档'],['/categories','分类'],['/tags','标签'],['/search.html','搜索'],['/rss.xml','订阅']]);
+for(const {url,label} of site.navigation||[]) if(safe(url)) links.set(url,label);
+%>
+<!doctype html><html lang="zh-CN"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= site.description() %>"><title><%~ block('title') %></title>
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+  <link rel="stylesheet" href="<%= site.themeUrl('res/css/theme.css') %>">
+</head><body>
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="lightit-weave" aria-hidden="true"></div>
+  <header class="site-header"><nav class="site-nav top-bar" aria-label="主导航"><% for(const [url,label] of links){ %><a href="<%= url %>"><%= url==='/' ? 'home.' : label %></a><% } %></nav>
+  <div class="container mast-space">
+    <div class="nav-brand"><a class="site-title" href="/"><%= site.title() %></a>
+    <% if(site.description()){ %><small><%= site.description() %></small><% } %></div>
+
+  </div></header><div class="container content-space">
+  <main id="main" tabindex="-1"><%~ block('content') %></main>
+</div>
+  <footer class="site-footer"><div class="container"><span>移植到 <a href="https://firekylin.org/">Firekylin</a> · 原版 Powered by <a href="https://hexo.io/">Hexo</a> &amp; Theme by <a href="https://github.com/doouding/hexo-theme-lightit">lightit</a></span></div></footer>
+</body></html>
