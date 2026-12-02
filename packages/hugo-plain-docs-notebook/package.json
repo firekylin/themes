@@ -1,0 +1,22 @@
+{
+  "name": "hugo-plain-docs-notebook",
+  "title": "Plain Docs Notebook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A compact black documentation header, pale yellow introduction and nested category tree.",
+  "license": "MIT",
+  "author": "Li-aung Yip; Firekylin contributors",
+  "homepage": "https://github.com/LiaungYip/plain-docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hugo-plain-docs-notebook"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hugo-plain-docs-notebook"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
