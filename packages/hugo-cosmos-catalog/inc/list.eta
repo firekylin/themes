@@ -1,0 +1,9 @@
+<% const archive=firekylin.archive;
+if (!archive.have()) { %><p>暂无文章。</p><% } else { %>
+<ul class="date-ledger shed-list" aria-label="文章列表">
+<% let lastYear=""; while (archive.next()) {const date=archive.date('YYYY-MM-DD'), year=date.slice(0,4), newYear=year!==lastYear; lastYear=year; %>
+<li><% if(newYear){ %><h2 class="year-label"><%= year %></h2><% } %><article class="journal-row">
+<header class="panel-title"><p class="shed-meta"><time datetime="<%= date %>"><%= date.slice(5) %></time></p><h3><a class="entry-title" href="<%= archive.permalink %>"><%= archive.title() %></a></h3></header>
+
+</article></li><% } %>
+</ul><% } %>
