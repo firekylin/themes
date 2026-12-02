@@ -1,0 +1,16 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const categories=await firekylin.widget('Widget_Metas_Category_List'); %>
+<% block('title',()=>{ %><%= archive.archiveTitle||site.title() %><% }) %>
+<% block('content',()=>{ %>
+<div class="docs-frame">
+<aside class="docs-tree"><details open><summary>分类目录</summary><nav aria-label="文档分类"><ul>
+<% for(let i=0; i<8 && categories.next(); i++){ %><li><a href="<%= categories.permalink %>"><%= categories.row.name %></a>
+<% if(categories.row.children?.length){ %><ul><% for(const child of categories.row.children){ const segment = String(child.pathname || ''); if (!/^(?:[A-Za-z0-9!_~*\x27().-]|%[0-9a-f]{2})+$/i.test(segment) || /^(?:\.|%2e){1,2}$/i.test(segment)) continue; %><li><a href="/cate/<%= segment %>"><%= child.name %></a></li><% } %></ul><% } %>
+</li><% } %></ul><a href="/categories">全部分类</a></nav></details></aside>
+<div><header class="edition-banner"><h1><%= archive.archiveTitle || site.title() %></h1>
+<% if(site.description()){ %><p><%= site.description() %></p><% } %></header>
+<section class="shed-reading" aria-labelledby="docs-index-title"><h2 id="docs-index-title" class="docs-index-title">全部文章</h2>
+
+<%~ include('./inc/list',{archive,compact:true}) %>
+<%~ include('./inc/pagination',{archive}) %>
+</section></div></div>
+<% }) %>
