@@ -1,0 +1,7 @@
+<% layout('./layout',{colliderHome:true}); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content',()=>{ %>
+<section class="summary-feed" id="latest"><h2 class="feed-heading">最新文章</h2>
+<%~ include('./inc/list',{archive}) %>
+</section>
+<% }) %>
