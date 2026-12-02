@@ -1,0 +1,33 @@
+<%
+const site=await firekylin.widget('Widget_Options');
+const archive=await firekylin.widget('Widget_Archive',{type:'index'});
+const cover = !archive.pagination || archive.pagination.currentPage<=1;
+layout('./layout');
+%>
+<% block('title',()=>{ %><%= archive.archiveTitle ? archive.archiveTitle + ' · ' : '' %><%= site.title() %><% }) %>
+<% block('content',()=>{ %>
+<% if(cover){const latest=archive.stack.find(row=>!row.password_protected&&row.title!=='此内容被密码保护'); %>
+<section class="zhimo-cover" aria-label="首页封面">
+  <div class="zhimo-copy">
+    <p class="cover-kicker">个人技术笔记 / JOURNAL</p>
+    <h1 class="cover-title"><%= site.title() %></h1>
+    <% if(site.description()){ %><p class="cover-description"><%= site.description() %></p><% } %>
+    <div class="cover-actions"><a href="/archives">全部文章 <span aria-hidden="true">+</span></a>
+      <form action="/search.html" method="get" class="cover-search" role="search" aria-label="封面搜索"><label class="visually-hidden" for="cover-input">站内检索</label><input id="cover-input" name="keyword" placeholder="搜索" required><button>搜索</button></form>
+    </div>
+  </div>
+  <div class="zhimo-ledger">
+    <% if(latest){ %><section class="ledger-feature"><p class="ledger-label">最新文章</p><a href="<%= archive.permalinkFor(latest) %>"><%= latest.title %></a><time datetime="<%= String(latest.create_time||'').slice(0,10) %>"><%= String(latest.create_time||'').slice(0,10) %></time></section><% } %>
+    <dl><div><dt>文章</dt><dd><%= Number(archive.pagination?.count ?? archive.stack.length) %></dd></div><div><dt>最近更新</dt><dd><%= latest ? String(latest.update_time||latest.create_time||'').slice(0,10) : '—' %></dd></div><div><dt>界面</dt><dd>中文</dd></div></dl>
+  </div>
+</section>
+<a href="#posts-index" class="cover-scroll" aria-label="转到最新文章">⌄</a>
+<% } %>
+
+  <header class="index-heading" id="posts-index"><% if(cover){ %><h2 class="visually-hidden">文章索引</h2><% } else { %><h1 class="<%= archive.archiveTitle ? 'collection-title' : 'visually-hidden' %>"><%= archive.archiveTitle || '文章索引' %></h1><% } %>
+  <% if(archive.archiveDescription){ %><p><%= archive.archiveDescription %></p><% } %></header>
+  <section class="article-stream zhimo-index" aria-label="文章">
+    <%~ include('./inc/list',{archive}) %>
+    <%~ include('./inc/pagination',{archive}) %>
+  </section>
+<% }) %>

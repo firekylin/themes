@@ -1,0 +1,22 @@
+{
+  "name": "hexo-zhimo",
+  "title": "Hexo ZhiMo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dabbler\u2019s paper-and-ink journal with a framed editorial cover, serif headline, and latest-article ledger.",
+  "license": "MIT",
+  "author": "Dabbler; Firekylin contributors",
+  "homepage": "https://github.com/ADabbler/hexo-theme-zhimo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-zhimo"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-zhimo"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}

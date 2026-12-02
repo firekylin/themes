@@ -1,0 +1,10 @@
+<% const groups=firekylin.groups; %>
+<% if(!groups.size){ %><p>暂无文章。</p><% } %>
+<div class="archive-ledger">
+<% for(const [year,rows] of groups){ %><section class="ledger">
+  <h2 class="archive-year"><%= year %></h2>
+  <ul class="post-list"><% for(const {url,title,date} of rows){ %>
+    <li class="post-row archive-item"><time datetime="<%= date %>"><%= date.slice(5).replace('-','.') %></time><a href="<%= url %>"><%= title %></a></li>
+  <% } %></ul>
+</section><% } %>
+</div>
