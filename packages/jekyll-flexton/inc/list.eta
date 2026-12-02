@@ -1,0 +1,20 @@
+<% const {archive}=firekylin; %>
+<% if(archive.have()){ %><ol class="post-list flexton-feed">
+<% while(archive.next()){
+  const date=archive.date('YYYY-MM-DD'),row=archive.row||{};
+  const locked=row.password_protected || row.title==='此内容被密码保护' || row.options?.postPasswordHash;
+  const cover=locked?'':String(row.options?.featuredImage||'');
+  const hasCover=/^(?:https?:\/\/[^\s\\]+|\/(?![\/\\])[^\s\\]*)$/i.test(cover);
+  const summary=locked?'':String(row.summary||'').replace(/<[^>]*>/g,'').trim();
+  const chars=Array.from(summary);
+%>
+<li class="title-list"><article class="post-entry<%= hasCover?' with-cover':'' %>">
+<% if(hasCover){ %><a class="card-image" href="<%= archive.permalink %>" aria-label="<%= archive.title() %>"><img src="<%= cover %>" alt="" loading="lazy"></a><% } %>
+<div class="card-text">
+<h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<time datetime="<%= date %>"><%= date %></time>
+<% if(summary && row.title!==summary){ %><p><%= chars.slice(0,220).join('') %><%= chars.length>220?'…':'' %> <a class="read-more" aria-label="继续阅读：<%= archive.title() %>" href="<%= archive.permalink %>">»</a></p><% } %>
+
+</div></article></li>
+<% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>
