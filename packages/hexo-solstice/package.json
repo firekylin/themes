@@ -1,0 +1,22 @@
+{
+  "name": "hexo-solstice",
+  "title": "Hexo Solstice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Jing Pu\u2019s immersive journal with a towering greeting, circular shortcut rail, and translucent panels.",
+  "license": "MIT",
+  "author": "Jing Pu; Firekylin contributors",
+  "homepage": "https://github.com/ChPu437/hexo-theme-solstice",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firekylin/themes.git",
+    "directory": "packages/hexo-solstice"
+  },
+  "firekylin": {
+    "type": "theme",
+    "id": "hexo-solstice"
+  },
+  "engines": {
+    "firekylin": ">=2.17.1"
+  }
+}
