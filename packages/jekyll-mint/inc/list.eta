@@ -1,0 +1,13 @@
+<% const {archive}=firekylin; %>
+<% if(archive.have()){ %><ol class="post-list mint-feed">
+<% while(archive.next()){
+  const date=archive.date('YYYY-MM-DD'),row=archive.row||{};
+  const locked=row.password_protected || row.title==='此内容被密码保护' || row.options?.postPasswordHash;
+%>
+<li class="title-list"><article class="post-entry">
+<time datetime="<%= date %>"><%= date %></time>
+<div class="entry-heading"><h2><a href="<%= archive.permalink %>"><%= archive.title() %></a></h2>
+<% if(locked){ %><p>此文章受密码保护。</p><% } %></div>
+</article></li>
+<% } %></ol><% }else{ %><p>暂无文章。</p><% } %>
+<%~ include('./pagination',{archive}) %>

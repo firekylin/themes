@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-mint", "title":"Mint for Jekyll", "version":"0.1.0", "private":true,
+  "description":"Aidewoode’s readable green-accented journal with a spacious date-first index and system dark mode.",
+  "license":"MIT", "author":"Aidewoode; Firekylin contributors",
+  "homepage":"https://github.com/aidewoode/jekyll-theme-mint",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-mint"},
+  "firekylin":{"type":"theme","id":"jekyll-mint"}, "engines":{"firekylin":">=2.17.1"}
+}
