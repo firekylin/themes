@@ -1,0 +1,14 @@
+<% layout('./layout'); const site=await firekylin.widget('Widget_Options'); const archive=await firekylin.widget('Widget_Archive',{type:'index'}); const tags=await firekylin.widget('Widget_Metas_Tag_Cloud',{limit:8,ignoreZeroCount:true}); %>
+<% block('title',()=>{ %><%= archive.archiveTitle || site.title() %><% }) %>
+<% block('content',()=>{ %>
+<div class="boucle-grid"><section class="summary-feed">
+<h1 class="visually-hidden">最新文章</h1>
+<%~ include('./inc/list',{archive}) %>
+</section>
+<aside class="topic-rail" aria-label="站点导航">
+<section class="topic-card"><h2>热门标签</h2>
+<% if(tags.have()){ %><ul class="tag-chips"><% while(tags.next()){ %><li><a href="<%= tags.permalink %>"><%= tags.row.name %></a></li><% } %></ul><% }else{ %><p>暂无标签。</p><% } %>
+<a href="/tags" class="topic-button">所有标签</a></section>
+<section class="topic-card"><h2>浏览文章</h2><a href="/archives">文章归档</a><a href="/categories">按分类浏览</a></section>
+</aside></div>
+<% }) %>

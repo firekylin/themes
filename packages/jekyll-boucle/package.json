@@ -1,0 +1,8 @@
+{
+  "name":"jekyll-boucle", "title":"Boucle", "version":"0.1.0", "private":true,
+  "description":"Lucian Bletan’s centered masthead, stacked article cards and topic sidebar with bright blue accents.",
+  "license":"MIT", "author":"Lucian Bletan; Firekylin contributors",
+  "homepage":"https://github.com/gni/boucle",
+  "repository":{"type":"git","url":"https://github.com/firekylin/themes.git","directory":"packages/jekyll-boucle"},
+  "firekylin":{"type":"theme","id":"jekyll-boucle"}, "engines":{"firekylin":">=2.17.1"}
+}
